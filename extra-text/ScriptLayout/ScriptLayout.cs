@@ -232,7 +232,14 @@ public static class ScriptLayout
             // Keep its authored alignment so RTL text stays in the label area.
             bool dropdownCaption = owner.GetComponentInParent<TMP_Dropdown>()?.captionText == owner;
             if (right && owner.horizontalAlignment == HorizontalAlignmentOptions.Left && !dropdownCaption)
-                cursor = owner.rectTransform.rect.xMax - owner.margin.z - width;
+            {
+                float rightEdge = owner.rectTransform.rect.xMax - owner.margin.z;
+                float rightStart = rightEdge - width;
+                // A contact caption can extend beyond its scroll viewport. In that
+                // case keep the authored anchor next to the avatar and reorder there.
+                if (FitsScrollViewport(rightStart, rightEdge))
+                    cursor = rightStart;
+            }
             foreach (int index in map)
             {
                 ref var ch = ref chars[first + index];
@@ -254,6 +261,18 @@ public static class ScriptLayout
                 ch.vertex_TR.position += delta;
                 ch.vertex_BR.position += delta;
             }
+        }
+
+        private bool FitsScrollViewport(float left, float right)
+        {
+            var viewport = owner.GetComponentInParent<UnityEngine.UI.ScrollRect>()?.viewport;
+            var label = owner.rectTransform;
+            if (viewport == null || !label.IsChildOf(viewport)) return true;
+
+            float first = viewport.InverseTransformPoint(label.TransformPoint(new Vector3(left, 0, 0))).x;
+            float last = viewport.InverseTransformPoint(label.TransformPoint(new Vector3(right, 0, 0))).x;
+            var bounds = viewport.rect;
+            return Math.Min(first, last) >= bounds.xMin && Math.Max(first, last) <= bounds.xMax;
         }
     }
 }

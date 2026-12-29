@@ -1,0 +1,14 @@
+Project T.H.R.U.S.T. Steam Demo 0.8.1 — Windows
+
+Install the demo in Steam first. This package is for Steam build 26630951.
+Extract the entire ZIP and open THRUST Localization.exe.
+Choose a language and click Install localization, then Launch game.
+For a custom Steam library, use Game folder to select Project T.H.R.U.S.T. Demo.
+
+The installer adds all 30 languages and selects the one you chose.
+You can change languages later in the game's settings.
+The demo has its own language folder and settings file.
+This build reuses existing translations. Some demo text can still be in English.
+
+Keep the executable, install.ps1 and Resources together.
+Font and delta tool licenses are included in Resources\LocalizationPayload.

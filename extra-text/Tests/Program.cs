@@ -5,6 +5,7 @@ using Thrust.ExtraText;
 
 if (args.Length > 1 && args[0] == "--verify-packs")
 {
+    VerifyDemoClock();
     foreach (string path in args.Skip(1))
         VerifyPack(path);
     return;
@@ -87,14 +88,37 @@ static void Expect(string expected, string actual)
         throw new InvalidOperationException($"Expected {expected}, got {actual}.");
 }
 
+static void VerifyDemoClock()
+{
+    var picker = new TestClockDropdown();
+    var originalOptions = picker.options.ToArray();
+    ExtraText.SetDemoClockOptions(picker, "12-часовой", "24-часовой");
+    Expect("12-часовой", picker.options[0].text);
+    Expect("24-часовой", picker.Caption);
+    ExtraText.SetDemoClockOptions(picker, "12 heures", "24 heures");
+    Expect("24 heures", picker.Caption);
+    ExtraText.SetDemoClockOptions(picker, "12 Hour", "24 Hour");
+    Expect("12 Hour", picker.options[0].text);
+    Expect("24 Hour", picker.Caption);
+    if (!picker.options.SequenceEqual(originalOptions))
+        throw new InvalidOperationException("Clock options changed order or identity.");
+}
+
 static void VerifyPack(string path)
 {
     using var zip = ZipFile.OpenRead(path);
     using var manifest = new StreamReader(zip.GetEntry("manifest.txt")!.Open());
-    bool version083d = manifest.ReadToEnd().Split('\n').Any(l => l.TrimEnd('\r') == "game_version=0.8.3d");
-    string entryName = version083d ? ExtraText.EntryName083d : ExtraText.EntryName;
-    Action<bool, string> load = version083d ? ExtraText.LoadResult083d : ExtraText.LoadResult;
-    Action<bool, string> wrongBuild = version083d ? ExtraText.LoadResult : ExtraText.LoadResult083d;
+    string[] versions = manifest.ReadToEnd().Split('\n').Select(line => line.TrimEnd('\r'))
+        .Where(line => line.StartsWith("game_version=", StringComparison.Ordinal)).ToArray();
+    (string EntryName, Action<bool, string> Load, Action<bool, string> WrongBuild, int Choices, int Ui) expected =
+        versions switch
+        {
+            [] or ["game_version=0.8.3"] => (ExtraText.EntryName, ExtraText.LoadResult, ExtraText.LoadResult083d, 1067, 28),
+            ["game_version=0.8.3d"] => (ExtraText.EntryName083d, ExtraText.LoadResult083d, ExtraText.LoadResult, 1071, 28),
+            ["game_version=0.8.1"] => (ExtraText.EntryNameSteamDemo, ExtraText.LoadSteamDemo, ExtraText.LoadResult083d, 941, 26),
+            _ => throw new InvalidDataException("Unexpected LangPack version.")
+        };
+    var (entryName, load, wrongBuild, choiceCount, uiCount) = expected;
     using var reader = new StreamReader(zip.GetEntry(entryName)!.Open());
     wrongBuild(true, path);
     Expect("Remaining Pairs: ", ExtraText.Ui("Remaining Pairs: ", "gene.remaining-pairs"));
@@ -128,7 +152,7 @@ static void VerifyPack(string path)
             throw new InvalidDataException($"Invalid extension row in {path}.");
         }
     }
-    if (choices != (version083d ? 1071 : 1067) || (version083d ? ui < 28 : ui != 28))
+    if (choices != choiceCount || ui < uiCount || (entryName == ExtraText.EntryName && ui != uiCount))
         throw new InvalidDataException($"Incorrect extension coverage in {path}: {choices} choices and {ui} UI rows.");
     load(false, path);
     Expect("Remaining Pairs: ", ExtraText.Ui("Remaining Pairs: ", "gene.remaining-pairs"));
@@ -143,3 +167,16 @@ static string DecodeCell(string cell) => Regex.Replace(cell, @"\\(.)", match => 
     "\\" => "\\",
     _ => throw new FormatException("Unsupported TSV escape.")
 });
+
+sealed class TestClockDropdown
+{
+    public List<Option> options { get; } = [new("12 Hour"), new("24 Hour")];
+    public string Caption { get; private set; } = "";
+
+    public void RefreshShownValue() => Caption = options[1].text;
+
+    public sealed class Option(string original)
+    {
+        public string text { get; set; } = original;
+    }
+}

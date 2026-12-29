@@ -1,0 +1,34 @@
+{"id": "resources.assets:2374:dialogueText", "source_sha256": "5fce1e086bf86324b24076abd8eb322bbdd89a9f4aaf4437ca0c9544ce1af58c", "translation": "버스에 올라타고, 받은 주소까지 가는 긴 노선을 따라간다.<page>가는 길에 점점 시내에서 제법 멀어지고 있다는 걸 알아차린다.<page>한참 뒤 해당 정류장에 도착하고, 내리기 전에 창밖을 내다본다."}
+{"id": "resources.assets:3080:dialogueText", "source_sha256": "df5d98aefab67dd6e0c57587e4d7c9c20f69a299a8cfb17b70f32cd24c843b2d", "translation": "대체 이게…?"}
+{"id": "resources.assets:3093:dialogueText", "source_sha256": "304a7adf5e70e701396339f2337192622011fd339a9396122c7b30d69f8335ae", "translation": "<show=angela>창백한 흰 뱀, 죄수복을 입은 코브라가 문을 지나 미끄러져 들어온다.<page>처음엔 초자연적으로 미끄러지듯 움직이는 줄 알지만 이내 다리가 없다는 걸 깨닫는다. 라미아다. 하반신 전체가 기다랗고 커다랗고 힘센 꼬리라, 그걸로 매끄럽게 방을 가로지른다."}
+{"id": "sharedassets0.assets:1027:dialogueText", "source_sha256": "355fa3ce7efe5511372540c3e8a55e76053b2e24c8eff2611dba676de7cd93a6", "translation": "네가 괜찮은 사람인 건 알지만, 일할 때 입는 옷을 더럽히고 싶진 않아서…<page>나중에 하자."}
+{"id": "sharedassets0.assets:1447:dialogueText", "source_sha256": "2778cdb6a0964ffba9f534f9df0a8dbe48c7d57f08a1b4a85a64b70ef41874c9", "translation": "그, 저기… 마침 잘 왔어요, 잘생긴 양반…<page>믿어져? 또 그놈의 배관이 말썽이야.<page>또 한 번만 도와줄래?"}
+{"id": "sharedassets0.assets:1539:dialogueText", "source_sha256": "e3e1446e2cf5dd221f99e7536ed28407e480e479c65c75d9af65273c164c5d7f", "translation": "아, 그냥 인사하러 왔어요."}
+{"id": "sharedassets0.assets:2110:choices[0].choiceText", "source_sha256": "8655aaf2f3d1cd6c61f15b3d32c41500cd5d01cedc13d7239014101571a9ecf6", "translation": "음식 사기"}
+{"id": "sharedassets0.assets:2110:choices[1].choiceText", "source_sha256": "8f8548a8c6415fb1ff03f9b75ed5b184f29a134522d7220b6440e3a228bdae8f", "translation": "서핑하러 가기"}
+{"id": "sharedassets0.assets:3296:choices[0].choiceText", "source_sha256": "2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901", "translation": "들른 것뿐이에요"}
+{"id": "sharedassets0.assets:3296:choices[1].choiceText", "source_sha256": "96b7ac3be002b44134a4eb850241c5df19b1049d4503e43c2e3880f55be1e125", "translation": "어루만져 달라고 하기"}
+{"id": "sharedassets0.assets:3296:choices[2].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "꽃 선물하기"}
+{"id": "sharedassets0.assets:3296:choices[3].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "양초 선물하기"}
+{"id": "sharedassets0.assets:3296:choices[4].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "쿠키 선물하기"}
+{"id": "sharedassets0.assets:3296:dialogueText", "source_sha256": "03fb4a091349b258847c636c635e754a71dca777a70965c231beddb6a9bd3096", "translation": "메르세데스가 네 입술에 슬쩍 입을 맞춘다.<page>어때, 잘 지내?<page>…<i>돌봄</i>이 필요해?"}
+{"id": "sharedassets0.assets:3396:dialogueText", "source_sha256": "3d292fcac7bda44f17a8e52059501512cb70cd8368383d60a1d508c57247fc1a", "translation": "좋아요.<page>여기가 스튜디오 주소예요.<page>아침에 들러도 돼. 보통 그때 일하거든."}
+{"id": "sharedassets0.assets:3511:dialogueText", "source_sha256": "f34e08686ef0eb93eac12c564a4c5dc48180b23ea4e95a6dc7f13c9b14b9a6e5", "translation": "아니, 할래. 해야겠어.<page>이 얘기는 누구한테도 제대로 한 적이 없어서, 좀 털어놓고 싶어…<page>타라가 세상을 떠난 게 십 년쯤 전이야. 어린 릴리에겐 아무도 없었어. 아버지는 곁에 있어 준 적이 없었고.<page>그래서 내가 데려왔어. 그다음 달에 정식으로 입양했고.<page>릴리는 친엄마를 정말 많이 닮았어. 그래서… 릴리에게도 같은 일이 생길까 봐… 두려워."}
+{"id": "sharedassets0.assets:4105:dialogueText", "source_sha256": "dacdeaba8ee7eca22e2035ce8b6b1107d187c76728534aa79005fcd2f04bf292", "translation": "엄마, 씨발 <i>뭐 하는 거야?</i>"}
+{"id": "sharedassets0.assets:4149:dialogueText", "source_sha256": "85fb791595223d4e2e37d6d168831a03034d29eb023e6301954789016d6703f7", "translation": "멜이 장난스럽게 배를 두드린다."}
+{"id": "sharedassets0.assets:5238:dialogueText", "source_sha256": "6788cc9b86999428c95772f169c701d9614b2153e4550cb18bf9002f2f95e264", "translation": "릴리가 아침엔 여기 있을 거라고 했는데.<page>아침에 다시 와야겠다."}
+{"id": "sharedassets0.assets:5458:dialogueText", "source_sha256": "947dd5061f6c5ae53be8791e0d2514d3741c0e1217fb20e581d653ffcbef5ab5", "translation": "너는 그녀가 손에 든 전자담배를 가리킨다."}
+{"id": "sharedassets0.assets:6224:dialogueText", "source_sha256": "137176f4d008f1ecae2cc73298bd113424e38064855c5d056bf2ffbb4d7b6a47", "translation": "<music=none><i>나 배 안 고프다고.</i>"}
+{"id": "sharedassets0.assets:6343:dialogueText", "source_sha256": "9aaf2a99603333c46745bc4e392166bd74aa537b0e0aa99b642127c37c4f4356", "translation": "숨이 턱 막혀 입이 잘 떨어지지 않는다.<page>하는 동안 많이 움직이지 않았는데도 탈진한 기분이다.<page>그녀의 뱀파이어 보지가 네 자지를 통해 정기를 빨아들였다."}
+{"id": "sharedassets0.assets:6468:dialogueText", "source_sha256": "58998accaac24b94bf714ab547cb4f2aa7b40f1cfcbe3cf25aa01cb4f92931f7", "translation": "<hide=summer>서머는 당신을 버스 정류장에 세워 둔 채, 일터로도 돌아가지 않고 가 버린다.<page>쫓아가고 싶다. 뒤따라가라고 마음 한쪽이 소리치지만, 그러면 상황만 더 나빠질 게 분명하다."}
+{"id": "sharedassets0.assets:6578:choices[0].choiceText", "source_sha256": "41cd71793212939eae0636856c6e6422ab318295f9c4ab721571b1efda804501", "translation": "그냥 인사하고 싶었어"}
+{"id": "sharedassets0.assets:6578:choices[1].choiceText", "source_sha256": "421e6a18c3afde797c0edf914dd9ad7027103611264cfe452da106be2ac3b1ae", "translation": "진찰을 받고 싶어"}
+{"id": "sharedassets0.assets:6578:choices[2].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "꽃 선물하기"}
+{"id": "sharedassets0.assets:6578:choices[3].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "양초 선물하기"}
+{"id": "sharedassets0.assets:6578:choices[4].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "쿠키 선물하기"}
+{"id": "sharedassets0.assets:6578:dialogueText", "source_sha256": "5025e13c2ff0a461ae7caddae410a79c9fb95d0975f3d7c4daae90355b93ef87", "translation": "Hola, (you), 뭘 도와줄까?"}
+{"id": "sharedassets0.assets:6649:dialogueText", "source_sha256": "a510b97a70956705ef3ee100d52ea91805433b994f499adb7d844c3ba0695a3b", "translation": "괜찮을지 모르겠는데 좀 말이 나올 만한 음식을 해 봤어요.<page>진짜 오리 구이예요."}
+{"id": "sharedassets0.assets:7376:dialogueText", "source_sha256": "76e48ccbed9ab40fa9193c52ab6a93a713fce6538406e04a873da079020c4dc1", "translation": "아!<page>절대에에 아니야, 친구.<page>데이나는 엄청나게 멋지지만 가끔, 그러니까… 진짜 엄격하거든.<page>직장에서도 겪고 집에서도 그러면 내가 절대 못 버티지. 무슨 말인지 알지?<page>아냐, 그냥 내게는 어… 선배 같은 사람이야.<page>알겠어?"}
+{"id": "sharedassets0.assets:8436:dialogueText", "source_sha256": "5309b3ea78e6eb8b0ce2c9268c3cad8660e92d85fad881f87bc0a094ea413718", "translation": "잠시 후 칼라가 뛰기 시작한다.<page>\n전력으로 달리는 칼라의 얼굴이 기쁨으로 환하다. 스포츠 브라에도 불구하고 가슴이 위아래로 통통 튀어 오른다. 칼라가 자기 페이스를 찾는 동안 너는 그 움직임에 홀린다.<page>\n힘을 쓰면서도 신이 나서 짧게 헐떡인다. 침대에서도 이런 소리를 내는지 궁금해진다. <page>\n칼라가 이따금 네 쪽을 힐끗거리는데, 네 관심이 기분 좋은 모양이다."}
+{"id": "sharedassets0.assets:8598:dialogueText", "source_sha256": "8733c06d2db8ab2d8e463ce510a54c572d68ce0f7ab540dacd0892c0fa19ea06", "translation": "지지는 꽃을 감상하며 집 안으로 돌아간다."}
+{"id": "sharedassets0.assets:885:dialogueText", "source_sha256": "7864d1fe38b3850221152755ed9d69f4a73126fbf1ae65780c455fcb7c69ca61", "translation": "…응?<page>그게 다야?"}

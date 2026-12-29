@@ -13,6 +13,7 @@ public static partial class ExtraText
 {
     public const string EntryName = "ThrustExtra-0.8.3.tsv";
     public const string EntryName083d = "ThrustExtra-0.8.3d.tsv";
+    public const string EntryNameSteamDemo = "ThrustExtra-0.8.1.tsv";
     public const long MaxEntryBytes = 4 * 1024 * 1024;
 
     private static readonly Table Empty = new Table();
@@ -24,6 +25,8 @@ public static partial class ExtraText
     public static void LoadResult(bool loaded, string zipPath) => Load(loaded, zipPath, EntryName);
 
     public static void LoadResult083d(bool loaded, string zipPath) => Load(loaded, zipPath, EntryName083d);
+
+    public static void LoadSteamDemo(bool loaded, string zipPath) => Load(loaded, zipPath, EntryNameSteamDemo);
 
     private static void Load(bool loaded, string zipPath, string entryName)
     {

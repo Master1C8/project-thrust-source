@@ -37,10 +37,10 @@ def reader(directory):
     return environment, asset
 
 
-def clone_font(asset, path, start):
-    nodes = {kind: asset.objects[i] for kind, i in TEMPLATE.items()}
+def clone_font(asset, path, start, *, template=TEMPLATE):
+    nodes = {kind: asset.objects[i] for kind, i in template.items()}
     trees = {kind: node.read_typetree() for kind, node in nodes.items()}
-    new_ids = dict(zip(TEMPLATE, range(start, start + len(TEMPLATE)), strict=True))
+    new_ids = dict(zip(template, range(start, start + len(template)), strict=True))
     raw = path.read_bytes()
     with TTFont(BytesIO(raw)) as face:
         family = face["name"].getBestFamilyName()

@@ -10,7 +10,7 @@ import re
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
-from extract import ASSET_CLASSES, TAG, VERSION, dialogue_issue, dump, has_line_break, native_entries, reference
+from extract import ASSET_CLASSES, STEAM_DEMO_VERSION, TAG, VERSION, dialogue_issue, dump, has_line_break, native_entries, reference
 
 
 def json_bytes(value):
@@ -29,10 +29,10 @@ def write_jsonl(path, rows):
             stream.write(json_bytes(row) + b"\n")
 
 
-def read_assets(directory):
+def read_assets(directory, *, expected_families=ASSET_CLASSES):
     files = {path.stem: path for path in directory.glob("*.jsonl")}
-    if files.keys() != ASSET_CLASSES:
-        raise ValueError(f"Unexpected asset families: {sorted(files.keys() ^ ASSET_CLASSES)}")
+    if files.keys() != expected_families:
+        raise ValueError(f"Unexpected asset families: {sorted(files.keys() ^ expected_families)}")
     assets = {}
     for kind, path in sorted(files.items()):
         rows = {}
@@ -174,7 +174,8 @@ def project_assets(assets, units, edited=False):
 
 
 def create_inventory(export, *, version=VERSION):
-    assets = read_assets(export / "source")
+    expected = ASSET_CLASSES - {"ImageIndex"} if version == STEAM_DEMO_VERSION else ASSET_CLASSES
+    assets = read_assets(export / "source", expected_families=expected)
     coverage = json.loads((export / "coverage.json").read_bytes())
     if coverage["game_version"] != version:
         raise ValueError(f"Unexpected source version: {coverage['game_version']!r}")

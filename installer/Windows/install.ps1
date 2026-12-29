@@ -12,6 +12,18 @@ $PackageId = 'VNRevival.ProjectThrust.083d'
 $GameExe = 'Project T.H.R.U.S.T._Private_0.8.3d.exe'
 $GameData = 'Project T.H.R.U.S.T._Private_0.8.3d_Data'
 $GameHash = '0c8e88ffc2644386a721bd42d3e2f7c96fa867b653508ded0c55fa88b447b25c'
+$SteamDemo = $false
+$StateVersion = '083d'
+$ProfileFile = 'persistent.json'
+$LanguageFolder = 'Languages'
+if ($SteamDemo) {
+    $PackageId = 'VNRevival.ProjectThrust.SteamDemo.26630951'
+    $GameExe = 'Project THRUST.exe'
+    $GameData = 'Project THRUST_Data'
+    $StateVersion = 'steam-demo-26630951'
+    $ProfileFile = 'persistent-steam-demo.json'
+    $LanguageFolder = 'Languages\VNRevival Steam Demo'
+}
 $Utf8 = New-Object System.Text.UTF8Encoding($false)
 
 function Write-Status([string]$Kind, [string]$Message) {
@@ -50,23 +62,32 @@ function Get-SafePath([string]$Root, [string]$Relative) {
 
 function Find-GameInstallation {
     $bases = if ($GamePath) { @($GamePath) } else { @($BaseDirectory, (Split-Path -Parent $BaseDirectory)) }
+    if ($SteamDemo -and !$GamePath) {
+        $steam = (Get-ItemProperty -LiteralPath 'HKCU:\Software\Valve\Steam' -ErrorAction SilentlyContinue).SteamPath
+        if ($steam) { $bases += Join-Path $steam 'steamapps\common\Project T.H.R.U.S.T. Demo' }
+    }
     foreach ($folder in $bases) {
         $root = [IO.Path]::GetFullPath($folder)
         foreach ($candidate in @($root, (Join-Path $root 'Project Thrust Private PC'))) {
             $exe = Get-SafePath $candidate $GameExe
             $data = Get-SafePath $candidate $GameData
             if ((Test-Path -LiteralPath $exe -PathType Leaf) -and (Test-Path -LiteralPath $data -PathType Container)) {
-                if ((Get-Sha256 $exe) -ne $GameHash) { throw 'This game executable is not Windows Private 0.8.3d.' }
+                if ((Get-Sha256 $exe) -ne $GameHash) {
+                    if ($SteamDemo) { throw 'This game executable does not match Steam Demo 0.8.1 (build 26630951).' }
+                    throw 'This game executable is not Windows Private 0.8.3d.'
+                }
                 return [pscustomobject]@{ GameRoot = $candidate; DataRoot = $data; Executable = $exe }
             }
         }
     }
+    if ($SteamDemo) { throw 'Use Game folder to select the installed Project T.H.R.U.S.T. Demo directory.' }
     throw 'Use Game folder to select the folder with the extracted Private 0.8.3d game.'
 }
 
 function Assert-GameClosed {
     if (Get-Process -ErrorAction SilentlyContinue |
-        Where-Object { $_.ProcessName -like 'Project T.H.R.U.S.T.*' }) {
+        Where-Object { $_.ProcessName -like 'Project T.H.R.U.S.T.*' -or
+            ($SteamDemo -and $_.ProcessName -eq 'Project THRUST') }) {
         throw 'T.H.R.U.S.T. is running. Close the game before installing or launching.'
     }
 }
@@ -76,7 +97,7 @@ function Get-InstallationStateRoot([string]$GameRoot, [string]$LocalData) {
     try { $hash = $sha.ComputeHash($Utf8.GetBytes($GameRoot.ToLowerInvariant().TrimEnd('\'))) }
     finally { $sha.Dispose() }
     $installationId = -join ($hash[0..7] | ForEach-Object { $_.ToString('x2') })
-    return Get-SafePath $LocalData ("VN Revival\Project THRUST\083d\" + $installationId)
+    return Get-SafePath $LocalData ("VN Revival\Project THRUST\$StateVersion\" + $installationId)
 }
 
 function Read-Json([string]$Path) {
@@ -157,7 +178,7 @@ function Get-ProfileSelection([string]$Path, [string]$SelectedPack) {
 
 function Get-Target($Item, $Roots) {
     if (!$Roots.ContainsKey([string]$Item.root)) { throw 'Invalid transaction destination.' }
-    if ($Item.root -eq 'profile' -and $Item.path -ne 'persistent.json') { throw 'Invalid settings destination.' }
+    if ($Item.root -eq 'profile' -and $Item.path -ne $ProfileFile) { throw 'Invalid settings destination.' }
     if ($Item.root -eq 'state' -and $Item.path -ne 'receipt.json') { throw 'Invalid receipt destination.' }
     return Get-SafePath $Roots[$Item.root] ([string]$Item.path)
 }
@@ -188,14 +209,23 @@ function Recover-Transaction([string]$Transaction, $Roots) {
     Remove-Item -LiteralPath $Transaction -Recurse -Force
 }
 
-function Stage-File($Item, [string]$Payload, [string]$Target, [string]$Stage, [string]$Before) {
+function Stage-File($Item, [string]$Payload, [string]$Target, [string]$Stage, [string]$Before, [string]$OriginalBackup) {
     [void][IO.Directory]::CreateDirectory((Split-Path -Parent $Stage))
     if ($Item.deltas) {
+        $deltaSource = $Target
         $delta = @($Item.deltas | Where-Object { $_.sourceSHA256 -eq $Before })
+        if ($SteamDemo -and $delta.Count -eq 0 -and $OriginalBackup -and
+            $Item.originalSHA256 -match '^[0-9a-f]{64}$') {
+            if ((Get-Sha256 $OriginalBackup) -ne $Item.originalSHA256) {
+                throw "The original Steam demo backup is missing or damaged: $($Item.path)"
+            }
+            $delta = @($Item.deltas | Where-Object { $_.sourceSHA256 -eq $Item.originalSHA256 })
+            $deltaSource = $OriginalBackup
+        }
         if ($delta.Count -ne 1) { throw "No delta exists for this game file: $($Item.path)" }
         $deltaPath = Get-SafePath $Payload $delta[0].path
         $tool = Get-SafePath $Payload 'Tools\xdelta3.exe'
-        & $tool -D -d -s $Target $deltaPath $Stage | Out-Null
+        & $tool -D -d -s $deltaSource $deltaPath $Stage | Out-Null
         if ($LASTEXITCODE -ne 0) { throw "The localized file could not be reconstructed: $($Item.path)" }
     } else {
         [IO.File]::Copy((Get-SafePath $Payload $Item.payloadPath), $Stage)
@@ -203,14 +233,17 @@ function Stage-File($Item, [string]$Payload, [string]$Target, [string]$Stage, [s
     if ((Get-Sha256 $Stage) -ne $Item.payloadSHA256) { throw "Staged checksum mismatch: $($Item.path)" }
 }
 
-$mutex = New-Object Threading.Mutex($false, 'Local\VNRevival.ProjectThrust.083d')
+$mutex = New-Object Threading.Mutex($false, "Local\VNRevival.ProjectThrust.$StateVersion")
 $locked = $false
 try {
     try { $locked = $mutex.WaitOne(0) } catch [Threading.AbandonedMutexException] { $locked = $true }
     if (!$locked) { throw 'Another T.H.R.U.S.T. installer is working. Try again when it finishes.' }
-    Write-Status 'WORKING' 'Finding the game and validating the payload...'
+    if ($Launch) {
+        Write-Status 'WORKING' 'Finding the game and checking the selected language...'
+    } else {
+        Write-Status 'WORKING' 'Finding the game and validating the payload...'
+    }
     $config = Read-Json (Get-SafePath $BaseDirectory 'Resources\PackageConfig.json')
-    $payload = Get-SafePath $BaseDirectory 'Resources\LocalizationPayload'
     if ($config.packageID -ne $PackageId -or $config.schemaVersion -ne 1 -or !$config.payloadReady) {
         throw 'The localization package configuration is invalid.'
     }
@@ -229,7 +262,7 @@ try {
     if (!$localData) { throw 'Local application data was not found.' }
     $profile = Get-SafePath (Split-Path -Parent $localData) 'LocalLow\Pinebrook Games\Project THRUST'
     $stateRoot = Get-InstallationStateRoot $installation.GameRoot $localData
-    $roots = @{ game=$installation.DataRoot; language=(Get-SafePath $profile 'Languages'); profile=$profile; state=$stateRoot }
+    $roots = @{ game=$installation.DataRoot; language=(Get-SafePath $profile $LanguageFolder); profile=$profile; state=$stateRoot }
     [void][IO.Directory]::CreateDirectory($stateRoot)
     $receiptPath = Get-SafePath $stateRoot 'receipt.json'
     $transaction = Get-SafePath $stateRoot 'transaction'
@@ -239,14 +272,18 @@ try {
         throw 'Install the selected language before launching.'
     }
 
-    foreach ($artifact in @($config.artifacts)) {
-        if ((Get-Sha256 (Get-SafePath $payload $artifact.path)) -ne $artifact.sha256) {
-            throw "A payload checksum does not match: $($artifact.path)"
+    if (!$Launch) {
+        $payload = Get-SafePath $BaseDirectory 'Resources\LocalizationPayload'
+        foreach ($artifact in @($config.artifacts)) {
+            if ((Get-Sha256 (Get-SafePath $payload $artifact.path)) -ne $artifact.sha256) {
+                throw "A payload checksum does not match: $($artifact.path)"
+            }
         }
     }
+    $checkedFiles = if ($Launch) { $sharedFiles + @($selected[0].file) } else { $files }
     $work = @()
     $installed = @()
-    foreach ($item in $files) {
+    foreach ($item in $checkedFiles) {
         if ($item.root -notin @('game','language') -or $item.payloadSHA256 -notmatch '^[0-9a-f]{64}$') {
             throw 'Invalid payload destination or hash.'
         }
@@ -260,12 +297,20 @@ try {
             if ($before -notin $allowed) { throw "A game file is unsupported or belongs to another mod: $($item.path)" }
             $work += [pscustomobject]@{ root=$item.root; path=$item.path; before=$before; after=$item.payloadSHA256; item=$item }
         }
-        $installed += [pscustomobject]@{ root=$item.root; path=$item.path; installedSHA256=$item.payloadSHA256 }
+        if (!$Launch) {
+            $installed += [pscustomobject]@{ root=$item.root; path=$item.path; installedSHA256=$item.payloadSHA256 }
+        }
     }
 
     $pack = Get-Target $selected[0].file $roots
-    $settingsPath = Get-SafePath $profile 'persistent.json'
-    $settings = Get-ProfileSelection $settingsPath $pack
+    $settingsPath = Get-SafePath $profile $ProfileFile
+    $seed = $settingsPath
+    if ($SteamDemo -and !(Test-Path -LiteralPath $settingsPath)) {
+        $sharedProfile = Get-SafePath $profile 'persistent.json'
+        if (Test-Path -LiteralPath $sharedProfile -PathType Leaf) { $seed = $sharedProfile }
+    }
+    $settings = Get-ProfileSelection $seed $pack
+    if ($null -eq $settings -and $seed -ne $settingsPath) { $settings = [IO.File]::ReadAllText($seed) }
     if ($work.Count -or $null -ne $settings -or !$previous -or $previous.activeLanguage -cne $RuntimeCode) {
         [void][IO.Directory]::CreateDirectory($transaction)
         try {
@@ -275,7 +320,10 @@ try {
             foreach ($entry in $work) {
                 $target = Get-Target $entry $roots
                 $stage = Get-SafePath $stageRoot ($entry.root + '\' + $entry.path)
-                Stage-File $entry.item $payload $target $stage $entry.before
+                $originalBackup = if ($SteamDemo -and $entry.root -eq 'game' -and $entry.item.deltas) {
+                    Get-SafePath $stateRoot ('original-backup\' + $entry.path)
+                }
+                Stage-File $entry.item $payload $target $stage $entry.before $originalBackup
                 if ($entry.root -eq 'game' -and $entry.before -and $entry.before -eq $entry.item.originalSHA256) {
                     $original = Get-SafePath $stateRoot ('original-backup\' + $entry.path)
                     if (!(Test-Path -LiteralPath $original)) { Set-FileAtomic $target $original }
@@ -283,17 +331,19 @@ try {
                 }
             }
             if ($null -ne $settings) {
-                $stagedProfile = Get-SafePath $stageRoot 'profile\persistent.json'
+                $stagedProfile = Get-SafePath $stageRoot ('profile\' + $ProfileFile)
                 [void][IO.Directory]::CreateDirectory((Split-Path -Parent $stagedProfile))
                 [IO.File]::WriteAllText($stagedProfile, $settings, $Utf8)
                 if ((Read-Json $stagedProfile).lastLanguagePack -cne $pack) { throw 'Could not stage the selected language.' }
-                $work += [pscustomobject]@{ root='profile'; path='persistent.json'; before=(Get-Sha256 $settingsPath); after=(Get-Sha256 $stagedProfile) }
+                $work += [pscustomobject]@{ root='profile'; path=$ProfileFile; before=(Get-Sha256 $settingsPath); after=(Get-Sha256 $stagedProfile) }
             }
-            $stagedReceipt = Get-SafePath $stageRoot 'state\receipt.json'
-            [void][IO.Directory]::CreateDirectory((Split-Path -Parent $stagedReceipt))
-            Write-JsonAtomic ([pscustomobject]@{schemaVersion=1; packageID=$PackageId;
-                activeLanguage=$RuntimeCode; files=$installed}) $stagedReceipt
-            $work += [pscustomobject]@{ root='state'; path='receipt.json'; before=(Get-Sha256 $receiptPath); after=(Get-Sha256 $stagedReceipt) }
+            if (!$Launch) {
+                $stagedReceipt = Get-SafePath $stageRoot 'state\receipt.json'
+                [void][IO.Directory]::CreateDirectory((Split-Path -Parent $stagedReceipt))
+                Write-JsonAtomic ([pscustomobject]@{schemaVersion=1; packageID=$PackageId;
+                    activeLanguage=$RuntimeCode; files=$installed}) $stagedReceipt
+                $work += [pscustomobject]@{ root='state'; path='receipt.json'; before=(Get-Sha256 $receiptPath); after=(Get-Sha256 $stagedReceipt) }
+            }
 
             foreach ($entry in $work) {
                 $target = Get-Target $entry $roots

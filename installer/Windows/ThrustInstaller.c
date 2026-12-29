@@ -150,7 +150,15 @@ static void paintSidebar(HDC dc, LONG height) {
     SetTextCharacterExtra(dc, tracking);
     drawTextLine(dc, brandFont, COLOR_TEXT, L"T.H.R.U.S.T.", (RECT){29, 301, SIDEBAR_WIDTH - 29, 351},
         DT_CENTER | DT_SINGLELINE | DT_VCENTER);
+#ifdef THRUST_DUAL_EDITION
+    drawTextLine(dc, smallFont, COLOR_MUTED, L"Private 0.8.3d", (RECT){40, 356, SIDEBAR_WIDTH - 40, 377},
+        DT_CENTER | DT_SINGLELINE | DT_VCENTER);
+    drawTextLine(dc, smallFont, COLOR_MUTED, L"Steam Demo 0.8.1", (RECT){40, 378, SIDEBAR_WIDTH - 40, 399},
+#elif defined(THRUST_STEAM_DEMO)
+    drawTextLine(dc, smallFont, COLOR_MUTED, L"Steam Demo 0.8.1", (RECT){40, 358, SIDEBAR_WIDTH - 40, 384},
+#else
     drawTextLine(dc, smallFont, COLOR_MUTED, L"Private 0.8.3d", (RECT){40, 358, SIDEBAR_WIDTH - 40, 384},
+#endif
         DT_CENTER | DT_SINGLELINE | DT_VCENTER);
     drawTextLine(dc, smallFont, COLOR_TEXT, L"VN REVIVAL", (RECT){32, 452, SIDEBAR_WIDTH - 32, 478},
         DT_CENTER | DT_SINGLELINE | DT_VCENTER);
@@ -227,7 +235,13 @@ static void drawLanguage(const DRAWITEMSTRUCT *item) {
 static void chooseGameFolder(HWND window) {
     BROWSEINFOW browse = {0};
     browse.hwndOwner = window;
+#ifdef THRUST_DUAL_EDITION
+    browse.lpszTitle = L"Choose the T.H.R.U.S.T. Private or Steam Demo game folder";
+#elif defined(THRUST_STEAM_DEMO)
+    browse.lpszTitle = L"Choose the folder containing the installed T.H.R.U.S.T. Steam Demo";
+#else
     browse.lpszTitle = L"Choose the folder containing T.H.R.U.S.T. Private 0.8.3d";
+#endif
     browse.ulFlags = BIF_RETURNONLYFSDIRS | BIF_NEWDIALOGSTYLE;
     LPITEMIDLIST item = SHBrowseForFolderW(&browse);
     if (!item) return;
@@ -413,6 +427,8 @@ static LRESULT CALLBACK windowProcedure(HWND window, UINT message, WPARAM wParam
             for (size_t i = 0; i < sizeof(languages) / sizeof(languages[0]); ++i) {
                 SendMessageW(languageCombo, CB_ADDSTRING, 0, (LPARAM)languages[i]);
             }
+            // The native default expands to 30 rows, which can extend past the screen.
+            SendMessageW(languageCombo, CB_SETMINVISIBLE, 8, 0);
             SendMessageW(languageCombo, CB_SETCURSEL, 1, 0);
             installButton = CreateWindowW(L"BUTTON", L"Install localization",
                 WS_CHILD | WS_VISIBLE | WS_TABSTOP | BS_OWNERDRAW,

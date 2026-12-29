@@ -1,4 +1,51 @@
-# Private 0.8.3d recovery
+# Project T.H.R.U.S.T. recovery
+
+## Current combined Windows installer
+
+The [private source archive](https://github.com/Master1C8/project-thrust-source)
+maintains the editable translations and both edition build recipes. Its maintainer
+draft `storage-recovery-combined-0.8.3d` holds the accepted Windows ZIP, compact
+recovery inputs and acceptance evidence. The same ZIP is VN Revival attachment
+209. It supports Private 0.8.3d and Steam Demo 0.8.1, build 26630951.
+
+| Asset | SHA-256 |
+| --- | --- |
+| `THRUST-Windows-Installer-0.8.3d-fast-launch.zip` | `3a938c32058a6473472e74eff685b03659add92fb75b2218cd5be46a5a45dde5` |
+| Restored `THRUST-Windows-Installer-0.8.3d-ui-fixes.zip` | `eac6f2f22b131ed843159d54a2af7481a344653a929f47dae095eef00069b9cc` |
+| Restored Private 0.8.3d-r2 installer | `caae0379da99892cc78a919925afe90a2a567f5bc760b7bcc63612eda580856b` |
+| Restored Steam Demo revision 3 installer | `0a35216c0b07708f63158ef1a2a92138c5dd7bd25a805803e2db9652bc53b6dd` |
+
+Download the draft assets with an authenticated GitHub account. The release
+manifest records each asset's SHA-256 and byte count. The GitHub release API
+also lists draft assets if the draft tag does not resolve in the release CLI.
+From the archived source, use a new output directory and Python 3.9.6 with
+zlib 1.2.12 to reproduce the accepted archive:
+
+```sh
+python3 -B tasks/private-0.8.3d/restore_combined.py \
+  "$recovery/THRUST-Windows-Installer-0.8.3d-fast-launch.zip" \
+  "$recovery/THRUST-Combined-Recovery-Inputs.zip" "$recovery/inputs" \
+  --reproduce "$recovery/rebuilt.zip"
+```
+
+Recovery calls the standard worker builder with the provenance from the verified
+release. The published build identifies public commit
+`ff95234fc77bad07baf3a029b91c396753f4791c`. To build an edited working ZIP, run
+`installer/build_both_editions.py --update-workers` with the restored combined
+input and a new output path. To recompile the launcher and managed patches, pass
+the two restored standalone ZIPs to
+[`build_both_editions.py`](../../installer/build_both_editions.py) with
+`--unity-managed` pointing to the original managed assemblies from a supported
+game. The builder checks their four exact file hashes. The original games are
+obtained independently. For editable text regeneration use the older Private
+editing inputs below and the [Steam Demo recipe](../steam-demo/README.md).
+
+The current acceptance archive retains site delivery, Windows launch checks,
+interface geometry results and the Russian QA findings. Consult those findings
+before making a new release claim. The verified Russian interface run covered
+Private 0.8.3d at 1920×1080.
+
+## Earlier standalone Private 0.8.3d recovery
 
 The [private editable source snapshot](https://github.com/Master1C8/project-thrust-source)
 contains the exact committed inputs for the 30 localized packs and the build

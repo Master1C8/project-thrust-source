@@ -1,0 +1,34 @@
+{"id": "resources.assets:2374:dialogueText", "source_sha256": "5fce1e086bf86324b24076abd8eb322bbdd89a9f4aaf4437ca0c9544ce1af58c", "translation": "バスに飛び乗り、少し遠回りの路線で指定された住所へ向かう。<page>途中で、市街地からだいぶ離れてきたことに気づく。<page>しばらくして目的の停留所に着く。降りる前に窓の外を見てみる。"}
+{"id": "resources.assets:3080:dialogueText", "source_sha256": "df5d98aefab67dd6e0c57587e4d7c9c20f69a299a8cfb17b70f32cd24c843b2d", "translation": "なんだ、ここ……？"}
+{"id": "resources.assets:3093:dialogueText", "source_sha256": "304a7adf5e70e701396339f2337192622011fd339a9396122c7b30d69f8335ae", "translation": "<show=angela>扉の向こうから、囚人服を着た青白いヘビ、コブラが滑るように入ってくる。<page>部屋を横切る動きは、一瞬、人ならざる力のように見えた。だがすぐ脚がないことに気づく。ラミアだ。下半身の長く太いたくましい尾で、よどみなく進んでいる。"}
+{"id": "sharedassets0.assets:1027:dialogueText", "source_sha256": "355fa3ce7efe5511372540c3e8a55e76053b2e24c8eff2611dba676de7cd93a6", "translation": "あんたはいいやつだけどさ、仕事着は汚したくないんだよね……<page>また今度かな。"}
+{"id": "sharedassets0.assets:1447:dialogueText", "source_sha256": "2778cdb6a0964ffba9f534f9df0a8dbe48c7d57f08a1b4a85a64b70ef41874c9", "translation": "その……来てくれてよかったわ、色男さん……<page>信じられる？ またあの厄介な配管の調子が悪くてさ。<page>悪いけど、また手を貸してくれない？"}
+{"id": "sharedassets0.assets:1539:dialogueText", "source_sha256": "e3e1446e2cf5dd221f99e7536ed28407e480e479c65c75d9af65273c164c5d7f", "translation": "ああ、ちょっと挨拶に来ただけ。"}
+{"id": "sharedassets0.assets:2110:choices[0].choiceText", "source_sha256": "8655aaf2f3d1cd6c61f15b3d32c41500cd5d01cedc13d7239014101571a9ecf6", "translation": "何か食べる"}
+{"id": "sharedassets0.assets:2110:choices[1].choiceText", "source_sha256": "8f8548a8c6415fb1ff03f9b75ed5b184f29a134522d7220b6440e3a228bdae8f", "translation": "サーフィンに行く"}
+{"id": "sharedassets0.assets:3296:choices[0].choiceText", "source_sha256": "2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901", "translation": "顔を見に来ただけ"}
+{"id": "sharedassets0.assets:3296:choices[1].choiceText", "source_sha256": "96b7ac3be002b44134a4eb850241c5df19b1049d4503e43c2e3880f55be1e125", "translation": "撫でてもらう"}
+{"id": "sharedassets0.assets:3296:choices[2].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "花を渡す"}
+{"id": "sharedassets0.assets:3296:choices[3].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "キャンドルを渡す"}
+{"id": "sharedassets0.assets:3296:choices[4].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "クッキーを渡す"}
+{"id": "sharedassets0.assets:3296:dialogueText", "source_sha256": "03fb4a091349b258847c636c635e754a71dca777a70965c231beddb6a9bd3096", "translation": "メルセデスがふいにキスを奪う。<page>調子はどう？<page>……<i>お世話</i>が必要かしら？"}
+{"id": "sharedassets0.assets:3396:dialogueText", "source_sha256": "3d292fcac7bda44f17a8e52059501512cb70cd8368383d60a1d508c57247fc1a", "translation": "よし。<page>これ、スタジオの住所。<page>午前中に寄って。いつもその時間に仕事してるから。"}
+{"id": "sharedassets0.assets:3511:dialogueText", "source_sha256": "f34e08686ef0eb93eac12c564a4c5dc48180b23ea4e95a6dc7f13c9b14b9a6e5", "translation": "ううん、話すわ。話さなきゃ。<page>誰かにちゃんと話したことがないから、胸につかえてるものを吐き出させて……。<page>タラが亡くなったのは十年くらい前。幼いリリーには誰もいなかった。父親はずっとそばにいなかったの。<page>だからうちに引き取ったの。翌月、正式に養女にしたわ。<page>あの子、本当にお母さんにそっくりで……同じことが起きるんじゃないかって……怖いの。"}
+{"id": "sharedassets0.assets:4105:dialogueText", "source_sha256": "dacdeaba8ee7eca22e2035ce8b6b1107d187c76728534aa79005fcd2f04bf292", "translation": "ママ、<i>何考えてんの？</i>"}
+{"id": "sharedassets0.assets:4149:dialogueText", "source_sha256": "85fb791595223d4e2e37d6d168831a03034d29eb023e6301954789016d6703f7", "translation": "メルはふざけてお腹をぽんぽんと叩く。"}
+{"id": "sharedassets0.assets:5238:dialogueText", "source_sha256": "6788cc9b86999428c95772f169c701d9614b2153e4550cb18bf9002f2f95e264", "translation": "リリーは午前中ならここにいるって言ってたな。<page>朝に出直そう。"}
+{"id": "sharedassets0.assets:5458:dialogueText", "source_sha256": "947dd5061f6c5ae53be8791e0d2514d3741c0e1217fb20e581d653ffcbef5ab5", "translation": "彼女が手に持っている電子タバコを指し示す。"}
+{"id": "sharedassets0.assets:6224:dialogueText", "source_sha256": "137176f4d008f1ecae2cc73298bd113424e38064855c5d056bf2ffbb4d7b6a47", "translation": "<music=none><i>お腹なんか空いてない。</i>"}
+{"id": "sharedassets0.assets:6343:dialogueText", "source_sha256": "9aaf2a99603333c46745bc4e392166bd74aa537b0e0aa99b642127c37c4f4356", "translation": "息がすっかり切れて、声がうまく出ない。<page>自分ではほとんど動かなかったのに、疲労が全身にのしかかる。<page>彼女の吸血鬼のまんこが、ちんこを通して君の精気を吸い取った。"}
+{"id": "sharedassets0.assets:6468:dialogueText", "source_sha256": "58998accaac24b94bf714ab547cb4f2aa7b40f1cfcbe3cf25aa01cb4f92931f7", "translation": "<hide=summer>彼女はあなたをバス停に置いたまま、仕事にも戻らず立ち去る。<page>追いかけたい気持ちが胸の中で叫んでいる。だが追えば、おそらく事態を悪化させるだけだ。"}
+{"id": "sharedassets0.assets:6578:choices[0].choiceText", "source_sha256": "41cd71793212939eae0636856c6e6422ab318295f9c4ab721571b1efda804501", "translation": "挨拶しに来ただけ"}
+{"id": "sharedassets0.assets:6578:choices[1].choiceText", "source_sha256": "421e6a18c3afde797c0edf914dd9ad7027103611264cfe452da106be2ac3b1ae", "translation": "診てもらいたい"}
+{"id": "sharedassets0.assets:6578:choices[2].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "花を渡す"}
+{"id": "sharedassets0.assets:6578:choices[3].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "キャンドルを渡す"}
+{"id": "sharedassets0.assets:6578:choices[4].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "クッキーを渡す"}
+{"id": "sharedassets0.assets:6578:dialogueText", "source_sha256": "5025e13c2ff0a461ae7caddae410a79c9fb95d0975f3d7c4daae90355b93ef87", "translation": "Hola、(you)。どうしたの？"}
+{"id": "sharedassets0.assets:6649:dialogueText", "source_sha256": "a510b97a70956705ef3ee100d52ea91805433b994f499adb7d844c3ba0695a3b", "translation": "口に合うといいんだけど、ちょっと好みが分かれそうなものを作ってみたの。<page>本物の鴨のローストよ。"}
+{"id": "sharedassets0.assets:7376:dialogueText", "source_sha256": "76e48ccbed9ab40fa9193c52ab6a93a713fce6538406e04a873da079020c4dc1", "translation": "ああ！<page>ないない、絶対ないって。<page>あの人、めっちゃかっこいいけど、たまに……めちゃくちゃ厳しいじゃん。<page>仕事だけでもあれなのに、家でも同じだったら俺には無理だわ。分かるだろ？<page>そういうんじゃなくて、あの人は俺の、なんていうか……師匠みたいなもんなんだ。<page>分かる？"}
+{"id": "sharedassets0.assets:8436:dialogueText", "source_sha256": "5309b3ea78e6eb8b0ce2c9268c3cad8660e92d85fad881f87bc0a094ea413718", "translation": "間もなく彼女は勢いよく走り始める。<page>\n全力で走る彼女は心底楽しそうだ。調子が出るにつれ、スポーツブラで押さえられた胸が上下に弾み、つい見入ってしまう。<page>\n気持ちよさそうに短い息を弾ませる。その息遣いを聞いていると、ベッドでもこんな声を出すのかと思ってしまう。 <page>\n彼女はときどきちらりとこちらを見る。視線を向けられてまんざらでもなさそうだ。"}
+{"id": "sharedassets0.assets:8598:dialogueText", "source_sha256": "8733c06d2db8ab2d8e463ce510a54c572d68ce0f7ab540dacd0892c0fa19ea06", "translation": "ジジは花を眺めながら中に戻っていく。"}
+{"id": "sharedassets0.assets:885:dialogueText", "source_sha256": "7864d1fe38b3850221152755ed9d69f4a73126fbf1ae65780c455fcb7c69ca61", "translation": "……え？<page>それだけ？"}

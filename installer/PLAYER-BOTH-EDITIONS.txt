@@ -1,0 +1,19 @@
+Project T.H.R.U.S.T. localization for Windows
+
+Supported game editions:
+- Private 0.8.3d
+- Steam Demo 0.8.1, Steam build 26630951
+
+Close the game, extract the entire ZIP, and open THRUST Localization.exe.
+Choose a language and click Install localization. Click Launch game when it finishes.
+
+If both editions are found, or the game uses a custom directory, click Game folder
+and select the exact folder containing the game executable. For a Steam library,
+open the demo's Properties > Installed Files > Browse to find that folder.
+
+The installer adds all 30 languages to the selected edition. You can change the
+language later in the game's settings.
+
+Keep the executable, install.ps1 and the Editions folder together.
+The editions use separate localization settings and installer receipts.
+Licenses are included with each edition's resources.

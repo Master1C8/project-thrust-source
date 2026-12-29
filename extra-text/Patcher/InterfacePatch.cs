@@ -1,0 +1,129 @@
+using System.Security.Cryptography;
+using Mono.Cecil;
+using Mono.Cecil.Cil;
+using Mono.Cecil.Rocks;
+
+internal static class InterfacePatch
+{
+    private static readonly HashSet<string> Supported = new(StringComparer.OrdinalIgnoreCase)
+    {
+        "bb8d4679a8376dbf3816327b856ff4ea52b22717ef79ca8aef7701286dfb7248",
+        "096fc0958cca424bf9fdcba8f6806eb4072b5320d9062349f7e570cb4b6d44c1",
+    };
+
+    internal static void Write(string original, string layout, string output)
+    {
+        var bytes = File.ReadAllBytes(original);
+        if (!Supported.Contains(Convert.ToHexString(SHA256.HashData(bytes))))
+            throw new InvalidDataException("Expected an approved Private 0.8.3d or Steam Demo localization assembly.");
+        if (Path.Exists(output)) throw new IOException($"Output already exists: {output}");
+
+        using var game = ModuleDefinition.ReadModule(new MemoryStream(bytes));
+        using var runtime = ModuleDefinition.ReadModule(layout);
+        var surface = runtime.GetType("Thrust.ScriptLayout.InterfaceLayout")
+            ?? throw new InvalidDataException("The interface layout module is missing.");
+        MethodReference Hook(string name) => game.ImportReference(Method(surface, name));
+        var manager = game.GetType("LocalizationManager");
+        var locale = Method(manager, "get_CurrentLanguageCode");
+        var managerInstance = Method(manager, "get_Instance");
+        var contact = Hook("Contact");
+        var controller = game.GetType("ContactViewController");
+        var log = Hook("History");
+        var logController = game.GetType("SpokenLogController");
+        var slot = game.GetType("SaveSlotUI");
+        var newSave = Hook("NewSave");
+        var existingSave = Hook("ExistingSave");
+        var menus = Hook("Menus");
+        var getUi = Method(manager, "GetUI");
+        var lookup = new MethodReference(".ctor", game.TypeSystem.Void, menus.Parameters[0].ParameterType)
+        {
+            HasThis = true,
+        };
+        lookup.Parameters.Add(new ParameterDefinition(game.TypeSystem.Object));
+        lookup.Parameters.Add(new ParameterDefinition(game.TypeSystem.IntPtr));
+
+        var patched = new[]
+        {
+            Exit(game.GetType("ContactsManager"), "OnContactClicked", contact, il =>
+            [
+                il.Create(OpCodes.Ldsfld, Field(controller, "instance")),
+                il.Create(OpCodes.Call, managerInstance),
+                il.Create(OpCodes.Callvirt, locale),
+            ]),
+            Exit(logController, "Toggle", log, il =>
+            [
+                il.Create(OpCodes.Ldarg_0),
+                il.Create(OpCodes.Ldfld, Field(logController, "logTextBG")),
+            ]),
+            Exit(slot, "SetAsNewSave", newSave, il =>
+            [
+                il.Create(OpCodes.Ldarg_0),
+                il.Create(OpCodes.Ldfld, Field(slot, "labelText")),
+                il.Create(OpCodes.Ldarg_0),
+                il.Create(OpCodes.Ldfld, Field(slot, "slotButton")),
+                il.Create(OpCodes.Ldarg_0),
+                il.Create(OpCodes.Ldfld, Field(slot, "screenshotImage")),
+            ]),
+            Exit(slot, "SetSlot", existingSave, il =>
+            [
+                il.Create(OpCodes.Ldarg_0),
+                il.Create(OpCodes.Ldfld, Field(slot, "labelText")),
+            ]),
+            Exit(manager, "ApplyUITranslations", menus, il =>
+            [
+                il.Create(OpCodes.Ldarg_0),
+                il.Create(OpCodes.Ldftn, getUi),
+                il.Create(OpCodes.Newobj, lookup),
+                il.Create(OpCodes.Ldarg_0),
+                il.Create(OpCodes.Call, locale),
+            ]),
+            Exit(manager, "RevertUITranslations", menus, il =>
+            [
+                il.Create(OpCodes.Ldnull),
+                il.Create(OpCodes.Ldnull),
+            ]),
+        };
+
+        using var buffer = new MemoryStream();
+        game.Write(buffer);
+        buffer.Position = 0;
+        using var verified = ModuleDefinition.ReadModule(buffer);
+        foreach (var binding in patched)
+        {
+            var method = Method(verified.GetType(binding.Type), binding.Method);
+            if (method.Body.Instructions.Count(i => i.OpCode == OpCodes.Call &&
+                    i.Operand is MethodReference call && call.FullName == binding.Hook) != binding.Exits)
+                throw new InvalidDataException($"Interface hook failed read-back: {method.FullName}.");
+        }
+        using var target = new FileStream(output, FileMode.CreateNew);
+        buffer.Position = 0;
+        buffer.CopyTo(target);
+    }
+
+    private static (string Type, string Method, string Hook, int Exits) Exit(
+        TypeDefinition type, string name, MethodReference hook, Func<ILProcessor, Instruction[]> args)
+    {
+        var method = Method(type, name);
+        if (method.ReturnType.MetadataType != MetadataType.Void || method.Body.HasExceptionHandlers)
+            throw new InvalidDataException($"Unexpected return contract: {method.FullName}.");
+        var il = method.Body.GetILProcessor();
+        method.Body.SimplifyMacros();
+        var returns = method.Body.Instructions.Where(i => i.OpCode == OpCodes.Ret).ToArray();
+        if (returns.Length == 0) throw new InvalidDataException($"Missing exit: {method.FullName}.");
+        foreach (var exit in returns)
+        {
+            exit.OpCode = OpCodes.Nop;
+            var cursor = exit;
+            foreach (var instruction in args(il).Concat([il.Create(OpCodes.Call, hook), il.Create(OpCodes.Ret)]))
+            {
+                il.InsertAfter(cursor, instruction);
+                cursor = instruction;
+            }
+        }
+        method.Body.OptimizeMacros();
+        return (type.FullName, name, hook.FullName, returns.Length);
+    }
+
+    private static MethodDefinition Method(TypeDefinition type, string name) => type.Methods.Single(m => m.Name == name);
+    private static FieldDefinition Field(TypeDefinition type, string name) => type.Fields.Single(f => f.Name == name);
+}

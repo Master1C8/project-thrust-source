@@ -5,10 +5,12 @@ using Mono.Cecil.Cil;
 using Mono.Cecil.Rocks;
 using Thrust.ExtraText;
 
-internal static class GamePatch
+internal static partial class GamePatch
 {
     private const string SupportedHash = "0FBF556067E9A731FD9CFED59E8BCABEAAAB16D96646D297E18E7684A687FA8A";
     private const string SupportedHash083d = "A54C9921E39E54A9B93D19367D1C5D11E625106FCF5E6A417B1235CBE9C4525F";
+    private const string SteamDemoHash = "C812AAFFA646F39C4B57512C7550DED95BBAECB45CEBDF822514C2B80CCF6C9C";
+    internal const string SteamDemoVersion = "0.8.1";
     private const string RuntimeType = "Thrust.ExtraText.ExtraText";
 
     internal sealed record UiSite(string Type, string Method, string Key, string Source,
@@ -63,6 +65,30 @@ internal static class GamePatch
         new("ContactsManager", "OnContactClicked", 0x01b3, "CharacterData::fullname", "character.fullname"),
     ];
 
+    private static readonly DisplaySite[] DisplaySteamDemo = Display083d.Select(site => site switch
+    {
+        { Type: "DialogueUI", Method: "ShowNode", Offset: 0x024a } => site with { Offset = 0x0239 },
+        { Type: "DialogueUI", Method: "ShowNode", Offset: 0x0321 } => site with { Offset = 0x0310 },
+        { Type: "DialogueRestorer", Method: "RestoreSnapshot" } => site with { Offset = 0x00b4 },
+        { Type: "ContactsManager", Offset: 0x0109 } => site with { Offset = 0x014f },
+        { Type: "ContactsManager", Offset: 0x01b3 } => site with { Offset = 0x01f9 },
+        _ => site
+    }).ToArray();
+
+    private static DisplaySite[] DisplaysFor(string version) => version switch
+    {
+        "0.8.3d" => Display083d,
+        SteamDemoVersion => DisplaySteamDemo,
+        _ => []
+    };
+
+    internal static UiSite[] SitesFor(string version) => version == SteamDemoVersion
+        ? Sites.Where(site => site.Key != "gene.bypassed")
+            .Select(site => site.Type == "GeneRepairMinigame/<CompleteMinigame>d__50"
+                ? site with { Type = "GeneRepairMinigame/<CompleteMinigame>d__46" }
+                : site).ToArray()
+        : Sites;
+
     private static (byte[] Bytes, string Version) ReadSupportedAssembly(string originalPath)
     {
         byte[] bytes = File.ReadAllBytes(originalPath);
@@ -70,7 +96,8 @@ internal static class GamePatch
         {
             SupportedHash => "0.8.3",
             SupportedHash083d => "0.8.3d",
-            _ => throw new InvalidDataException("Expected a supported unmodified Private Windows Assembly-CSharp.dll.")
+            SteamDemoHash => SteamDemoVersion,
+            _ => throw new InvalidDataException("Expected a supported unmodified Windows Assembly-CSharp.dll.")
         };
         return (bytes, version);
     }
@@ -96,15 +123,18 @@ internal static class GamePatch
         }
     }
 
-    internal static void VerifyUiSites(string originalPath)
+    internal static UiSite[] VerifyUiSites(string originalPath)
     {
-        using var input = new MemoryStream(ReadSupportedAssembly(originalPath).Bytes);
+        var (bytes, version) = ReadSupportedAssembly(originalPath);
+        using var input = new MemoryStream(bytes);
         using var assembly = AssemblyDefinition.ReadAssembly(input);
-        foreach (var site in Sites)
+        var sites = SitesFor(version);
+        foreach (var site in sites)
         {
             var method = Method(assembly.MainModule.GetType(site.Type), site.Method);
             FindUiInstruction(method, site);
         }
+        return sites;
     }
 
     internal static void VerifyBindings(string originalPath)
@@ -131,15 +161,19 @@ internal static class GamePatch
         return version;
     }
 
-    private static string LoadHook(string version) => version == "0.8.3d"
-        ? nameof(ExtraText.LoadResult083d) : nameof(ExtraText.LoadResult);
+    private static string LoadHook(string version) => version switch
+    {
+        "0.8.3d" => nameof(ExtraText.LoadResult083d),
+        SteamDemoVersion => nameof(ExtraText.LoadSteamDemo),
+        _ => nameof(ExtraText.LoadResult)
+    };
 
     private static void Rewrite(ModuleDefinition module, string version)
     {
         using var runtime = AssemblyDefinition.ReadAssembly(typeof(ExtraText).Assembly.Location);
         var runtimeType = runtime.MainModule.GetType(RuntimeType);
         MethodReference Import(string name) => module.ImportReference(Method(runtimeType, name));
-        var displays = version == "0.8.3d" ? Display083d : Array.Empty<DisplaySite>();
+        var displays = DisplaysFor(version);
         var displayAnchors = displays.Select(site =>
         {
             var method = Method(module.GetType(site.Type), site.Method);
@@ -148,10 +182,17 @@ internal static class GamePatch
             return (site, method, anchor);
         }).ToArray();
 
-        PatchChoice(module, Import(nameof(ExtraText.Choice)));
+        PatchChoice(module, Import(nameof(ExtraText.Choice)), version);
         PatchHistory(module, Import(nameof(ExtraText.History)));
         PatchLanguageSelection(module, Import(nameof(ExtraText.Reset)), Import(LoadHook(version)));
-        PatchUi(module, Import(nameof(ExtraText.Ui)));
+        PatchUi(module, Import(nameof(ExtraText.Ui)), SitesFor(version));
+        if (version == SteamDemoVersion)
+        {
+            DemoProfileLiteral(module, "LocalizationManager", "get_LanguageFolder", "Languages").Operand = @"Languages\VNRevival Steam Demo";
+            DemoProfileLiteral(module, "PersistentSaveSystem", ".cctor", "persistent.json").Operand = "persistent-steam-demo.json";
+            PatchDemoGallery(module);
+            PatchDemoClock(module, Import(nameof(ExtraText.SetDemoClockOptions)));
+        }
         if (displayAnchors.Length > 0)
         {
             PatchWeekday(module, Import(nameof(ExtraText.Weekday)));
@@ -171,6 +212,10 @@ internal static class GamePatch
             }
         }
     }
+
+    private static Instruction DemoProfileLiteral(ModuleDefinition module, string type, string method, string value) =>
+        Method(module.GetType(type), method).Body.Instructions.Single(instruction =>
+            instruction.OpCode == OpCodes.Ldstr && (string)instruction.Operand == value);
 
     private static void PatchWeekday(ModuleDefinition module, MethodReference weekday)
     {
@@ -260,12 +305,13 @@ internal static class GamePatch
         wrap.Body.OptimizeMacros();
     }
 
-    private static void PatchChoice(ModuleDefinition module, MethodReference hook)
+    private static void PatchChoice(ModuleDefinition module, MethodReference hook, string version)
     {
         var method = Method(module.GetType("DialogueUI"), "ShowChoices");
         var node = module.GetType("DialogueNode");
         var choice = module.GetType("DialogueChoice");
-        var closureChoice = method.DeclaringType.NestedTypes.Single(type => type.Name == "<>c__DisplayClass49_0")
+        var closureName = version == SteamDemoVersion ? "<>c__DisplayClass48_0" : "<>c__DisplayClass49_0";
+        var closureChoice = method.DeclaringType.NestedTypes.Single(type => type.Name == closureName)
             .Fields.Single(field => field.Name == "choice");
         var closureLocal = method.Body.Variables.Single(local => local.VariableType.FullName == closureChoice.DeclaringType.FullName);
         var choiceList = node.Fields.Single(field => field.Name == "choices");
@@ -356,9 +402,9 @@ internal static class GamePatch
         method.Body.OptimizeMacros();
     }
 
-    private static void PatchUi(ModuleDefinition module, MethodReference hook)
+    private static void PatchUi(ModuleDefinition module, MethodReference hook, UiSite[] sites)
     {
-        foreach (var group in Sites.GroupBy(site => (site.Type, site.Method)))
+        foreach (var group in sites.GroupBy(site => (site.Type, site.Method)))
         {
             var method = Method(module.GetType(group.Key.Type), group.Key.Method);
             method.Body.SimplifyMacros();
@@ -391,15 +437,22 @@ internal static class GamePatch
         RequireCall(Method(manager, "LoadPack"), nameof(ExtraText.Reset), 1);
         RequireCall(Method(manager, "LoadPack"), LoadHook(version), 2);
         RequireCall(Method(manager, "UnloadPack"), nameof(ExtraText.Reset), 1);
-        if (version == "0.8.3d")
+        var displays = DisplaysFor(version);
+        if (displays.Length > 0)
         {
             RequireCall(Method(module.GetType("TimeOfDayIconUI"), "UpdateTimeText"), nameof(ExtraText.Weekday), 1);
             RequireCall(Method(module.GetType("DialogueUI"), "WrapText"), nameof(ExtraText.WrapEastAsian), 1);
-            foreach (var group in Display083d.GroupBy(site => (site.Type, site.Method)))
+            foreach (var group in displays.GroupBy(site => (site.Type, site.Method)))
                 RequireCall(Method(module.GetType(group.Key.Type), group.Key.Method),
                     nameof(ExtraText.DisplayField), group.Count());
         }
-        foreach (var group in Sites.GroupBy(site => (site.Type, site.Method)))
+        if (version == SteamDemoVersion)
+        {
+            DemoProfileLiteral(module, "LocalizationManager", "get_LanguageFolder", @"Languages\VNRevival Steam Demo");
+            DemoProfileLiteral(module, "PersistentSaveSystem", ".cctor", "persistent-steam-demo.json");
+            VerifyDemoDisplay(module);
+        }
+        foreach (var group in SitesFor(version).GroupBy(site => (site.Type, site.Method)))
         {
             var method = Method(module.GetType(group.Key.Type), group.Key.Method);
             RequireCall(method, nameof(ExtraText.Ui), group.Count());

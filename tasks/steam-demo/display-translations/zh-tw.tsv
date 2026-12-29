@@ -1,0 +1,33 @@
+level0:1928:datehint	我得好好做事，定期跟她報告進度。
+level0:2065:datehint	我暫時還是先避開她吧……
+level0:2073:datehint	她人真好。希望還能再見到她……最好是在好一點的情況下。
+level0:2093:datehint	我應該在工作上幫她一把。
+level0:2231:profile	她是所名校的大學生，看起來很疲憊，卻力求做到最好，同時雙主修法律和企業管理。她非常聰明又有企圖心，就是有點不顧身體。
+level0:2398:profile	她在我上班地點附近的一家餐廳當服務生，個性隨和、無憂無慮。希望她不會因此惹上麻煩。
+level0:2399:profile	她是附近分局的警察，做事一板一眼。要不是她什麼都懷疑，跟她聊天一定愉快得多。
+level0:2402:profile	TGI 的櫃檯接待員，是個活潑的兔族女孩。與其上班，她好像更愛找樂子，也不喜歡被某個地方或某個人綁住。
+level0:2402:datehint	她好像很想在上班時找點樂子。
+level0:2412:profile	你那位強勢的鄰居。她老是想抱你，反正你也不介意。她還很想撮合你和她女兒。
+level0:2412:datehint	她提過讓我見見她女兒……我想可以問問她。
+resources.assets:2439:flagChanges.0.stringValue	我覺得現在沒什麼可跟她聊的。
+sharedassets0.assets:903:flagChanges.0.stringValue	我該去吉吉家，跟她和莉莉一起吃晚餐。
+sharedassets0.assets:1191:flagChanges.0.stringValue	看來只要我去她那裡「幫個忙」，我們就能找點樂子。
+sharedassets0.assets:1191:flagChanges.1.stringValue	你那位強勢的鄰居。她想獨佔你，硬要你給她個孩子，態度強硬得很。
+sharedassets0.assets:3248:flagChanges.0.stringValue	看來現在可以常約她出去找點樂子了。
+sharedassets0.assets:6456:flagChanges.0.stringValue	那場約會真夠瘋狂的……可是接下來會有什麼變化？我想暫時還是照常在 TGI 工作，幫忙推動繁育計畫吧。
+sharedassets0.assets:6939:flagChanges.1.stringValue	她正在安排約會。我得留意消息，把時間空下來。
+sharedassets0.assets:7079:flagChanges.0.stringValue	我們現在是情人了，我隨時都能去找她。
+sharedassets0.assets:8429:flagChanges.0.stringValue	約她出去之前，我應該先多認識她一點。
+sharedassets0.assets:8761:flagChanges.0.stringValue	我應該多跟她聊聊。
+quick-save	快速存檔
+settings	設定
+discord	加入 Discord
+clock-format	時間格式
+text-speed	文字速度
+twitter	在 Twitter 上追蹤
+supporters	Patreon 特別贊助者
+main-menu	主選單
+load	讀取存檔
+12-hour	12 小時制
+24-hour	24 小時制
+music	音樂作者：|採用 Creative Commons 姓名標示 4.0 國際授權條款|授權：姓名標示 4.0

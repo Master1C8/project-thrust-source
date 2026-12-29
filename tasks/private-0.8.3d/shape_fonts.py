@@ -141,23 +141,16 @@ def compile_face(source, output, script, words, next_codepoint):
     return encodings, roles
 
 
-def main():
-    parser = ArgumentParser(description=__doc__)
-    parser.add_argument("packs", type=Path)
-    parser.add_argument("output", type=Path)
-    args = parser.parse_args()
-    if args.output.exists():
-        raise FileExistsError(args.output)
-    report = read_json(args.packs / "build-report.json")
-    if report["version"] != "0.8.3d" or report["archive_sha256"] != ARCHIVE:
-        raise ValueError("Shaping requires the pinned 0.8.3d pack set")
+def build_shaped_fonts(packs, output, report, provenance):
+    if output.exists():
+        raise FileExistsError(output)
     roster = {}
     words = defaultdict(set)
     weekday_source = HERE.parents[1] / "extra-text/Runtime/Weekdays.tsv"
     weekdays = dict(row.split("\t", 1) for row in weekday_source.read_text(encoding="utf-8").splitlines())
     for code in sorted(WITNESSES):
         record = report["locales"][code]
-        pack = match(args.packs / record["output"], record["sha256"])
+        pack = match(packs / record["output"], record["sha256"])
         roster[code] = record["sha256"]
         scripts = {script for script, (_, _, codes) in FACES.items() if code in codes}
         with ZipFile(pack) as zipped:
@@ -169,17 +162,17 @@ def main():
             words[script].update(runs)
     pins = read_json(HERE / "fonts/sources.json")["inputs"]
     pins.update(read_json(HERE / "fonts/hebrew-source.json")["inputs"])
-    with TemporaryDirectory(prefix=".shape-", dir=args.output.parent) as temp:
+    with TemporaryDirectory(prefix=".shape-", dir=output.parent) as temp:
         stage = Path(temp) / "generated"
         stage.mkdir()
         encodings, roles, fonts = {}, {}, {}
         for script, (_, name, _) in FACES.items():
             source = match(HERE / "fonts" / name, pins[name]["sha256"])
-            output = stage / name
-            encoded, mapped = compile_face(source, output, script, words[script], FILLER + 1 + len(roles))
+            face_path = stage / name
+            encoded, mapped = compile_face(source, face_path, script, words[script], FILLER + 1 + len(roles))
             encodings.update(encoded)
             roles.update(mapped)
-            fonts[name] = {"source_sha256": pins[name]["sha256"], "sha256": fingerprint(output),
+            fonts[name] = {"source_sha256": pins[name]["sha256"], "sha256": fingerprint(face_path),
                            "script": script, "runs": len(encoded), "clusters": len(mapped)}
         # Little-endian BinaryReader layout, UTF-16 logical keys and one scalar per shaped cluster.
         with (stage / "shape-map.bin").open("xb") as stream:
@@ -193,11 +186,22 @@ def main():
                 for code, offset in encoded:
                     stream.write(struct.pack("<IH", code, len(word[:offset].encode("utf-16-le")) // 2))
         (stage / "shape-build.json").write_text(json.dumps({
-            "archive_sha256": ARCHIVE, "packs": roster, "fonts": fonts,
+            **provenance, "packs": roster, "fonts": fonts,
             "map_sha256": fingerprint(stage / "shape-map.bin"),
         }, indent=2) + "\n", encoding="utf-8")
-        stage.rename(args.output)
+        stage.rename(output)
     print(f"Compiled {len(roles)} clusters for {len(encodings)} distinct script runs.")
+
+
+def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("packs", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    report = read_json(args.packs / "build-report.json")
+    if report["version"] != "0.8.3d" or report["archive_sha256"] != ARCHIVE:
+        raise ValueError("Shaping requires the pinned 0.8.3d pack set")
+    build_shaped_fonts(args.packs, args.output, report, {"archive_sha256": ARCHIVE})
 
 
 if __name__ == "__main__":

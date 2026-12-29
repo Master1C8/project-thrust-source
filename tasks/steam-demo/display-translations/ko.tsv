@@ -1,0 +1,33 @@
+level0:1928:datehint	일을 잘 해내고 진행 상황도 그녀에게 꾸준히 알려 줘야겠다.
+level0:2065:datehint	당분간은 그녀를 피하는 게 좋겠어…
+level0:2073:datehint	참 친절했는데. 다시 만날 수 있으면 좋겠다… 이번에는 상황이 좀 더 나았으면.
+level0:2093:datehint	그녀의 일을 도와줘야겠다.
+level0:2231:profile	명문대에 다니는 피곤해 보이는 학생. 뛰어난 성과를 내려고 법학과 경영학을 복수 전공하고 있다. 대단히 영리하고 의욕적이지만 건강은 좀 소홀히 한다.
+level0:2398:profile	직장 근처 식당에서 일하는 종업원. 아주 느긋하고 걱정이 없다. 그러다 곤란한 일을 겪지 않으면 좋겠는데.
+level0:2399:profile	동네 경찰서의 원칙주의자 경찰관. 뭐든 의심하는 버릇만 없다면 훨씬 즐겁게 대화할 수 있을 텐데.
+level0:2402:profile	TGI 접수처에서 일하는 활발한 토끼족 아가씨. 일보다는 노는 데 관심이 더 많아 보인다. 한 장소나 한 사람에게 얽매이는 것도 좋아하지 않는 모양이다.
+level0:2402:datehint	직장에서 좀 장난치고 놀고 싶은 모양이다.
+level0:2412:profile	당신의 참견 심한 이웃. 틈만 나면 안아 주려고 하지만 당신도 싫지는 않다. 자기 딸과 당신을 이어 주는 데도 열심이다.
+level0:2412:datehint	자기 딸을 만나 보라고 했었지… 그 얘기를 한번 꺼내 봐도 되겠다.
+resources.assets:2439:flagChanges.0.stringValue	지금은 그녀와 딱히 할 얘기가 없는 것 같다.
+sharedassets0.assets:903:flagChanges.0.stringValue	지지의 집에 들러 그녀와 릴리와 저녁을 먹어야겠다.
+sharedassets0.assets:1191:flagChanges.0.stringValue	‘도와주러’ 들르면 함께 재미를 볼 수 있을 것 같다.
+sharedassets0.assets:1191:flagChanges.1.stringValue	당신의 참견 심한 이웃. 당신을 독차지하고 당신과 아이를 만들고 싶어 한다. 그것도 아주 거세게 밀어붙인다.
+sharedassets0.assets:3248:flagChanges.0.stringValue	이제 종종 그녀를 불러내 즐길 수 있을 것 같다.
+sharedassets0.assets:6456:flagChanges.0.stringValue	정말 정신없는 데이트였다… 이제 뭐가 달라질까? 일단 TGI의 일을 꾸준히 하면서 번식 프로그램을 돕는 게 좋겠다.
+sharedassets0.assets:6939:flagChanges.1.stringValue	그녀가 데이트를 준비하고 있다. 소식을 놓치지 않게 신경 쓰고 일정을 비워 두자.
+sharedassets0.assets:7079:flagChanges.0.stringValue	이제 우리는 연인 사이니까 언제든 그녀를 찾아갈 수 있다.
+sharedassets0.assets:8429:flagChanges.0.stringValue	데이트를 신청하기 전에 그녀 자신에 대해 좀 더 물어봐야겠다.
+sharedassets0.assets:8761:flagChanges.0.stringValue	그녀와 이야기를 좀 더 나눠야겠다.
+quick-save	빠른 저장
+settings	설정
+discord	Discord 참여하기
+clock-format	시간 표시 형식
+text-speed	텍스트 속도
+twitter	Twitter에서 팔로우
+supporters	Patreon 특별 후원자
+main-menu	메인 메뉴
+load	불러오기
+12-hour	12시간제
+24-hour	24시간제
+music	음악:|크리에이티브 커먼즈 저작자표시 4.0 라이선스에 따라 사용|라이선스: 저작자표시 4.0

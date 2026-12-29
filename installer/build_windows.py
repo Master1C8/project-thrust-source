@@ -152,12 +152,7 @@ def stage_languages(packs, patch, payload):
     return languages
 
 
-def compile_launcher(work, package, archive):
-    with ZipFile(archive) as game:
-        source = game.read("Project Thrust Private PC/Project T.H.R.U.S.T._Private_0.8.3d.exe")
-    if hashlib.sha256(source).hexdigest() != GAME_EXE:
-        raise ValueError("Unexpected game executable for the installer icon")
-    icon = application_icon(source)
+def compile_native_launcher(work, package, icon, defines=()):
     (work / "Game.ico").write_bytes(icon)
     for name in ("Installer.rc", "Installer.manifest"):
         shutil.copyfile(WINDOWS / name, work / name)
@@ -166,13 +161,38 @@ def compile_launcher(work, package, archive):
     resource = work / "InstallerResources.o"
     launcher = package / "THRUST Localization.exe"
     subprocess.run([windres, "Installer.rc", "-O", "coff", "-o", resource], cwd=work, check=True)
-    subprocess.run([cc, "-std=c11", "-O2", "-Wall", "-Wextra", "-Werror", "-municode", "-mwindows",
+    subprocess.run([cc, "-std=c11", "-O2", "-Wall", "-Wextra", "-Werror", "-municode", "-mwindows", *defines,
                     WINDOWS / "ThrustInstaller.c", resource, "-o", launcher,
                     "-Wl,--no-insert-timestamp", "-lcomctl32", "-lshell32", "-lole32", "-ldwmapi"], check=True)
     if application_icon(launcher.read_bytes()) != icon:
         raise ValueError("Installer icon does not match the original game resources")
-    shutil.copyfile(WINDOWS / "install.ps1", package / "install.ps1")
-    shutil.copyfile(ROOT / "installer/PLAYER-README.txt", package / "Read me.txt")
+
+
+def write_installer_worker(package, *, steam_demo=False):
+    worker = (WINDOWS / "install.ps1").read_bytes()
+    if steam_demo:
+        marker = b"$SteamDemo = $false"
+        if worker.count(marker) != 1:
+            raise ValueError("Missing or ambiguous Steam demo installer switch")
+        worker = worker.replace(marker, b"$SteamDemo = $true", 1)
+    (package / "install.ps1").write_bytes(worker)
+
+
+def compile_launcher(work, package, archive=None, *, demo_executable=None):
+    if demo_executable is None:
+        with ZipFile(archive) as game:
+            source = game.read("Project Thrust Private PC/Project T.H.R.U.S.T._Private_0.8.3d.exe")
+    else:
+        source = demo_executable.read_bytes()
+    if hashlib.sha256(source).hexdigest() != GAME_EXE:
+        raise ValueError("Unexpected game executable for the installer icon")
+    defines = ("-DTHRUST_STEAM_DEMO",) if demo_executable else ()
+    compile_native_launcher(work, package, application_icon(source), defines)
+    write_installer_worker(package, steam_demo=demo_executable is not None)
+    if demo_executable is None:
+        shutil.copyfile(ROOT / "installer/PLAYER-README.txt", package / "Read me.txt")
+    else:
+        shutil.copyfile(ROOT / "installer/PLAYER-STEAM-DEMO.txt", package / "Read me.txt")
 
 
 def write_zip(package, archive):

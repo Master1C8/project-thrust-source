@@ -25,6 +25,8 @@ CHOICE = re.compile(r"choice\s+(\S+)\s*:\s*(.+)")
 # Keep fused source forms such as <vslow<i> as one exact token.
 TAG = re.compile(r"<[^>\r\n]*>")
 VERSION = "0.8.3"
+STEAM_DEMO_VERSION = "0.8.1"
+STEAM_DEMO_BUNDLE_VERSION = f"Demo {STEAM_DEMO_VERSION}"
 
 
 def dump(path, value):
@@ -57,7 +59,7 @@ def unpack_inputs(archive, directory):
     return files
 
 
-def read_assets(directory, *, version=VERSION):
+def read_assets(directory, *, version=VERSION, bundle_version=None):
     import UnityPy
     from UnityPy.helpers.TypeTreeGenerator import TypeTreeGenerator
 
@@ -90,7 +92,7 @@ def read_assets(directory, *, version=VERSION):
             if kind in ASSET_CLASSES:
                 value = obj.read_typetree()
                 assets[kind][(asset_file, obj.path_id)] = value
-    if actual_version != f"Private {version}":
+    if actual_version != (bundle_version if bundle_version is not None else f"Private {version}"):
         raise ValueError(f"Unexpected build version: {actual_version!r}")
     return unity_version, assets, externals, text_assets, media_assets
 
@@ -102,7 +104,7 @@ def reference(asset_file, pointer, externals):
     return asset_file, pointer["m_PathID"]
 
 
-def ui_candidates(assets):
+def ui_candidates(assets, *, version=VERSION):
     def record(key, field, value, category):
         if isinstance(value, str) and value.strip():
             return {"asset": key[0], "path_id": key[1], "field": field,
@@ -123,9 +125,11 @@ def ui_candidates(assets):
     for kind, records in assets.items():
         for key, asset in records.items():
             for field, category in fields.get(kind, {}).items():
+                if version == STEAM_DEMO_VERSION and field in {"alternateLabel", "autoWinText"} and field not in asset:
+                    continue
                 if item := record(key, field, asset[field], category):
                     yield item
-            if kind == "CharacterData":
+            if kind == "CharacterData" and version != STEAM_DEMO_VERSION:
                 hint_field = "hintEntries" if asset["hintEntries"] else "hints"
                 for field in ("profiles", hint_field):
                     entries = asset[field]
@@ -245,7 +249,7 @@ def native_entries(assets, externals, *, translations=None, language="english", 
                         expected_choices[f"{name}.{target}"] = label
                 blocks.append("\n".join(block))
 
-    candidates = list(ui_candidates(assets))
+    candidates = list(ui_candidates(assets, version=version))
     ui = {filename: {} for filename in UI_FILES}
     mapped_ui = 0
     for item in candidates:
@@ -353,6 +357,44 @@ def verify_source(directory, assets):
             raise ValueError(f"Source round trip changed data: {path.name}")
 
 
+def write_export(output, version, unity_version, assets, externals, text_assets, media_assets, provenance):
+    files, expected, report, counts, candidates = native_entries(assets, externals, version=version)
+    with TemporaryDirectory(prefix=".export-", dir=output.parent) as destination:
+        staging = Path(destination) / "result"
+        source = staging / "source"
+        source.mkdir(parents=True)
+        write_source(source, assets)
+        verify_source(source, assets)
+        pack = staging / f"Project THRUST - EN {version} preview LangPack.zip"
+        with ZipFile(pack, "x", compression=ZIP_DEFLATED) as package:
+            for name, content in sorted(files.items()):
+                package.writestr(ZipInfo(name), content.encode("utf-8"), compress_type=ZIP_DEFLATED)
+        if parse_pack(pack) != expected:
+            raise ValueError("ZIP parser round trip changed the expected mappings")
+        dump(staging / "coverage.json", {
+            "game_version": version, "unity_version": unity_version,
+            **provenance, "external_files": externals, "text_assets": text_assets,
+            "asset_counts": {kind: len(records) for kind, records in sorted(assets.items())},
+            "coverage": counts, "gaps": report,
+            "limitations": [
+                "Different labels at the same choice key require a more specific loader key.",
+                "UI candidates are serialized fields, not proof that a screen is reachable.",
+                "Compiled, dynamic, image and audio text has no exhaustive inventory here.",
+                "Windows import and visual checks were not run.",
+            ],
+        })
+        with (staging / "ui-candidates.jsonl").open("w", encoding="utf-8") as file:
+            for item in candidates:
+                file.write(json.dumps(item, ensure_ascii=False) + "\n")
+        with (staging / "media-candidates.jsonl").open("w", encoding="utf-8") as file:
+            for item in sorted(media_assets, key=lambda row: (row["kind"], row["asset"], row["path_id"])):
+                file.write(json.dumps(item, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n")
+        staging.rename(output)
+    print(json.dumps(counts, indent=2))
+    for group in ("dialogue", "choices", "ui"):
+        print(group, dict(Counter(item["reason"] for item in report[group])))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", type=Path)
@@ -367,41 +409,8 @@ def main():
         directory = Path(temporary)
         inputs = unpack_inputs(args.archive, directory)
         unity_version, assets, externals, text_assets, media_assets = read_assets(directory, version=args.version)
-        files, expected, report, counts, candidates = native_entries(assets, externals, version=args.version)
-        with TemporaryDirectory(prefix=".export-", dir=args.output.parent) as destination:
-            staging = Path(destination) / "result"
-            source = staging / "source"
-            source.mkdir(parents=True)
-            write_source(source, assets)
-            verify_source(source, assets)
-            pack = staging / f"Project THRUST - EN {args.version} preview LangPack.zip"
-            with ZipFile(pack, "x", compression=ZIP_DEFLATED) as package:
-                for name, content in sorted(files.items()):
-                    package.writestr(ZipInfo(name), content.encode("utf-8"), compress_type=ZIP_DEFLATED)
-            if parse_pack(pack) != expected:
-                raise ValueError("ZIP parser round trip changed the expected mappings")
-            dump(staging / "coverage.json", {
-                "game_version": args.version, "unity_version": unity_version, "archive_sha256": digest,
-                "archive_inputs": inputs, "external_files": externals, "text_assets": text_assets,
-                "asset_counts": {kind: len(records) for kind, records in sorted(assets.items())},
-                "coverage": counts, "gaps": report,
-                "limitations": [
-                    "Different labels at the same choice key require a more specific loader key.",
-                    "UI candidates are serialized fields, not proof that a screen is reachable.",
-                    "Compiled, dynamic, image and audio text has no exhaustive inventory here.",
-                    "Windows import and visual checks were not run.",
-                ],
-            })
-            with (staging / "ui-candidates.jsonl").open("w", encoding="utf-8") as file:
-                for item in candidates:
-                    file.write(json.dumps(item, ensure_ascii=False) + "\n")
-            with (staging / "media-candidates.jsonl").open("w", encoding="utf-8") as file:
-                for item in sorted(media_assets, key=lambda row: (row["kind"], row["asset"], row["path_id"])):
-                    file.write(json.dumps(item, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n")
-            staging.rename(args.output)
-    print(json.dumps(counts, indent=2))
-    for group in ("dialogue", "choices", "ui"):
-        print(group, dict(Counter(item["reason"] for item in report[group])))
+        write_export(args.output, args.version, unity_version, assets, externals, text_assets, media_assets,
+                     {"archive_sha256": digest, "archive_inputs": inputs})
 
 
 if __name__ == "__main__":

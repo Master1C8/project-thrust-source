@@ -1,0 +1,33 @@
+level0:1928:datehint	しっかり仕事をして、進捗はこまめに彼女に報告しよう。
+level0:2065:datehint	今は彼女に近づかないほうがよさそうだ……
+level0:2073:datehint	すごくいい人だった。また会えたらいいな……今度はもう少しましな状況で。
+level0:2093:datehint	仕事で彼女を手伝おう。
+level0:2231:profile	名門大学に通う、どこか疲れた顔の学生。向上心が強く、法学と経営学をダブル専攻している。頭が切れて努力家だが、少し体をないがしろにしがちだ。
+level0:2398:profile	職場近くの食堂で働くウェイトレス。とてもおおらかで気ままな性格だ。それで面倒に巻き込まれなければいいけど。
+level0:2399:profile	地元の警察署に勤める真面目一徹な警官。何でも疑ってかかる癖さえなければ、ずっと話しやすいのに。
+level0:2402:profile	TGIの受付にいる陽気なウサギ娘。仕事より遊びのほうに興味がありそうだ。一か所や一人の相手に縛られるのも好きじゃないらしい。
+level0:2402:datehint	職場でちょっと遊びたいみたいだ。
+level0:2412:profile	押しの強い近所の人。しょっちゅう抱きつこうとしてくるけど、君も嫌ではない。君と娘をくっつけるのにも熱心だ。
+level0:2412:datehint	娘に会ってみないかと言っていたな……そのことを聞いてみてもいいか。
+resources.assets:2439:flagChanges.0.stringValue	今は彼女と話すことは特にない気がする。
+sharedassets0.assets:903:flagChanges.0.stringValue	ジジの家に寄って、彼女とリリーと一緒に夕飯を食べよう。
+sharedassets0.assets:1191:flagChanges.0.stringValue	「手伝い」に顔を出せば、二人でちょっと楽しめそうだ。
+sharedassets0.assets:1191:flagChanges.1.stringValue	押しの強い近所の人。君を独り占めして、君との子どもを作りたがっている。それもかなり強引に。
+sharedassets0.assets:3248:flagChanges.0.stringValue	これからはちょくちょく彼女を遊びに誘えそうだ。
+sharedassets0.assets:6456:flagChanges.0.stringValue	ものすごいデートだった……これからどうなるんだろう？　ひとまずTGIの仕事を着実に進めて、繁殖計画を手伝おう。
+sharedassets0.assets:6939:flagChanges.1.stringValue	彼女はデートを計画している。連絡に気をつけて、予定を空けておこう。
+sharedassets0.assets:7079:flagChanges.0.stringValue	もう恋人同士だし、いつでも彼女に会いに行ける。
+sharedassets0.assets:8429:flagChanges.0.stringValue	デートに誘う前に、彼女自身のことをもう少し聞いてみよう。
+sharedassets0.assets:8761:flagChanges.0.stringValue	もう少し彼女と話してみよう。
+quick-save	クイックセーブ
+settings	設定
+discord	Discordに参加
+clock-format	時刻表示
+text-speed	テキスト速度
+twitter	Twitterでフォロー
+supporters	Patreon特別支援者
+main-menu	メインメニュー
+load	ロード
+12-hour	12時間制
+24-hour	24時間制
+music	音楽：|クリエイティブ・コモンズ 表示 4.0 ライセンスに基づき使用|ライセンス：表示 4.0
