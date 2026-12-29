@@ -1,0 +1,56 @@
+{"id": "sharedassets0.assets:9269:dialogueText", "source_sha256": "004289254fc9441094338ffa244f54efaf937d0b0a8d84694f729c79a8b818fd", "translation": "<hide=bridgette><music=none>少し待つ間に自分の用事もいくつか片づけ、外の駐車場へ出る。ブリジットが車のそばで待っていた。"}
+{"id": "sharedassets0.assets:1062:dialogueText", "source_sha256": "49c0eb0eeaebc24f79d5c647b43fc2ed8f5fe9c9e93c7bab3eac1324057cb6c7", "translation": "<music=SmoothLovin>私、ちょっと飛ばす癖があるけど、いいかしら。"}
+{"id": "sharedassets0.assets:3740:dialogueText", "source_sha256": "cdab4e29c62063026e11d84968e20256b813368c3f27ec6def1f3bcba6620717", "translation": "駐車場には立派なルクソスも停まっている。だが意外にも、彼女が立っているのは予想とは別の車のそばだ。<page>\n社長が乗りそうな車というより、改造を重ねたストリートレース仕様の車に見える。"}
+{"id": "sharedassets0.assets:3740:choices[0].choiceText", "source_sha256": "a1ea8b51bee847d6d58e2174f16c48ea143d92e3a81153487314dc22ae4bb87f", "translation": "車のことを聞く"}
+{"id": "sharedassets0.assets:3740:choices[1].choiceText", "source_sha256": "daec6c20587cc32ced26bcd77ef1fe6523025c54d4b6a6f9205dbd7f1a8416be", "translation": "乗り込む"}
+{"id": "sharedassets0.assets:8175:dialogueText", "source_sha256": "8674aafd02adfe7fe57116a2f39ae17462dd8f228aa09903c38e2f3b4d4ad894", "translation": "<i>これが</i>あなたの車ですか？ 意外です。"}
+{"id": "sharedassets0.assets:8205:dialogueText", "source_sha256": "ab0de0e189b8b4dccc06001d1b3493a73d444fa6e4a00dd3eb5c1b5d8fe7af88", "translation": "ふふ、そう。高校最後の年からずっと乗ってるの。<page>\n自分であちこちいじったから、愛着があってね。"}
+{"id": "sharedassets0.assets:8205:choices[0].choiceText", "source_sha256": "1c331772e395a1c2835059eb1c1affbb9d30894e04ca138c91ed6dc63e01bbdb", "translation": "感心する"}
+{"id": "sharedassets0.assets:8205:choices[1].choiceText", "source_sha256": "0456069cccd3bf095dc2f8a63db45e988f42cbff2adb52cb97c95d72759fafc5", "translation": "拍子抜けする"}
+{"id": "sharedassets0.assets:4297:dialogueText", "source_sha256": "65dad3bf42f50151a7409cc1cb31f385249a760bb7e0ce779d5763829b06dd3b", "translation": "<music=SmoothLovin>車に乗り込み、二人で出発する。"}
+{"id": "sharedassets0.assets:5547:dialogueText", "source_sha256": "259c47c8f5c817043f3e7002f6fb76c7bff771160288871bd060de0ae59753d0", "translation": "いいですね。ただ、もっと立派な車に乗ってると思ってました。"}
+{"id": "sharedassets0.assets:7759:dialogueText", "source_sha256": "3400f18c41fcd4e4caca4709de8e2dc0d8af216c21dab2db1a7d7ca385781cbd", "translation": "すごいな、自分でいじったんですか？<page>\n大したもんですよ。自分で車を整備できる人なんて、そういませんから。"}
+{"id": "sharedassets0.assets:1463:dialogueText", "source_sha256": "ced222a477b6ef51814b3586da50a61a28f396a3a2b1792826c1dadd0396075c", "translation": "私にとっては立派な車よ……<page>\nそれより、時間がもったいないから行きましょう。"}
+{"id": "sharedassets0.assets:7200:dialogueText", "source_sha256": "c2d1026aee4690edde267a48fbbdd3cb4e04793fb12d699779c498d15dc10a99", "translation": "ありがとう！ そう、かわいい相棒なの……<page>\n乗って。あっという間に着くわよ。"}
+{"id": "sharedassets0.assets:3712:dialogueText", "source_sha256": "58a9880eb2dfc649c7e63a764720765e444b262b3e3e0b0419f7ce4e6546411f", "translation": "車のこと、いじったって言ってましたけど、具体的にはどこを？"}
+{"id": "sharedassets0.assets:997:dialogueText", "source_sha256": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe", "translation": "ところで……"}
+{"id": "sharedassets0.assets:997:choices[0].choiceText", "source_sha256": "a1ea8b51bee847d6d58e2174f16c48ea143d92e3a81153487314dc22ae4bb87f", "translation": "車のことを聞く"}
+{"id": "sharedassets0.assets:997:choices[1].choiceText", "source_sha256": "880309e8da15e7897f25a541d17af37a1098e106e102fbe9f0a71886cd83a47b", "translation": "バーのことを聞く"}
+{"id": "sharedassets0.assets:997:choices[2].choiceText", "source_sha256": "67bd8f7c3fcb96d427465b4f9f6477ec543c63e643054e1e9d4f9fda3091fbb9", "translation": "ブリジット自身のことを聞く"}
+{"id": "sharedassets0.assets:997:choices[3].choiceText", "source_sha256": "b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f", "translation": "やっぱり聞かない"}
+{"id": "sharedassets0.assets:7842:dialogueText", "source_sha256": "0bb70d2cb5f3c4d9acbc53039655c1f2211eba5a6e91306f72ffea89d61ec846", "translation": "のんびりしたドライブだが、思ったより時間がかかる。<page>\nつい彼女の胸に目が行きそうになる……ギアを変えるたびに揺れるので、なおさらだ。<page>\n幸い、彼女は前を向いて運転に集中している。"}
+{"id": "sharedassets0.assets:7842:choices[0].choiceText", "source_sha256": "fd29252c154087144f0ed0bd9f62c5ec3f51c183f2e3c9289b365d9c59ce120f", "translation": "世間話をする"}
+{"id": "sharedassets0.assets:7842:choices[1].choiceText", "source_sha256": "f7e3bc90f1a5cd38babd2940cdc1cb87ea5f58bba022a9fab8b38f6ae9b995f5", "translation": "黙っている"}
+{"id": "sharedassets0.assets:4332:dialogueText", "source_sha256": "e31f2b4c615008079de0973d858c9bbcb0ff00bb60dab478027e12b8549187e2", "translation": "そうね、インテークマニホールドを交換して、大口径のスロットルボディに、後づけのターボ……<page>\n<fast>インタークーラー、軽量フライホイール、燃料ポンプ、インジェクター……</fast><page>\n<vfast>キャタバックのマフラーに触媒レス、ECUチューン、車高調、ストラットバー、キャンバー角の調整、四輪ディスクブレーキ――<autoadvance>\n\n"}
+{"id": "sharedassets0.assets:10442:dialogueText", "source_sha256": "9d88233da8038045564c498207f43b72266975c91926aaade78fe0848ba77a8a", "translation": "ああ、キャムの酒場？<page>\n友達のお店なの。彼が開店するまでは、私もあまりバーには行かなかったわ。<page>\n飲みに行くのって、酔いたいからじゃなくて、気の合う人と過ごしたいときもあるのよ。"}
+{"id": "sharedassets0.assets:4675:dialogueText", "source_sha256": "475108cda1ec3ddd355f8a8fb5b0a01056c11dd7bd17b9cba804fa166d1a9829", "translation": "まあ、乗ってみて分かったと思うけど、運転が大好きなの。<page>\n好きすぎるくらいかもね。レースで何度か捕まったこともあるし。"}
+{"id": "sharedassets0.assets:9257:dialogueText", "source_sha256": "b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228", "translation": "ん？"}
+{"id": "sharedassets0.assets:8613:dialogueText", "source_sha256": "99b46db5ebd145a615949700da9f6aa30f61cb22321562f5bb4f56bd62b177e6", "translation": "あ、何でもないです。"}
+{"id": "sharedassets0.assets:2616:dialogueText", "source_sha256": "06c1c590c54a10e2d5f787407a40f00ca716fe1252a32c4cf4a46fa23ea608a8", "translation": "<advancetime><music=none><settime=18>しばらくして目的地に着く。"}
+{"id": "sharedassets0.assets:2158:dialogueText", "source_sha256": "9e1bd4dc02d8892ba69d41bc2fe55c98c0bf73f09012985d6f68e070c25e1631", "translation": "次から次へと改造の話が飛び出してきて、頭が追いつかない。"}
+{"id": "sharedassets0.assets:3374:dialogueText", "source_sha256": "0832950576929574c5ea0797253ec6f221dd574476b5fdccf76c38e3a9007c4e", "translation": "走り屋を目指すなら欲しくなるもの一式ね。 "}
+{"id": "sharedassets0.assets:7860:dialogueText", "source_sha256": "11988e8b552a5d6376c7012550994baef457ba23fbd79eb091aeb4d13da4e56f", "translation": "走り屋だったんですか？"}
+{"id": "sharedassets0.assets:1239:dialogueText", "source_sha256": "968f5718d133461296ffcc51762ee9aedf929c7da0500dd4804ddd13c3babb87", "translation": "昔はね……というか、なりたかったの……"}
+{"id": "sharedassets0.assets:10818:dialogueText", "source_sha256": "7c76c874b16ce77a20d1b2d9ea757a1badb7f7645c68203a350e853fdb73d29e", "translation": "彼女はそこで少し口をつぐむ。"}
+{"id": "sharedassets0.assets:7702:dialogueText", "source_sha256": "c612a027ee1f910a6208c9c6206ad29ccabf4948839bb9c9894240581ff4fd2d", "translation": "昔を振り返る彼女の目に、懐かしそうな光が宿る。"}
+{"id": "sharedassets0.assets:8601:dialogueText", "source_sha256": "6f1352898082771eecfde34efa4b66d57132e24fa4e83d5e50904a187d241e3d", "translation": "昔は夜中に高速を飛ばしてたの。走ってるのは私と、同じように飛ばす連中だけ……<page>\n……涼しくて静かな夜は、夢の中を走ってるみたいなこともあったわ。"}
+{"id": "sharedassets0.assets:8601:choices[0].choiceText", "source_sha256": "d76ee7c84b22a0902e20ae32bffa77a44734c05c59ce5b9a5143f0dc6d61c59d", "translation": "楽しそうだと言う"}
+{"id": "sharedassets0.assets:8601:choices[1].choiceText", "source_sha256": "b679f61234d1b87b61e33df8b6aad3fd627008a990b7b6f098683f65df1cc12e", "translation": "危ないと言う"}
+{"id": "sharedassets0.assets:10764:dialogueText", "source_sha256": "f7167cc8dd04c2799668b4509adad106249348546f0917e453bc200439a9e4a8", "translation": "危ないですよ。いくら道が空いてても、スピードを出しすぎちゃ駄目です。"}
+{"id": "sharedassets0.assets:1945:dialogueText", "source_sha256": "119e607b80cea3e41c9fe8723c85d8ef9a1f803fa4c894dc8e067991d3b199a7", "translation": "気持ちよさそうですね……<page>\nでも、今はもう走ってないんですか？"}
+{"id": "sharedassets0.assets:7128:dialogueText", "source_sha256": "eca4b7e3c11206880defa4375ab555a945b69b32b03c15cde172a09dab3a3cf9", "translation": "ええ、<delay=1>まあ……さすがにもうやってないわ。"}
+{"id": "sharedassets0.assets:3811:dialogueText", "source_sha256": "416e1640b39c054ae2031604b6e3696a7dd2b4d7d497e4bae7b27dc82656d372", "translation": "楽しそうに昔を語っていた彼女の表情が曇る。"}
+{"id": "sharedassets0.assets:1232:dialogueText", "source_sha256": "a94c52b3ebd05c9dfbdc0834a5b8e5e4d93cf6e4c24f0d356c1dccf400f52c0b", "translation": "顔が少しこわばり、楽しげな色が消える。"}
+{"id": "sharedassets0.assets:9891:dialogueText", "source_sha256": "777d151c433c24c8a99120b7e75f854b7ac52c4cee044bd0294a67acfc6adc6b", "translation": "時間がなくてね……仕事がこんな調子だから。週末くらい、ちゃんと寝ないと。<page>\n……それに、まあ、<i>一応</i>違法だしね……<page>\n今の楽しみはバーなの。<page>\n道が混んでる時間に開いてるから、それでいいのよ。"}
+{"id": "sharedassets0.assets:8473:dialogueText", "source_sha256": "0a625b58214e0d472669546dbc222ad0858288bfb37ac99e6aaf04dafd131bf0", "translation": "それきり、話が途切れる。"}
+{"id": "sharedassets0.assets:7627:dialogueText", "source_sha256": "49f6e5c1dc4b12b16dccd3f6549954f5cf62b7de59dc9082901f5051a07bf0b1", "translation": "もっとあなたのことを教えてください。仕事以外では何をするのが好きですか？"}
+{"id": "sharedassets0.assets:3875:dialogueText", "source_sha256": "4ec2c747c9e16b75b9465bbe1269cc4cd870a4ee83bf4eddda971a361b825f00", "translation": "それで、この店はどうやって知ったんですか？"}
+{"id": "sharedassets0.assets:2149:dialogueText", "source_sha256": "ab3a8aec08adf00da7be9f3a08dc9a8a5624beee48bb91beb4b6e84af11f7c2d", "translation": "俺も気の合う相手に入ってるといいんですが。"}
+{"id": "sharedassets0.assets:10672:dialogueText", "source_sha256": "a36dfb45872e94d98b21191f63b5ab09ed1d557833055d17583516c5f6b567e0", "translation": "ブリジットはくすくす笑い、満面の笑みを見せる。"}
+{"id": "sharedassets0.assets:7705:dialogueText", "source_sha256": "6e4a4ff508e25b16ef222c4f16ac6efbb4824a4e6a8d7563f667e79c46d06f8d", "translation": "大丈夫よ。あなたは<i>間違いなく</i>入ってるから！"}
+{"id": "sharedassets0.assets:7332:dialogueText", "source_sha256": "b96b41b238ca487796412a010da4ad8a2b868863769ab014efc84950c3679f74", "translation": "二人で笑い合い、そのまま話を続けながらバーへ向かう。"}
+{"id": "sharedassets0.assets:8370:dialogueText", "source_sha256": "9d72a3ba999a9abdd1daee4a7c3f3fa94fbe096e1203d2c7d6ae7d8e77cad4f4", "translation": "<music=studyandrelax>バーの中はネオンが光っているわりに薄暗く、落ち着いた雰囲気だ。<page>\n"}
+{"id": "sharedassets0.assets:5332:dialogueText", "source_sha256": "92cb060beaaaed81e1ec3fd087a5d06fb65f37f99723f2622d753a9ee2148c95", "translation": "<position=center><show=bridgette>着いたわ。カウンターに座りましょう。"}
+{"id": "sharedassets0.assets:4856:dialogueText", "source_sha256": "154f3c0f947d58c8321fc894bae2709d59f338ad6dc09200f994f77a57341398", "translation": "<position=left,bridgette,1><position=right,cam><show=cam>奥からバーテンダーが現れ、ブリジットに笑顔を向ける。"}
+{"id": "sharedassets0.assets:6536:dialogueText", "source_sha256": "5f89eba18c8237551e3ed44d350dec4f1b65366e099b68071c33875249122fea", "translation": "<emotion=talking>よおブリッジ、新しい彼氏か？"}
+{"id": "sharedassets0.assets:4262:dialogueText", "source_sha256": "09cca4d8533d0b465b14d5fb9425ab0c13c9f5215aba5869548e77d44ded6e37", "translation": "<emotion=worry><i>はは</i>、ええと……<i>冗談がうまいわね</i>、キャム。<page>\nうちの部下……じゃなくて、<i>同僚</i>の(you)よ。 "}

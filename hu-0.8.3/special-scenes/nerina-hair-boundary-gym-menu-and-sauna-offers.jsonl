@@ -1,0 +1,43 @@
+{"id":"sharedassets0.assets:8048:dialogueText","source_sha256":"7961e65d976ef3b155fe86bd71f2dee461fc2752a303cc0ff47f91b49d0548d8","translation":"Á, <i>milyen </i>jó fiúúú~!<page>\nGyerünk, bajnok."}
+{"id":"sharedassets0.assets:7746:dialogueText","source_sha256":"1ec45cea61cf2a67211f252ff9a9ad8350aa35e5967d4deb3bdfced7bc617738","translation":"A futópadokhoz mentek, és Nerina beállítja a sima gyalogtempót."}
+{"id":"sharedassets0.assets:10328:dialogueText","source_sha256":"1612884625286860320efd3adde50af8d4a77fd36814baef3a51ac6e174257e3","translation":"Abbahagyja, és halkan felkuncog. "}
+{"id":"sharedassets0.assets:1061:dialogueText","source_sha256":"47341136e71e004b217402e47f201443ab70a2bae8a142a049a3bcf78286c42e","translation":"Hé, hagyd abba!"}
+{"id":"sharedassets0.assets:4591:dialogueText","source_sha256":"0c63052537701eafaed5657a9c31751e2b98e507dfa25fedede0e25d29c1a3ae","translation":"Bocs, bajnok, csak <i>imááádom</i> az emberi hajat.<page>\nNagyon jó érzés megérinteni, és a tiéd olyan szép!"}
+{"id":"sharedassets0.assets:4865:dialogueText","source_sha256":"a83888fcaaf2ef5fd70bd257f962c009cfabf4425d8dcb7e9f17e4698d3d8c09","translation":"Á, köszi... azt hiszem. <page>\nNa... vágjunk is bele."}
+{"id":"sharedassets0.assets:4550:dialogueText","source_sha256":"663428da43c555fa6e6710bd3b82151e22c55ffae3aa28a2124f36c2b03a2403","translation":"Erővel eltolod a kezét. A méretkülönbség miatt csak így boldogulsz. "}
+{"id":"sharedassets0.assets:3415:dialogueText","source_sha256":"20929490180140c679238da5b5870dad42a0bcb7feac19f937187d7598f913ea","translation":"Kérlek, ezt ne."}
+{"id":"sharedassets0.assets:4441:dialogueText","source_sha256":"d26dc78d1c71dbfeeafdd774e0499bf1f1ecd8f53342e35c46f4235fd3d73232","translation":"Azta, oké, haver. Bocsánat!<page>\nAkkor csak lássunk neki. "}
+{"id":"sharedassets0.assets:9251:dialogueText","source_sha256":"a8cc27370c951a2fada722172df942c546f943016f81330b4e4aba6dcaef218a","translation":"Igen. Kezdjük."}
+{"id":"sharedassets0.assets:5236:dialogueText","source_sha256":"b6da38b02f77a13542314b1004a35bd09cb37476dcd44f6cb0157490a0984fa6","translation":"Ó, oké, akkor mondjuk könnyű kocogás vagy ilyesmi?"}
+{"id":"sharedassets0.assets:975:dialogueText","source_sha256":"749d38366c9cb4dc3001bc9a293c1fad724b1e2e8f2abf9bc1c6cd408fcc90d7","translation":"Neeem, dehogyis!<page>\n<page>Az most még túl sok lenne neked.<page>\nInkább ugyanazt a lassú sétát csináljuk, mint múltkor.<page>\nEz is egy lépés előre ahhoz képest, ahol tartottál, mert valamennyire a gép ellen dolgozol, de ezzel még el kell bírnod.<page>\nHa úgy érzed, nem bírod, ott az elején a STOP gomb. Csak nyomd meg bátran."}
+{"id":"sharedassets0.assets:4757:dialogueText","source_sha256":"ee277018b44e6fa0b6ba0585a5921c5aa5cf4aae9ff32d29b4c8832e604a3861","translation":"Ó, hát, te vagy a főnök, gondolom. "}
+{"id":"sharedassets0.assets:3265:dialogueText","source_sha256":"2ff35b46d7a94b4574da9f7dce12b756d371726ff3d33e7d0a93e864286913c7","translation":"Haha, igen, még szép, hogy én vagyok. <page>\nLássunk hozzá!"}
+{"id":"sharedassets0.assets:9395:dialogueText","source_sha256":"f5057e1dec7cbb9eb5ab3afd22843d125b1a3774ad2e47bc4d9c35c2474de8d0","translation":"A futópadokhoz mentek, és Nerina beállítja a lassú sétát."}
+{"id":"sharedassets0.assets:3973:choices[0].choiceText","source_sha256":"d2106b5113826faa9e5defaf80bd1a1eb22107db4e2248bdf1d32297ca0679e3","translation":"Csak erre jártál"}
+{"id":"sharedassets0.assets:3973:choices[1].choiceText","source_sha256":"415276bb12df847157aa21cef9d1acd4c435eac9e8fe2ed7c53ad5ed3332bb28","translation":"Még egy kis kardió"}
+{"id":"sharedassets0.assets:3973:choices[2].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Igen"}
+{"id":"sharedassets0.assets:3973:choices[3].choiceText","source_sha256":"0a1d8143619af3e540b11850eb0bf75c6b4b34bad4e01a78a1384616d1600d4b","translation":"Ursaláról"}
+{"id":"sharedassets0.assets:3973:choices[4].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Adj virágot"}
+{"id":"sharedassets0.assets:3973:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Adj gyertyát"}
+{"id":"sharedassets0.assets:3973:choices[6].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Adj kekszet"}
+{"id":"sharedassets0.assets:7738:dialogueText","source_sha256":"653aef2b8a8c573684925e4fed8b7f7fd2a10cd1bc5c506d6c49c282301a7c51","translation":"Gondoltam, csinálhatnék még egy kis kardiót."}
+{"id":"sharedassets0.assets:9627:dialogueText","source_sha256":"d46debe49ace4add5bd2641aa00007642a220a69d35e43acb72dcd891321ef45","translation":"Abból nem lesz semmi, bajnok!<page>\nEdzés után pihened kell. Tönkreteszed magad, ha túlhajtod.<page>\nGyere vissza holnap."}
+{"id":"sharedassets0.assets:3911:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Igen"}
+{"id":"sharedassets0.assets:3911:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nem"}
+{"id":"sharedassets0.assets:3911:dialogueText","source_sha256":"f14af27cabb55bb81ab8a0778a03c1c71cbfeb26c393e18c0b52d6cba5a2bf6c","translation":"Nem szabad ennyire hajtanod magad, tudod!<page>\nVagy... csak több időt akartál tölteni velem?"}
+{"id":"sharedassets0.assets:8046:dialogueText","source_sha256":"190e3bffb6e5a73edef84301079f8df71c735cb12d32eeabf962dc416b89879e","translation":"Á, akkor rendben. Ma már pihenek."}
+{"id":"sharedassets0.assets:10450:dialogueText","source_sha256":"fda5822e4392cda5695ecbb8bb138035eb840ecad3202cfc64075d39587c4c65","translation":"<i>Jó fiú!</i>"}
+{"id":"sharedassets0.assets:9802:dialogueText","source_sha256":"b49212d3d3ebbe1f7fc2d56db0e310f4bd02fa50c9bc8314e02560c219adba08","translation":"Ó, öö, hát már alig vártam, hogy egy kis... <i>rendes</i> edzésben legyen részem."}
+{"id":"sharedassets0.assets:3499:dialogueText","source_sha256":"77bc03c389d300575cc64afda3a4c2efb11e99667aa2a8bd6b7b0f7e2d8bc9dc","translation":"Úgy értem... igen, igazából szeretnék. "}
+{"id":"sharedassets0.assets:9500:dialogueText","source_sha256":"14372c79540bd2855f2f0b7c329f263b4296ebb1c09ae57c50c3a4658a7401b6","translation":"Bírom a lelkesedésed, de lazítanod kell!"}
+{"id":"sharedassets0.assets:2391:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Igen"}
+{"id":"sharedassets0.assets:2391:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nem"}
+{"id":"sharedassets0.assets:2391:choices[2].choiceText","source_sha256":"371c773a61148e29fc793d21d9108f68faac222c1095de5981e1fcb1ea5112cd","translation":"„Masszázs”"}
+{"id":"sharedassets0.assets:2391:dialogueText","source_sha256":"487063ce04391afd4619de0629f2f2e5057c67dba731f00e0c5fd816297d4bb5","translation":"Ó, nahát!<page>\nAz én jó fiúm szeretne egy kicsit szórakozni a szaunában?"}
+{"id":"sharedassets0.assets:5129:dialogueText","source_sha256":"e6d364b7c7deeb81ae97cb01b8f1dc50bd2c0b15f037b5e4f7505f074add5518","translation":"I-igenis, asszonyom!"}
+{"id":"sharedassets0.assets:10279:dialogueText","source_sha256":"4ec8093d6387e8a6e1b6c108b60161bd09db18190da7dfc9137e512eca486593","translation":"Elvigyorodik, a fenekedre csap, a szauna felé terel, és játékosan belemarkol az egyik farpofádba."}
+{"id":"sharedassets0.assets:10891:dialogueText","source_sha256":"2189a6ef23e6265bce7294a5ad09546f2409351ea02db679bb811eef81df48b0","translation":"Hát, azt se bánnám, de inkább csak veled szeretnék lenni, érted?"}
+{"id":"sharedassets0.assets:3226:dialogueText","source_sha256":"e6d306b68121c81eeba0c1134aba71aab8ff1a5675b7ed73bfb331070c38369a","translation":"Óóó, de aranyos!<page>\nMilyen jó kisfiú vagy... <page>\nÉrtékelem, de én nem igazán vagyok az a „lógjunk együtt” típus.<page>\nLegalábbis egyelőre."}
+{"id":"sharedassets0.assets:9612:dialogueText","source_sha256":"62f451dd931d802882afbbd97a4aab49941f36b114f66b9f9d108378db6dc36a","translation":"Rád kacsint. Egyértelmű, hogy nem zárja ki örökre a lehetőséget."}
+{"id":"sharedassets0.assets:2371:dialogueText","source_sha256":"23c500dc111803f1b8ad0fef6c031415bd92dc5c0a2ffdc03f2e43ef66ecfbe9","translation":"Észben tartom!"}
+{"id":"sharedassets0.assets:7042:dialogueText","source_sha256":"6a2726935e16c935fa51ec00167753ced72ac269685a5edcd2eec6c445c8e230","translation":"Inkább valami olyasmire gondoltam, mint egy... <i>masszázs</i>."}

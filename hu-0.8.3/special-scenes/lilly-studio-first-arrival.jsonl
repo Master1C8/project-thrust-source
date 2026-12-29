@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:9842:dialogueText","source_sha256":"f1b9dc772057bb8b6b4d84e3b12367573753e4ab588f71ac7abf8ed4535aa7c0","translation":"Bekopogsz, de senki sem nyit ajtót."}
+{"id":"sharedassets0.assets:6560:dialogueText","source_sha256":"824cd35e246aa0887ec3e7e69ac6992e14bdfd8df703c9f233f1401df196324e","translation":"Lilly azt mondta, délelőtt itt lesz."}
+{"id":"sharedassets0.assets:9651:dialogueText","source_sha256":"aa0debd6889c942d9a9d4a77607f6b1f7f0036677cb66a6ef22619035c115dfa","translation":"Bekopogsz az ajtón."}
+{"id":"sharedassets0.assets:1643:dialogueText","source_sha256":"c2e6c362192c4c4eb156cb19ac690fead6a788d4c008c0a88e8d61885e44cfaa","translation":"Néhány pillanat múlva egy férfi nyit ajtót, fényképezőgéppel a kezében."}
+{"id":"sharedassets0.assets:8136:dialogueText","source_sha256":"8967370c255518b66b35bcc4b8b88072cf46ff2114ec1f681b15ab782bd07ade","translation":"<position=center,harvey><show=harvey>Néhány pillanat múlva Harvey nyit ajtót."}
+{"id":"sharedassets0.assets:5276:dialogueText","source_sha256":"a78368cb218513ba9866ebd68fb7bd532f717d8492b5a52c1916c88157181be2","translation":"<position=center,harvey><show=harvey>Öö, szia?"}
+{"id":"sharedassets0.assets:1784:dialogueText","source_sha256":"1ff54f5e6b28ebc40fd1e1f6bdd80b067861354c0dc40aa5d945aac0294f5c35","translation":"Szia, öö… itt van Lilly?"}
+{"id":"sharedassets0.assets:6475:dialogueText","source_sha256":"ceff917fb7ca4d7db491e9c615d38934667eb656b5685219f510451968c552f3","translation":"…ki kérdezi?"}
+{"id":"sharedassets0.assets:1685:dialogueText","source_sha256":"e3dae50e1d5d76f3b20422374a46577b5d8f17fdb8f93814fa03b90195949cfc","translation":"Harvey, ne legyél seggfej, engedd be!"}
+{"id":"sharedassets0.assets:8153:dialogueText","source_sha256":"81f26e053c1b123a1f4ba4d1bf7005ad9df1e13fac0cd2e018ee5da5c1b86562","translation":"Hé, honnan a fenéből tudjam, ki ez a hülye?"}
+{"id":"sharedassets0.assets:3905:dialogueText","source_sha256":"0052572c1a4b475e39ff90806c236d47e76880b0cea47e185dbbc38c22c0d0c8","translation":"Kezet nyújtasz. Undorodva lenéz a kezedre."}
+{"id":"sharedassets0.assets:3771:dialogueText","source_sha256":"7e92c6325be2ebb083c1854797fd141e670f1dfa0597e96af025c43ab8c67c70","translation":"(you) vagyok, Lillynek az öö… barátja.<page>\nAzt kérte, ugorjak be, hogy öö… <i>segítsek</i> a fotózáson?"}
+{"id":"sharedassets0.assets:10750:dialogueText","source_sha256":"54011494bf6c2c8db31741b986bf001414f8fe469aab2a9d91db6321d0c4f81b","translation":"Hol a kezedre, hol az arcodra pillant.<page>\nSzinte tapintani lehet, úgy süt belőle a düh."}
+{"id":"sharedassets0.assets:6239:dialogueText","source_sha256":"bb7ad5f4b3cab7833cc2e4fd9764c02fc6f66a0a3370d31481ccb83edc3293b9","translation":"<b><i>Harvey!!</i></b>"}
+{"id":"sharedassets0.assets:5818:dialogueText","source_sha256":"5191f55df0515f22410105a037a51cd78e82031eaa46a64edeb63870cda8aba4","translation":"A kurva életbe, jó!<page>\nGyere be, és vedd le azt a rohadt cipőt! Ez bérelt hely!"}
+{"id":"sharedassets0.assets:9386:dialogueText","source_sha256":"244abd86b6c556407c2da7163ad67fc816c8c962c8a71a87315043385d925c1e","translation":"<hide=harvey>Belépsz, és gondosan leveszed a cipődet, miközben Harvey eltűnik a sarkon túl."}
+{"id":"sharedassets0.assets:6878:dialogueText","source_sha256":"4f358d85465fac57d40dc2cd763930a73c025ab514f9678c965ffd2328305c97","translation":"Ó, <i>te vagy az.</i><page>\nGyere be."}
+{"id":"sharedassets0.assets:6376:dialogueText","source_sha256":"09d3dfec70b90341914400f99aec5137108d643694fcae82dafd039cf04406e1","translation":"Követed, és a sarkon túl ott találod Lillyt egy lenyűgöző ruhában.<page>\nEgy pillanatig csak bámulod.<page>\nA kamera pár villanása zökkent ki a révületből."}
+{"id":"sharedassets0.assets:6772:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Igen"}
+{"id":"sharedassets0.assets:6772:choices[1].choiceText","source_sha256":"d61c9d27f5845ec10aa5ea7d0a07f913f4d6e568f553d0873bc6a80c3ceb7084","translation":"Igazából…"}
+{"id":"sharedassets0.assets:6772:dialogueText","source_sha256":"e537dd69d2dd2469ef0be11f12e6831a27db93a4b97bdd2af45478a456c631d0","translation":"Szia, (you), készen állsz a munkára?"}
+{"id":"sharedassets0.assets:5474:dialogueText","source_sha256":"6f6dc9d52bc60325db338baec388b4d3827b4a4edd0178cf306047597e5989e1","translation":"Mindenképpen."}
+{"id":"sharedassets0.assets:3741:dialogueText","source_sha256":"e26cc46e658579ae73df0644e7453d883cff741f8e21f4676fa4e850127c863c","translation":"Igazából… öö, elfelejtettem, hogy van egy elintéznivalóm.<page>\nMegcsinálhatnánk máskor?"}
+{"id":"sharedassets0.assets:4093:dialogueText","source_sha256":"954f587521bab76aead784b3f16a711b8ae26181771242ae0d072621f211b3c2","translation":"Cöh, gondoltam."}
+{"id":"sharedassets0.assets:4288:dialogueText","source_sha256":"abdbac83e1f4e8f6f90eafbf2d711f374171b9ebc26f53cefff6c0ef71f10f87","translation":"Fogd be, Harvey. Nem mintha <i>szándékosan húzná az időmet.</i><page>\n<i>Ugye???</i>"}
+{"id":"sharedassets0.assets:5075:dialogueText","source_sha256":"62079665cdc4cb7ab97f235f51664e4347b051f8459cbb231021f0097ff7337b","translation":"Ez az utolsó rész szinte fenyegetésnek hangzik."}
+{"id":"sharedassets0.assets:6211:dialogueText","source_sha256":"702190b3a52126501bed842194437f182d1baf900ca86194de33a044b2ebd767","translation":"Nem, ígérem. Csak van egy fontos dolgom, ami teljesen kiment a fejemből."}
+{"id":"sharedassets0.assets:2185:dialogueText","source_sha256":"b9344d94f2b7ad16e17fd8135d3c671f9583f9a773b3f13d1cb1f50a2083b785","translation":"Persze, mindegy. Majd találkozunk."}

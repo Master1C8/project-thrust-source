@@ -1,0 +1,24 @@
+{"id":"sharedassets0.assets:9646:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"อยู่ค้าง"}
+{"id":"sharedassets0.assets:9646:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"ขอตัวกลับ"}
+{"id":"sharedassets0.assets:9646:dialogueText","source_sha256":"60066aa90991ecf883872d29d25d6368a1d272a753855e9ff374dbfc310b938a","translation":"นายอยาก... ค้างที่นี่คืนนี้ไหม?"}
+{"id":"sharedassets0.assets:1363:dialogueText","source_sha256":"b5b500cc8bc653a62d3028f6b93d2dee28debfd5052d36700c3be894b0469d65","translation":"เอ่อ... ครับ ครับ ผมอยากอยู่ค้าง"}
+{"id":"sharedassets0.assets:3791:dialogueText","source_sha256":"1f687c33843fd993db9ff6aac42faf702947822999a7652d3d741cfca9d6314c","translation":"ฟังดูดีนะครับ แต่ผมต้องไปแล้วล่ะ"}
+{"id":"sharedassets0.assets:9746:dialogueText","source_sha256":"d3e470b8ecd5f395404bb8b45948857b6325d14788de4fdf9d9f33b55b9ba6af","translation":"อืม... ก็ได้ แต่ไปล้างตัวก่อนเถอะ"}
+{"id":"sharedassets0.assets:7915:dialogueText","source_sha256":"186894e6c5e5a26ec25dcb798488735249ea50c9ec69bf39d781fdc9d447a166","translation":"ดีเลย ไปอาบน้ำกันก่อนเถอะ"}
+{"id":"sharedassets0.assets:1450:dialogueText","source_sha256":"893dee233b4d59882ff881e57b9be376d2c2e8aa4850acf93872f16ab34072ca","translation":"<advancetime>คุณสองคนหัวเราะด้วยกันอีกครั้ง แล้วก็เข้าไปอาบน้ำด้วยกัน"}
+{"id":"sharedassets0.assets:4071:dialogueText","source_sha256":"baa5fb963fdafe1360b1d050872347e57d251092fb3fb4d34550e90cc8f9199a","translation":"<advancetime>คุณอาบน้ำกับเธอ ผลัดกันแกล้งจับตรงนั้นตรงนี้ แล้วคุณก็เตรียมตัวกลับ"}
+{"id":"sharedassets0.assets:10171:dialogueText","source_sha256":"e032df5e713fcc9e5450802c1d856b2f8155309e4a998a7cb3470bcdc1a379e5","translation":"<call=NextDaySkipEvents>เช้าวันต่อมา คุณตื่นนอนกับคาร์ลาแล้วเตรียมตัวออกไปข้างนอก"}
+{"id":"sharedassets0.assets:1107:dialogueText","source_sha256":"e927c347f6c443307bae1f7dc7c51a1a72689dfe6b13f0683bf4c0b1a24bd62d","translation":"<show=carla>ขอบใจที่แวะมานะ... ฉันสนุกมากเลย"}
+{"id":"sharedassets0.assets:2423:dialogueText","source_sha256":"a613b2a7db2dc396e2b1d0b3b6463a44697d89e6dbc060c5e6916603e3b2cb0a","translation":"ขอบคุณที่ให้ผมมาหานะครับ"}
+{"id":"sharedassets0.assets:5015:dialogueText","source_sha256":"dd8e94b72a19d217015bd9b4dc763152a84897f7596fb0ec276c74ff6164ab2f","translation":"<hide=carla>เธอจุ๊บคุณทีหนึ่งก่อนกลับเข้าไปในบ้าน"}
+{"id":"sharedassets0.assets:4552:dialogueText","source_sha256":"3a164d83fd54e3bdb7317c3ef6ea022b93973eb8bd9817d6bec9c9639c9f7078","translation":"คืนนี้นาย... อยู่ค้างกับฉันได้ไหม?<page>\nฉันนอนไม่ค่อยหลับเลย พอพ่อไม่อยู่ บ้านก็เหมือนว่างเปล่าไปหมด"}
+{"id":"sharedassets0.assets:9414:dialogueText","source_sha256":"53a99154f4dc3dd0d29c6dd14cb368f53c3666f646fab99db25f6c744770f23b","translation":"ได้สิครับ ผมอยู่ได้แน่นอน"}
+{"id":"sharedassets0.assets:1031:dialogueText","source_sha256":"7f359addafbbb3ed2a21ba3bedb2a78444edd26565aa71c022f32d06158d2ddd","translation":"งั้นไปอาบน้ำแล้วพักผ่อนเอาแรงไว้พรุ่งนี้เถอะ"}
+{"id":"sharedassets0.assets:1954:dialogueText","source_sha256":"3ed47639eca63e6486ca2751e4f246a18763a6c0037d40caf7437a35e78ebc52","translation":"คุณอาบน้ำกับเธอแล้วค้างคืนด้วยกัน แม้จะกังวลเรื่องคดี แต่อ้อมกอดของกันและกันก็ทำให้สบายใจขึ้น"}
+{"id":"sharedassets0.assets:7101:dialogueText","source_sha256":"7e6dd39527a9e153b482cd9f747ce52a85c33b4ec1f40278b27909d81dba761b","translation":"<call=NextDaySkipEvents>วันรุ่งขึ้นคุณกับเธอเตรียมตัวไปขึ้นศาล"}
+{"id":"sharedassets0.assets:8989:dialogueText","source_sha256":"87e843b71240405bb5fb14e387f4a68c4c7994831e83f23b6b515d82b7f20ee5","translation":"<outfit=proper><show=carla>นี่ พร้อมรึยัง?"}
+{"id":"sharedassets0.assets:1230:dialogueText","source_sha256":"fd0d78397fa23905cda4c5ff1c02f7508315fe93594ca7de6f9fd34da773b48b","translation":"โห... คุณสวยจนผมตะลึงเลย...<page>\nเอ่อ พร้อมแล้วครับ สูทเก่าของพ่อคุณใส่ได้พอดีเลย"}
+{"id":"sharedassets0.assets:6487:dialogueText","source_sha256":"a3f9bf2d4cb6800f06ff065a6f8f4e86b6cf4b83e0c2ddb914482306dcc73758","translation":"นายใส่แล้วดูดีนะ... "}
+{"id":"sharedassets0.assets:2568:dialogueText","source_sha256":"e2d20d94584ef539fb419dce09fecf2f6b890fa29e87721d6fe85e6e32427639","translation":"เธอวางมือบนอกคุณแล้วขยับเข้ามาจูบ<page>\nพอผละจากกัน เธอก็กัดริมฝีปากเบา ๆ แล้วส่ายหน้าเรียกสติกลับมา"}
+{"id":"sharedassets0.assets:5318:dialogueText","source_sha256":"1162eac1ba74d5f0e340e04134ef3353ca1cd68fd67b46fe3e253f04e4b0088a","translation":"<i>*กระแอม*</i> ไปกันเถอะ"}
+{"id":"sharedassets0.assets:4450:dialogueText","source_sha256":"46562530fa79934cdaace2e3dd3ec2c38417fe544dcb94e63ad057cbb228e4d1","translation":"<hide=carla><advancetime>คุณเดินทางไปศาล คาร์ลาชี้ให้ดูว่าเยตส์ ทนายที่ศาลจัดให้ มาถึงแล้ว"}

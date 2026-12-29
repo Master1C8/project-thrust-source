@@ -1,0 +1,23 @@
+{"id": "resources.assets:3248:dialogueText", "source_sha256": "f95276c3cae01c3567ae39710e652f215cc4f2acef5b427fc6a064f7050639f9", "translation": "<music=marchofthespoons>Ха, розслабся, чувак, це просто секс.<page>\nТи ж на мене задивляєшся ще з нашого знайомства."}
+{"id": "resources.assets:3259:dialogueText", "source_sha256": "e5d86de8dd292704ee81abbd58b67c915e95d35ad976c483462ccb13ff8cf894", "translation": "Ой, е-е... ага, трохи. Вибач."}
+{"id": "resources.assets:2661:dialogueText", "source_sha256": "18f2216bfef19b8850d090629c8a783d4b33d0a2455e3cb120e1e94c0cca222b", "translation": "Усе гаразд, друже.<page>\nЯ теж на тебе задивлялася."}
+{"id": "resources.assets:2517:dialogueText", "source_sha256": "e5c3b1c4897c96a7124587da8050720f8e5f1949452fbe0c77b8e1923de56d9b", "translation": "Справді??"}
+{"id": "resources.assets:2681:dialogueText", "source_sha256": "efe4bf51458626085711f5d1141e270d76cca26ddecc8214122cb068cdb22de9", "translation": "Та звісно!<page>\nНу ж бо, чувак, ти не помітив?"}
+{"id": "resources.assets:2681:choices[0].choiceText", "source_sha256": "1f954b0ba63a37c3950dad8bcd23b29576587c9b79dba6e9969e664a37ec9964", "translation": "Не помітив (вона ховає очі)"}
+{"id": "resources.assets:2681:choices[1].choiceText", "source_sha256": "17ea9c987cd2eac22d2379e9f2f955337fd9f226c3f2d8539c4e7ea19c35dc51", "translation": "Не помітив"}
+{"id": "resources.assets:2681:choices[2].choiceText", "source_sha256": "57c7680bab28ca7c7d5cdd963f3fcb15fd9faac285e6ae5930951b0b5dbdbbe1", "translation": "Помітив"}
+{"id": "resources.assets:2488:dialogueText", "source_sha256": "c1bc2e1a3e6a3c3b06a6992063c35b000d2295515da00be4a37bc73343df3038", "translation": "Ну ні! Не помітив! Як я мав помітити, коли ти весь час ховаєш очі??<page>\nЦе трохи несправедливо. Я ніколи не можу як слід зрозуміти, що ти відчуваєш. Ну... я <i>знаю</i>, що ти спокійна, але я не бачу, чи ти сердишся, чи сумуєш, чи радієш, чи... ще щось.<page>\nІ що мені з цим робити?"}
+{"id": "resources.assets:3210:dialogueText", "source_sha256": "9416149b09dd5f34d1e14255d18a2df2aa9e1a7e45e001901a2eaa8979008f2d", "translation": "От чорт, чувак... тебе це справді так турбує?"}
+{"id": "resources.assets:2608:dialogueText", "source_sha256": "d46470d56dda6684deb732ad530a1add48210ae44d0e3fb13d61265ff4fbf803", "translation": "Ага, трохи."}
+{"id": "resources.assets:2591:dialogueText", "source_sha256": "c5244a144dab456de6af19e0798d980eef8ef442a54746e4c853f996298811aa", "translation": "Вибач, я просто, е-е.<page>\nЦе особисте, розумієш?<page>\nМоже, я розповім більше, але... не зараз.<page>\nЯ спробую менше їх ховати, якщо тобі це допоможе."}
+{"id": "resources.assets:3232:dialogueText", "source_sha256": "a5174c1397374780a0bcbf9419052fecdea838fda3864b8bd6488ca2f1b8ad0b", "translation": "Дякую, я це ціную."}
+{"id": "resources.assets:2550:dialogueText", "source_sha256": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe", "translation": "То..."}
+{"id": "resources.assets:2482:dialogueText", "source_sha256": "3c7a31f8f994ed72384c95433777029baf9a2be58c0c50468229e5d139a8b2bc", "translation": "<music=none,2>Хочеш трахнутися чи ні?"}
+{"id": "resources.assets:2482:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "resources.assets:2482:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "resources.assets:2656:dialogueText", "source_sha256": "10a98dbbdc22a69368cefa346112027817ec9e4046383bb2422bedae6b6ea4a5", "translation": "Ще б пак, чорт забирай. Давай."}
+{"id": "resources.assets:2455:dialogueText", "source_sha256": "0e80e9c2da477f393d73f1104bdf4fe087efda138e47e70340189aba431096b7", "translation": "Е-е... мені якось некомфортно.<page>\nМи тут самі, у такому глухому місці, і... мені здається, що це неправильно. Розумієш?"}
+{"id": "resources.assets:3198:dialogueText", "source_sha256": "9c95cfce948d8df95b142272af789ddd926e67a8883c45037568fe257fc7823e", "translation": "Та ні, вибач, не помітив.<page>\nМабуть, я просто не звернув уваги."}
+{"id": "resources.assets:3244:dialogueText", "source_sha256": "7255b03735ab98cbdf9331b0d1b5f062902c6e1fe6e0202d487180e3649df0e5", "translation": "А, то треба бути трохи спостережливішим, друже."}
+{"id": "resources.assets:3326:dialogueText", "source_sha256": "99f4ad3451c2d2c97094a10e1c2012d8ecd870c718633f0edb49c2b14ce1e8bb", "translation": "О, ага, ще й як.<page>\nНу, на мене важко не задивитися, правда ж."}
+{"id": "resources.assets:3172:dialogueText", "source_sha256": "e814a592fa8c399617e771e7dd2965b87fd28c230c12a79def6ac3a68b486217", "translation": "Пф, ти там голови не задирай...<page>\nАбо задирай, якщо розумієш, про яку я, хех!"}

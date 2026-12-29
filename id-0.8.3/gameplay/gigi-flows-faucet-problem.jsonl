@@ -1,0 +1,11 @@
+{"id":"sharedassets0.assets:1716:dialogueText","source_sha256":"9fe9759a0b86809d3f0286bb1e865d3fb69282b0b372372ddccff3af6e1db318","translation":"Hei, Gigi. Gimana kabarmu?"}
+{"id":"sharedassets0.assets:3106:dialogueText","source_sha256":"5969197f7920ced5d646760e4d1fb7a366e0de959b74034397d880921af9af24","translation":"Dia kelihatan agak stres. "}
+{"id":"sharedassets0.assets:998:dialogueText","source_sha256":"4e82bcc030f3f7cfec15a5d1a97c14dd2f3307f19b85d5add709214b24c4344c","translation":"Oh, iya, keran sialan itu mulai bermasalah setelah kamu pergi malam itu.<page>\nKamu bisa pakai perkakas, nggak?<page>\nKayaknya aku perlu bantuan buat membetulkan pipa keranku."}
+{"id":"sharedassets0.assets:998:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"sharedassets0.assets:998:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"sharedassets0.assets:10377:dialogueText","source_sha256":"52f3235f96d3d58943950dfa9ba98ba1580aded50c67675968644e8420b8bf59","translation":"Heh, eh... iya, sebetulnya bisa.<page>\nAku bisa... membetulkan pipamu."}
+{"id":"sharedassets0.assets:9315:dialogueText","source_sha256":"9e6611c13173004873bd5bc4842030c07998d38a451733ffa63fd292c30eec50","translation":"Oh, kamu memang andalan!<page>\nBisa bantu sekarang?"}
+{"id":"sharedassets0.assets:9315:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"sharedassets0.assets:9315:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"sharedassets0.assets:10228:dialogueText","source_sha256":"8ac5b980bafb7a6d403338d0c31e7188877a70130c0c66b9135c057f4418e068","translation":"Ehhh... nggak, maaf. Aku kurang paham soal begituan.<page>\nTapi akan kuingat."}
+{"id":"sharedassets0.assets:2867:dialogueText","source_sha256":"faafaf490dfe3c71d8119cc82ecf54c4d7d5afe4e814c0dfc9abca4c44d959ad","translation":"Ya sudah, Sayang.<page>\nSelain itu..."}

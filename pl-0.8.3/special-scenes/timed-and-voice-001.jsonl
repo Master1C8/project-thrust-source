@@ -1,0 +1,19 @@
+{"id":"sharedassets0.assets:1787:dialogueText","source_sha256":"e1e5f70f4ff1100f29640e94fd21f872535d519e56ed6cc42f4b930b7b9c94a0","translation":"¡Ay, niño! ¡Qué bonitas! ¡Son preciosas!<page>\n*<i>Ekhm*</i>... są przepiękne!<page>\nPero... z jakiej okazji?"}
+{"id":"sharedassets0.assets:3896:dialogueText","source_sha256":"72cdd45398acd94808cd8ebb359bfe7e9de041b4cba03ade0e107b400ffbe2c4","translation":"Kai...<page>\nZaraz, ¿qué hiciste?"}
+{"id":"sharedassets0.assets:7511:dialogueText","source_sha256":"7fd0590edb66111b1a545e1b4f99c5e2aa29f535628839afc78807b598cbd452","translation":"Ooo, ha. Perdón. <page>\nPo wypisie będzie pan do nas wracał na regularne badania kontrolne.<page>\nWspółpracujemy też z osobą, która prowadzi treningi indywidualne dla pacjentów wracających do zdrowia. Przyjmuje na tutejszej siłowni."}
+{"id":"sharedassets0.assets:9917:choices[0].choiceText","source_sha256":"ce6e1ea0e52f02e0521774c2929b355f5e488aa5b74c2356819f8cb7bcd288b5","translation":"Zagadaj"}
+{"id":"sharedassets0.assets:9917:choices[1].choiceText","source_sha256":"f05cc53592f0a83793b6be693298439c92105fea1aa7de5f18c0ae2eec5ae158","translation":"Pokaż mu mema"}
+{"id":"sharedassets0.assets:9917:choices[2].choiceText","source_sha256":"ab094cd88a9384af8b7a438eb0de7646b086f73e35f903c36477ae8a8ef10423","translation":"Włącz głośną muzykę"}
+{"id":"sharedassets0.assets:9897:choices[0].choiceText","source_sha256":"d2ea73d58d2cda259737c587b80b93d4fc36fb218c16bf3382e6628585816650","translation":"Mów dalej"}
+{"id":"sharedassets0.assets:9897:choices[1].choiceText","source_sha256":"476761b1a68a18334fc6147ba19914e0a2ee6c4a077545b32d480dd359026cb6","translation":"Włącz głośną muzykę"}
+{"id":"sharedassets0.assets:8952:choices[0].choiceText","source_sha256":"476761b1a68a18334fc6147ba19914e0a2ee6c4a077545b32d480dd359026cb6","translation":"Włącz głośną muzykę"}
+{"id":"sharedassets0.assets:8952:choices[1].choiceText","source_sha256":"1845725e93b7e36e2fbc9703b770b2959258e9cb8e60dd6cf79ed3612bf3148e","translation":"Pokaż mu więcej memów"}
+{"id":"sharedassets0.assets:3800:dialogueText","source_sha256":"d46c6fa42f2f30bacce884c341e2b78fe9b8fe393a46c0b4b5e4dfbfffa82c1d","translation":"Czy to pan (you)?"}
+{"id":"sharedassets0.assets:3800:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Tak"}
+{"id":"sharedassets0.assets:3800:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nie"}
+{"id":"sharedassets0.assets:10975:dialogueText","source_sha256":"e738115c0527828f1907276fa7751e981034fb2c2dc8b1275bd1ea149be40f12","translation":"Proszę usiąść."}
+{"id":"sharedassets0.assets:5639:dialogueText","source_sha256":"cda08a4c0dcd9f1ad21069bfa3f7d71556553c8a88567c3503bc7ef57f907a33","translation":"Chodź za mną. Teraz trochę prostego cardio."}
+{"id":"sharedassets0.assets:6439:dialogueText","source_sha256":"4b4e2873a56cff9c0fe429be44a35cf925f47ff3bd0a39e7b633683db9731dd1","translation":"No, miałabym ochotę na kolejną rundę „cardio na osobności”, jeśli cię to kręci...<page>\nChyba wiem, gdzie w pobliżu znajdziemy odludny kawałek terenu."}
+{"id":"sharedassets0.assets:6439:choices[0].choiceText","source_sha256":"aa4265287ef6fe02433622cd052cb203e8b58570dce859c064bae4bda2868b9b","translation":"Seks z Penny"}
+{"id":"sharedassets0.assets:6439:choices[1].choiceText","source_sha256":"ccb4c324f516c63335c648ee08a66b8cc78737d26156f0c84707cd0ee4235492","translation":"Nie teraz"}
+{"id":"sharedassets0.assets:7407:dialogueText","source_sha256":"3c5cd8bc05ba136a64b6673defa6ac5ec6e14355e25034766b34492f25d0d86d","translation":"Jasne, chyba mogę ci pomóc z tym „cardio”."}

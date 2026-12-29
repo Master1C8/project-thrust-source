@@ -1,0 +1,28 @@
+{"id":"resources.assets:2462:dialogueText","source_sha256":"0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd","translation":"آه... ماذا؟"}
+{"id":"resources.assets:2479:dialogueText","source_sha256":"3f438bc793b6ea6e285b054aa44c49c2f95297ed1ec04116bd7d7a50af997e9e","translation":"أوه حقّاً؟ سمعت عن ذلك. شيء زيّ مشروع يمنع عدد السكان من التناقص، صح؟ "}
+{"id":"resources.assets:2480:dialogueText","source_sha256":"f8aa9a7beefd35aa07919066ce1cf9f49cbb892ff71210566fa44edc44b159d8","translation":"الأقرب أننا نخلق أهوالاً بيولوجية تفوق خيالكِ، أو نصنع أمصالاً تنقذ السكان. قد يحدث ذلك أيضاً."}
+{"id":"resources.assets:2490:dialogueText","source_sha256":"ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba","translation":"لا، أقيم هنا منذ فترة، لكنني بدأت العمل في مكان قريب للتوّ. في TGI. "}
+{"id":"resources.assets:2564:dialogueText","source_sha256":"d9cc30ce9a09a00ce167407391037ac112570a2aaae0a0cc583192af1400c2a2","translation":"ينادي زبون على طاولة قريبة طالباً نادلة، فتنتبه سامر."}
+{"id":"resources.assets:2604:dialogueText","source_sha256":"cb7d910f16810bb710bec594773b0a5312faa32d0b7b2a0f83fe4e884cb3c903","translation":"هاها، رهيب!"}
+{"id":"resources.assets:2609:dialogueText","source_sha256":"337b8ad7e0a613580eb476c6d45305630f97b0432014978daf979c8ad11b20b2","translation":"همم... طيب، أنت الخسران يا حلو."}
+{"id":"resources.assets:3158:dialogueText","source_sha256":"75603010f711f6008778f466197a9752d94b1712a5ab263f471de68ff435939c","translation":"تمانع لو جلست معك؟ "}
+{"id":"resources.assets:3158:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"resources.assets:3158:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"resources.assets:3158:choices[2].choiceText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"ماذا؟"}
+{"id":"resources.assets:3176:dialogueText","source_sha256":"e7e77be68af568f077dffcf562430a6ca831129a39c040cd8e190f4c5738fc7f","translation":"أوه؟<page>\nلأنك بدوت لي وحيداً فقلت أجي أجلس معك. "}
+{"id":"resources.assets:3176:choices[0].choiceText","source_sha256":"6febd5eb46610c907f254c79639eb83ea334fe140e17de644bfc3d9d8c8e38fa","translation":"ارفض"}
+{"id":"resources.assets:3176:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"اقبل صحبتها"}
+{"id":"resources.assets:3195:dialogueText","source_sha256":"10be7aeb40b8e6caf99f230dcadf7d44f79f30f14284d710585e38884857b0e0","translation":"<hide=Summer>آه- نعم. أمانع."}
+{"id":"resources.assets:3200:dialogueText","source_sha256":"2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c","translation":"بدوت لي وحيداً فقلت أجي أجلس معك."}
+{"id":"resources.assets:3200:choices[0].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"ارفض"}
+{"id":"resources.assets:3200:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"اقبل صحبتها"}
+{"id":"resources.assets:3222:dialogueText","source_sha256":"f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a","translation":"حلو، كنت أحتاج إلى استراحة. <page>\n...المهم، ما قد شفتك هنا قبل. أنت جديد في المدينة؟ "}
+{"id":"resources.assets:3228:dialogueText","source_sha256":"8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55","translation":"آه، لا أمانع."}
+{"id":"resources.assets:3251:dialogueText","source_sha256":"721183c06d36b1e877804080edad7384c3b2fddef42aed5f16355d96e7adf6ba","translation":"في الواقع، نحن نعمل على إنقاذ السكان. والهدف هو التهجين. "}
+{"id":"resources.assets:3258:dialogueText","source_sha256":"3eede57146cf577a148e5b0b236fd7121dbcd6fdc33ff8f64d428e411bddf8e9","translation":"أجل، من النوع الأزرق. أنا الخطر. "}
+{"id":"resources.assets:3297:dialogueText","source_sha256":"863640b2c6745105663702fdfdc27206b0b0b540bf01d76dfc100fbd6039176b","translation":"هاه! طيب يا سيد هايزنبرغ، أتمنى تشتري المحلّ وتحوله لواجهة لشغلك. لازم أطلع من هنا. "}
+{"id":"resources.assets:3307:dialogueText","source_sha256":"b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0","translation":"هذا المختبر، صح؟ قاعدين تطبخون فيه مخدّرات أو شيء زيّ كذا؟"}
+{"id":"resources.assets:3307:choices[0].choiceText","source_sha256":"3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b","translation":"أجِب بجدّية"}
+{"id":"resources.assets:3307:choices[1].choiceText","source_sha256":"2099dd4a8e9f919c0eb782c7fd6340855b29ee0bcb1b7e34b3f97754c703978f","translation":"جارِ أسلوبها"}
+{"id":"resources.assets:3307:choices[2].choiceText","source_sha256":"64fcf5b25b5a7c8abbecde354e6ac3e4d7411196117676f3457c7c53a4508f8c","translation":"تابع المزحة"}
+{"id":"resources.assets:3342:dialogueText","source_sha256":"caafc26682c969746e8a81914dfc46fa2c999b87d2d5661f9bb271ef64bd9ee2","translation":"أجل، لكنني في وقت فراغي سأضع قبّعة فرانكنشتاين بالتأكيد. "}

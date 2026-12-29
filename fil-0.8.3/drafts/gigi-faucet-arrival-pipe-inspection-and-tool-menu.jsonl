@@ -1,0 +1,19 @@
+{"id":"sharedassets0.assets:6667:dialogueText","source_sha256":"714bc115371fdd3821bb953de6273b0cfcfaa1775e99309a55349904307dd456","translation":"<music=smoothlovin>Pumasok ka sa apartment niya at dinala ka niya sa may gripo. Nakalatag na at handa nang gamitin ang mga kasangkapan."}
+{"id":"sharedassets0.assets:3785:dialogueText","source_sha256":"439edc67dc61cd84b9eb8d3574904f1eac2f6ff8f94597e7a69e37ee63500ee5","translation":"<show=gigi>Hindi ko alam kung ano mismo ang kailangan mo, pero naisip kong sapat na ’to."}
+{"id":"sharedassets0.assets:8243:dialogueText","source_sha256":"12e5adee9022b009854df17b08ee198035dff550bdfccfb84b10dfbfd8f76cdd","translation":"Sapat na siguro ’to. Salamat!"}
+{"id":"sharedassets0.assets:3526:dialogueText","source_sha256":"95835c80b2e67019b420e9b78a77e3e9a21630b5e3472eb723ee138fb48d107c","translation":"O, sige. Tawagin mo lang ako kung kailangan mo ng tulong, hun. Nasa kabilang kuwarto lang ako."}
+{"id":"sharedassets0.assets:1815:dialogueText","source_sha256":"1414bc97f31b67f50fa353e3e3cc1978b3d3e0cd977d4ed6e2e6be2f069018a1","translation":"<hide=gigi>Iniwan ka niya para makapagtrabaho ka nang mag-isa."}
+{"id":"sharedassets0.assets:2732:dialogueText","source_sha256":"7a94a03d67f81cc790adacd653d4289f899bf8c3a0f97007cc623e666644b741","translation":"Anong susunod mong gagawin?"}
+{"id":"sharedassets0.assets:2732:choices[0].choiceText","source_sha256":"682d339cf6d2252a617aa271436a7eec6ed24fbae479ccc195e09a2e3ba2b48a","translation":"Siyasatin ang Tubo ng Gripo"}
+{"id":"sharedassets0.assets:2732:choices[1].choiceText","source_sha256":"ea93d6a262ecb87a9fa4d09edbd7654c046597936a8e235fc3949eb01775ff99","translation":"Mga Kasangkapan"}
+{"id":"sharedassets0.assets:4682:dialogueText","source_sha256":"4b9db81fe875e73ce96e32fc2fa8f96eb2d088a3dbd62ab11b84047ba9fd0a1b","translation":"Sarado ang dugtungan ng gripo sa tubo."}
+{"id":"sharedassets0.assets:8635:dialogueText","source_sha256":"63c85f5e1a33a88730274126020f140fc726304015fd0a2e3a96944caf38f889","translation":"Bukas ang dugtungan ng gripo sa tubo at kita mo ang roskas."}
+{"id":"sharedassets0.assets:7460:dialogueText","source_sha256":"281787ca93e064ad380355bd4a92730b90b7a7555c0f882cbbadf7df4e18a51d","translation":"Napansin mong walang Teflon tape sa roskas.<page>\nMalamang ’yon ang dahilan ng tagas."}
+{"id":"sharedassets0.assets:6392:dialogueText","source_sha256":"a413a0b6097c2496c2b0355daafee7acf5867e0b11ff822eb8c91f2e78a269da","translation":"Nababalot ng Teflon tape ang roskas. Dapat mapigilan na niyan ang tagas."}
+{"id":"sharedassets0.assets:1903:dialogueText","source_sha256":"354528c0598061b1bf70ae3b0f08ac47034b1e2e774bc8f09eb00353c7504d9c","translation":"Aling kasangkapan ang gusto mong gamitin?"}
+{"id":"sharedassets0.assets:1903:choices[0].choiceText","source_sha256":"5c4a86a81eca111d4f09d9c877b5e3a0c5c0a713fd4834a66112807410d633cb","translation":"Mga Guwantes"}
+{"id":"sharedassets0.assets:1903:choices[1].choiceText","source_sha256":"bcf057618e03ffa76cb77982edeb81e8ee18255f82f50762650e1b5a9b2e501d","translation":"Liyabe"}
+{"id":"sharedassets0.assets:1903:choices[2].choiceText","source_sha256":"3e21b6da330217c7376e210a109705487e1b1f7285cfb8e10a4a7ac2d82386b3","translation":"Tornilyador"}
+{"id":"sharedassets0.assets:1903:choices[3].choiceText","source_sha256":"cf8363970c5e12830b0f367d7e57921d2cd0c68238ff508275e085dc4ce9d2bb","translation":"Malyete"}
+{"id":"sharedassets0.assets:1903:choices[4].choiceText","source_sha256":"0d7b89bdb5a5916235aafb83a314fe334e14af39cefb2e2910e146f829f932d9","translation":"Tape"}
+{"id":"sharedassets0.assets:1903:choices[5].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Huwag na"}

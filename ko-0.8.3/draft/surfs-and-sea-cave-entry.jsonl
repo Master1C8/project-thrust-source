@@ -1,0 +1,40 @@
+{"id":"resources.assets:2627:dialogueText","source_sha256":"d80ae0732cd44a55c87d2d9f92db3dbf3d78f647b537d7170d85a22b5529d353","translation":"<advancetime>한동안 더 파도를 타다가 해안으로 돌아간다."}
+{"id":"resources.assets:2651:dialogueText","source_sha256":"045573f716a38102e00896aff27ce3ea4fb39b2059466c28b7f869c5e5aa5a9b","translation":"후우!<page>\n꽤 재밌었지, 응?"}
+{"id":"resources.assets:3220:dialogueText","source_sha256":"f529271121306f5d375e9017f9984625b6d608a93731f5b1e967f3031933502f","translation":"<advancetime>서머와 한동안 파도를 타다가 이쯤에서 접고 해변으로 돌아가기로 한다."}
+{"id":"resources.assets:2502:dialogueText","source_sha256":"b5989c11736a488aae75613812fc8158b1a2b9f496964e5595d19102f7599e11","translation":"<outfit=casual><show=summer>멋지게 탔어, 친구!<page>\n오늘은 좀 지쳤는데, 언젠가 또 같이 파도 타자."}
+{"id":"resources.assets:2540:dialogueText","source_sha256":"f2b4ce2f0ad9dc2f7af6166fbd9dae86c21f4162a3ed5b4904320e4df0de92b0","translation":"당연하지, 또 봐!"}
+{"id":"resources.assets:3181:dialogueText","source_sha256":"ccf21a01312fdc29890d59c92dce43a73a1498c8fcbe3e97d49d8c9802fc693c","translation":"오늘따라 유난히 사나운 파도에 숨이 조금 차서 쉬고 있는데, 주위를 둘러보니 서머는 여전히 파도를 타고 있다."}
+{"id":"resources.assets:2451:dialogueText","source_sha256":"96411c1d32b1abafafca49289414323460ea17a37550173eb0a428a77da82854","translation":"뒤에서 또 한 번 파도가 부풀어 오르자 서머가 자세를 잡는다. 움직임과 자세가 그야말로 전문가다.<page>\n눈은 보이지 않지만 얼굴에 결연한 의지가 드러난다."}
+{"id":"resources.assets:3197:dialogueText","source_sha256":"1e743e3d9b75d64301639d288c54c12171d9cdb60de0e94a693997e70622e58b","translation":"서머는 거뜬히 파도를 잡아 타더니, 얼굴에 환희를 띤 채 기쁨에 찬 함성을 지른다.<page>\n여기야말로 자기 세상인 모양이다. 이 순간 서머에게 다른 것은 아무것도 중요하지 않다. 그런데도 당신 쪽을 바라보고, 얼굴에 퍼진 미소가 더욱 커진다."}
+{"id":"resources.assets:2571:dialogueText","source_sha256":"93625a6ddba3c7d8f7ee781255ea0c03224eb31fad5e4423e1567ddaa96ce24f","translation":"파도가 지나가자 물살을 가르며 속도를 늦추고 다시 긴장을 푼다. 마치 바다에 \"잠깐 안녕\"이라고 인사를 건네듯 뒤를 돌아본다."}
+{"id":"resources.assets:3305:dialogueText","source_sha256":"d6a7528635bc5643533592162d91309cc5d0f2d7ddd4e1add1c6d341f4f6ecd6","translation":"서머가 당신 곁까지 헤엄쳐 와 다시 보드에 앉는다. 조금 숨이 찬데도, 마지막 파도를 타는 모습만 지켜본 당신보다 훨씬 느긋하다."}
+{"id":"resources.assets:3142:dialogueText","source_sha256":"9a2cd4186acdfe3e511f16491163c0a318cb8b837f6cdf4b65acd14d193b9e1e","translation":"휴! 재미있었다!"}
+{"id":"resources.assets:3183:dialogueText","source_sha256":"b44b0dc7ff56b1f33704f2ef00e4f122d7e19c263e2c7b114c5db613e45a00aa","translation":"응, 보니까 알겠어!"}
+{"id":"resources.assets:3250:dialogueText","source_sha256":"145aad5e8a8ba45c27976da77f89673a279ac330fc611ada50da7138b94a4483","translation":"서머가 다시 미소를 활짝 지으며 뭔가 말하려는 순간 두 사람 위로 갑자기 그림자가 덮친다.<page>\n<music=none>머리 위에 구름이 있을 줄 알았는데 파란 벽만 눈에 보인다.<page>\n<music=SCPx1x>어디선가 불쑥 솟은 돌발 파도가 두 사람을 덮치려 한다. "}
+{"id":"resources.assets:3230:dialogueText","source_sha256":"ddc6ee0e475bd6203da1ffab622d210b2a4e4a8b2ad0e8115823fe3ac49a9299","translation":"생각할 틈도 없이 서머가 보드 위에 벌떡 일어나 파도를 타고 넘으려 한다. 하지만 파도가 발밑의 보드를 휩쓸어 무릎 뒤로 들어 올리고 서머를 거칠게 내던진다.<page>\n당신은 보드 앞부분을 눌러 파도 밑으로 잠수해 보려 하지만 너무 늦었다. <page>\n바닷물이 얼굴 앞으로 밀려든다. 물 너머로 하늘 한 조각이 보이는 듯한 순간…<autoadvance>"}
+{"id":"resources.assets:3309:dialogueText","source_sha256":"80b57b6f47820c231bce1293d0b09dcd1d095d0a61957ac61abdbcc543f27006","translation":"<music=none><i><b>쾅!</b></i><page>\n어둠이 덮쳐 온다.<page>\n…<page>\n…"}
+{"id":"resources.assets:3303:dialogueText","source_sha256":"41fe2e9148fe01bfb96b8889ada311cc0fad4ecc9476dff9834df790dc651ece","translation":"<advancetime>이봐, (you), 괜찮아?"}
+{"id":"resources.assets:2524:dialogueText","source_sha256":"97754febc2cbe3dfc0cac931b74a5331cd6b05b82f01a1f5ca7083fcaf020dc8","translation":"아직 눈앞이 어질어질하지만 조금씩 정신이 돌아온다."}
+{"id":"resources.assets:2666:dialogueText","source_sha256":"effcff5945f32b3ea7cf57904dc3b0f86a22ce80e8b6303eb1168453d61785e8","translation":"뭐? …응?<page>\n어떻게 된 거야?"}
+{"id":"resources.assets:3159:dialogueText","source_sha256":"c5e9615bdb08b0e5d31a7b6c42eb80d2d97c35b11be97b0a3a20aa25e83cbad3","translation":"돌발 파도에 휩쓸렸어.<page>\n나도 잠깐 물에 빠졌는데 우리 종족은 숨을 오래 참을 수 있거든, 알지?<page>\n그런데 넌 돌처럼 가라앉던데.<page>\n그래도 내가 잡았어."}
+{"id":"resources.assets:2652:dialogueText","source_sha256":"4674dc36d46fb09519dea7781113a790c60b0958bab054ed4139cdaaec055b0a","translation":"고마워… 여긴… 어디야?"}
+{"id":"resources.assets:2637:dialogueText","source_sha256":"0c1e844a818ae20220b002800688c715d20a5e9c092a1038ddd6397b4f5156cc","translation":"바다 동굴이야.<page>\n파도가 심해져서 해안보다 여기가 훨씬 가까웠거든.<page>\n근데 내가… 밀물을 좀 얕봤어.<page>\n<music=ancient rite>우리 여기 갇힌 것 같아."}
+{"id":"resources.assets:3191:dialogueText","source_sha256":"2372827befbe1df78dbce75c74aa6df557171deb63b64fdd70348ae41d87399d","translation":"갇혔다고!? 왜?"}
+{"id":"resources.assets:3205:dialogueText","source_sha256":"1fab80df1683621aba843c28c18e7f52d1f4df9371b6c1ea626e942fcf2e9ae4","translation":"물이 들어와서 여기랑 바깥 사이가 온통 물이야.<page>\n아마 헤엄쳐 나갈 수 있을 거고, 나는 확실히 할 수 있지만, 그러려면 보드를 두고 가야 해.<page>\n그냥 기다리는 편이 나을 것 같은데, 알지?"}
+{"id":"resources.assets:3262:dialogueText","source_sha256":"a940f5538de9197b40009478dcdd93995872c1a6a2fc931dd47424d3c72e6d37","translation":"그래, 맞아… 그럼 그냥 물 빠질 때까지 기다려? "}
+{"id":"resources.assets:3275:dialogueText","source_sha256":"6219cd6e08e9c1cf86692d4ca6d70e88adb050109ac3cd72f157f4cb98ff2d04","translation":"그럴 생각이야. 한두 시간이면 될 거야."}
+{"id":"resources.assets:2683:dialogueText","source_sha256":"71b8ce9b08cb6b67cf33b6a36135f24a83c5d2c8f1ee7c3a1300e147e9d67cc3","translation":"오늘따라 유난히 사나운 파도에 숨이 조금 차서 쉬고 있는데, 둘러보니 서머가 이쪽으로 헤엄쳐 오고 있다."}
+{"id":"resources.assets:2614:dialogueText","source_sha256":"055d252980cc65e928c4922fab95fddd6b6847c25c7271916b929dd3e9499b6d","translation":"동굴에 가면 뭔가 좀 더 재밌게 놀 수 있을 것 같은데… 너도 생각 있으면."}
+{"id":"resources.assets:2614:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"응"}
+{"id":"resources.assets:2614:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니"}
+{"id":"resources.assets:3320:dialogueText","source_sha256":"31038fe9af6746f2c50fcd9d9acce76c8a16e3b9793bb5801206e63280dd26d5","translation":"조금 피곤하지만 아직 해도 한참 남은 것 같네… 우리 갇혔던 그 바다 동굴에 가 볼래?"}
+{"id":"resources.assets:3320:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"응"}
+{"id":"resources.assets:3320:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니"}
+{"id":"resources.assets:3144:dialogueText","source_sha256":"d4bf0532b208d22be01aa12ce65f818ee7e3a113f542f423dee6b38953f363fe","translation":"오호! 내 마음을 읽었나 봐. 가자!"}
+{"id":"resources.assets:3272:dialogueText","source_sha256":"214a6d801625e7d8a92bbf3ecc90b1393b59e132eabad97acf6ecd0b46bebfa5","translation":"아, 재밌을 것 같지만 이만 들어가야겠어. 오늘 할 게 많아서."}
+{"id":"resources.assets:2611:dialogueText","source_sha256":"36210dcee3e80571f9f48dacb2a4b1be9710975c980cd2bf6b00d6a1230b7db8","translation":"어어, 응, 좋아. 가자!"}
+{"id":"resources.assets:3187:dialogueText","source_sha256":"1e05040097e05bc6de595d803494cd6ef4d38b90956a70e37fcf71bf6af618b1","translation":"괜찮아, 친구. 그만 돌아가자."}
+{"id":"resources.assets:2527:dialogueText","source_sha256":"cdf12ccd0f5c20dd55da40e4050e040cedd5e3cd513bf1ec11178b969f570312","translation":"둘이 해안으로 돌아와 보드를 제자리에 놓는다."}
+{"id":"resources.assets:3194:dialogueText","source_sha256":"42203c53785e0cbd7cb31d83d64c6b0154e01f423b8028d3a62fdd7b19933845","translation":"<outfit=casual><show=summer>그럼 나중에 봐, 친구. 나랑 같이 파도 타 줘서 고마워."}
+{"id":"resources.assets:3154:dialogueText","source_sha256":"05e0c77128ecbfdbcb6078f5c96c23525376268b3b6dde1acc510d94ef8d6cd2","translation":"언제든지, 서머. 또 봐!"}
+{"id":"resources.assets:3223:dialogueText","source_sha256":"c9171b1fb421b66bab934d50a396fb67b30cdb72159645a78341eb5d4cf58c2d","translation":"<music=none,2>둘은 전에 피신했던 바다 동굴까지 헤엄쳐 가서, 막 물이 들어올 즈음 안으로 들어간다.<page>\n사실상 몇 시간 동안 이 안에 갇힐 걸 알지만, 함께 있는 사람이 이렇게 좋으니 별로 신경 쓰이지 않는다."}

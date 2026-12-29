@@ -1,0 +1,51 @@
+{"id": "sharedassets0.assets:3369:dialogueText", "source_sha256": "0d3171cee97ee2956808e61d15354a114c3ef9812ce9cc1965d6909efc332b25", "translation": "あの、エマを見かけませんでしたか？"}
+{"id": "sharedassets0.assets:7447:dialogueText", "source_sha256": "e8e2808258d4a1895841116101108d1a308de3c0524d75be43c33c8e137536c0", "translation": "うーん……お休みを取ってるの。個人的な事情でね。"}
+{"id": "sharedassets0.assets:5102:dialogueText", "source_sha256": "474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a", "translation": "そうですか……"}
+{"id": "sharedassets0.assets:9673:dialogueText", "source_sha256": "23bb99b45d2dd0c8cf92d7e1403585de2b49a874d60e605471d43bc75ab8bcfc", "translation": "それ以上は話せないの……<page>\n<ov=none><emotion=talking>ほかに何かお手伝いできることは？"}
+{"id": "sharedassets0.assets:9673:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "ある"}
+{"id": "sharedassets0.assets:9673:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "ない"}
+{"id": "sharedassets0.assets:2983:dialogueText", "source_sha256": "627480d48be6adf76bfc3ff92640f8e8ecd3ba1883fd549a4a27de0346f51827", "translation": "ええと、はい、あります……"}
+{"id": "sharedassets0.assets:3558:dialogueText", "source_sha256": "6eb0ef2400d2b3ee0c3fa10b0970e1670d7e1e86f0e714005eec1f0f37e97218", "translation": "あ……いえ、それだけです。 "}
+{"id": "sharedassets0.assets:7365:dialogueText", "source_sha256": "00e7faea24ae16781025c122a65cfbee2c588c9d3ef0142c51687e6e91e96b0f", "translation": "そう。何かあったらいつでも言ってね。"}
+{"id": "sharedassets0.assets:9934:dialogueText", "source_sha256": "14079ed91643e3cd9bfbb7fe79e608b10482225fc683497bb08bb66efb66742e", "translation": "彼女はにっこり笑って仕事に戻る。"}
+{"id": "sharedassets0.assets:2014:dialogueText", "source_sha256": "830aedbe7f85adfe7a607f130f5cbf9d63b7d62fe3356bf177ca4e4e32605b9d", "translation": "ブリジットが歩み寄り、胸が顔に当たるほど強く抱きしめてくる。よほど心配していたらしい。 "}
+{"id": "sharedassets0.assets:7679:dialogueText", "source_sha256": "b41789c41630183ff53a2810ac0c31777b600ce49c3f06d32ed0bc661cfa315c", "translation": "<outfit=none><ov=worry><show=bridgette>(you)！<page>\n戻ってきたのね！<page>\nすごく心配したのよ。何があったの？"}
+{"id": "sharedassets0.assets:6729:dialogueText", "source_sha256": "7dc3b67fe0b018b546c5b080ed97c83aba186f260d73d78e4d823d382839c63a", "translation": "話すと長くなるんですが……簡単に言うと……<page>\n俺は法律を破ってないし、そもそも容疑者でもないんです……<page>\nでも何者かが……たぶん複数で……プロジェクトを潰そうとしてます。"}
+{"id": "sharedassets0.assets:6339:dialogueText", "source_sha256": "fcd32bd9b10c0930580a2d146ff828a0c09fd3fb2de0035476af4e8af25d6cc1", "translation": "プロジェクトを潰す？<page>\nどういうこと！？"}
+{"id": "sharedassets0.assets:8971:dialogueText", "source_sha256": "f31d231bdc5ee88e42d5860c0dd4034761deec673ab460543b97d63658530aca", "translation": "俺を殺そうとした奴がいるんです。逮捕は俺に手を出すための口実でした。 <page>\n警察本部長の、ええと、サイラスがやったんです。<page>\nでも単独犯には見えません。どうも……組織ぐるみみたいで。"}
+{"id": "sharedassets0.assets:4746:dialogueText", "source_sha256": "e7f75c10d5cb6551029750686be2c443d7e01299ff41cc199e774281bfa9b909", "translation": "(you)、それって……"}
+{"id": "sharedassets0.assets:1331:dialogueText", "source_sha256": "0ea3e9c6966738adf293e1b330de004ce882bbeebb030fcb4f578d67c00294cf", "translation": "本当に無事でよかった！<page>\nじゃあ彼が……彼らが、あなたとプロジェクトを消そうとしてるのね？<page>\nでも、どうして？ 何のために？"}
+{"id": "sharedassets0.assets:3306:dialogueText", "source_sha256": "799ee8e088bb62976f0596643d13ec18b3ee55d38b772273745e7e018851dbbc", "translation": "どうも種族の純血にこだわる連中みたいで……血清なしで世界を維持する手があると思ってるようです。<page>\n血清を疑似科学と言い張って、プロジェクトへの資金を打ち切らせることも計画の一つでした。<page>\n俺がその主張を覆す証拠だから、邪魔なんでしょうね。"}
+{"id": "sharedassets0.assets:1488:dialogueText", "source_sha256": "bf063725ee17c87d40696a30c8ce5612a3ed0e57e0550e37c92e8f32216e4ae7", "translation": "だからって<i>あなたを殺そうとしたの！？</i>"}
+{"id": "sharedassets0.assets:7127:dialogueText", "source_sha256": "75642949f19652c9c13d94a28a1df1d542361e918ba8f7fc4f30233238d585b2", "translation": "<ov=fight>今まで見たこともないような炎が、彼女の目に宿る。 <page>\n怒り……いや、<i>激怒</i>だ。<page>\n今にも人を殺しかねない顔だ。 "}
+{"id": "sharedassets0.assets:5706:dialogueText", "source_sha256": "fe34d88b7203174b880bea5f8d5fe1d9aa660a26d23f338b9506564870c1da66", "translation": "あいつらを捕まえたら……私が――<autoadvance>"}
+{"id": "sharedassets0.assets:1361:dialogueText", "source_sha256": "02fe253315632b75475b6d5761fedcfa63c4cce4acf560b45014fdafaa6871b2", "translation": "ちょ、待って、相手は警察本部長ですよ！<page>\nあいつにも、仲間にも、今は手が出せません。 <page>\nでもデイナが俺を守ってくれてますし、一緒に真相を突き止めます。<page>\nそこまで腹が立つなら、牙はそのときまで取っておいてください。"}
+{"id": "sharedassets0.assets:4380:dialogueText", "source_sha256": "18377f01c693f9a80919988dca85f6fa0afd2146c4bf74abf58b2cdec7bb78e3", "translation": "<ov=worry>私……ただ……"}
+{"id": "sharedassets0.assets:2578:dialogueText", "source_sha256": "f49c4f3545675b18ffd7496365637003969999cfda0f7ad53ffe69d82d2bc7fd", "translation": "あなたのことが大事なの。<page>\n誰にも奪わせたりしないわ。"}
+{"id": "sharedassets0.assets:8709:dialogueText", "source_sha256": "1a981c0e0b593d514538ab7e850212385f7fbd7310edc32f82e0722d8d341b7c", "translation": "あなたは私の部下よ。あなたの安全を守る責任があるの。"}
+{"id": "sharedassets0.assets:7538:dialogueText", "source_sha256": "7934d4cc594551811b95552dfa32ab68f4a9c3d6bd37e02cd66f84d91ff46a43", "translation": "ちょっと待って、プロジェクトのほうは？ <page>\nあいつらを止めたって、俺はほかの女性と関係を持つことになるんですよ……ね？"}
+{"id": "sharedassets0.assets:6911:dialogueText", "source_sha256": "2e5f441560af8ecb66d8b6920557aaf13e23dbf56c42c2f4f3cdea1f6d3dad57", "translation": "そうね……<page>\nでも、それは受け入れられる。<page>\n<i>今のところはね……</i>"}
+{"id": "sharedassets0.assets:7542:dialogueText", "source_sha256": "8af1e10e6d711f6bcd388df640ab264dcac9f29ab0816e45628b740ae15dae95", "translation": "ええと……分かりました。とにかく……<page>\n事件について何か分かったら連絡します。手を借りたいことがあったときも。<page>\n今はデイナに任せてください。"}
+{"id": "sharedassets0.assets:9366:dialogueText", "source_sha256": "be8b871ee21526e7b05dd0e88360d7d329ea968a24e826b52a7f2331dace8b40", "translation": "分かったわ。<page>\n<i>ふぅ……</i>うん。<page>\n実は会社の大きな申請書にかかりきりだったから……そっちに集中してみる。"}
+{"id": "sharedassets0.assets:995:dialogueText", "source_sha256": "c5c9764e71e33c3744c5dec534f55266d311068b49a374e13ddf3a221ef54cd4", "translation": "無理しすぎないでくださいね。"}
+{"id": "sharedassets0.assets:8217:dialogueText", "source_sha256": "85a7567e2974d5ab17d8047184ec83862186a0935a95eea89da69f041d51874e", "translation": "<ov=none>彼女はうなずき、あなたを見送る。"}
+{"id": "sharedassets0.assets:3898:dialogueText", "source_sha256": "0d7b4466cd686a5329190eb34b383af5a5648fe7961ae4fe77f3c78391ba4b42", "translation": "そうですね。お気持ちはありがたいんですが、こういう調査はデイナのほうが経験があります。<page>\n俺とデイナに任せてください。手を借りたいことがあったら声をかけます。"}
+{"id": "sharedassets0.assets:3242:dialogueText", "source_sha256": "907264ab9b962a0aaf17382ea7da85f183324d285cf2e7522fc95af2addb5379", "translation": "前に、飲みに行かないかって誘ってくれましたよね？<page>\nまだその気はあります？"}
+{"id": "sharedassets0.assets:4605:dialogueText", "source_sha256": "21e1af00e17c85308d74eb7fc48b490c82e46369d865a15b91b704008d0b2015", "translation": "ええ、今はちょうど一杯やりたい気分ね。"}
+{"id": "sharedassets0.assets:6997:dialogueText", "source_sha256": "8e0c56d8af72b6a6121b1e71e1d7ae6249c5c883ab7972d93310cf2993706b6b", "translation": "彼女は仕事の書類が散らかった机を見回し、うんざりしたような、ほっとしたようなため息をつく。"}
+{"id": "sharedassets0.assets:3460:dialogueText", "source_sha256": "078496665cdb46b9e4694066a259c681837b66f30c7dcc80884f8e6a514b70ed", "translation": "研究への参加について聞きたいんですが。"}
+{"id": "sharedassets0.assets:2036:dialogueText", "source_sha256": "2a69cbda69b1a16aace7039d2466eccd5132086e9b3373ee126e7d42637fe8f2", "translation": "あら、気が変わったの？<page>\n参加してくれるならメロニーも喜ぶわ。"}
+{"id": "sharedassets0.assets:2036:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "はい"}
+{"id": "sharedassets0.assets:2036:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "いいえ"}
+{"id": "sharedassets0.assets:9194:dialogueText", "source_sha256": "c4929ceea8f91905cfda7db6f55ff092368617f2f61252f2097be97a2a5faafb", "translation": "考え直しました。メロニーと一緒に参加したいです。"}
+{"id": "sharedassets0.assets:1309:dialogueText", "source_sha256": "65d4fc72cb632404b08ec72a7211034ef8131bb83b068fdb38c94448f6c3d712", "translation": "あ、いえ……<page>\nほかの人だったら考えますけど。"}
+{"id": "sharedassets0.assets:3475:dialogueText", "source_sha256": "5291cfcc96d469ede7470d17ace4fd06a36f71f1974b106f7111ccd8694893d6", "translation": "メロニー以外にも候補はいるかもしれないけど、最初の被験者としては彼女の条件が一番いいの。<page>\n待ってみることはできるけど、しばらくは参加できそうな人が現れないと思う。<page>\nそれでも気は変わらない？"}
+{"id": "sharedassets0.assets:3475:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "気が変わった"}
+{"id": "sharedassets0.assets:3475:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "気は変わらない"}
+{"id": "sharedassets0.assets:2479:dialogueText", "source_sha256": "a818649d9c2dbd9433741a131ee9291f8edfaecdbea05d7143da1044791bc3ad", "translation": "そうですか……そういうことなら……ええ。 <page>\n協力します。"}
+{"id": "sharedassets0.assets:7264:dialogueText", "source_sha256": "a7cf4fdb25e0a8785b162386e39649bfa846341e2874afcc193f830e265d44be", "translation": "それなら、待ってみることにします。"}
+{"id": "sharedassets0.assets:4576:dialogueText", "source_sha256": "b54ee0467b39473fe59055b9cace05a047dd42046452be608dd8fa2e41be81e2", "translation": "声には苛立ちがにじんでいるが、ブリジットはあくまで仕事として話を続ける。 "}
+{"id": "sharedassets0.assets:2238:dialogueText", "source_sha256": "2a23e224754e300014a6c15363f61aa0a5a2be77b1c52e484ab23f77b4c6a177", "translation": "……分かったわ。<page>\nでも研究には期限があるし、あなたも参加に同意したのよ。<page>\nだから、どうにもならなくなったら……"}
+{"id": "sharedassets0.assets:4798:dialogueText", "source_sha256": "fb22da85bc5d21beea8bee333b8edb6a5899e47cf02999d734660b6793260e12", "translation": "はい、分かってます。すみません。"}
+{"id": "sharedassets0.assets:1289:dialogueText", "source_sha256": "24a89ece405667799ed6d8b8899eaf5ec4dc055b37a9920c0b2be2a5395f3bce", "translation": "考え直したら知らせてちょうだい。"}
+{"id": "sharedassets0.assets:9226:dialogueText", "source_sha256": "463f77a92e0fed3a8df5715d61f41ef516705814606135be61b94dd293cde6a8", "translation": "もうこちらが部屋にいないかのように、彼女は仕事に意識を戻す。"}

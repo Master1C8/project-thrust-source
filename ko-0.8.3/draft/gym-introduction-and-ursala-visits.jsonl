@@ -1,0 +1,42 @@
+{"id":"sharedassets0.assets:1431:dialogueText","source_sha256":"b27e18fa777fdcc4f11fff65bdc5eb5cb3b2152bd3d0d76ba064a1bad34c502d","translation":"헬스장에 들어가 잠깐 둘러보는 순간 누군가와 부딪쳐 하마터면 균형을 잃을 뻔한다."}
+{"id":"sharedassets0.assets:9276:dialogueText","source_sha256":"f020d33fd26bc9bb78bc60185fe8e52bb995dbe2d8191c3ced61532a63c7fc36","translation":"<position=center><show=ursala><i>어이쿠!</i><page>\n미안해요!<page>\n네리나가 새로 맡은 회원이죠?"}
+{"id":"sharedassets0.assets:9894:dialogueText","source_sha256":"dddc151876799018820f4c1d35191ecaf784557ae6391cf36364f367c6433bac","translation":"아야, 어, 네. 맞아요. (you)예요. 만나서 반가워요…?"}
+{"id":"sharedassets0.assets:5331:dialogueText","source_sha256":"f000877f4e8b180e5dc57a167e83c0aa66fb22ed450a28a79674104456e62f86","translation":"저도요. 이름은 어설라예요. <i>제대로 된</i> 코치가 필요하면 언제든 말해요."}
+{"id":"sharedassets0.assets:2156:dialogueText","source_sha256":"5b6d071e63b229449d11ffeb781b588d965c381c92a94bfb698f3a7035bd54ca","translation":"젠장, 어설라, 내 손님 <i>또</i> 빼 가려고!?"}
+{"id":"sharedassets0.assets:1761:dialogueText","source_sha256":"959a6566eae6cd182a1970c42c3b92893764206343e409e652d7779103b77fc5","translation":"<position=left,Ursala,1><position=offright,nerina><show=nerina><position=right,nerina,1>네리나가 쿵쿵거리며 둘 사이를 가로막는다. 하마터면 어설라를 밀어 넘어뜨릴 기세다."}
+{"id":"sharedassets0.assets:1112:choices[0].choiceText","source_sha256":"e19fa32349a4609b3a4a687ce23d2dff3bd8ca95f5fdde131e7f8f45b12d9ad2","translation":"한마디 하기"}
+{"id":"sharedassets0.assets:1112:choices[1].choiceText","source_sha256":"2bb2cf1466cca82328a82f65988fdaa2a53357d973560cc1b9a33571b32e97f9","translation":"아무 말 않기"}
+{"id":"sharedassets0.assets:1112:dialogueText","source_sha256":"623477e3cb379fcda170a778921601a2b9a35cfdf501a9299b83c8c54c284379","translation":"무슨 근거로 그런 생각을 해요?<page>\n그냥 친절하게 군 것뿐인데요.<page>\n언니도 조금 더 친절했으면 지금쯤 애가 있었을지도 모르죠."}
+{"id":"sharedassets0.assets:9431:dialogueText","source_sha256":"151bec5c4848a7cf85754f6ed1aa7cc56f30ee1582f9bbd49581873e4219e144","translation":"저기요, 씨발, 뭐 하는 거예요?<page>\n두 분 사이에 무슨 일이 있었는진 모르지만 그따위 말은 할 필요 없잖아요."}
+{"id":"sharedassets0.assets:3711:dialogueText","source_sha256":"6f24fef90023102b0dc8827431b7637fb5dbc4aa77f3e94bc1ef26fe702aabe1","translation":"<i>너나</i> 그 빌어먹을 다리 좀 닫고 다녀.<page>\n너처럼 남자 <i>다섯</i>한테서 애를 <i>여섯</i>이나 낳고 싶진 않으니까."}
+{"id":"sharedassets0.assets:4885:dialogueText","source_sha256":"cde49fa757c992f62846b8f3aef053701fd93eba04c437a2da8a94ae26e9c7df","translation":"지… 질투하는 거잖아요!<page>\n(you), 정신 차리면 저한테 와요. 이 백상아리년보다 잘 가르쳐 줄 테니까."}
+{"id":"sharedassets0.assets:4279:dialogueText","source_sha256":"8a0db67fbdcb51c12c78e9e9b000fac8376f3fbc0792c98df870c3d2ec12c255","translation":"<position=offleft,ursala,0.5>어설라가 씩씩거리며 가더니 랙에 원판을 끼우고 분풀이하듯 밀어 올린다… 세상에, 250파운드다."}
+{"id":"sharedassets0.assets:10544:dialogueText","source_sha256":"588af7cabb74fbbc187d527eedb38e0b0c21863fbded1d8e19680ece9bd7b294","translation":"<position=center,nerina,1.5>으, 미안해요, (you).<page>\n얼마 전에 애를 낳고 한동안 안 나왔는데, 또 여기 와서 성가시게 하려나 봐요."}
+{"id":"sharedassets0.assets:2696:dialogueText","source_sha256":"16b65c9da650bcd2605fe3b448e54dbbc3e1d664a0a15006e090e4f4c45b0a08","translation":"저기요, 사과할 필요 없어요. 그 사람이 한 말도 마음에 담아 두지 마요. 네리나는 대단해요."}
+{"id":"sharedassets0.assets:6879:dialogueText","source_sha256":"03de05a5ca20d16f52df6e562e45ede78d4c6bf14f357363a22c50c562be6be8","translation":"하! 고마워요. 운동하고 싶으면 알려 줘요."}
+{"id":"sharedassets0.assets:3600:dialogueText","source_sha256":"afca25be74330b1369718fce3051aa1befeaea4927328ec4f370676f8dff5603","translation":"그럴게요."}
+{"id":"sharedassets0.assets:4313:dialogueText","source_sha256":"d74f5706095ef53b55b87ce20194b4514ed06f04fd8d089f6ca8a57f6a92a998","translation":"괜찮아요, (you). 입만 험한 사람이에요."}
+{"id":"sharedassets0.assets:10811:dialogueText","source_sha256":"28bb9f37b8c2e4e8c9cf13c8cd3bf4fccef072d88b21b71caff9954746fe9f14","translation":"그래? 또 중량 대결로 한참 발라 줘야 해?<page>\n연습 좀 더 하시지. 덩치만 크다고 최고가 되는 건 아니거든!"}
+{"id":"sharedassets0.assets:6883:dialogueText","source_sha256":"3d29acddfce8af05ac91b991e9df5bba06fc6723f6033b5547356399a1b21d86","translation":"<show=ursala>안녕하세요, 어설라."}
+{"id":"sharedassets0.assets:8986:dialogueText","source_sha256":"9332770889c2b27e3313e8e7312082ec319098a0bf3d9ac82ad9991d13b9dccf","translation":"안녕, (you).<page>\n이제야 더 좋은 코치를 고를 마음이 들었어요?"}
+{"id":"sharedassets0.assets:3788:dialogueText","source_sha256":"9063ff023535167ba09606e44975886362e7cc627071a421ab70c5c345ad1015","translation":"네리나도 훌륭한 코치라고 생각해요."}
+{"id":"sharedassets0.assets:4240:dialogueText","source_sha256":"1360b640b29df95ea15a65737aa9dab2d0db9699ca51d86a4ff683d30a26d718","translation":"네, 네. 그래서 무슨 일인데요?"}
+{"id":"sharedassets0.assets:3949:choices[0].choiceText","source_sha256":"17bd1e46c4e0741c6087d2529cb944885182b8e1647d8dd0144c5cada1f9f2fa","translation":"그냥 들렀어요"}
+{"id":"sharedassets0.assets:3949:choices[1].choiceText","source_sha256":"28cc9cf06326ae16e05e245913b82c84957bdbcfbefbe233521b5c909fb39a89","translation":"네리나 이야기"}
+{"id":"sharedassets0.assets:8946:dialogueText","source_sha256":"4a45c54cebf6d655aac55f4c722cda6739d31fd606c3699bd8acdddac5608a88","translation":"그냥 인사하려고요."}
+{"id":"sharedassets0.assets:3774:dialogueText","source_sha256":"ee1104e09475a18c17d179e661067429d7fcc4a99a35cd2c8fad395a98b09ec4","translation":"네리나와 무슨 일이 있었어요?"}
+{"id":"sharedassets0.assets:7198:dialogueText","source_sha256":"45aac49a77d9b3c77b14bcac7bbca9b394719519cb66543e218182b0628647cc","translation":"아, <i>그러시겠죠</i>."}
+{"id":"sharedassets0.assets:10040:dialogueText","source_sha256":"0c4ea461ceb960b3592ffd91a4241212e64be1b6bf230429e905115867ed5cff","translation":"어설라가 살짝 윙크한다."}
+{"id":"sharedassets0.assets:2000:dialogueText","source_sha256":"4dec66e7d816c0c7a7cea28bcdc6331f8d4c40844f98e09d37809d7a59a52176","translation":"<i>진짜</i> 코치가 필요하면 저한테 와서 얘기해요."}
+{"id":"sharedassets0.assets:7799:dialogueText","source_sha256":"621308cdfea8b07943739829c787ff0de28c9d7edff09340501d29045394dc7a","translation":"어설라는 세트를 끝내는 데 다시 집중한다."}
+{"id":"sharedassets0.assets:7273:dialogueText","source_sha256":"b7200acc805043855ca57ca64ab35dee7567979032713ed56882e2c4af849568","translation":"안녕, <i>자기</i>.<page>\n네리나 보란 듯이 자랑하러 왔어요?"}
+{"id":"sharedassets0.assets:2295:dialogueText","source_sha256":"1da1e56e687814f45faacf0579724c4fdd3969c26b77db8818dce92bbd639f43","translation":"아뇨, 그렇게까지 굴진 않아요. 그냥 얘기하러 왔어요."}
+{"id":"sharedassets0.assets:1077:dialogueText","source_sha256":"21b9ebb2e4f3e7c8b22ba971f4d83963eac3d86084a2776b88ab19aa3ee543d5","translation":"헬스장에서 자기가 덩치 제일 크니까 코치로서도 최고라고 생각해요.<page>\n크기가 전부는 아니잖아요."}
+{"id":"sharedassets0.assets:3573:dialogueText","source_sha256":"b06ef7d3521398b1566c03c1ecb60ebe4f2b029bc8fa959036a9297753dd0399","translation":"그게 다예요?"}
+{"id":"sharedassets0.assets:7764:dialogueText","source_sha256":"880a2cba04a65416627c3237b2f4148b98ac93d34d408ebd75a8578b67306ded","translation":"뭐, 자기 남자가 자길 버리고 나한테 온 일로 아직 심통이 나 있기도 하죠."}
+{"id":"sharedassets0.assets:6529:dialogueText","source_sha256":"dd8aea4e6fe5ee2b7473837005db7c290a61936eee28b9043c68d62e9c0b938a","translation":"그러니까… 네리나가 어설라를 못마땅해할 만한 일 같은데요.<page>\n네리나 눈에는 자기 남자를 뺏은 사람이니까요."}
+{"id":"sharedassets0.assets:1375:dialogueText","source_sha256":"2efcb17fb9d3fa7b70db5254a5c32ee5b16481482b6363225ecb427b97c17e54","translation":"<i>내</i> 탓이 아니에요!<page>\n그 남자가 먼저 네리나를 떠났고 2주 뒤에 저한테 작업을 걸었어요."}
+{"id":"sharedassets0.assets:8152:dialogueText","source_sha256":"6aa7a120df5dee6ef7a646648d16ac01572d22a7c974e5eb35eed67b60e05b44","translation":"그때 거절 안 했어요?"}
+{"id":"sharedassets0.assets:8336:dialogueText","source_sha256":"d288cd02dbce9c49665d43bdb455a2ee594ed3abf9c1f2f311698af5ccc991a9","translation":"그렇게 멋진 남자가 다가오는데 어떻게 거절해요?"}
+{"id":"sharedassets0.assets:1621:dialogueText","source_sha256":"3fc408eb2ef5f77053f42c4d8f439a84e1e28fa82220f0df9dc6cc5e1581e63e","translation":"어… 네, 뭐…<page>\n아무튼 서로 조용히 지낼 수 있게 조금만 더 배려해 주면 안 될까요?"}
+{"id":"sharedassets0.assets:10115:dialogueText","source_sha256":"abf4771a68cf0e229bfa62ef427a836407be20fce20f24b3655dac5b8a678492","translation":"아, 당연하죠!<page>\n그 여자가 잘난 척을 멈추는 즉시요.<page>\n나중에 봐요, (you)."}

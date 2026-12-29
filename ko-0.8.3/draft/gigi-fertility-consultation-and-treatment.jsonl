@@ -1,0 +1,53 @@
+{"id":"sharedassets0.assets:2254:dialogueText","source_sha256":"a6463b2f4786474363dfcfddd56177974281cce5f8294a1af5509d6adc4b802b","translation":"<sfx=phonevibe>복도를 걷는데 전화기가 진동하기 시작한다."}
+{"id":"sharedassets0.assets:3264:dialogueText","source_sha256":"0da72197e898ebe1814471a76048ed137a089f595c1e7038f2b70e98645e7652","translation":"여보세요?"}
+{"id":"sharedassets0.assets:7234:dialogueText","source_sha256":"d023f9e1c56bdd9e9c331b3ccc5f3da3caae71fb2de16942c83eddfebd7cd1c9","translation":"Hola, (you), 병원에 올 수 있어요? 얘기할 게 있어요."}
+{"id":"sharedassets0.assets:10368:dialogueText","source_sha256":"8372362e9ffe18f70579479df6210a92605edcf3a9dd2fbba023c89a06183c28","translation":"어, 네, 그럼요. 지금 갈게요."}
+{"id":"sharedassets0.assets:2973:dialogueText","source_sha256":"92190ccd63f6bdaa041789a294b80fe6577fe7277480d67fd96f40c5da3e52d2","translation":"아래층으로 내려가 버스를 타고 병원으로 향한다.<page>\n<advancetime>별일 없기를 바라며 병원에 도착해 진료실로 올라간다.<page>\n문 너머에서 말소리가 들린다. 문을 두드린다."}
+{"id":"sharedassets0.assets:2621:dialogueText","source_sha256":"8d26ce38990fe852915f82f8a6fd7849659a5aee02f193d38fe2273b14babe7b","translation":"<position=left,mercedes><position=right,sammy><position=center,gigi><show=mercedes><show=sammy><show=gigi>문이 활짝 열리자 눈이 호강할 만큼 아름다운 사람들이 보인다."}
+{"id":"sharedassets0.assets:9881:dialogueText","source_sha256":"22f30aee2a8df06444d7a2d2a2b2bedf3464abb181b05a07aee4f3d3c897dcdc","translation":"<music=summerday>여기 왔네!"}
+{"id":"sharedassets0.assets:9835:dialogueText","source_sha256":"7384fe1805dd5d0384099410252efa5430fc7319d96ff1c3c788e4c9c3343e67","translation":"어서 와요!"}
+{"id":"sharedassets0.assets:4398:dialogueText","source_sha256":"af63c7daa0c09c168d4d456597becc3f645f6618daaeb3072107ad44a40258b4","translation":"어어… 안녕하세요?"}
+{"id":"sharedassets0.assets:3031:dialogueText","source_sha256":"1110ae2228bed215f9d32192379383876576ffd88aa3b4431403d79d7a9279be","translation":"Hola, mijo, 와 줘서 기뻐요.<page>\n지지가 좋은 소식이 있어서 오라고 했어요."}
+{"id":"sharedassets0.assets:1173:dialogueText","source_sha256":"5d2ca4ffa48bbe40c788aeebd1be3b074c296d965dab0d8c2cd6016e1c683c19","translation":"좋은 소식이요??"}
+{"id":"sharedassets0.assets:7018:dialogueText","source_sha256":"a0858a73766a15c747bbbdc21b8fddb630621c0836705e5349a6e58c1431304b","translation":"나 아기를 가질 수 있대요!"}
+{"id":"sharedassets0.assets:10979:dialogueText","source_sha256":"dd31b78eaf18deddbcea271f7e9d6089fafaa70aca605ebeef462db2f2469067","translation":"정말요? 잘됐네요!"}
+{"id":"sharedassets0.assets:4822:dialogueText","source_sha256":"db524419aa463a312b2e68e3e70753bf733bc11711160bee3dee20a6301936e2","translation":"좀 애를 써서 가임 보조제를 만들었어."}
+{"id":"sharedassets0.assets:6819:dialogueText","source_sha256":"5f9dac5918d30c101adfaf069475af55be06373f36ad5ceecbff2de36dbbe181","translation":"네. 처음엔 나이가 조금 걱정됐는데 지나는 매우 건강해서 문제없어요.<page>\n그쪽도 조금 관련이 있는 일이라 불렀어요."}
+{"id":"sharedassets0.assets:5093:dialogueText","source_sha256":"703eb718799b2f898998a0c073d5e740a1b25aea49650284ada55ceafe9141f1","translation":"저도요? 어떻게요?"}
+{"id":"sharedassets0.assets:6511:dialogueText","source_sha256":"920e97ca7a5d830f2f9d9e74c728c96898dcf2132c151df119cb2ee2dc0ad85d","translation":"혈청과 반응하도록 치료제를 따로 맞춰 만들어야 했는데, 혈청을 받은 사람이 너 하나잖아… 그래서 어쩌다 보니 네 DNA가 필요했어.<page>\n그러니 너도 알 권리가 있지."}
+{"id":"sharedassets0.assets:7244:dialogueText","source_sha256":"02609dfd9f615b5439ff61989b34a1762072471594f15171f5e48394bd352baa","translation":"맞아요. 지지뿐 아니라 그쪽도 마음이 편한지 확인하고 제대로 상담을 받아야 해요."}
+{"id":"sharedassets0.assets:5183:dialogueText","source_sha256":"82b9f29ccb5e19a4a67aa7ed32c05015dba30bd46b9cd36265c7d00f86b3dfd6","translation":"알겠어요. 그래서 제가 뭘 해야 하죠?"}
+{"id":"sharedassets0.assets:4590:dialogueText","source_sha256":"46dc910b0a2e1b9a9ab6f9fa1e83a86f3e4f1b1e590389652c659a42c0c04266","translation":"뭘 하긴요, <i>날</i> 해 주면 좋겠죠."}
+{"id":"sharedassets0.assets:1819:dialogueText","source_sha256":"737e72ce7bea4e18cca6f8df34ab12771a177d55ee3feec87bb8c459a95256a2","translation":"<ov=shy,mercedes><ov=shocked>지지!"}
+{"id":"sharedassets0.assets:6435:dialogueText","source_sha256":"046a7737ef31631c70d8dbd1c6e7bde5945a4aec57224cac53326ffb8854dab1","translation":"새미는 얼굴이 새빨개지고, 메르세데스는 입을 가려 웃음을 삼킨다."}
+{"id":"sharedassets0.assets:7043:dialogueText","source_sha256":"c45a8a9116bd0dd6f17b9b16ab35555d3cdfd17b6cd5a6b3d013ff796918ba7d","translation":"왜요? 맞는 말인데!"}
+{"id":"sharedassets0.assets:3719:dialogueText","source_sha256":"fb2fbbc196c57586d25690c17568734ea776e161a5581b53b4d45959fe6aa02c","translation":"¡Ay, señora! ¡Sí, pero no!<page>\n<ov=none><ov=none,sammy><emotion=talking>*<i>흠흠*.</i>.. 두 분 모두 치료에 동의해야 해요."}
+{"id":"sharedassets0.assets:3083:dialogueText","source_sha256":"4f0626892fdf0203603a620eee11fa58ddbd613be0f75559b121428fe3b19066","translation":"어어, 저도 주사 맞는 건 아니죠?"}
+{"id":"sharedassets0.assets:4893:dialogueText","source_sha256":"61592b170597c9bbcc161cb66cfb64b20b385067640b22c67e7affc9b8ab3998","translation":"하, 아냐, 지지만 맞아."}
+{"id":"sharedassets0.assets:2674:dialogueText","source_sha256":"9439ae99aa52569f97184b85d167cb6837242760e2d9849a392061fdd9c37212","translation":"괜찮아요. 어차피 더 큰 걸 꽂을 생각이었으니까."}
+{"id":"sharedassets0.assets:7580:dialogueText","source_sha256":"68ef9676ab443b1aaded301f5b656806940374b04f73fc90bf1be5f57aa7ff4d","translation":"아, 미안해요, 지지."}
+{"id":"sharedassets0.assets:3920:dialogueText","source_sha256":"9250c5371812fb249ae03b69d4ed2758374bb35d77b325b10cc64b5f5c9c811f","translation":"진료실에 또 웃음이 터진다. 그래도 이번에는 지지가 작정하고 한 농담이다.<page>\n메르세데스는 웃다가 난 눈물을 닦고 마음을 가다듬은 뒤 주사기를 챙긴다."}
+{"id":"sharedassets0.assets:4933:dialogueText","source_sha256":"96e8f9a1f1828200153fbfc5a912231fe80651d60e8e06139ce25093cf060636","translation":"아, 나 이건 진짜 싫어! 으, 으! (you), 너 회사에서 봐. 이거까지 지켜볼 필요는 없잖아!"}
+{"id":"sharedassets0.assets:7325:dialogueText","source_sha256":"0d23b187661d4f0034131451a68e69fc53e8d271b2a7f69cb737fb98bf64f299","translation":"<hide=sammy>새미를 안아 준다. 다 같이 작별 인사를 건네고 나서 새미가 밖으로 나간다. "}
+{"id":"sharedassets0.assets:1780:dialogueText","source_sha256":"120287aba1755dcf7cd1afb928da0046eb287b5211e8dca1b281b252e33b059b","translation":"좋아요, querida. 준비됐어요?"}
+{"id":"sharedassets0.assets:7122:dialogueText","source_sha256":"9d8c5ce43d1d25c0662f336c80387f3e1b9de2b2e89e9694f1d0a80de287fca7","translation":"메르세데스가 주사기를 갖다 대자 지지는 끄덕이며 반대편 팔을 뻗어 네 손을 찾는다.<page>\n손을 잡고, 지지가 주사를 맞는 동안 꼭 쥐고 있는다."}
+{"id":"sharedassets0.assets:4875:dialogueText","source_sha256":"a905a511200c49a46aed0027899d87f683bc8546437bc313ccdd8ee50f165268","translation":"자, 다 됐어요!<page>\n며칠 안에 뭐라도 이상을 느끼거나 임신하면 꼭 알려 줘요. 알았죠?"}
+{"id":"sharedassets0.assets:3764:dialogueText","source_sha256":"5179dad09edbbe176af499524ea56a17b9f173415ba495ec6b1d1086f04f0eb5","translation":"알겠어요."}
+{"id":"sharedassets0.assets:7414:dialogueText","source_sha256":"b2bed57a3ec3c98c8af3ae6a88803a9fa73ad3a7cdde6edb93e9e46067030774","translation":"지지가 너를 보며 함박웃음을 짓는다.<page>\n침대에서 내려와 너를 꽉 안는다."}
+{"id":"sharedassets0.assets:9960:dialogueText","source_sha256":"9af7b98e72b3d215f887c1e2a21035532c4ff78b577f8063f0354e397a70fe3f","translation":"다들 정말 고마워요. "}
+{"id":"sharedassets0.assets:8147:dialogueText","source_sha256":"0b7a66b7057b42626911cdc7f2d333bf573c2741dab9c380a61ea2ac81573489","translation":"저희가 할 수 있는 일을 한 거죠."}
+{"id":"sharedassets0.assets:10107:dialogueText","source_sha256":"3346e75fc7a21ca560b782a0aec88436e44299bf31fa13efe32fc8f31a677197","translation":"그래서, 이제 어떡해요?"}
+{"id":"sharedassets0.assets:5845:dialogueText","source_sha256":"8b0274ca3a6864797ad53363de0edcd69a6deffa23ae92ef4a48d64be2a0dc59","translation":"음, 내 차로 같이 집에 갈까요?"}
+{"id":"sharedassets0.assets:8330:dialogueText","source_sha256":"5d625bb7e22ed5bb4adeb2463085077e4d4c4632c0252db5cbfc75f2699dfc4d","translation":"지지는 메르세데스에게 표정이 보이지 않게 돌아선다. 포식자의 눈빛으로 너를 응시하며 입술을 핥는다."}
+{"id":"sharedassets0.assets:2405:dialogueText","source_sha256":"538d5145a3289ae75950814a977776c41a48ab92a3f9f55c879dc24356ffa761","translation":"<i>네, 부탁해요.</i>"}
+{"id":"sharedassets0.assets:8695:dialogueText","source_sha256":"5eb833d81d1340a1d56f52d6d2afe2cb158ecebe9ccf96068fc2b03031440b92","translation":"<music=none,5><hide=gigi><hide=mercedes>지지가 네 손을 잡는다. 둘은 메르세데스에게 감사와 작별 인사를 건네고 나선다. "}
+{"id":"sharedassets0.assets:5545:dialogueText","source_sha256":"f286b8d997b190fe12f0e35cf13716b21b202228dbcbdf555f47ed0abb9e16fb","translation":"<advancetime>아파트에 돌아오자 지지는 계단을 뛰어올라 자기 집으로 너를 끌고 간다. 문을 통과하며 거의 넘어질 뻔하는데 지지가 돌아서서 네 입술에 연달아 입을 맞춘다."}
+{"id":"sharedassets0.assets:3203:dialogueText","source_sha256":"68296e9a0e397c711ebbb0d700902a45b0e94eab6d5328e7af0a962338dc2c76","translation":"우와, 지지, 읍… 잠깐만요!"}
+{"id":"sharedassets0.assets:10183:dialogueText","source_sha256":"f6b1ac4dd40133f62bfcb6a01bc73cbe407584807977b9a738f273423ea6b3be","translation":"둘이 안으로 들어오자 지지가 멈칫한다. 뒤에서 문이 쾅 닫힌다."}
+{"id":"sharedassets0.assets:3610:dialogueText","source_sha256":"f44388f7513c0e2f1dfb10ea86b8437f41408b90fe224618a1f226dcad458d5b","translation":"<show=gigi>하아… 왜, 뭐가 잘못됐어요?<page>\n아, 릴리는 집에 없어요. 걱정 마요!"}
+{"id":"sharedassets0.assets:7346:dialogueText","source_sha256":"1e5c4a326cc5ae3784a8f6b9af68918bfbc17767f4aeebba57d4e4cc4c35dfd9","translation":"아뇨, 하, 그게… 그게 아니라, 그냥 어…<page>\n조금 천천히 해 보면 어때요?"}
+{"id":"sharedassets0.assets:10678:dialogueText","source_sha256":"26a551dc594d83df6d0521dd1e4d9abb62b2c697aa98bc1b53a333675060f2b4","translation":"하… 하기 싫어요?"}
+{"id":"sharedassets0.assets:5411:dialogueText","source_sha256":"35f982635fa7302bdb31715bcec291bf53218509f627e47c7a624a204d1ed9b0","translation":"아, 그게 아니고, 좀…<page>\n더… 부드럽게요?"}
+{"id":"sharedassets0.assets:3682:dialogueText","source_sha256":"b445c3fc709c54cbe7c32bcdfa54a6d8a5fa8828e7976f187eba4bbb2aea6221","translation":"지지의 팔을 손으로 쓸어 올렸다가 옆구리까지 부드럽게 쓸어내린다… 그러고는 엉덩이로 옮긴다.<page>\n지지는 쾌감에 몸을 떨며 열심히 끄덕인다."}
+{"id":"sharedassets0.assets:6420:dialogueText","source_sha256":"c977d5aff69c661cd87f7b7de9629a4eb2498fdca54706a1ff274cd6c465db0c","translation":"으음… 좋아요, 그게 맞겠네요.<page>\n이번엔 진지하게 사랑을 나누는 거니까요."}
+{"id":"sharedassets0.assets:9595:dialogueText","source_sha256":"bcdafa26b530105997de20d64c234b627c2e4cd363a00e073f3d8aacf0d7f390","translation":"지지의 부드러운 엉덩이를 움켜쥐고 끌어당겨 깊게 입을 맞춘다. 까슬한 혀가 네 혀와 얽힌다."}

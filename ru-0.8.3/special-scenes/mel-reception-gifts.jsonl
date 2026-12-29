@@ -1,0 +1,38 @@
+{"id":"sharedassets0.assets:1065:dialogueText","source_sha256":"05db734bcd45f079f8a55cbd086b8aa64bec436c78a2aea8acb5dbe67e435d78","translation":"<ov=upset,mel>Ты протягиваешь цветы. Мел сразу мрачнеет."}
+{"id":"sharedassets0.assets:1172:dialogueText","source_sha256":"6dafc5066f16019bc43ab4b94001697b91d4adcf96ddc0a37d959a40ee7f82e7","translation":"Мел с таким рвением налегает на печенье, что ты решаешь тихонько отойти, пока она тебя не укусила."}
+{"id":"sharedassets0.assets:1555:dialogueText","source_sha256":"c8025a51bdc45ef7f21745d7e0a1969742e1ad9bad0b0352e297cd3e60f18cd0","translation":"<i>*Пф*</i> Да как знаешь. Пойду дальше «работать»."}
+{"id":"sharedassets0.assets:1654:dialogueText","source_sha256":"844ad56ae684063f420cc19228861c83a1f5fb696117a46e8e999dd326828b85","translation":"Прости, я просто, э-э… хотел сделать приятное подруге. "}
+{"id":"sharedassets0.assets:1695:dialogueText","source_sha256":"1095f299c784f42a3c280dabc84731d3f1cbd828df32eb8edd75488f0e79a1ee","translation":"<i>Дразнишься.</i><page>\nЛадно, пойду дальше делать вид, что работаю. Скажи, если захочешь пошалить."}
+{"id":"sharedassets0.assets:2326:dialogueText","source_sha256":"49dc0487d8e30cb77fb7cccf408ca45eef0b9479e5d4527d0897180c04cb2138","translation":"Всё… *<i>вздох</i>* Всё нормально.<page>\n<ov=none><emotion=talking>Если <i>правда</i> хочешь сделать приятное подруге…<page>\n<ov=hungry>Мы всегда можем сходить на «обед»."}
+{"id":"sharedassets0.assets:2580:dialogueText","source_sha256":"eecd295335d652988ea65740792bc0abf3025e21fec06a5bb9fda17c005ab384","translation":"Ты протягиваешь коробку печенья и видишь, как Мел оживляется."}
+{"id":"sharedassets0.assets:2591:dialogueText","source_sha256":"decaabebbf8bc1bf581135dbd85d3c2e77325a29f93a4ff51f59fc2cf61c62ed","translation":"М-м-м… <i>Может быть.</i>"}
+{"id":"sharedassets0.assets:2757:dialogueText","source_sha256":"40660bade5fa7181bcae30d8adc32e58c43fef384a36dcf8012ba49060bab299","translation":"О, тебе нравятся?"}
+{"id":"sharedassets0.assets:2917:dialogueText","source_sha256":"47e8607cd57f1c9cbc5a484c645c0e733200c3a46f89906e31147eed64cc0cf5","translation":"Да?<page>\n<ov=hungry>Это что-то… <i>большое?</i>"}
+{"id":"sharedassets0.assets:3567:dialogueText","source_sha256":"aa8e1710dc66dc63ec8f12cb65f5a8ef6fa095a2c0a7803a01d6381f6adac5c6","translation":"Она слегка закатывает глаза, но немного смягчается."}
+{"id":"sharedassets0.assets:4003:dialogueText","source_sha256":"ad32e62c20e194ce7ba2dd8de03fe374a3bc8b4e27312b70df9ae08ac6955133","translation":"<i>Ну-ну.</i>"}
+{"id":"sharedassets0.assets:4059:dialogueText","source_sha256":"4978be32c6098ba62e39af79f5bfacd2a44e6e1058a53e01ac372a092e781ff0","translation":"Да ничего особенного. Кое-что тебе принёс."}
+{"id":"sharedassets0.assets:4374:dialogueText","source_sha256":"c7e0c0bc2c1f1e64e6208659564efe127c0a81514368df6f8321f8679cf8fbc0","translation":"А, э-э… Они для офиса. Чтобы посетителям тут было уютнее, знаешь."}
+{"id":"sharedassets0.assets:4707:dialogueText","source_sha256":"f7030afbc34367fb6fb322389374bbf42c632c3b0e4442fb9cc8e1b59db05188","translation":"Да ничего особенного. У меня для тебя кое-что есть."}
+{"id":"sharedassets0.assets:5045:dialogueText","source_sha256":"04533d5bd22ec7ca104b24a2523c706081bd3bbf918e287f9dcddf01a9a4117b","translation":"<i>Фу.</i>"}
+{"id":"sharedassets0.assets:5134:dialogueText","source_sha256":"0bce44bddb06173edda791c9a0eb2ef24fd1f8e39b1ff8ea7ac43bb376317fb8","translation":"Погоди, это… О!<page>\nКласс, свечи!"}
+{"id":"sharedassets0.assets:5272:dialogueText","source_sha256":"6f3dae87f8f764a2e3aa373689115bdfd941cb619dacbfba62d89f8143b2a26b","translation":"Уймись, озабоченная."}
+{"id":"sharedassets0.assets:5385:dialogueText","source_sha256":"2fbf754e24bc95af409f7ac534bbd0fb64595fcd7285fef57045b995e6dceb39","translation":"Прости, просто, э-э… цветы <i>вообще</i> не моё."}
+{"id":"sharedassets0.assets:5781:dialogueText","source_sha256":"79be4f5c2c3b4cc7a756483997b15472661e98e84c9b715a2a5a9a95253776e0","translation":"М-м… Не могу, извини."}
+{"id":"sharedassets0.assets:5820:dialogueText","source_sha256":"8766ab228638295d2895d6fa66383d6bc44fb71ec1a79a9e5daa95e2e3fb77a8","translation":"Э-э… Да, э-э, пожалуйста."}
+{"id":"sharedassets0.assets:6347:dialogueText","source_sha256":"6bafe9fa89a3ecc336a1b3a89c82d1c669418c53227a7c79dfa757d7a57c34c5","translation":"Мел забирает цветы и бесцеремонно запихивает их в ближайшую вазу. Несколько лепестков опадают."}
+{"id":"sharedassets0.assets:6462:dialogueText","source_sha256":"c74b9f5f760149437b0eeed1b9a1cda9479098605c706e3b26afaaf47c8f9f5b","translation":"<ov=none><emotion=upset><i>Отстой!</i><page>\nНу и оставь себе свои дурацкие цветы. Мне пора снова делать вид, что я работаю."}
+{"id":"sharedassets0.assets:6564:dialogueText","source_sha256":"e46cb38af5d60fb4e1fc02a69da72c5fb74fabafc1d0f87fc2a3999f8d41be06","translation":"Она хватает одно печенье и принимается уплетать остальные."}
+{"id":"sharedassets0.assets:7202:dialogueText","source_sha256":"a8a08ae257979548c2918f6dc471825c5193d627cff235f765e7c27345809160","translation":"Спасибо, чувак. Может, как-нибудь позволю тебе попробовать их на мне?.."}
+{"id":"sharedassets0.assets:7302:dialogueText","source_sha256":"ced53f6580bf4cd981d09cf1f6630de166cb731da65c485999e8b8437d3da57f","translation":"Ты достаёшь набор свечей. Поначалу Мел смотрит на него озадаченно."}
+{"id":"sharedassets0.assets:7389:dialogueText","source_sha256":"23f0e872f02b95477353e293f3f9d541d27e7c43dd1c7290a54ff46b9229b702","translation":"<i>*М-м-мф*</i>, спасибо, бро!"}
+{"id":"sharedassets0.assets:8098:dialogueText","source_sha256":"a8843e87e611b102a7f23b935872f0759e191834b952e1903e0e8f5b87b381e0","translation":"Ох, блин, вкусняшки!"}
+{"id":"sharedassets0.assets:8264:dialogueText","source_sha256":"99069ace7d0eee8c9d20f9adee1a4f92715ed4d0add58015748cba2559c8fb0e","translation":"Ещё как!<page>\n<ov=hungry>Горячий воск меня заводит."}
+{"id":"sharedassets0.assets:9217:dialogueText","source_sha256":"591c1576adc063cae276bd9121895fef92dbf2de885e8297d8c73256d50b7bb9","translation":"Она перестаёт обращать на тебя внимание. Похоже, цветы она <i>правда</i> не любит."}
+{"id":"sharedassets0.assets:10125:dialogueText","source_sha256":"b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748","translation":"А?"}
+{"id":"sharedassets0.assets:10164:dialogueText","source_sha256":"5b18ab1abb1ac1347c527545f2207ab38028bd13a1676f3d6ff88b8856baaa47","translation":"Ну блин, постараюсь больше не делать тебе ничего приятного."}
+{"id":"sharedassets0.assets:10791:dialogueText","source_sha256":"f8640374684b641687ca50e547b6cb0a04650b66cbca050ced556e084eca82ed","translation":"Ага… <i>Ясно.</i>"}
+{"id":"sharedassets0.assets:5385:choices[0].choiceText","source_sha256":"9fa6a38d3c3bfae6388593d1f843c2586b10bbf907fc029403d07c9a9917f6c3","translation":"Обидеться"}
+{"id":"sharedassets0.assets:5385:choices[1].choiceText","source_sha256":"86d46933d5fa6df04fe38bdedad79ecb5439c64dbd2a9c8a8559d4c8acc0f508","translation":"Сказать, что цветы для офиса"}
+{"id":"sharedassets0.assets:5385:choices[2].choiceText","source_sha256":"580086020e822977d73f8fa53ff9a515020d4ac8ee4142a4411a8796652e153c","translation":"Извиниться"}
+{"id":"sharedassets0.assets:2326:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Согласиться"}
+{"id":"sharedassets0.assets:2326:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"Отказаться"}

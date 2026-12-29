@@ -1,0 +1,19 @@
+{"id":"sharedassets0.assets:2826:dialogueText","source_sha256":"0fb15fc5ce93252510a566f235ae00f5ae18e3219d320b27f82cc9d5cbc4bf83","translation":"ขอบคุณที่ช่วยตามเรื่องให้นะครับ"}
+{"id":"sharedassets0.assets:9587:dialogueText","source_sha256":"d548d62edd2fd901de72155ba6cb11caf0abefcbada7f3295bbef117f3720cc2","translation":"คุณปล่อยให้เธอเฝ้าเวรต่อ"}
+{"id":"sharedassets0.assets:4659:dialogueText","source_sha256":"65631c50a14a2fadcec6c80d325a8fd53456f46805a1d15d2bd09128df6f388e","translation":"อ้อ แค่แวะมาทักครับ"}
+{"id":"sharedassets0.assets:7783:dialogueText","source_sha256":"f485d94046297c1b357f56a641b74f8964cd3b29d6cc2784b8c01224c7b60d59","translation":"หึ ขอบใจนะ (you) เฝ้าอยู่เฉย ๆ บางทีก็เบื่อเหมือนกัน<page>\nว่างเมื่อไหร่แวะมาคุยได้เลย"}
+{"id":"sharedassets0.assets:6515:dialogueText","source_sha256":"e187b83de1c865ddf55d61cd06b1b86c08123255cc4c17d7627e080fe3b2b172","translation":"<show=dana><emotion=talking>หวัดดี (you) <page>\nเป็นไงบ้าง?"}
+{"id":"sharedassets0.assets:1504:dialogueText","source_sha256":"66d562a33ec6a5f9cbd321ec0f0c379e557635c9e5852be12d43cb14ff6fd926","translation":"ผมสบายดีครับ แล้วคุณล่ะ?"}
+{"id":"sharedassets0.assets:10467:dialogueText","source_sha256":"9235e51e94e4b6c6b82d532ac935b453e7eafb31a515a7ec2c5893e2eb6f4f48","translation":"ก็เรื่อย ๆ ไม่มีอะไรให้บ่น"}
+{"id":"sharedassets0.assets:6905:dialogueText","source_sha256":"f53d50b5f65870cd95a7878e3bfe60ef5e6d2308498491a7dee2bc51c5f4229b","translation":"เธอขยิบตาให้คุณ"}
+{"id":"sharedassets0.assets:9193:dialogueText","source_sha256":"a8fae095d607a8a22028b1a1f3eb90fba472c912ec72c52f8dbb769415bf7806","translation":"<show=dana>หวัดดี เดนา"}
+{"id":"sharedassets0.assets:6459:dialogueText","source_sha256":"b659f0bcb379a900fe7f6abc65877f6c8e9b79eecb579542ece88f781c2fb493","translation":"ดีครับ ๆ แค่แวะมาทัก"}
+{"id":"sharedassets0.assets:2596:dialogueText","source_sha256":"3e1935dc17659fc4a80a3a064a39b7e419beb35369bc05b36e59c5d66b869948","translation":"คุณ เอ่อ... อยากหาอะไรสนุก ๆ ทำไหมครับ?"}
+{"id":"sharedassets0.assets:7777:dialogueText","source_sha256":"0c32bf3d9980a4d60463c319ab70ea040a0c70008c55203b126103a33f5b7292","translation":"หึ โอเค พ่อคนต๊อง<page>\nอย่าไปหาเรื่องใส่ตัวมากนักล่ะ "}
+{"id":"sharedassets0.assets:10215:dialogueText","source_sha256":"9ddb62c79a41de3be59bc402c4d67c32f47a98a494fff80ebb87daa2c90b4d04","translation":"ไม่รับปากนะครับ"}
+{"id":"sharedassets0.assets:3378:dialogueText","source_sha256":"431c84699d6542ee8dfe661327e92fdb068a9261b54125399ce80571185d772d","translation":"อ้อ?<page>\nเอาสิ อยากนัวเนียอยู่เหมือนกัน "}
+{"id":"sharedassets0.assets:2961:dialogueText","source_sha256":"0b0d50c7e888a1a4d0cfadfd493d16bd69537248e5ccecfd7f78f35c6c395bf7","translation":"<hide=dana>เธอจุ๊บคุณเบา ๆ ก่อนเดินไปที่โซฟาแล้วถอดเสื้อผ้า"}
+{"id":"sharedassets0.assets:8948:dialogueText","source_sha256":"4f15c7c428ecbf23f127a2bccee59da28ecb108ef2b9d88e512e6f8f444cd611","translation":"<hide=dana>เธอจุ๊บคุณเบา ๆ แล้วเดินเข้าอพาร์ตเมนต์ของคุณไปด้วยกัน พอถึงข้างในเธอก็ตรงไปที่โซฟาแล้วถอดเสื้อผ้าทันที"}
+{"id":"sharedassets0.assets:4994:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"แค่แวะมา"}
+{"id":"sharedassets0.assets:4994:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"คุยเรื่องจุดเฝ้าเวร"}
+{"id":"sharedassets0.assets:4994:dialogueText","source_sha256":"6f812e8c88ff1bcfa38cdb5f38b7b0c413952d6b745cde0df33d9e353cf755c5","translation":"มีอะไรอีกไหม?"}

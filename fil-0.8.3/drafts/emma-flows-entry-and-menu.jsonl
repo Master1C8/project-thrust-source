@@ -1,0 +1,19 @@
+{"id":"sharedassets0.assets:10641:dialogueText","source_sha256":"9bd9c853bb5aa8ad703c71f471937b049f45d8d5e143475ca3546241a5aced62","translation":"<ov=faceaway><emotion=faceaway><show=emma,center>Lumapit ka kay Emma habang sinusuri niya ang ilang sampol."}
+{"id":"sharedassets0.assets:4949:dialogueText","source_sha256":"b41785c8a8a935a3be8cba94bf2162d26b0c16f18c408d4875de429c83b85817","translation":"Nandito ka para ipagyabang ang trabaho mo?"}
+{"id":"sharedassets0.assets:7972:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"Ha?"}
+{"id":"sharedassets0.assets:4927:dialogueText","source_sha256":"08763368336e305414e19e4ff149684e20e862588a75906bb5eb9479ea347a40","translation":"Huwag kang magkunwaring walang alam. Ginagamit mo ’yong Makina sa Muling Pag-sequence ng mga Gene.<page>\nMay progreso ka na, pero huwag lumaki ang ulo mo."}
+{"id":"sharedassets0.assets:10574:dialogueText","source_sha256":"7be2d244caf2bd6236d719eb82f61dbf75b1d4cb9500f007af02c23389a6be81","translation":"Hi... hindi naman?"}
+{"id":"sharedassets0.assets:7722:dialogueText","source_sha256":"6be38bf97378b197caa86171d8a8df358485a7a40a67ef87ded4a3713dc1f87d","translation":"<ov=none><emotion=talking>Kung sabi mo...<page>\nMukhang may iba ka pang kailangan."}
+{"id":"sharedassets0.assets:9228:dialogueText","source_sha256":"9ae4a8ad04c42f83c448204711e0167718a302804f4a814ccfe083138e97dbec","translation":"Pakiusap, huwag na."}
+{"id":"sharedassets0.assets:6393:dialogueText","source_sha256":"61fffd78c23a8bb947ca07cfda33cc309b03caeb39d2d3129e38ff787a77c544","translation":"...huwag ano?"}
+{"id":"sharedassets0.assets:5509:dialogueText","source_sha256":"d82c2bb582779aa203798ba844f75b9b67faa7376cacaf34786b177f529a27a7","translation":"Napapansin kong nahihirapan ka sa Makina sa Muling Pag-sequence ng mga Gene kamakailan.<page>\nHindi kita tutulungan diyan.<page>\nKung balak mong magtrabaho rito, gawin mo ang parte mo."}
+{"id":"sharedassets0.assets:6800:dialogueText","source_sha256":"10927152e30c3d30bf2e7690f159d5c1261eae45c43fb9918822e3080d622ed7","translation":"Hindi ako nagpunta rito para humingi ng tulong."}
+{"id":"sharedassets0.assets:9206:dialogueText","source_sha256":"d00e979072ad9533eaacbe4918e55e96a7c2e796ef46314c5d19482d4573f265","translation":"<ov=none><emotion=talking>Sige, kung sabi mo.<page>\nKung gano’n, siguradong may iba kang sadya na sa tingin mo’y sapat na dahilan para istorbohin ako..."}
+{"id":"sharedassets0.assets:5595:dialogueText","source_sha256":"9e1923cd9e384728a394c23728c6d4c39a3e7fa92a7fc4e668c4c92349578a32","translation":"Ay, uy, (you)."}
+{"id":"sharedassets0.assets:3017:dialogueText","source_sha256":"09d0c7745650cd0631d6845945acf0f978315775f0a7fa5f2e57510ebffffe56","translation":"<ov=none><emotion=talking>Ano 'yon?"}
+{"id":"sharedassets0.assets:3017:choices[0].choiceText","source_sha256":"b68093363dd9f7beba9e52d9c07d4b8ed2b6357dcac135e82b8eceeb960398dd","translation":"Bumati Lang"}
+{"id":"sharedassets0.assets:3017:choices[1].choiceText","source_sha256":"2c51fe46d568f60a306f111a7568078e570cda49bab5387547ea7f29e10a3e3a","translation":"Mag-alok ng Tulong"}
+{"id":"sharedassets0.assets:3017:choices[2].choiceText","source_sha256":"e286e8448ff74dbcb051ed981efeaa40e92fceda5d5eb6f654ace7bced79cff4","translation":"Kinaroroonan ni Emma"}
+{"id":"sharedassets0.assets:3017:choices[3].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Magbigay ng mga Bulaklak"}
+{"id":"sharedassets0.assets:3017:choices[4].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Magbigay ng mga Cookie"}
+{"id":"sharedassets0.assets:3017:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Magbigay ng mga Kandila"}

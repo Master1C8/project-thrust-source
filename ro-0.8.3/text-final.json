@@ -1,0 +1,29 @@
+{
+  "text": {
+    "locale": "ro",
+    "thread": "01a2b1bb-b826-7ae0-b6d2-32e81b17da08",
+    "source_index_sha256": "4b0f4c9140d076f0f4356992c9c2d278a16eeb78e4f77bab2dbf0c3d534f2ed5",
+    "glossary_sha256": "999c37e99779881887e10e93f03a1b11016e95d606759028ac8e99f52d1be8fd",
+    "final_artifact_sha256": {
+      "draft.jsonl": "b6b390f9f689dab2d228b5c24fd37c18da1e495a14ee6562af2dea2206dcae74",
+      "pending-bindings/draft.jsonl": "5e9a8c319ab295d9b747583e8e4a067e0fe6f2efb55d44154a8dc400055d17c5",
+      "extra-ui.tsv": "67804a876532ac853e7a5751d298a096102e1a910e82cc6738a84d0cf6b0c4f0"
+    },
+    "bound": 11358,
+    "pending_bindings": 276,
+    "extra_pairs": 28,
+    "unique_pairs": 11662
+  },
+  "scope": "Final text only. Preserve the last applied author corrections. No further author cycles.",
+  "author_review": {
+    "state": "author_complete",
+    "receipt_sha256": "237a88d31be411d1171a07193459de803375fcf644b89b38d27d19cb305c90bc"
+  },
+  "unadjudicated": 0,
+  "independent_review": "pending",
+  "runtime": "unrun",
+  "visual": "unrun",
+  "build": "unrun",
+  "final_step": 99,
+  "stop_event_sha256": "b51cd2cb3f7b3c390807e297716bb56188ac46d236654b7d81d25df30cf0f456"
+}

@@ -1,0 +1,12 @@
+{"id": "sharedassets0.assets:8350:dialogueText", "source_sha256": "e05f6bb57663a00a812c694347c45b85d6014d4a139af982d8e27c6b57ec4eb6", "translation": "<music=none><sfx=paperslam><vfast><b><i>БУХ!</i></b></vfast><page>\n<show=bridgette>Ти раптом врізаєшся обличчям у величезні цицьки."}
+{"id": "sharedassets0.assets:4866:dialogueText", "source_sha256": "42c6fcb8651b75a3d3b12d685eee9e24f4bedc2a188e989981ea6a5f2a727a2d", "translation": "<i>Ух!</i>"}
+{"id": "sharedassets0.assets:8721:dialogueText", "source_sha256": "b16983b3118add4dd49929f0c028fbfb087895e54d17da689c940f621e3855e1", "translation": "<i>Ай!</i>"}
+{"id": "sharedassets0.assets:4209:dialogueText", "source_sha256": "14414c55e29c0fef662f93f1265845d97eecd29cad7a1349e9ceeaeb76e94f62", "translation": "Ви відскакуєте одне від одного, і папери, що були в Бріджетт у руках, розлітаються й падають на підлогу.<page>\n<music=ValseGymnopedie>Вона швидко оговтується й береться збирати документи.\n"}
+{"id": "sharedassets0.assets:4209:choices[0].choiceText", "source_sha256": "e2508497ce5a53269e27c4b7a952461fc1f3198717499dacacbe2a53a0a1905b", "translation": "Спершу допомогти"}
+{"id": "sharedassets0.assets:4209:choices[1].choiceText", "source_sha256": "c6245eef1a3391cbce44529749acc601e264b26804cc270167145990f5e1b7cc", "translation": "Спершу вибачитися"}
+{"id": "sharedassets0.assets:5422:dialogueText", "source_sha256": "2ee8cda7e56f6b5f02c31e151e568152a33f9c074333d4a8b1fe5cffcd0313ff", "translation": "Ти присідаєш і допомагаєш їй збирати ціле море паперів із підлоги."}
+{"id": "sharedassets0.assets:3779:dialogueText", "source_sha256": "c7e055a695603f2b666bfcbba6246749e004349e5303065a42025e99e0a4ea67", "translation": "З тобою все гаразд?"}
+{"id": "sharedassets0.assets:7848:dialogueText", "source_sha256": "cfcb81e058bad20816b9ed3b2e5c271f9de10cfcba6eee8addcc4c963aebb78d", "translation": "Так, вибач. Треба дивитися, куди йду.<page>\nА ти як, (you), усе гаразд?"}
+{"id": "sharedassets0.assets:7848:choices[0].choiceText", "source_sha256": "9242b7c1c2264ac9ea066e03d151b71fb6e2053e666d95e5c81edaf6dd432461", "translation": "Усе гаразд"}
+{"id": "sharedassets0.assets:7848:choices[1].choiceText", "source_sha256": "a65e13a22dcee9ade6084472e168194a00123109fae7faf6238c25c8237ad193", "translation": "Додати драматизму"}
+{"id": "sharedassets0.assets:7848:choices[2].choiceText", "source_sha256": "f47a0abd734fa16686394cb576f86055531f968a9c4ab144d53fe362bd260af7", "translation": "Удати, що боляче"}

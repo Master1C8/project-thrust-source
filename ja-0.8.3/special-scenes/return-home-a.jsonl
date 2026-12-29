@@ -1,0 +1,70 @@
+{"id":"sharedassets0.assets:8745:dialogueText","source_sha256":"2dbf9dc730daa04c1b8d1686dcc34967bc68f5b385efad00382d562c9c52789c","translation":"<settime=10>さらに一週間入院し、医師の許可が出て退院する。"}
+{"id":"sharedassets0.assets:5440:dialogueText","source_sha256":"fafff5994bddf5751fbe853671c9cde87ad827b6781e1dbb7bc0dc07189fdbb7","translation":"<settime=10>溜まっていた郵便物を小脇に抱え、ようやく家に帰ってくる。<page>\n<sfx=doorkey>玄関の鍵穴に鍵を差したところで、背後から誰かが近づいてくる音がする。<page>\n研究所でのあの晩を思わせる嫌な感覚に、あなたはとっさに振り返る。"}
+{"id":"sharedassets0.assets:5142:dialogueText","source_sha256":"6cec0ae7dfc55b2efe5a06526d011c2d5cbc994e5dc896f5af5346c6f408c42e","translation":"<show=gigi><emotion=talking><music=latenightradio>(you)？<page>\nやっぱりあなただったのね！　何週間も見かけなかったわよ！<page>\nどこ行ってたの！？　元気なの？？"}
+{"id":"sharedassets0.assets:6300:dialogueText","source_sha256":"5816c9718a41dcc0d966ad3215c46edc1b37c05484b3ad08b8faf9e7ba80d72d","translation":"ジーナ？　ああ、大丈夫。今はね。病院から帰ってきたところだよ。"}
+{"id":"sharedassets0.assets:10285:dialogueText","source_sha256":"761c89968a786f352c3eac417d6bd51c9bd243beb641be67d8f3889b1eeffade","translation":"隣に住むジーナだ。娘と一緒に何年も隣に住んでいる。話が長くて少し押しが強いので、普段はなるべく顔を合わせないようにしている。"}
+{"id":"sharedassets0.assets:8843:dialogueText","source_sha256":"6f840f8355e8309de7d607cb1268567c74c7ea1d44f2508a0b12a38324e67d88","translation":"もう、(you)、ジジって呼んでっていつも言ってるでしょ！"}
+{"id":"sharedassets0.assets:7397:dialogueText","source_sha256":"c658d3d743a32efac1f84db154bf1c1804eb49145404a7102c09e847bffca725","translation":"まあ、病院に？　ずっと？　いったい何があったの！？"}
+{"id":"sharedassets0.assets:9258:dialogueText","source_sha256":"f6110f61756650dea5681cafee65138cf2786bbd36243a83582c61f667c490f7","translation":"話すと長いんだ。今は家に入って休みたいよ。"}
+{"id":"sharedassets0.assets:3809:dialogueText","source_sha256":"b0fb6cbec863c72700ed32ec3982d840289aed428cbadfe580fe105146defe0a","translation":"そんなこと言わないでよ、(you)。お隣同士じゃない。"}
+{"id":"sharedassets0.assets:3809:choices[0].choiceText","source_sha256":"e61fcc19e648909373e20fa00057ffbaea15a578e8e471bfe791066820c8738e","translation":"話してあげる"}
+{"id":"sharedassets0.assets:3809:choices[1].choiceText","source_sha256":"2631349bff4daf19b287ab6001f42bd858f85fd7869e9731bd12cc19893e6a3a","translation":"断る"}
+{"id":"sharedassets0.assets:9929:dialogueText","source_sha256":"238be52f5fcf1a17f11c2afaf0ff827ae9a0b0d7f80bc87fb6bd3cc361b78823","translation":"分かったよ、ジーナ。確かにそうだね。"}
+{"id":"sharedassets0.assets:4971:dialogueText","source_sha256":"16ff9649a6fe911a7b28df9ba94ea7d466741e739c165ae8da5e8427b638e8a3","translation":"ジジよ。"}
+{"id":"sharedassets0.assets:9405:dialogueText","source_sha256":"461d5969f0323aa6bdf4c9c9bc3f950cb04474be30051e545a73bf92557e90ba","translation":"分かったよ、ジジ。"}
+{"id":"sharedassets0.assets:7463:dialogueText","source_sha256":"5a530ab9f112293068de74ab4db58cd04f637ea682f8700f4057e182e7ebe4d0","translation":"ごめん、ジーナ。最近いろいろあってさ。また今度話すよ。"}
+{"id":"sharedassets0.assets:5037:dialogueText","source_sha256":"796ea45623295e91f6193564c600622e978218628c05a1ed76e285deff9be68e","translation":"分かったよ、ジジ。頼むよ、あとで話すから。"}
+{"id":"sharedassets0.assets:10974:dialogueText","source_sha256":"82f03732e4dc8760dc23496d87f8cb7aecaa3ce2d76a30788478f397581ed023","translation":"ことの成り行きを一通り話す……ただし、あまりにとんでもない部分は省いて。初出勤の日のこと、研究所に戻ったこと、それに現在の……「体の状態」も。"}
+{"id":"sharedassets0.assets:9822:dialogueText","source_sha256":"2a63fc9c4f2cca8b56a0310e85d92d4b97517d721aad4fe50f3443a78fbae059","translation":"つまり、誰とでも子どもを作れるかもしれないってこと？"}
+{"id":"sharedassets0.assets:9239:dialogueText","source_sha256":"73c0ebe2a563f0d9cf748ae0a65ecaae0dc5c48cfd34efa26ad8a3d36bc0fb3b","translation":"そう、大体そんなところ。でもまだ確かめてないんだ。全然そんなことないかもしれない。"}
+{"id":"sharedassets0.assets:5574:dialogueText","source_sha256":"a4ec2e99a0f6eb6fe48261dd25fe0eefad499416ef1dab3c290411e4c220147d","translation":"それでね……前に、リリーとあなたでいつか夕飯でもって言ったの、覚えてる？"}
+{"id":"sharedassets0.assets:2358:dialogueText","source_sha256":"63e02b117334f2af55dbe32b662a3f72cfee22d905f12a84da195a1db326d796","translation":"おっと、始まったぞ。"}
+{"id":"sharedassets0.assets:2358:choices[0].choiceText","source_sha256":"058eb7f8b7f5e4cd0da35e9665da3dd549239fe15c573070cd1cb5937f1a4fa6","translation":"乗り気なところを見せる"}
+{"id":"sharedassets0.assets:2358:choices[1].choiceText","source_sha256":"9e6589c67cfc361d2e308fece0bdd61c70a62fb23158ed1bfd94e658e3ad2d70","translation":"話をそらす"}
+{"id":"sharedassets0.assets:6702:dialogueText","source_sha256":"8243c4a5da427222e7be7453e7e270295ef6c0a78fa542e5b73cc51168e8d16c","translation":"そう、相手はいないわよ！　二人はきっとお似合いだと思うの。それに、ほら……。<page>\n私、ずっと孫が欲しくてね……あなたにその新しい「特別な力」があるなら……。"}
+{"id":"sharedassets0.assets:9530:dialogueText","source_sha256":"e60c5af9b663c1a58b6872466f7f7a30c79c97f0b851c779a6ffb58c3608adbb","translation":"覚えてると思う……恋人はいないって言ってたよね？"}
+{"id":"sharedassets0.assets:9048:dialogueText","source_sha256":"a4039e2e2cd3a3be27c573ea4d049ba989deab0d3fb24debdc98f5cfff9368c7","translation":"うーん……俺の体にどんな厄介事が起きるかも分からないのに、誰かを紹介してもらうのはどうかな。"}
+{"id":"sharedassets0.assets:9418:dialogueText","source_sha256":"4449f7fed3e3fabce9519c1e014351c111feb81099fdab94f0b71ed63a75c077","translation":"それもそうね。残念だわ。あなた、こんなにいい子なんだもの。リリーにはもったいないくらいよ。"}
+{"id":"sharedassets0.assets:10287:dialogueText","source_sha256":"378056aa58f2328e86fc3400034677eeb9882f6253eb00610bc432d4ed30ee36","translation":"へへ、ありがとう、ジジ。そう言ってもらえるとうれしいよ。<page>\nじゃ、もう入るね。おやすみ。"}
+{"id":"sharedassets0.assets:6709:dialogueText","source_sha256":"91ecf12cf859e3de6c4de34a6a0385f4ca00889426f24b1549256615c8a4c74d","translation":"あはは……どうかな……まあ、そのうち！"}
+{"id":"sharedassets0.assets:3359:dialogueText","source_sha256":"57f483629aee623a0d16497607d940b2a67b2ea5d3d216b5ee71539a6e8010fa","translation":"<music=none>おやすみ、色男！"}
+{"id":"sharedassets0.assets:3161:dialogueText","source_sha256":"867c088d939306b7fc6092248c59376acfa79a1f41a3768586cb778eb3e6e5c6","translation":"本当よ！　あなたみたいな人と付き合えたら、リリーは幸せよ！"}
+{"id":"sharedassets0.assets:2061:dialogueText","source_sha256":"8148b4c8574043c4fdf212cbf705fffe3b11ffb72694cced8734181f2c01c9bc","translation":"分かったわ。でも、そのうち聞かせてもらうからね、お兄さん！"}
+{"id":"sharedassets0.assets:5250:dialogueText","source_sha256":"d625f1ea98d1cccaa811ed50c8598395316a321109cc49317f85027e3f51b9ec","translation":"分かった。じゃあ、おやすみ、ジジ。"}
+{"id":"sharedassets0.assets:10748:dialogueText","source_sha256":"a747363a49af1993207a3ef8518869e6f64f9609e295ecfe2f22b3f736901ac6","translation":"<hide=gigi><position=center,0>やっと部屋に入って、ひと息つこうとしたところで……。"}
+{"id":"sharedassets0.assets:10843:dialogueText","source_sha256":"875684cb3130016574408b62a2a21d79c2501581a4deafa9249c9eddc241b1ad","translation":"<show=dana><emotion=talking>やっとか。いつまで居座るのかと思ったわ。"}
+{"id":"sharedassets0.assets:3964:dialogueText","source_sha256":"629bb19ea8198e5be25fcaaea9dfd4a6a5235e733c3468966329abc55f9c2ede","translation":"<music=marchofthespoons>なんだよ！？"}
+{"id":"sharedassets0.assets:5491:dialogueText","source_sha256":"1b1b01638fc729430f6ef6ac1aed18a2a397764a8ea661c4de79e4393de279bc","translation":"監視されてること、もう忘れたの？"}
+{"id":"sharedassets0.assets:1524:dialogueText","source_sha256":"3d7d5db8e69e81807df9d0fe67648a855c910d0f2c346b0c498d82f5a7ab830e","translation":"保護の間違いだろ？"}
+{"id":"sharedassets0.assets:7220:dialogueText","source_sha256":"27b26b372badd0e4f65d03b17f5c57c4eca2f32dd48b258e1afdec71dc5ca658","translation":"……どっちでもいいわよ、犯罪者。"}
+{"id":"sharedassets0.assets:2409:dialogueText","source_sha256":"216a1677af0cc5465eff40055d7c8ef450ca71fa592eacd7da15092ee9661ced","translation":"誰が俺の部屋に入れたんだよ？　違法だろ。"}
+{"id":"sharedassets0.assets:4082:dialogueText","source_sha256":"9975adc27a8f81fe70efec7e79937fcdd8f035ad8c77b28451ed626cf6ea0ba2","translation":"管理人に開けてもらったわ。令状もある。郵便物に写しが入ってるはずだけど、確認してないの？ "}
+{"id":"sharedassets0.assets:8954:dialogueText","source_sha256":"3c73b1170b2f18af346bf6f0d9200de8c33ce47a970a35495980ed2100e8419e","translation":"……腕いっぱいに抱えてる未開封の郵便物が見えないのか？ "}
+{"id":"sharedassets0.assets:3386:dialogueText","source_sha256":"4d7b3d6dcf54bdf3de81f9dab51a7d168fbecf62acdef3241d04e28fbe88aa2d","translation":"だったらさっさと開けなさいよ、ぐず。"}
+{"id":"sharedassets0.assets:10071:dialogueText","source_sha256":"3e8bf4f1020c9e58935c99b9bdd5971076e7650267fb47929c0e6e419ed270d4","translation":"分かった。あんたが出てったらな。"}
+{"id":"sharedassets0.assets:7804:dialogueText","source_sha256":"027387c57792a5469fc56c517493be3778aeeb3641579e2c24113408c4ca8262","translation":"できるものならそうしたいわよ。あんたを見張りなしにするわけにいかないの。 "}
+{"id":"sharedassets0.assets:7566:dialogueText","source_sha256":"1b98f455991d933ea4b857a39b438f736a6c2ff24402667449eea3312558f3d8","translation":"それで家の中まで上がり込む必要があるのか？ "}
+{"id":"sharedassets0.assets:6760:dialogueText","source_sha256":"ca7189b393a99ef18b1f2e2b0e9e11f91165fd8948d33dfc16f5078b7696df2e","translation":"外で待っててもいいけど、あんたが窓から逃げ出したらどうするの？<page>\nそれか万が一、あんたが犯人じゃないとして、誰かが窓から入ってくるかもしれない。私が中にいるほうが、あんたも安全よ。"}
+{"id":"sharedassets0.assets:6760:choices[0].choiceText","source_sha256":"ecdf82aad3a42c0a13115887c4f498c3b5fc940e6a62d0f334cbceeac41bdc40","translation":"絶対に駄目だ"}
+{"id":"sharedassets0.assets:6760:choices[1].choiceText","source_sha256":"cf49185f3776216083695418d1fd6fa89f86c62ccd1c484e7f007650e26eeecb","translation":"……分かった"}
+{"id":"sharedassets0.assets:5376:dialogueText","source_sha256":"e17a91c2aa525581caa107ee977b702c4f24f4489d9e0d0a59bf645ed1cfd40b","translation":"絶対に駄目だ。ふざけんな。 "}
+{"id":"sharedassets0.assets:10692:dialogueText","source_sha256":"acad118c3e86fcc90c61a2dc599e0b5f7e3faaeefb63979501492a00128ca1b1","translation":"……分かったよ。だが、もてなしてもらえると思うな。あんたは職務を果たすために来たんだから、それだけにしてくれ。<page>\nあと、寝るのはソファだ。ベッドは譲らない。"}
+{"id":"sharedassets0.assets:10855:dialogueText","source_sha256":"402c8dc8223ba4bf99a8dbc0c6324c132e59d05d9b7e0455e55a59a227962b96","translation":"構わないわ。そっちが邪魔しなきゃ、こっちも邪魔しない。"}
+{"id":"sharedassets0.assets:9462:dialogueText","source_sha256":"695b038db47de4fd9989e7ffb5b191de9333b32034a33510cb99a967a2da8627","translation":"いいわ、外で待ってる。でも妙なまねをしたら、ただじゃ済まないわよ。"}
+{"id":"sharedassets0.assets:1136:dialogueText","source_sha256":"09c2f6f2ab746917fe52a09edcfadc44cbafd19e8c38ee5b365cb1ed673cdd39","translation":"好きにしろ、イカレ警官。"}
+{"id":"sharedassets0.assets:6547:dialogueText","source_sha256":"736da8b9e3e1ed1c921f588216bc3dc25da90dfae5920cde706b280b09b03ecf","translation":"<hide=dana><music=latenightradio>彼女がそっとしておいてくれたので、郵便物の山に手をつける。<page>\n令状も保護命令書も見つかった。ほかにも、今の状況に関する書類や詳しい説明が入っている。<page>\nこんな騒ぎの中では、数通の迷惑郵便にさえ日常を感じてほっとする。<page>\n手紙の一通は理学療法の日程を知らせるものだ。初回は明日。 <page>\nトレーナーの「ネリーナ」は、朝一番で来るようにとのことだ。"}
+{"id":"sharedassets0.assets:10841:dialogueText","source_sha256":"dc4e2f468c27e58353c1186fdf56ad87fb80f56dde0bedfa9b8f0e11960c3302","translation":"<settime=22>何時間かたつ。幸い、あのイカレ警官は干渉してこなかった。あなたは床につき、体を休める。 "}
+{"id":"sharedassets0.assets:6868:dialogueText","source_sha256":"a4caeffda92d943736967ec10e8c3e3dfd8504d9170e4e49d77fc839103f173d","translation":"枕に頭を預けると、何週間ぶりかで、すんなり心地よい眠りにつく。<page>\nやっぱり家はいい。"}
+{"id":"sharedassets0.assets:9930:dialogueText","source_sha256":"332619095f372feb0164e0ebb6296965f7108f3d03e5d5313a6ea1493d2c678c","translation":"<settime=6><setday=wednesday>目覚ましが鳴り、ジムへ行く支度を始める。"}
+{"id":"sharedassets0.assets:2269:dialogueText","source_sha256":"5a16f7ea1fcb7efbc8f016451133eec6490477823978fc51c9653b448da93890","translation":"家でシャワーを浴びてひげを剃るだけで、こんなに気分がいいとは思わなかった。"}
+{"id":"sharedassets0.assets:8214:dialogueText","source_sha256":"991f766c8864d628f4d15bd8b4bc476bf4fda807a9708c5e9b1a8f6b15bebec4","translation":"<music=none>居間に入ると、デイナが素っ裸でソファに寝そべっている。"}
+{"id":"sharedassets0.assets:8620:dialogueText","source_sha256":"fe49f55dfd99e801098da7b228e616d1d961f95eff7ec15cd51d9c1f089d5cd6","translation":"<music=marchofthespoons>お、おい、ちょっと！？"}
+{"id":"sharedassets0.assets:3392:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"ん？"}
+{"id":"sharedassets0.assets:1115:dialogueText","source_sha256":"2d0453437c94633a6d2895104771d339c262a884f1cf0e877f72060d4663a354","translation":"彼女は目を覚ますと、平然と立ち上がり、服を集めて着替える。あなたは目をそらした。"}
+{"id":"sharedassets0.assets:8076:dialogueText","source_sha256":"a975082d32d18b3c434a021bed03f73431e74bbfb8baf3b9289c845cc9c440c8","translation":"<show=dana><emotion=talking>おはよう。"}
+{"id":"sharedassets0.assets:2776:dialogueText","source_sha256":"b9e9f3fb4b64745026fce48163cc4771e8fd1c3453017e986b71b9c0c70d3ecb","translation":"おはよう！？　人んちのソファで何で裸で寝っ転がってんだよ！？"}
+{"id":"sharedassets0.assets:6385:dialogueText","source_sha256":"872768be0bec4e7a52cc99ef26b09267b3f6c07cd41d29822c2e87b335a795a4","translation":"寝てたのよ。バカなの？"}
+{"id":"sharedassets0.assets:7333:dialogueText","source_sha256":"bcd24540afcc8608c3460e24cff2519e976f1fbea62821679e7bd96797271491","translation":"ああもう！　そうじゃなくて、なんで<b><i>裸だったんだよ！？"}
+{"id":"sharedassets0.assets:8609:dialogueText","source_sha256":"4a95f041797c8d6caed4deb78bf6ba71356d413813c44953352ae0ef5db848e0","translation":"ああ。私、寝るときは裸なの。<page>\n何か問題ある？"}
+{"id":"sharedassets0.assets:8609:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"ある"}
+{"id":"sharedassets0.assets:8609:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"ない"}

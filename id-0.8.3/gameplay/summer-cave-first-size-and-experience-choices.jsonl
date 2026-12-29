@@ -1,0 +1,5 @@
+{"id":"resources.assets:3289:dialogueText","source_sha256":"e875daa6c0211bf587209adb1e4a6c944773fa8376337c677e18cb40747691b3","translation":"Buset, kamu bawa roket saku, Sob.<page>\nUdah pernah ada yang kesakitan gara-gara ini?"}
+{"id":"resources.assets:3289:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"resources.assets:3289:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"resources.assets:2497:dialogueText","source_sha256":"3770a74cb969c3de023a382e0cd42ef6ee51f2ac684550bd87bf0804324d94bb","translation":"Ada beberapa mantanku yang nggak tahan kalau posisinya tertentu..."}
+{"id":"resources.assets:2678:dialogueText","source_sha256":"1352a837affd2e7ed4d4c47b8a0cd2ec4c66576fb493519a709f2089a2f2fbc4","translation":"Sejauh ini belum ada yang ngeluh."}

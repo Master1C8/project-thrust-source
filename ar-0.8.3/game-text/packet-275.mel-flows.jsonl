@@ -1,0 +1,29 @@
+{"id":"sharedassets0.assets:2290:dialogueText","source_sha256":"69b52e840989fb6ddb9657ba85afa6b212efc15f3d686e2a29b8a5b1953d0a7e","translation":"آه، فهمت الآن."}
+{"id":"sharedassets0.assets:2474:dialogueText","source_sha256":"5a68a6e024b685c0eddb7c9110536466de813d89c72e4666f5f7425643eb1ad0","translation":" كنت مارًّا من هنا وأردت إلقاء التحيّة."}
+{"id":"sharedassets0.assets:2572:dialogueText","source_sha256":"ccf2b4baab481c27aea64f731d934bfe907763da4536894f7e46ab477ae1dd61","translation":"لا شيء يُذكر. قلت لعلّي أنجز بعض العمل اليوم. "}
+{"id":"sharedassets0.assets:2579:dialogueText","source_sha256":"25204b588c5bbcea3b7f2ea30724762e0f8f489cc732c5b4ddef423d39033d0b","translation":"آه، حسنًا إذًا. أخبرني إن احتجت إلى أيّ شيء.<page>\n<emotion=hungry>... وأعني <i>أيّ شيء.</i>"}
+{"id":"sharedassets0.assets:2702:dialogueText","source_sha256":"b79492a7898ac68dcb58a1ebf187eb42d5a59fb1592bd25c9c770d727e2d8991","translation":"لا اعتراض لديّ على ذلك. إلى أين؟"}
+{"id":"sharedassets0.assets:3097:dialogueText","source_sha256":"e9c295ca871e749e3aa0af6f20ad94b394ea5a165cefc2d8bf063313b3eda8d9","translation":"مهلًا، ما سبب هذا فجأةً؟"}
+{"id":"sharedassets0.assets:3167:dialogueText","source_sha256":"3f1f3a4f206ecd2bae6a7d869c63990adec5b822576503444900efe18bb8e158","translation":"يا إلهي، يبدو أنهما ممتلئتان عن آخرهما... أنا، آه... أظنّ أنني أستطيع مساعدتك في ذلك..."}
+{"id":"sharedassets0.assets:3234:dialogueText","source_sha256":"d6b200295bb5c45ddf7ba56cc9b398d83c904fb3febb7083e1a62f8d8921fdcd","translation":"<emotion=nervous>آه. حسنًا، أمم. آسفة. حسنًا، طاب يومك. "}
+{"id":"sharedassets0.assets:3799:dialogueText","source_sha256":"8f18e9eb0522238c6beecd968469ac112460a48527c5f603f82f9b2edf575671","translation":"تتأمّل فكرة المرح مع هذه الأرنبة الظريفة على «الغداء» كل يوم، ولا يخطر ببالك أيّ مانع.<page>\nثمّ إن خصيتيك تؤلمانك الآن، وسترحّب بأيّ مساعدة."}
+{"id":"sharedassets0.assets:5469:dialogueText","source_sha256":"9e2a8b2299a47a6e4f0a3fa7c4c0579fc5da888f69500026190d78f71caaf5e5","translation":"<ov=hungry>... أتريد أن نمرح قليلًا؟"}
+{"id":"sharedassets0.assets:5469:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"وافق"}
+{"id":"sharedassets0.assets:5469:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"وافق"}
+{"id":"sharedassets0.assets:5469:choices[2].choiceText","source_sha256":"2ac741e6203af759f29fdc95ae7a83ed1aa88fc199ee30fdf11e88e1446c7882","translation":"ربّما لاحقًا"}
+{"id":"sharedassets0.assets:5469:choices[3].choiceText","source_sha256":"7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d","translation":"ارفض (بلطف)"}
+{"id":"sharedassets0.assets:5469:choices[4].choiceText","source_sha256":"25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472","translation":"ارفض (بحزم)"}
+{"id":"sharedassets0.assets:5469:choices[5].choiceText","source_sha256":"289aff12b04274cb04b8f7dbf486ba8b3528c6fd16b60b9a31d31ce23b339236","translation":"استفسر"}
+{"id":"sharedassets0.assets:6474:dialogueText","source_sha256":"8ba68aabf8cd4f9970abdc31c06a1b29965e8539a931fb92d0a752921740aea1","translation":"يا لك من مجتهد. لعلّك تحتاج إلى استراحة..."}
+{"id":"sharedassets0.assets:6899:dialogueText","source_sha256":"df4a938845e89f4d66c41f177fbee2ca4d9beefd957c064c0137c598a73b0a4d","translation":"حسنًا، تورّمت خصيتاي وصارتا بحجم كرتَي بيسبول... وصار المشي صعبًا بعض الشيء. قال الأطباء إن الأمر لا يدعو للقلق، ما دمت، آه... <i>أروّح</i> عن نفسي بانتظام.<page>هذا هو الأثر الجانبيّ الرئيسيّ للمصل... لكن على ما أظنّ أنه يتماشى مع الغرض منه.<page>\nبصراحة، تزعجانني قليلًا الآن."}
+{"id":"sharedassets0.assets:7569:dialogueText","source_sha256":"c40a9a71942173dd65b08e47f2faeb2bc169e847b4d98b078cd05d11941fd35c","translation":"... لا أظنّ أنني أرتاح للحديث عن هذا. إلى اللقاء."}
+{"id":"sharedassets0.assets:7665:dialogueText","source_sha256":"74b146e56ec912db7975ad3692b63b447c8419d53a7e317a1d1658c5fb48473a","translation":"آآه... ربّما في وقت آخر. شكرًا على كلّ حال. "}
+{"id":"sharedassets0.assets:8002:dialogueText","source_sha256":"0858448c5452e5b9c377f7ea9a7fe83869774a4e8d025ba9a86c04eaf62dd3b0","translation":"كنت أبحث عن بريدجيت. هل رأيتِها؟"}
+{"id":"sharedassets0.assets:8497:dialogueText","source_sha256":"b9ea6e167db8bc1a2302abac3dbc299a578b8d54c75b60ad0831db4de62eb17c","translation":"أجل بالتأكيد، هيّا بنا."}
+{"id":"sharedassets0.assets:9032:dialogueText","source_sha256":"651e50e6c19b27cdd68b2e9327e3d3558ff462090752f9961cd08b17cbd15e18","translation":"حسنًا، بصراحة، لفتَّ نظري منذ اللحظة التي دخلت فيها أول مرّة.<page>\n... والعمل هنا مملّ جدًّا في العادة.<page>\nفقلت لنفسي لم لا نُمضِ الوقت ونمرح قليلًا؟ اعتبره... «غداءً»؟"}
+{"id":"sharedassets0.assets:9032:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"وافق"}
+{"id":"sharedassets0.assets:9032:choices[1].choiceText","source_sha256":"7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d","translation":"ارفض (بلطف)"}
+{"id":"sharedassets0.assets:9032:choices[2].choiceText","source_sha256":"25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472","translation":"ارفض (بحزم)"}
+{"id":"sharedassets0.assets:10053:dialogueText","source_sha256":"da8f11941afef3a5667a18fa4f85bc45076fddcae2b87c5e09e76cc95fe1681c","translation":"آآه... ربّما من الأفضل ألّا أخوض في التفاصيل. "}
+{"id":"sharedassets0.assets:10381:dialogueText","source_sha256":"fce46b6a174ce3b18cc88d2f2e1821aae9dcf3110631a073a750b7eabbc008df","translation":"لا شكر على واجب. أخبرني فحسب متى احتجت إلى «التنفيس عن بعض التوتّر». "}
+{"id":"sharedassets0.assets:10720:dialogueText","source_sha256":"d995afdfbca2ec3f55af32c10846d3db60098d809dd25b86db214f35a69091fc","translation":"<ov=hungry>ترمقك بنظرة ماكرة وتشير نحو دورات المياه."}

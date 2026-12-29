@@ -1,0 +1,19 @@
+{"id":"sharedassets0.assets:10641:dialogueText","source_sha256":"9bd9c853bb5aa8ad703c71f471937b049f45d8d5e143475ca3546241a5aced62","translation":"<ov=faceaway><emotion=faceaway><show=emma,center>Kamu menghampiri Emma yang sedang memeriksa beberapa sampel."}
+{"id":"sharedassets0.assets:5595:dialogueText","source_sha256":"9e1923cd9e384728a394c23728c6d4c39a3e7fa92a7fc4e668c4c92349578a32","translation":"Oh, hai (you)."}
+{"id":"sharedassets0.assets:3017:dialogueText","source_sha256":"09d0c7745650cd0631d6845945acf0f978315775f0a7fa5f2e57510ebffffe56","translation":"<ov=none><emotion=talking>Ada apa?"}
+{"id":"sharedassets0.assets:3017:choices[0].choiceText","source_sha256":"b68093363dd9f7beba9e52d9c07d4b8ed2b6357dcac135e82b8eceeb960398dd","translation":"Cuma menyapa"}
+{"id":"sharedassets0.assets:3017:choices[1].choiceText","source_sha256":"2c51fe46d568f60a306f111a7568078e570cda49bab5387547ea7f29e10a3e3a","translation":"Tawarkan bantuan"}
+{"id":"sharedassets0.assets:3017:choices[2].choiceText","source_sha256":"e286e8448ff74dbcb051ed981efeaa40e92fceda5d5eb6f654ace7bced79cff4","translation":"Soal keberadaan Emma"}
+{"id":"sharedassets0.assets:3017:choices[3].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Beri bunga"}
+{"id":"sharedassets0.assets:3017:choices[4].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Beri kue kering"}
+{"id":"sharedassets0.assets:3017:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Beri lilin"}
+{"id":"sharedassets0.assets:6504:dialogueText","source_sha256":"8c9ebf548447455929960d9092a4ea0ef5146e183efe106abdb395d0bf1b09ad","translation":"Aku cuma mampir buat menyapa."}
+{"id":"sharedassets0.assets:8835:dialogueText","source_sha256":"d08e11aec0217a3c5c37830cd86ff365f1481d9a5bca30740bc0e19b317a069c","translation":"Jangan buang-buang waktuku."}
+{"id":"sharedassets0.assets:3454:dialogueText","source_sha256":"8c9ebf548447455929960d9092a4ea0ef5146e183efe106abdb395d0bf1b09ad","translation":"Aku cuma mampir buat menyapa."}
+{"id":"sharedassets0.assets:7078:dialogueText","source_sha256":"35e6aa7d7343faa307b6d6ba8de5db496cd2a7ffbc7db56d016309979d32df5e","translation":"<emotion=smile>Makasih.<page>\n<emotion=talking>Tapi aku harus lanjut mengerjakan formula ini..."}
+{"id":"sharedassets0.assets:4600:dialogueText","source_sha256":"7429a025612dfef41356a38ca5ab877b04844a61e9a78a7b73150e8fd6af7632","translation":"Perlu bantuan?"}
+{"id":"sharedassets0.assets:4331:dialogueText","source_sha256":"ef93f4e0ee86ca4e3447bb8807e2c89c0b97cf81704ffb5d092209420be50f54","translation":"Kalau dari kamu, nggak."}
+{"id":"sharedassets0.assets:4019:dialogueText","source_sha256":"19ea178a9a8e97a8cd72c25443e7403d5ae3f30348fdea5fd5d77f4b912c77b3","translation":"<ov=faceaway>Dia berpaling dan kembali memeriksa sampelnya."}
+{"id":"sharedassets0.assets:6644:dialogueText","source_sha256":"34258cb7b41e740d021d955b7c7fd91e413bb0e6d24f1ab6a90272958b77e959","translation":"<emotion=nervous>Nggak... maksudku...<page>\nAku ingin coba mengerjakannya sendiri."}
+{"id":"sharedassets0.assets:2233:dialogueText","source_sha256":"2a0699ce471d99356cdabeb852a872a105c8449c8a0103aaad3f623c9323d8c9","translation":"Oh, iya, oke."}
+{"id":"sharedassets0.assets:8435:dialogueText","source_sha256":"9cdbd37f437c43526fb1b6f478d3c12ceff5e0958c5baefbd09f805bad149d90","translation":"Dia kembali berkonsentrasi pada pekerjaannya."}

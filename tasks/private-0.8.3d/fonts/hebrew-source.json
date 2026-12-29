@@ -1,0 +1,9 @@
+{
+  "license": "OFL-1.1",
+  "inputs": {
+    "NotoSansHebrew-Regular.ttf": {
+      "sha256": "a7fa16fffb27bedb060a0866267c29e9859aeb9c21cc33f5b3aaf6eb062eca85",
+      "source": "https://github.com/notofonts/noto-fonts/blob/7a41a64960ca4203314aae5ca195c833d2ed9f62/hinted/ttf/NotoSansHebrew/NotoSansHebrew-Regular.ttf"
+    }
+  }
+}

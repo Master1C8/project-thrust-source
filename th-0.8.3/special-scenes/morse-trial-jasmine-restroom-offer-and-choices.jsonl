@@ -1,0 +1,19 @@
+{"id":"sharedassets0.assets:7876:dialogueText","source_sha256":"8229cf56c8b6c78d83ef47f2befbb6477cfea037e2e336823ebfc780a5a8559c","translation":"เฮ้อ... นั่นสินะ...<page>\n<ov=shocked>อ๊ะ!<page>\n<ov=none><exp=talking>ฉันคิดอะไรดี ๆ ออกแล้ว!"}
+{"id":"sharedassets0.assets:5765:dialogueText","source_sha256":"92edb3ce9c6fa04c52538e8cefbc363305edcd8c5a379078bfb6de2ec1820422","translation":"หือ?"}
+{"id":"sharedassets0.assets:6643:dialogueText","source_sha256":"80e00a66f7d29a55de455b76760de0aa7e91dda737dc59dbcdffaeb7c5e5e724","translation":"คุณลอง... <i>ช่วยฉัน </i>หน่อยสิ?<page>\nฉันต้องเสร็จก่อนถึงจะตั้งสมาธิกับคดีได้ คุณดูจะช่วยลงไม้ลงมือได้นะ... หรือจะใช้ลิ้นก็ได้"}
+{"id":"sharedassets0.assets:5267:dialogueText","source_sha256":"b6262f5e7637fe015e2fae4a0de6ec6739203a5cf7e04ca8377c8c607144cab0","translation":"เอ่อ... ดูเหมือนคุณจะได้ประโยชน์อยู่ฝ่ายเดียวเลยนะครับ<page>\nแล้วก็ผิดจริยธรรมด้วย คุณรู้ใช่<i>ไหมครับ</i>ว่าผมอยู่ฝ่ายจำเลย?"}
+{"id":"sharedassets0.assets:4366:choices[0].choiceText","source_sha256":"1066ad272125714b4edb59433859ead4279daddd56304daf20e02b2eaadc65ff","translation":"ขอมากกว่านี้"}
+{"id":"sharedassets0.assets:4366:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"ตกลง"}
+{"id":"sharedassets0.assets:4366:choices[2].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"ปฏิเสธ"}
+{"id":"sharedassets0.assets:4366:dialogueText","source_sha256":"98457b2e0a239e2476395e21128096a1e2253158135910ded1088caded0cb406","translation":"อ้อ จริงด้วย คุณอยู่ฝ่ายจำเลยนี่!<page>\nเอางี้สิ ให้ฉันขึ้นคร่อมหน้าคุณ แล้วฉันจะเบามือกับแดเนียลส์"}
+{"id":"sharedassets0.assets:6950:dialogueText","source_sha256":"9aa496a5aea5b52c21e6c4a88f756914c699265bdcb68b42ff527064ef209126","translation":"ไม่มีทาง ถอนฟ้องสิครับ แล้วผมจะทำให้"}
+{"id":"sharedassets0.assets:9720:dialogueText","source_sha256":"ce8fd230c8e09c8f58ca7bc84cfaede0ad2455a05b69702c5cc12f71304a1365","translation":"เอ่อ... ก็ได้ครับ"}
+{"id":"sharedassets0.assets:4736:dialogueText","source_sha256":"658033a7e710c2dc2dc7820ad09969dbf1e51d8b3848a0278ba92e4fcf91f823","translation":"ไม่เอาแล้ว ช่างแม่ง ผมไปละ"}
+{"id":"sharedassets0.assets:4502:dialogueText","source_sha256":"0fd29c7abb14a21d367ed52b7126199af704ad84ffde9b8007ba08f9c6f4416b","translation":"ฟังนะพ่อหนุ่ม ฉันต้องเสร็จก็เพื่อจะได้มีสมาธิกับคดีเท่านั้นแหละ<page>\nถ้าฉันจะยอมแพ้อยู่แล้วจะทำไปทำไม... ก็เว้นแต่ว่าจะได้ขึ้นคร่อมหน้าหล่อ ๆ"}
+{"id":"sharedassets0.assets:1176:dialogueText","source_sha256":"4a8395adedc0e891deb6c9e2a7ea2a1aa37013402590aad5d8e5076a065b93b8","translation":"เธอยิ้มมุมปากให้คุณ มือเลื่อนลงไปที่หว่างขา"}
+{"id":"sharedassets0.assets:9104:choices[0].choiceText","source_sha256":"9cf97915e720bf0a4ba614d63884c7012e8ec32ee784e47dce9ed7015978826d","translation":"ใช้ปากให้เธอ"}
+{"id":"sharedassets0.assets:9104:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"ออกไป"}
+{"id":"sharedassets0.assets:9104:dialogueText","source_sha256":"deea1b189bc29bfbca895e679fc64b8384ec8e18e7d657bfd57aaefa92b6d7fd","translation":"แล้วว่าไงล่ะ?"}
+{"id":"sharedassets0.assets:9157:dialogueText","source_sha256":"5d7d28ff268b1f12cee009dd8b2c23ee9648c14da8e8df1ae4e52dcd37d3e56b","translation":"<emotion=shocked>เดี๋ยวก่อน-"}
+{"id":"sharedassets0.assets:2812:dialogueText","source_sha256":"19ec663298ca70eefe764a916b93f2ab1d7a7f764b480982e21ec01c8330cf51","translation":"<hide=jasmine>คุณเดินปึงปังออกจากห้องน้ำ ไปหาห้องอื่นที่ไม่มีคนอยู่"}
+{"id":"sharedassets0.assets:5113:dialogueText","source_sha256":"31a2764938c6fbd43e6807a7644569fd478859fa73eeb12292bf9909f431c9cb","translation":"เสียเวลาไปพักหนึ่ง แต่ในที่สุดคุณก็หาห้องน้ำได้ พอเสร็จธุระแล้วจึงกลับไปที่ห้องพิจารณาคดี"}

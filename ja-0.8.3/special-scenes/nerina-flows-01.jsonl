@@ -1,0 +1,39 @@
+{"id": "sharedassets0.assets:8656:dialogueText", "source_sha256": "8c9ebf548447455929960d9092a4ea0ef5146e183efe106abdb395d0bf1b09ad", "translation": "ちょっと顔を出しに来ただけだよ。"}
+{"id": "sharedassets0.assets:6510:dialogueText", "source_sha256": "85e50080f21b01851f511f81423d2bc2b6cc0a4d25e3a69e0811f83c137265bf", "translation": "いいね！<page>\n汗を流したくなったら、声かけてよ。"}
+{"id": "sharedassets0.assets:10225:dialogueText", "source_sha256": "1527b4257797889bbefcf291e7dca9e3f563a30bacd7b93b741c0c6bc1ff2aec", "translation": "そうするよ！"}
+{"id": "sharedassets0.assets:1856:dialogueText", "source_sha256": "0af7568efb24f3be9bd82178323580563902a7f8f410520f321a8dab7fbaa62b", "translation": "もちろん。次は何をする？"}
+{"id": "sharedassets0.assets:1998:dialogueText", "source_sha256": "5becc2de246b3ac8721421cc94bad8094e4d97fd1ff7d7880f802a86d1566212", "translation": "もう大したことはしないよ、チャンプ。今じゃダッシュまでできるんだし、順調に回復してる。<page>\n<i>まーあ</i>、まだランニングマシンで走りたいなら、あたしは付き合うよ。<page>\nそのあとサウナに行くなら、なおさらね。 "}
+{"id": "sharedassets0.assets:6325:dialogueText", "source_sha256": "c2e9749dfbc71782f8df2aceba00b22e8406d31aae6d62d607f8ebdebf2a751c", "translation": "いつも通り有酸素運動して、そのあとサウナでちょっと楽しむ？"}
+{"id": "sharedassets0.assets:6325:choices[0].choiceText", "source_sha256": "ccfac97974178b0ec606e4cb4143fc7d64f40a67c983920da6797d9352890e36", "translation": "ランニングマシンを使う"}
+{"id": "sharedassets0.assets:6325:choices[1].choiceText", "source_sha256": "d9a18356e150a9df11be4144ede0bfd2e5dcaeb360f9256fcece2d036a97f8fd", "translation": "やめておく"}
+{"id": "sharedassets0.assets:10963:dialogueText", "source_sha256": "5b244937218be13a7a35fba9ba1af67e723684fc186a4621f6393846621f3872", "translation": "乗った。"}
+{"id": "sharedassets0.assets:2650:dialogueText", "source_sha256": "df4dccb8222764cbabd7b46e37f7610a92d86e203e5e804a8eed9dc00e5f4457", "translation": "二人でランニングマシンのところへ行き、ダッシュに設定する。"}
+{"id": "sharedassets0.assets:7614:dialogueText", "source_sha256": "0bf8f2b8cb41707a9bd79b01f673b0a8ebb2a63ddb8011e30b1524e73d24410c", "translation": "うーん……いきなりお楽しみのほうでもいいかなって。"}
+{"id": "sharedassets0.assets:2120:dialogueText", "source_sha256": "45f55096c40b20222200c18ac98030b88aaaff47b5ead440484743877eb1c61e", "translation": "いいね……次は有酸素運動を飛ばしてもいい？"}
+{"id": "sharedassets0.assets:8770:dialogueText", "source_sha256": "b9b8f3628e19d829300b5361c98fa6d01680433a85d912c2e7e6b69a4e55aed2", "translation": "うーん、いいよ。<i>次はね。</i>"}
+{"id": "sharedassets0.assets:2307:dialogueText", "source_sha256": "7bbdfb6bd1473bd63a9b24871d44ecb49e93d33b5666ee6bd772b71db462c500", "translation": "はいはい、分かったよ。<page>\nやろう！"}
+{"id": "sharedassets0.assets:9389:dialogueText", "source_sha256": "80154ce665c9ffc633a462577bafc7316b285dddb89210c7cbf712057de0cabb", "translation": "よし、順調だから次はジョギングね。<page>\n早歩きより体が上下に弾むから、痛みが出たらすぐに停止ボタンを叩いて。"}
+{"id": "sharedassets0.assets:11005:dialogueText", "source_sha256": "1ac0359cdd906f504c0c15c59a4619df351be70124077c6911b1b7a963b37c30", "translation": "よし、分かった。やろう。 "}
+{"id": "sharedassets0.assets:8644:dialogueText", "source_sha256": "39ff64ef8fcab0a8001b67c6b24019c525159fd72628a731d6c45043758f9da7", "translation": "二人でランニングマシンまで歩いていくと、ネリーナがジョギングに設定する。"}
+{"id": "sharedassets0.assets:9777:dialogueText", "source_sha256": "8e0252d70ecd46839aad49274e003441bcd1b3de094d7aa3a9b1878cfbfe0b21", "translation": "次は早歩き！"}
+{"id": "sharedassets0.assets:2341:dialogueText", "source_sha256": "c8df3bd76bfd3ee533dad98d90b7f7fc8d39d12487b6dabe740267f068e75f95", "translation": "次は普通の速さで歩くよ。"}
+{"id": "sharedassets0.assets:7867:dialogueText", "source_sha256": "db05ee7030469dcd0a35a5c125ec1b9ab9d3cc1301d540a2771a33437ee2e80a", "translation": "前はトラックをゆっくり歩いたけど、最近は地元のマラソンチームがずっと使っててさ……<page>\nランニングマシンに移ろう。"}
+{"id": "sharedassets0.assets:4197:dialogueText", "source_sha256": "5da7ad5f1406731971907020c780f3c834a266c78a425a5fdd1044b9905c9cc7", "translation": "えっ？　本当に？"}
+{"id": "sharedassets0.assets:3520:dialogueText", "source_sha256": "84d7084f1e6d33c9c27c84f1183a98b7ba334f0789b595e7eaf121bca1f615ad", "translation": "もちろん。 <page>\n意外とカロリーを消費するし、これをこなせたら、ジョギングやダッシュみたいな速いペースにも進めるよ。 <page>\nそれに、終わった頃には体が張ってサウナに入りたくなるはず。頑張った甲斐はあるって、約束する。"}
+{"id": "sharedassets0.assets:4630:dialogueText", "source_sha256": "55491cab02a62d409f3d324828395be5d0944449db64e6bec8a7e285625f233d", "translation": "うーん……まあ、分かったよ。 "}
+{"id": "sharedassets0.assets:1126:dialogueText", "source_sha256": "e05d15a078d0d97e83bc0eaa52d63278b0ffea884a0e2174ec1385d60f5fbebe", "translation": "二人でランニングマシンまで歩いていくと、ネリーナが早歩きに設定する。"}
+{"id": "sharedassets0.assets:7987:dialogueText", "source_sha256": "8fd5d5d85733005bef03f257e48ce7db68e617c494cb2f0a0657bd24d6bee5b7", "translation": "ずいぶんゆっくり進めるんだな。"}
+{"id": "sharedassets0.assets:3371:dialogueText", "source_sha256": "d437c7dfb301f6deb4f59c2ab8db17d7ab8a09ca68f9224980484f6a24c7e2b3", "translation": "そうだよ！<page>\nまだ無理は禁物。限界を超えられそうな気がするからって、ケガなんかさせないよ。<page>\nあたしの仕事は君を回復させること。そのためにはまず、治りかけの筋肉をまた痛めないようにするの。"}
+{"id": "sharedassets0.assets:3840:dialogueText", "source_sha256": "a31a0b3df6d3606c792720f03af67cfdc21610ae650abf35cda2a961d2431f47", "translation": "彼女は軽々と頭に手を伸ばし、髪をくしゃくしゃにする。 "}
+{"id": "sharedassets0.assets:3840:choices[0].choiceText", "source_sha256": "32a83b18619a1e52758769959d5fe86d5680085cc12df649b4d458c4d007c150", "translation": "本気で抗議する"}
+{"id": "sharedassets0.assets:3840:choices[1].choiceText", "source_sha256": "26fa7f3501baad1462317001daa7e7ce8789563884766aa8286a2c4dddbcd022", "translation": "冗談っぽく抗議する"}
+{"id": "sharedassets0.assets:3840:choices[2].choiceText", "source_sha256": "1b60bd728f8a4b93f5577e6ebf12d98be31d88398c01d454e14782cac97f82a6", "translation": "その手に頭を預ける"}
+{"id": "sharedassets0.assets:10901:dialogueText", "source_sha256": "b1389f49b1398b6e4ca9ed8a99944a3354674d02698c7be3ec3c672f40a32b9f", "translation": "目を閉じて笑みを浮かべると、それを見た彼女は撫で続ける。 "}
+{"id": "sharedassets0.assets:8048:dialogueText", "source_sha256": "7961e65d976ef3b155fe86bd71f2dee461fc2752a303cc0ff47f91b49d0548d8", "translation": "ああ、<i>ほんっとに</i>いい子だねえ～！<page>\n行こうか、チャンプ。"}
+{"id": "sharedassets0.assets:7746:dialogueText", "source_sha256": "1ec45cea61cf2a67211f252ff9a9ad8350aa35e5967d4deb3bdfced7bc617738", "translation": "二人でランニングマシンまで歩いていくと、ネリーナが通常の歩行速度に設定する。"}
+{"id": "sharedassets0.assets:10328:dialogueText", "source_sha256": "1612884625286860320efd3adde50af8d4a77fd36814baef3a51ac6e174257e3", "translation": "彼女はくすっと笑って手を止める。 "}
+{"id": "sharedassets0.assets:1061:dialogueText", "source_sha256": "47341136e71e004b217402e47f201443ab70a2bae8a142a049a3bcf78286c42e", "translation": "おい、やめろよ！"}
+{"id": "sharedassets0.assets:4591:dialogueText", "source_sha256": "0c63052537701eafaed5657a9c31751e2b98e507dfa25fedede0e25d29c1a3ae", "translation": "ごめんね、チャンプ。人間の髪、<i>だーい好き</i>なんだ。<page>\n触ると気持ちいいし、君の髪は特にいいね！"}
+{"id": "sharedassets0.assets:4865:dialogueText", "source_sha256": "a83888fcaaf2ef5fd70bd257f962c009cfabf4425d8dcb7e9f17e4698d3d8c09", "translation": "あー、ありがと……でいいのかな。 <page>\nええと……じゃあ、始めようか。"}
+{"id": "sharedassets0.assets:4550:dialogueText", "source_sha256": "663428da43c555fa6e6710bd3b82151e22c55ffae3aa28a2124f36c2b03a2403", "translation": "体格差のある彼女の手をどかすには、力ずくで押しのけるしかなかった。 "}
+{"id": "sharedassets0.assets:3415:dialogueText", "source_sha256": "20929490180140c679238da5b5870dad42a0bcb7feac19f937187d7598f913ea", "translation": "やめてくれ。"}

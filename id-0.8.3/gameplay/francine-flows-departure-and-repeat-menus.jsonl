@@ -1,0 +1,13 @@
+{"id":"sharedassets0.assets:6978:dialogueText","source_sha256":"079c017e170b06794f5d0d34837145df8430227b01fea9b5219115d4743ea5ec","translation":"<hide=francine>Dia mengangguk kepadamu, lalu beringsut pergi mencari calon pendaftar lain. "}
+{"id":"sharedassets0.assets:1074:dialogueText","source_sha256":"c957f9c306d7ccfbaf21d930415cbeac26c1cf972798e610e4a73b7105c51d1a","translation":"<ov=none><emotion=talking>Halo!<page>\nAda yang bisa TheraSci bantu hari ini?"}
+{"id":"sharedassets0.assets:1074:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"Soal Bilik"}
+{"id":"sharedassets0.assets:1074:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"Soal Francine"}
+{"id":"sharedassets0.assets:1074:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Nggak Jadi"}
+{"id":"sharedassets0.assets:3009:dialogueText","source_sha256":"1f830cf45b132a886384a8b358a14a20e2de07687aa2acc0f17357927ebbfd41","translation":"Huh... kamu lagi.<page>\nMau apa?"}
+{"id":"sharedassets0.assets:3009:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"Soal Bilik"}
+{"id":"sharedassets0.assets:3009:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"Soal Francine"}
+{"id":"sharedassets0.assets:3009:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Nggak Jadi"}
+{"id":"sharedassets0.assets:7195:dialogueText","source_sha256":"76c9486182d546633de70023001a175e2e07a70d18ef700207be23e437d43b8f","translation":"<ov=none><emotion=talking>Oh... hai, (you).<page>\nAda yang bisa kubantu?"}
+{"id":"sharedassets0.assets:7195:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"Soal Bilik"}
+{"id":"sharedassets0.assets:7195:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"Soal Francine"}
+{"id":"sharedassets0.assets:7195:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Nggak Jadi"}

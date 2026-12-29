@@ -1,0 +1,9 @@
+{"id":"sharedassets0.assets:3382:dialogueText","source_sha256":"774556a1392096389803097a975ffcaa7dda48ebbd3ae4b8183bf3787e56cc03","translation":"Kamu mengembalikan papan jepit itu, lalu dia memutar bola matanya."}
+{"id":"sharedassets0.assets:2058:dialogueText","source_sha256":"ec22f5b1240375033ec40b4ba70ec7c5fe0ce0201e11eff719b0ff76f8b4bf2c","translation":"Kamu mengembalikan papan jepit itu, dan dia membalasnya dengan senyum lebar."}
+{"id":"sharedassets0.assets:1147:dialogueText","source_sha256":"757dd75dca1ed1d40043e47bed4e9c59233524c94de2c678bfda5df17ad34121","translation":"Hei, Francine, apa kabar?"}
+{"id":"sharedassets0.assets:8935:dialogueText","source_sha256":"1c8d251739116e0a021c52fddbb8ce8d9d23812356ec2de3b1fe4b2a8e44892b","translation":"...Saya tidak mau membicarakan itu dengan Anda.<page>\nSemoga hari Anda menyenangkan."}
+{"id":"sharedassets0.assets:10529:dialogueText","source_sha256":"8acd3d21a9bd854b1b6a2023b6796991ec0c31d9a77c0ce3089ebe156659f843","translation":"<emotion=shocked,francine>Dia sontak kaku, kaget ditanya langsung seperti itu. "}
+{"id":"sharedassets0.assets:1330:dialogueText","source_sha256":"fd9bbcb99a6a83c58df8eb63dfa1d9c522b1db9918034feb920a21d700d16a9c","translation":"<ov=shy>Oh, eh, aku... aku baik-baik saja.<page>\nKamu, eh... mau pakai bilik hari ini?"}
+{"id":"sharedassets0.assets:1330:choices[0].choiceText","source_sha256":"23db860e293a4d6611a979ea24b4c4946b48628749ea5daff37f57d5924775a6","translation":"Ya (Vulgar)"}
+{"id":"sharedassets0.assets:1330:choices[1].choiceText","source_sha256":"908af9f65e435ff45f31320f2f56faccf3522e44f633764bf500f3f6f44be192","translation":"Ya (Sopan)"}
+{"id":"sharedassets0.assets:1330:choices[2].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}

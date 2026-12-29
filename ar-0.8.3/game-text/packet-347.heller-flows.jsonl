@@ -1,0 +1,24 @@
+{"id":"sharedassets0.assets:1889:dialogueText","source_sha256":"b522cbb6463e117a4af9b9eb85d717f4f39fb1393e1900d6572896598622e0fc","translation":"همم... لاحقًا، عليّ أن أنتهي من بعض الأمور أولاً."}
+{"id":"sharedassets0.assets:2648:dialogueText","source_sha256":"1fa2ec27cdc7429c032d2632712027d2e3fd7037f4dc31e19840348b6d28ac42","translation":"<i>*يتنهّد بارتياح!*</i>"}
+{"id":"sharedassets0.assets:2915:dialogueText","source_sha256":"1e2925306438250a8d891b06d674033b1a813e7099e30b20300ce90556301465","translation":"آه... نعم، على ما أظن؟"}
+{"id":"sharedassets0.assets:3367:dialogueText","source_sha256":"249bf0fda0fd379f57bc5be33aac66a05681c2d225d261c41dea10a9ea474ece","translation":"ماذا لو...<page>\nماذا لو استطعتُ إدخالك من دون أن يلاحظ؟"}
+{"id":"sharedassets0.assets:3557:dialogueText","source_sha256":"b630349dee78c836385a7dfc57d3ffb816c7ebf42b956a4e02f6dcdbdf3ec253","translation":"<hide=heller>تترك هيلر وتتجه إلى باب مارتن، فتطرقه وتنتظر أن يفتح لك الرجل المشاكس.<page>\n<show=martin>بعد لحظة، يفتح مارتن الباب عابسًا كعادته."}
+{"id":"sharedassets0.assets:4079:dialogueText","source_sha256":"d472c1c759cf9e7a46be061a2e622a0c495eff67bdf1c18e077b37e6a90451f0","translation":"آه، يا للورطة... هيا بنا..."}
+{"id":"sharedassets0.assets:4211:dialogueText","source_sha256":"778b7aa1208a5322ccd06f3ed96668a16671e9548c59b7503b0d035a4b83e452","translation":"اسمع، أظن أنني جاهز للتحرّي بشأن مورس. وأنت؟"}
+{"id":"sharedassets0.assets:6338:dialogueText","source_sha256":"fa9e1c6e7ea51321ffd296810d2c79fb2f46178f2ce78723b6713b42b5acc524","translation":"<hide=martin>يرجع مارتن إلى الداخل ويغلق الباب بعنف."}
+{"id":"sharedassets0.assets:7776:dialogueText","source_sha256":"e7339f3c112ba698a3a784b8a123489922a664a2d04d594c2a0cfdc49de26bdd","translation":"اتفقنا."}
+{"id":"sharedassets0.assets:7946:dialogueText","source_sha256":"1f3c7522ae8e81943ad854a37ddc194cf31167c77b36f5fb19541851dea363cb","translation":"...اللعنة!<page>\nكفّ عن إضاعة وقتي!"}
+{"id":"sharedassets0.assets:8132:dialogueText","source_sha256":"2fb4d8b2de700b9543fcf4ada85ea98fec64cdd47b7aaa127a59e9fd13a9ef23","translation":"حسنًا... حسنًا، اتفقنا.<page>\nمتى سنفعل ذلك؟"}
+{"id":"sharedassets0.assets:8132:choices[0].choiceText","source_sha256":"fe18013d93d22f4f2a70344d30c00fe62d2ef29189ae5d25ccbda81fbd9c92b0","translation":"الآن"}
+{"id":"sharedassets0.assets:8132:choices[1].choiceText","source_sha256":"73b6e48a1b552d112502d37a7b7870436efc5ea1de0bca58ccf12d6ae15d3a0c","translation":"لاحقًا"}
+{"id":"sharedassets0.assets:8241:dialogueText","source_sha256":"2c33dcef91e066247cc05cc403f99dcf572e5bb8f45656fec462270e689916b6","translation":"جيّد."}
+{"id":"sharedassets0.assets:8254:dialogueText","source_sha256":"4a85019fa44ab0bc57d7da405241724787ea0c4937d23ef50c354134fc68c387","translation":"هل عليّ أن أذكّرك بما ستفعله دانا إن لم تساعدني؟"}
+{"id":"sharedassets0.assets:8266:dialogueText","source_sha256":"39a1743c70a4b5416f9e818bb4085eed583ca75ae9f8f0eb375d105b8ff43654","translation":"<emotion=standing>....<page>\n<emotion=talking>مستحيل قطعًا."}
+{"id":"sharedassets0.assets:8660:dialogueText","source_sha256":"0573ff3e1b0e0759c400f0ba14ca2bf03a65547666f5351579b93d7d6733496d","translation":"<ov=nervous><i>*يبتلع ريقه*</i>"}
+{"id":"sharedassets0.assets:9890:dialogueText","source_sha256":"c69d153193d05d0abf690139670260ec72a245199efe29540e0145220837787a","translation":"سأكلّمك لاحقًا."}
+{"id":"sharedassets0.assets:9939:dialogueText","source_sha256":"b82db50c1261fa0c9d6375e055902822887d8196275aed5c46acbd0def9db6e0","translation":"ثم إن مارتن وغد. ولو كانت الحقيقة تهمّه فعلاً، لصارحنا."}
+{"id":"sharedassets0.assets:9987:dialogueText","source_sha256":"0d20135c4d43412379b418870cb8c155a210b2a69025856c45b5f3897d6f2b8c","translation":"انتظر هنا، وحين ترى أن الفرصة سانحة، ادخل."}
+{"id":"sharedassets0.assets:10173:dialogueText","source_sha256":"04ecebed4994ca34e7222f3675d0fde7014b9b24c7253b65a77c2001e893d7e9","translation":"لنذهب الآن."}
+{"id":"sharedassets0.assets:10177:dialogueText","source_sha256":"efd3633c97cde00bb218a88abae0aeb93f3ad99960a7ed52a495b37455aa63cc","translation":"همم... سأشغله أنا، وتدخل أنت.<page>\nانتبه لأيّ شيء قد يفيدنا..."}
+{"id":"sharedassets0.assets:10623:dialogueText","source_sha256":"e1edc40cd1d8420e7af1e912c84f3c874d711f43fa1593b7d5147fec5cdd3697","translation":"<ov=none><emotion=talking>حسنًا، حسنًا... كيف تريد أن نفعل ذلك؟"}
+{"id":"sharedassets0.assets:10715:dialogueText","source_sha256":"0d2c84bff8ce6c04277b5a71c112fc5fd7e86fe6224cb3aa9805e19f6e0aea24","translation":"مَن الطارق؟<page>\nآه... <i>أنت</i> مجددًا. ماذا تريد؟ "}

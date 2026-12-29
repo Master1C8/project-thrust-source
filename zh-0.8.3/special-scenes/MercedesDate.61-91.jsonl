@@ -1,0 +1,33 @@
+{"id":"sharedassets0.assets:9592:dialogueText","source_sha256":"5e960e851e77e701409fab08df07873cc35f41edc0effde41e8548ae35952aa1","translation":"她想了一会儿，才接着说。"}
+{"id":"sharedassets0.assets:10845:dialogueText","source_sha256":"553a38077474f60f45f0e5d62b4218ad2dd7caf55422d3cffa96c128434a2edd","translation":"Si，好吧。<page>\n但你得答应我，万一他……你可别跟他打起来。"}
+{"id":"sharedassets0.assets:3290:dialogueText","source_sha256":"194bdd3a14904670ffb8edff1ab6b97831c975cf950eb426d17215589595df7b","translation":"我保证……<i>（反正他大概能把我撕成碎片。）</i>"}
+{"id":"sharedassets0.assets:2354:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"嗯？"}
+{"id":"sharedassets0.assets:5751:dialogueText","source_sha256":"92b0a7b1ea09867b3eb0762bc409525a61046ffaabcac595bb817e9c991816be","translation":"啊，没什么。走吧。"}
+{"id":"sharedassets0.assets:8020:dialogueText","source_sha256":"efd509c8851c721a85324cb9f2c66fb8f83b88de86b41d185400deb990b3f2ad","translation":"<hide=mercedes>你跟她走到车边，两个人一起开车去了她家。<page>\n<advancetime>到了以后，她让你在车里等，自己先进屋看了一圈。确认没事，她才叫你进去。\n"}
+{"id":"sharedassets0.assets:10579:dialogueText","source_sha256":"b273fc7e3abd90030d074ae83c6fa01651ff5a68f3dbae047c71a9e73afb991e","translation":"那个……我应该跟你解释一下，他为什么会这样……"}
+{"id":"sharedassets0.assets:7277:dialogueText","source_sha256":"603fcfacc0c61b65d26e29a645af49ebeeddce5339bf3f5371e13fc2cc468ab5","translation":"嗯……你愿意说就好。<page>\n所以，他到底怎么了？"}
+{"id":"sharedassets0.assets:9150:dialogueText","source_sha256":"905c376e5828fff9972f275217e6d36d536cb6a21c7a5444233c10ee455790af","translation":"嗯……我们从那时候起就渐渐疏远了，呃……<page>\n我们试了很多次，想要个孩子。<page>\n可是……我们生不了孩子，no somos compatibles así.<page>\n他本来以为我们俩都是熊类……<page>\n他怪我，可这只是生理上的事。"}
+{"id":"sharedassets0.assets:10722:dialogueText","source_sha256":"fd332abaac9bcb331fe03637831d70d627df8ab23eeff06fc68ff53dea0f641e","translation":"啊……我能理解，这事确实会伤感情。"}
+{"id":"sharedassets0.assets:8788:dialogueText","source_sha256":"8fbc40386e6ae09217caeddba14b909edea6d4813cef57d828d9c5d03f819ec8","translation":"我得承认……我知道你和那个计划的事之后……<page>\n(you)，我想要个孩子……我知道用不了多久，我和凯或许就能有孩子，pero……<page>\n我不想再等了……<page>\n我已经不年轻了。我等不起。哪怕就一年……"}
+{"id":"sharedassets0.assets:5837:dialogueText","source_sha256":"c15a241bcc34b07e7af8c7db4bfdbaff27fc38912450cb31d9f67906bc1c6308","translation":"嗯，确实有风险……"}
+{"id":"sharedassets0.assets:2837:dialogueText","source_sha256":"8e93e557dad402b2e454fc32f48a7a0bbc2719ee5554e58ae523eb47d3aa4dea","translation":"我一直……想让你喜欢我……<page>\n因为如果血清有效……"}
+{"id":"sharedassets0.assets:2502:dialogueText","source_sha256":"2a2bbaf84cc4a573564f57823007337aa222cd4819df0ce18842d0735d2df8bf","translation":"她没再说下去，话里的意思已经明摆着了。"}
+{"id":"sharedassets0.assets:9475:dialogueText","source_sha256":"54df1106690945fae21b271e327ff5d452e9565a5387dc14b9adcc6cc81a17a9","translation":"哦……你是想让我……<page>\n呃……那凯怎么办？\n"}
+{"id":"sharedassets0.assets:2940:choices[0].choiceText","source_sha256":"879e172f76c9d2110a2ff66878f4950a4ca5190d2f3cf5db3fa4cad7545ad5af","translation":"劝她离开凯"}
+{"id":"sharedassets0.assets:2940:choices[1].choiceText","source_sha256":"c0febab0639cd9ffd845e36c3583390c98e3f6677d2bdeff12664ef7ec873500","translation":"保守秘密"}
+{"id":"sharedassets0.assets:2940:dialogueText","source_sha256":"7ac6416756c95f6af6c91a77c8d6391551383b5d9b56d2197d98a3e5537d1199","translation":"我希望我的孩子有个爸爸。<page>\n我打心底知道，他会是个好爸爸。<page>\nPero……我得有人帮我……而且那会是你的孩子。"}
+{"id":"sharedassets0.assets:6894:dialogueText","source_sha256":"c7eb697eec75cc4ac1af7e4921f54e92518b8ab04ead256cd5000269642abdc1","translation":"我觉得你该跟凯离婚。<page>\n我会陪在你身边。<page>\n反正他这人也挺混蛋的。"}
+{"id":"sharedassets0.assets:7295:dialogueText","source_sha256":"f74c2f74887a96510b77d7a9a9847e29d34b1d515ac67359ea0fb44bcb0f0461","translation":"只要我们保密……你就能有一个孩子，也能和凯继续过下去。"}
+{"id":"sharedassets0.assets:8758:dialogueText","source_sha256":"5fc243e751822288e3cc642d836b3eb0513a522fa0bf511451a55f7a2c8c4588","translation":"(you)……<page><page>\nSi，他是挺混蛋的。<page>\n……好，我会跟他离婚。"}
+{"id":"sharedassets0.assets:10108:dialogueText","source_sha256":"766993116e0e4d8d447ef30dec19bbea255a68c525806f00e0e6f7aff616b4a0","translation":"她凑过来在你脸颊上亲了一下。你们凝视彼此片刻，她又温柔地吻上了你的唇。"}
+{"id":"sharedassets0.assets:8440:dialogueText","source_sha256":"2a337fb1101ca450898f08bb39977ce7d0335ec029de306a7b8fc10b6429ba34","translation":"你愿意……为我这么做？"}
+{"id":"sharedassets0.assets:10824:dialogueText","source_sha256":"5cd8d617e7cc2d4428e3843ffad14f68c80cfadb2581eed288d946b77d885055","translation":"嗯。你值得过得开心。"}
+{"id":"sharedassets0.assets:6999:dialogueText","source_sha256":"92bf9da297d7826678bf0bfd06c72bd2f246a581f271b696f541a801e4fd8f97","translation":"<position=center><show=mercedes><i>*叹气*</i> 看来他确实回去上班了。给你添这么多麻烦，对不起，(you)。<page>\n还是要谢谢你陪我回来。"}
+{"id":"sharedassets0.assets:2486:dialogueText","source_sha256":"e1ac610152e959fa87d4b54363e93aa176f642a94943fd98a61ebd15e1ec8d7e","translation":"你在客厅站着，梅塞德斯去给你倒了杯水。<page>\n屋里很好闻，像是刚烤好的面包。<page>\n她端着水回来，小心地把杯子递给你。"}
+{"id":"sharedassets0.assets:4077:dialogueText","source_sha256":"1b57210b4df730f14a1f960631db85ebde44d678c95544893a9e3986a7f4d9f0","translation":"要是你想回家……我现在可以送你。"}
+{"id":"sharedassets0.assets:9782:dialogueText","source_sha256":"6cc78728d0125a6b8b5a195dff031890fcbc88de335778ccd57e54555fe79b16","translation":"她一边打量你，一边轻轻左右晃着身子。"}
+{"id":"sharedassets0.assets:4223:dialogueText","source_sha256":"85addcd7543316e35dc761ea3d20c57faedf03dcc95a095bc9422b5595dbcb57","translation":"卧室是什么样的？"}
+{"id":"sharedassets0.assets:1802:dialogueText","source_sha256":"42252f7c754f50a315fa4491238b4c878749143afc8a7c6696228ac4607bc528","translation":"她羞得满脸通红，贴到你身边。"}
+{"id":"sharedassets0.assets:5410:dialogueText","source_sha256":"f090b68f5f87a7e191ec9a1b38e9a28bc1a9bc1455b1f4003a4d1cf7ef705fdd","translation":"¡Ay, Papi!<page>\n现在就想去看？"}
+{"id":"sharedassets0.assets:6642:dialogueText","source_sha256":"a2b59d7ccb27e7be50cdd2d571a58928f7c8857fbce1828672aa06d151b08ca8","translation":"要是你觉得方便，我们也可以留在客厅。"}
+{"id":"sharedassets0.assets:7287:dialogueText","source_sha256":"32ba1ce9a741c52f095fcf196518a85cd87d22ad2e9357621fe12cb69c3cc0f0","translation":"Ay, no!"}

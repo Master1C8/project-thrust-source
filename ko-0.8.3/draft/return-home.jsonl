@@ -1,0 +1,106 @@
+{"id":"sharedassets0.assets:8745:dialogueText","source_sha256":"2dbf9dc730daa04c1b8d1686dcc34967bc68f5b385efad00382d562c9c52789c","translation":"<settime=10>병원에서 일주일을 더 보낸 뒤 의사의 허가를 받아 퇴원한다."}
+{"id":"sharedassets0.assets:5440:dialogueText","source_sha256":"fafff5994bddf5751fbe853671c9cde87ad827b6781e1dbb7bc0dc07189fdbb7","translation":"<settime=10>밀린 우편물을 한 아름 안고 드디어 집에 돌아온다.<page>\n<sfx=doorkey>열쇠를 문에 꽂는데 뒤에서 누군가 다가오는 소리가 들린다.<page>\n그날 밤 실험실에서와 소름 끼치게 비슷한 느낌에 몸을 홱 돌려 상대를 마주한다."}
+{"id":"sharedassets0.assets:5142:dialogueText","source_sha256":"6cec0ae7dfc55b2efe5a06526d011c2d5cbc994e5dc896f5af5346c6f408c42e","translation":"<show=gigi><emotion=talking><music=latenightradio>(you)?<page>\n정말 너구나! 몇 주 동안 통 안 보이더니!<page>\n어디 갔던 거야!? 괜찮아??"}
+{"id":"sharedassets0.assets:6300:dialogueText","source_sha256":"5816c9718a41dcc0d966ad3215c46edc1b37c05484b3ad08b8faf9e7ba80d72d","translation":"지나 씨? 아, 네, 괜찮아요. 이제는요. 방금 병원에서 퇴원했어요."}
+{"id":"sharedassets0.assets:10285:dialogueText","source_sha256":"761c89968a786f352c3eac417d6bd51c9bd243beb641be67d8f3889b1eeffade","translation":"이웃인 지나다. 지나와 그 딸은 몇 년째 당신 옆집에서 살고 있다. 지나는 말이 많고 꽤 부담스럽게 굴 때가 있어 평소에는 모녀를 피하는 편이다."}
+{"id":"sharedassets0.assets:8843:dialogueText","source_sha256":"6f840f8355e8309de7d607cb1268567c74c7ea1d44f2508a0b12a38324e67d88","translation":"아유, (you), 그냥 지지라고 부르라니까!"}
+{"id":"sharedassets0.assets:7397:dialogueText","source_sha256":"c658d3d743a32efac1f84db154bf1c1804eb49145404a7102c09e847bffca725","translation":"어머, 병원에? 지금까지 계속? 무슨 일이야!?"}
+{"id":"sharedassets0.assets:9258:dialogueText","source_sha256":"f6110f61756650dea5681cafee65138cf2786bbd36243a83582c61f667c490f7","translation":"얘기가 길어요. 지금은 그냥 들어가고 싶은데요."}
+{"id":"sharedassets0.assets:3809:dialogueText","source_sha256":"b0fb6cbec863c72700ed32ec3982d840289aed428cbadfe580fe105146defe0a","translation":"왜 그래, (you). 이웃한테 너무하네."}
+{"id":"sharedassets0.assets:3809:choices[0].choiceText","source_sha256":"e61fcc19e648909373e20fa00057ffbaea15a578e8e471bfe791066820c8738e","translation":"이야기해 주기"}
+{"id":"sharedassets0.assets:3809:choices[1].choiceText","source_sha256":"2631349bff4daf19b287ab6001f42bd858f85fd7869e9731bd12cc19893e6a3a","translation":"거절하기"}
+{"id":"sharedassets0.assets:9929:dialogueText","source_sha256":"238be52f5fcf1a17f11c2afaf0ff827ae9a0b0d7f80bc87fb6bd3cc361b78823","translation":"알겠어요, 지나 씨. 그 말도 맞네요."}
+{"id":"sharedassets0.assets:4971:dialogueText","source_sha256":"16ff9649a6fe911a7b28df9ba94ea7d466741e739c165ae8da5e8427b638e8a3","translation":"지지라니까."}
+{"id":"sharedassets0.assets:9405:dialogueText","source_sha256":"461d5969f0323aa6bdf4c9c9bc3f950cb04474be30051e545a73bf92557e90ba","translation":"알겠어요, 지지."}
+{"id":"sharedassets0.assets:7463:dialogueText","source_sha256":"5a530ab9f112293068de74ab4db58cd04f637ea682f8700f4057e182e7ebe4d0","translation":"아뇨, 지나 씨. 죄송해요. 요즘 일이 좀 많아서요. 다음에 이야기해 드릴게요."}
+{"id":"sharedassets0.assets:5037:dialogueText","source_sha256":"796ea45623295e91f6193564c600622e978218628c05a1ed76e285deff9be68e","translation":"알겠어요, 지지. 부탁이에요. 이야기는 나중에 할게요."}
+{"id":"sharedassets0.assets:10974:dialogueText","source_sha256":"82f03732e4dc8760dc23496d87f8cb7aecaa3ce2d76a30788478f397581ed023","translation":"그동안 있었던 일을 처음부터 끝까지 이야기해 준다… 좀 과한 세부 사항은 빼고. 첫 출근, 직장에 돌아간 일, 의학적인… \"상태\"까지."}
+{"id":"sharedassets0.assets:9822:dialogueText","source_sha256":"2a63fc9c4f2cca8b56a0310e85d92d4b97517d721aad4fe50f3443a78fbae059","translation":"그러니까 누구하고든 아이를 가질 수 있을지도 모른다고?"}
+{"id":"sharedassets0.assets:9239:dialogueText","source_sha256":"73c0ebe2a563f0d9cf748ae0a65ecaae0dc5c48cfd34efa26ad8a3d36bc0fb3b","translation":"네, 대충 그런 얘기죠. 그런데 검증해 본 건 전혀 없어요. 아예 아닐 수도 있어요."}
+{"id":"sharedassets0.assets:5574:dialogueText","source_sha256":"a4ec2e99a0f6eb6fe48261dd25fe0eefad499416ef1dab3c290411e4c220147d","translation":"그러면… 전에 릴리하고 언제 저녁이나 같이 먹어 보라고 한 말, 기억나?"}
+{"id":"sharedassets0.assets:2358:dialogueText","source_sha256":"63e02b117334f2af55dbe32b662a3f72cfee22d905f12a84da195a1db326d796","translation":"아이고, 또 시작이다."}
+{"id":"sharedassets0.assets:2358:choices[0].choiceText","source_sha256":"058eb7f8b7f5e4cd0da35e9665da3dd549239fe15c573070cd1cb5937f1a4fa6","translation":"가능성을 열어 두기"}
+{"id":"sharedassets0.assets:2358:choices[1].choiceText","source_sha256":"9e6589c67cfc361d2e308fece0bdd61c70a62fb23158ed1bfd94e658e3ad2d70","translation":"화제 피하기"}
+{"id":"sharedassets0.assets:6702:dialogueText","source_sha256":"8243c4a5da427222e7be7453e7e270295ef6c0a78fa542e5b73cc51168e8d16c","translation":"당연히 싱글이지! 너희 둘이 참 잘 어울릴 것 같고… 그리고, 뭐…<page>\n내가 손주를 원한 지 아주 오래됐거든… 그러니까 네가 새로 얻은 \"특별한 능력\"이면…"}
+{"id":"sharedassets0.assets:9530:dialogueText","source_sha256":"e60c5af9b663c1a58b6872466f7f7a30c79c97f0b851c779a6ffb58c3608adbb","translation":"기억나는 것 같아요… 릴리가 싱글이라고 하셨나요?"}
+{"id":"sharedassets0.assets:9048:dialogueText","source_sha256":"a4039e2e2cd3a3be27c573ea4d049ba989deab0d3fb24debdc98f5cfff9368c7","translation":"으음… 의학적으로 골칫덩이가 될지 모르는 사람을 누구한테 소개하는 건 별로 좋은 생각이 아닌 것 같아요."}
+{"id":"sharedassets0.assets:9418:dialogueText","source_sha256":"4449f7fed3e3fabce9519c1e014351c111feb81099fdab94f0b71ed63a75c077","translation":"일리가 있긴 하네. 아쉽다. 넌 참 괜찮은 청년인데. 릴리가 널 만나면 복 받은 거지."}
+{"id":"sharedassets0.assets:10287:dialogueText","source_sha256":"378056aa58f2328e86fc3400034677eeb9882f6253eb00610bc432d4ed30ee36","translation":"헤, 고마워요, 지지. 그렇게 봐 주시니 고맙네요.<page>\n저 이제 들어가 볼게요. 좋은 밤 보내세요."}
+{"id":"sharedassets0.assets:6709:dialogueText","source_sha256":"91ecf12cf859e3de6c4de34a6a0385f4ca00889426f24b1549256615c8a4c74d","translation":"아하… 잘 모르겠네요… 그럴 수도 있고요!"}
+{"id":"sharedassets0.assets:3359:dialogueText","source_sha256":"57f483629aee623a0d16497607d940b2a67b2ea5d3d216b5ee71539a6e8010fa","translation":"<music=none>너도 잘 자, 맹수님!"}
+{"id":"sharedassets0.assets:3161:dialogueText","source_sha256":"867c088d939306b7fc6092248c59376acfa79a1f41a3768586cb778eb3e6e5c6","translation":"아니, 진심이라니까! 릴리가 널 만나면 복 받은 거야!"}
+{"id":"sharedassets0.assets:2061:dialogueText","source_sha256":"8148b4c8574043c4fdf212cbf705fffe3b11ffb72694cced8734181f2c01c9bc","translation":"좋아, 하지만 이걸로 끝난 줄 알지 마, 젊은 양반!"}
+{"id":"sharedassets0.assets:5250:dialogueText","source_sha256":"d625f1ea98d1cccaa811ed50c8598395316a321109cc49317f85027e3f51b9ec","translation":"알겠습니다. 좋은 밤 보내세요, 지지."}
+{"id":"sharedassets0.assets:10748:dialogueText","source_sha256":"a747363a49af1993207a3ef8518869e6f64f9609e295ecfe2f22b3f736901ac6","translation":"<hide=gigi><position=center,0>집 안으로 들어가 막 한숨 돌리려는데…"}
+{"id":"sharedassets0.assets:10843:dialogueText","source_sha256":"875684cb3130016574408b62a2a21d79c2501581a4deafa9249c9eddc241b1ad","translation":"<show=dana><emotion=talking>드디어 갔네. 영영 안 갈 줄 알았어요."}
+{"id":"sharedassets0.assets:3964:dialogueText","source_sha256":"629bb19ea8198e5be25fcaaea9dfd4a6a5235e733c3468966329abc55f9c2ede","translation":"<music=marchofthespoons>뭐야, 씨발?"}
+{"id":"sharedassets0.assets:5491:dialogueText","source_sha256":"1b1b01638fc729430f6ef6ac1aed18a2a397764a8ea661c4de79e4393de279bc","translation":"감시받고 있다는 거 잊으셨어요?"}
+{"id":"sharedassets0.assets:1524:dialogueText","source_sha256":"3d7d5db8e69e81807df9d0fe67648a855c910d0f2c346b0c498d82f5a7ab830e","translation":"보호받고 있다는 뜻 아닌가요?"}
+{"id":"sharedassets0.assets:7220:dialogueText","source_sha256":"27b26b372badd0e4f65d03b17f5c57c4eca2f32dd48b258e1afdec71dc5ca658","translation":"…아무렴 어때요, 범죄자님."}
+{"id":"sharedassets0.assets:2409:dialogueText","source_sha256":"216a1677af0cc5465eff40055d7c8ef450ca71fa592eacd7da15092ee9661ced","translation":"어떤 새끼가 우리 집에 들여보낸 거예요? 이거 불법이에요."}
+{"id":"sharedassets0.assets:4082:dialogueText","source_sha256":"9975adc27a8f81fe70efec7e79937fcdd8f035ad8c77b28451ed626cf6ea0ba2","translation":"건물 관리인이 들여보내 줬어요. 영장이 있거든요. 사본이 우편물에 있을 텐데요. 확인 안 했어요? "}
+{"id":"sharedassets0.assets:8954:dialogueText","source_sha256":"3c73b1170b2f18af346bf6f0d9200de8c33ce47a970a35495980ed2100e8419e","translation":"…제가 한 아름 안고 있는 뜯지도 않은 우편물은 안 보여요? "}
+{"id":"sharedassets0.assets:3386:dialogueText","source_sha256":"4d7b3d6dcf54bdf3de81f9dab51a7d168fbecf62acdef3241d04e28fbe88aa2d","translation":"그럼 얼른 확인하시죠, 게으름뱅이님."}
+{"id":"sharedassets0.assets:10071:dialogueText","source_sha256":"3e8bf4f1020c9e58935c99b9bdd5971076e7650267fb47929c0e6e419ed270d4","translation":"그러죠. 나가시는 대로요."}
+{"id":"sharedassets0.assets:7804:dialogueText","source_sha256":"027387c57792a5469fc56c517493be3778aeeb3641579e2c24113408c4ca8262","translation":"저라고 그러고 싶지 않은 줄 알아요? 감시도 없이 두고 갈 수는 없어요. "}
+{"id":"sharedassets0.assets:7566:dialogueText","source_sha256":"1b98f455991d933ea4b857a39b438f736a6c2ff24402667449eea3312558f3d8","translation":"감시하려면 꼭 집 안에 있어야 해요? "}
+{"id":"sharedassets0.assets:6760:dialogueText","source_sha256":"ca7189b393a99ef18b1f2e2b0e9e11f91165fd8948d33dfc16f5078b7696df2e","translation":"밖에서도 기다릴 수는 있죠. 그런데 창문으로 달아나면 어떡해요?<page>\n아니면 아주 희박한 가능성으로 당신이 범인이 아니라면 누가 창문으로 들어올 수도 있죠. 제가 안에 있는 게 당신한테 더 안전해요."}
+{"id":"sharedassets0.assets:6760:choices[0].choiceText","source_sha256":"ecdf82aad3a42c0a13115887c4f498c3b5fc940e6a62d0f334cbceeac41bdc40","translation":"절대 안 된다고 하기"}
+{"id":"sharedassets0.assets:6760:choices[1].choiceText","source_sha256":"cf49185f3776216083695418d1fd6fa89f86c62ccd1c484e7f007650e26eeecb","translation":"…좋다고 하기"}
+{"id":"sharedassets0.assets:5376:dialogueText","source_sha256":"e17a91c2aa525581caa107ee977b702c4f24f4489d9e0d0a59bf645ed1cfd40b","translation":"절대 안 되니까 엿이나 먹어요. "}
+{"id":"sharedassets0.assets:10692:dialogueText","source_sha256":"acad118c3e86fcc90c61a2dc599e0b5f7e3faaeefb63979501492a00128ca1b1","translation":"…좋아요. 하지만 대접받을 생각은 마세요. 법을 지키러 온 거지, 그 이상도 이하도 아니니까요.<page>\n그리고 소파에서 자요. 제 침대는 안 내줄 거예요."}
+{"id":"sharedassets0.assets:10855:dialogueText","source_sha256":"402c8dc8223ba4bf99a8dbc0c6324c132e59d05d9b7e0455e55a59a227962b96","translation":"저야 좋죠. 제 일 방해하지 마세요. 저도 그쪽 일 방해 안 할 테니."}
+{"id":"sharedassets0.assets:9462:dialogueText","source_sha256":"695b038db47de4fd9989e7ffb5b191de9333b32034a33510cb99a967a2da8627","translation":"좋아요, 하지만 밖에서 기다릴 거예요. 허튼짓하면 대가를 치르실 줄 알아요."}
+{"id":"sharedassets0.assets:1136:dialogueText","source_sha256":"09c2f6f2ab746917fe52a09edcfadc44cbafd19e8c38ee5b365cb1ed673cdd39","translation":"그러시겠죠, 미친 사람 같으니."}
+{"id":"sharedassets0.assets:6547:dialogueText","source_sha256":"736da8b9e3e1ed1c921f588216bc3dc25da90dfae5920cde706b280b09b03ecf","translation":"<hide=dana><music=latenightradio>데이나가 더 건드리지 않자 우편물을 확인한다.<page>\n과연 영장이 있다. 신변 보호 명령과 현재 상황을 자세히 설명하는 여러 서류도 있다.<page>\n그 난리통에 광고 우편 몇 장이 오히려 평범한 일상으로 돌아온 느낌을 준다.<page>\n편지 중 하나에는 물리치료 일정이 확정됐다고 적혀 있다. 첫 치료는 내일이다. <page>\n트레이너 \"네리나\"가 아침 일찍 나오라고 한다."}
+{"id":"sharedassets0.assets:10841:dialogueText","source_sha256":"dc4e2f468c27e58353c1186fdf56ad87fb80f56dde0bedfa9b8f0e11960c3302","translation":"<settime=22>몇 시간이 흐른다. 다행히 그 미친 경찰은 잠자코 있다. 잠자리에 들어 쉰다. "}
+{"id":"sharedassets0.assets:6868:dialogueText","source_sha256":"a4caeffda92d943736967ec10e8c3e3dfd8504d9170e4e49d77fc839103f173d","translation":"베개에 머리를 눕힌다. 몇 주 만에 처음으로 마음 편하게 푹 잠든다.<page>\n집에 돌아오니 좋다."}
+{"id":"sharedassets0.assets:9930:dialogueText","source_sha256":"332619095f372feb0164e0ebb6296965f7108f3d03e5d5313a6ea1493d2c678c","translation":"<settime=6><setday=wednesday>알람이 울리고 체육관에 갈 준비를 한다."}
+{"id":"sharedassets0.assets:2269:dialogueText","source_sha256":"5a16f7ea1fcb7efbc8f016451133eec6490477823978fc51c9653b448da93890","translation":"집에서 샤워하고 면도하는 일이 이렇게 좋았던 적이 없다."}
+{"id":"sharedassets0.assets:8214:dialogueText","source_sha256":"991f766c8864d628f4d15bd8b4bc476bf4fda807a9708c5e9b1a8f6b15bebec4","translation":"<music=none>거실로 나가 보니 데이나가 소파에 알몸으로 누워 자고 있다."}
+{"id":"sharedassets0.assets:8620:dialogueText","source_sha256":"fe49f55dfd99e801098da7b228e616d1d961f95eff7ec15cd51d9c1f089d5cd6","translation":"<music=marchofthespoons>어어, 저기요!?"}
+{"id":"sharedassets0.assets:3392:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"음?"}
+{"id":"sharedassets0.assets:1115:dialogueText","source_sha256":"2d0453437c94633a6d2895104771d339c262a884f1cf0e877f72060d4663a354","translation":"데이나가 잠에서 깨 아무렇지 않게 일어난다. 당신이 고개를 돌리는 사이 옷을 챙겨 입는다."}
+{"id":"sharedassets0.assets:8076:dialogueText","source_sha256":"a975082d32d18b3c434a021bed03f73431e74bbfb8baf3b9289c845cc9c440c8","translation":"<show=dana><emotion=talking>좋은 아침이에요."}
+{"id":"sharedassets0.assets:2776:dialogueText","source_sha256":"b9e9f3fb4b64745026fce48163cc4771e8fd1c3453017e986b71b9c0c70d3ecb","translation":"좋은 아침이라고요!? 대체 왜 제 소파에 알몸으로 누워 있는 거예요!?"}
+{"id":"sharedassets0.assets:6385:dialogueText","source_sha256":"872768be0bec4e7a52cc99ef26b09267b3f6c07cd41d29822c2e87b335a795a4","translation":"자고 있었죠. 바보예요?"}
+{"id":"sharedassets0.assets:7333:dialogueText","source_sha256":"bcd24540afcc8608c3460e24cff2519e976f1fbea62821679e7bd96797271491","translation":"아악! 아니… 왜 <b><i>알몸이었냐고요??"}
+{"id":"sharedassets0.assets:8609:dialogueText","source_sha256":"4a95f041797c8d6caed4deb78bf6ba71356d413813c44953352ae0ef5db848e0","translation":"아. 원래 벗고 자요.<page>\n문제라도 있어요?"}
+{"id":"sharedassets0.assets:8609:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:8609:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:1491:dialogueText","source_sha256":"6d8459426fd91ae093d615e71a79254d1eb822d6df87d609eb365cc8f645ae2f","translation":"어어, 네. 문제죠."}
+{"id":"sharedassets0.assets:7119:dialogueText","source_sha256":"c7b314f1454f5fccc3d9211da1e2a893f24c065c35db93dfe9a7a2acfe3904f5","translation":"어… 그러니까… 꼭 그런 건 아닌 것 같은데요. 그냥 놀라서요."}
+{"id":"sharedassets0.assets:1979:dialogueText","source_sha256":"3facb2f6041914dbcec2536b6d64ea3783ff225be1be4c4243f031b4e04df42d","translation":"그래서 대체 저보고 어쩌라는 건데요?"}
+{"id":"sharedassets0.assets:1979:choices[0].choiceText","source_sha256":"878636daa34286776713ff3b4e79c13fd4d5fb2e132d5b1749dda4264701fe29","translation":"내보내기"}
+{"id":"sharedassets0.assets:1979:choices[1].choiceText","source_sha256":"467e674eaca905d45f0f246d58017774b6ac8c0bf3fec7580c104db5d74e464a","translation":"옷을 입고 자라고 하기"}
+{"id":"sharedassets0.assets:1979:choices[2].choiceText","source_sha256":"3cde1fabbeafa7d2db32bf8ddb3d97cfb542bcd103efd079b22bede96d11fa54","translation":"그대로 두기"}
+{"id":"sharedassets0.assets:9324:dialogueText","source_sha256":"0862e338bb0ea2682f613a6468d6ee078dfe1a7d382ca7a8d00ff30566b9c375","translation":"여기 계시면 안 돼요. 미안해요. 있어도 된다고 했지만 이제 안 돼요. 알몸으로 돌아다니실 거면요.<page>\n저더러 뭘 했다고 몰아붙이는 건 딱 질색이에요… 뭐, 이미 몰아붙인 것 이상으로는요. "}
+{"id":"sharedassets0.assets:10262:dialogueText","source_sha256":"57b912062937619335ff44e2e207414fc2c19969be8ebde023d3645f7f76f8ca","translation":"그러지 않을 거예요. 하지만 절 못 믿으시는 거겠죠. 이해해요.<page>\n저도 당신을 믿지 않아요."}
+{"id":"sharedassets0.assets:9631:dialogueText","source_sha256":"b4421528931306d48b22d84c5626fd3bfa55e2beb8605b9331ee665021067c90","translation":"그런데 옆방에서 알몸으로 잘 생각은 하셨다고요???"}
+{"id":"sharedassets0.assets:1600:dialogueText","source_sha256":"b71f3a01b7ec3e560171e668f60bbaaa2428f8843355b61df962cc1d03799322","translation":"아, 그건 신뢰랑 상관없어요. 당신을 위협적인 사람으로 보지 않을 뿐이죠."}
+{"id":"sharedassets0.assets:8032:dialogueText","source_sha256":"754380367c062a4db76c25181659ec6f55cb0a2cd55125ce2ff9aaa0cd226048","translation":"뭐가 됐든 씨발, 그냥 나가요. 이제 그만합시다."}
+{"id":"sharedassets0.assets:9360:dialogueText","source_sha256":"0fab646dfab47d086516332da37efd71b73e3acfa734705d71f1d46c654b7f52","translation":"좋아요. 혼자 계시게 해 드리죠."}
+{"id":"sharedassets0.assets:5624:dialogueText","source_sha256":"8071cd91b5522d0f7f170ac9fcf019beb17400f324d29d6ce76e30162d67a38a","translation":"<hide=dana>데이나가 남은 물건을 챙겨 밖으로 나간다. 집 안을 직접 지키는 대신 복도를 지킨다."}
+{"id":"sharedassets0.assets:4455:dialogueText","source_sha256":"d1761b614e13115d6444dffb7aaea0b7e19f6cf520798876c74368f96ef8ba33","translation":"잘 때 뭐라도 걸쳐요. 당연하잖아요?"}
+{"id":"sharedassets0.assets:2653:dialogueText","source_sha256":"5713b8674a500c4c8190359cd20617c7be09f14bf7de4f664ca37652fd10bef2","translation":"어… 아무것도요… 그냥요. 서로 방해 안 하기로 했는데… 어떻게 주무시든 저랑 직접 상관은 없으니까요."}
+{"id":"sharedassets0.assets:9547:dialogueText","source_sha256":"e07d34303175526eda31d8d2485a6a84051a3e5a705d2a0844a976fff9e1abf4","translation":"어차피 보니까 좋았을 거면서, 변태 같으니. "}
+{"id":"sharedassets0.assets:9547:choices[0].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"부정하기"}
+{"id":"sharedassets0.assets:9547:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"인정하기"}
+{"id":"sharedassets0.assets:6438:dialogueText","source_sha256":"43ec9ad6eba9c8ea0ae4412cc16df6cec230ca7e0074a2e510d12cbaae80e4f0","translation":"아뇨, 안 좋았어요. "}
+{"id":"sharedassets0.assets:2590:dialogueText","source_sha256":"8ca81a0273b90aca83bcf5e255f1ef3aa16c2856e313f06cc864cb210fc32e39","translation":"이봐요… 전, 그러니까… 그건 지금 중요한 게 아니잖아요!"}
+{"id":"sharedassets0.assets:5017:dialogueText","source_sha256":"5afbc4429306b100980c0505f2af575aa1166782732737538a6056b441405682","translation":"으음. 뭐라고 하시든요. 일어나시기 전에 옷을 입긴 해 볼 텐데, 장담은 못 해요.<page>\n제가 쉬는 게 그쪽 기분보다 중요하거든요."}
+{"id":"sharedassets0.assets:8314:dialogueText","source_sha256":"4c22780f2e1ec3e56128bf6b94271a69daadd2caf2d24dfc0728946e028ff50e","translation":"흥… 좋아요. 그럭저럭 편한 옷을 찾아보죠. 그래도 제가 입고 나왔을 때 불평하지 마세요.<page>\n그리고 제복을 벗었다고 경찰이 아닌 건 아니에요. 전 항상 근무 중이에요."}
+{"id":"sharedassets0.assets:3163:dialogueText","source_sha256":"041ace465e6fbb42090208a6a0b79b6420864f5c0135fed028475ba928545d09","translation":"그러시겠죠. 신경 써 주셔서 감사합니다, 경관님."}
+{"id":"sharedassets0.assets:1049:dialogueText","source_sha256":"bdfcb043c663a64fe344e2696451f00f9fe6e1693ba65ceba56fe8bbb4bc0208","translation":"네네…"}
+{"id":"sharedassets0.assets:9280:dialogueText","source_sha256":"ec4ccedc1e98aa6061be966e57671ccb9f246ac1b673f9997bdcfa0de58cfc18","translation":"아무튼 전 나갈게요. 물리치료 받으러 가야 해요.<page>\n나가려면 허락을 받아야 하나요, 아니면 거기까지 따라오실 건가요?"}
+{"id":"sharedassets0.assets:10922:dialogueText","source_sha256":"60f38b44ea4a5666164ba4f25e2184c08725519c88a80ced19b87cc0ecbbda17","translation":"둘 다 아니에요. 저는 집을 감시하라고 했지 당신을 따라다니라는 지시는 못 받았어요.<page>\n개인적으로는 훨씬 더 바짝 감시해야 한다고 생각하지만, 명령은 명령이라서요."}
+{"id":"sharedassets0.assets:8476:dialogueText","source_sha256":"1bc770be19d9aad9942347470100032c3deae11ffbd09a9cf9715e75db162c6c","translation":"그럼 상사분께 고맙다고 전해 주세요. 나중에 봬요."}
+{"id":"sharedassets0.assets:1613:dialogueText","source_sha256":"0185b03cefcfdbd14b3a6164275217edc3f888a1ae9a0cf22dc9a3736f9db43b","translation":"<hide=dana><music=none>체육관으로 가는 버스를 타려고 근처 정류장으로 향한다. "}
+{"id":"sharedassets0.assets:7968:dialogueText","source_sha256":"0313d4d5fbfd5a35bfeb0f418e95bb16a61fe12c8072cbbebcbdfe14656fb455","translation":"다행히 밤사이 데이나가 집에 다시 침입한 흔적은 없다. 다른 누가 들어온 흔적도 없다."}
+{"id":"sharedassets0.assets:7028:dialogueText","source_sha256":"3457b41ea20ec779c9651df0adb466debb4001fa00fb5b6f1f67e24d82ee2acd","translation":"<show=dana>하지만 역시 밖에서 당신을 기다리고 있다."}
+{"id":"sharedassets0.assets:8308:dialogueText","source_sha256":"71954c2ddf12d5f8f290c2295e6e08c5195f01d5be3d76ab2637fb5359523226","translation":"<music=marchofthespoons>어, 좋은 아침이에요? <page>\n밤새 여기 계셨어요? "}
+{"id":"sharedassets0.assets:1355:dialogueText","source_sha256":"70bdd6e7ed7f2629e46faee4176cbbe23509f5cb08f2bae87c469cdbfa9c25b6","translation":"좋은 아침입니다, 용의자님.<page>\n아뇨, 순찰차에서 잤어요. "}
+{"id":"sharedassets0.assets:8727:dialogueText","source_sha256":"2e598698646f0c45f07bfe66bffbe1322871db49ac9a98a38d3d7256bd3f4294","translation":"그거… 꽤 고생이셨겠는데요."}
+{"id":"sharedassets0.assets:1404:dialogueText","source_sha256":"4fc5450531dfc69a995616fa32f21ee5b7d7dda2d5b8798119545dfe4ea00bb6","translation":"그렇게 나쁘진 않아요. 전 어디서든 잘 수 있거든요. <page>\n그리고 밖에서는 복도와 창문이 훤히 보여요.<page>\n몰래 빠져나가 수상한 짓을 하기는 훨씬 어렵죠."}
+{"id":"sharedassets0.assets:2305:dialogueText","source_sha256":"a649e67b40a101bbbfa12507f9131c0167b9e7b99a8a7e8701111e4c1cc883e6","translation":"그렇겠네요…"}
+{"id":"sharedassets0.assets:4584:dialogueText","source_sha256":"87ced0382c9e7a47c9be356554b3d1ae8e798ff4416a505c113cee2f35348d06","translation":"<hide=dana><music=none>아파트를 나와 체육관으로 가는 버스를 타려고 근처 정류장으로 향한다. "}

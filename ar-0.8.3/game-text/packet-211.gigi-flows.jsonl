@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:1240:dialogueText","source_sha256":"0c65b158187dce226ca68dd7f8a44acaad28a44455bc86fd09573ccf8fa6ce70","translation":"لا تحزن. اسمع، في المرّة القادمة التي نصوّر فيها، يمكنك أن تقذف داخلي، اتفقنا؟"}
+{"id":"sharedassets0.assets:2283:dialogueText","source_sha256":"0afa4bcd95e8eb7d0dd1830061d5ca0bb40fcb41d2796026999da1af04b1720d","translation":"آها... حسنًا.<page>\nأراك لاحقًا."}
+{"id":"sharedassets0.assets:2308:dialogueText","source_sha256":"8f213f86dc5b8fde24a68c839305f355cc32356ab3900c61365a6c6bb65505bd","translation":"هل تريد أن... <i>تدخل</i>...؟"}
+{"id":"sharedassets0.assets:2308:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:2308:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:2739:dialogueText","source_sha256":"9e2949f1dbfdd7fdac2b6a250b9bf2395d8c8f8b6d0df59d17cb352c29f02471","translation":"أهناك شيء آخر أستطيع مساعدتك فيه يا وسيم؟"}
+{"id":"sharedassets0.assets:2739:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:2739:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:3224:dialogueText","source_sha256":"01f09a9e1cc7bec9c680d3ad81538e0c9871ee8a993d139d4e9b334ed3cb2945","translation":"تقدّم باقة الزهور لجيجي، فتلاحظ دهشتها لحظة قبل أن تستعيد هدوءها."}
+{"id":"sharedassets0.assets:3694:dialogueText","source_sha256":"bca374576285b249196ae9eddfde78fe0cf55f62c546c498a5fdc79d6e04f623","translation":"تستنشق عبيرها وتثبّت عينيها عليك وفيهما شيء من اللهفة."}
+{"id":"sharedassets0.assets:4359:dialogueText","source_sha256":"10aff5fba6ccc9a1daca4b71976929d11e7042d0dfb6d9a23dc22962b40c7586","translation":"تتمايل وهي تفكّر في أمر ما قبل أن تحسم رأيها."}
+{"id":"sharedassets0.assets:4480:dialogueText","source_sha256":"f72090c11474c2e420246d813ed9cf5c7a1cbd451e123809b70833f889932fbb","translation":"حسبت أنك ستقدّم هذه الزهور إلى ليلي، لا إليّ أنا...<page>\nلكنني لن أرفضها... "}
+{"id":"sharedassets0.assets:4499:dialogueText","source_sha256":"cc4a769e2e754b9d4bbdb19006ccab4e4e7cbb72ff683af6bdb914ac385207bc","translation":"أعجبتني بكل تأكيد يا حبيبي، شكرًا لك!"}
+{"id":"sharedassets0.assets:4678:dialogueText","source_sha256":"883503b80fbd66169e06b84cb36b253cd89c69289ccf0ad4b6255b61726b840d","translation":"قبل أن تتمكّن من الردّ على ذلك يرنّ هاتفها، فتنظر إليه بانزعاج."}
+{"id":"sharedassets0.assets:6326:dialogueText","source_sha256":"d0bc22a3d2c28966d20c602e8a73122a0d74a3a11081bad2944b38b13934e968","translation":"آه... طبعًا."}
+{"id":"sharedassets0.assets:6449:dialogueText","source_sha256":"fca5a425fe6eba846dd3e50c7ed78281478a57965d0e7dfb56ccf8b0ddbf5cfe","translation":"<emotion=annoyed>أفّ، آسفة يا (you). أراك في الاستوديو."}
+{"id":"sharedassets0.assets:7726:dialogueText","source_sha256":"ef1e4a2acb0b1d1f74d95c6812ce20d4e528d1465f55c9636fd0879c2679423b","translation":"يا إلهي!<page>\nلي أنا؟ ما كان عليك أن تتكلّف!"}
+{"id":"sharedassets0.assets:8125:dialogueText","source_sha256":"aeee99ad14412e0c1bcc7bd1666a9899050d5fb2a23038bf9e333aa0d65aefeb","translation":"<hide=lilly>تستدير وتغلق الباب، وتتركك معلّقًا لا تدري بماذا تردّ."}
+{"id":"sharedassets0.assets:8307:dialogueText","source_sha256":"0f5cda61b394efb90e601346300cb85f48d3d920eb77a28c46d9e244675765c1","translation":"يسعدني أنها أعجبتك."}
+{"id":"sharedassets0.assets:9055:dialogueText","source_sha256":"030308c2e73ee8e9677e38a140284e61ce871fe94d86440ab992c1d7fc9fe152","translation":"حسنًا، يمكنك أن تريحيني من حمل هذه الأشياء."}
+{"id":"sharedassets0.assets:9556:dialogueText","source_sha256":"f7c77fada6768413e5d8f82b5acc7a0f600cbe3fb49fc5b30985cc26c7478221","translation":"<hide=lilly>تغلق الباب وهي مستغربة من تصرّفك، ومن الواضح أنها لن تكلّف نفسها عناء معرفة سببه."}
+{"id":"sharedassets0.assets:10466:dialogueText","source_sha256":"f9ea09a544ba856e465839e76d04e9080081df9509b6cfb44b9ddc7e003a9c95","translation":"ماذا، تقصد موعدًا غراميًا؟<page>\nلا أريد الارتباط بهذه الطريقة...<page>\nلنبقِ الأمر في حدود العمل."}
+{"id":"sharedassets0.assets:10842:dialogueText","source_sha256":"dd06669769700b95d3b381bacae6616434ea2d209fd5c147779d852839134d7f","translation":"تواصل استنشاق عبيرها ثم تعود إلى الواقع."}

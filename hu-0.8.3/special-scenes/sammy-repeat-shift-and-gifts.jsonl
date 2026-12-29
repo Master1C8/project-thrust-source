@@ -1,0 +1,34 @@
+{"id":"sharedassets0.assets:5192:choices[0].choiceText","source_sha256":"fbc14012c039efd85ed9c6666ccf71ebca7f27ee4d62516a4e8fc4ad343739d4","translation":"Maradj tovább"}
+{"id":"sharedassets0.assets:5192:choices[1].choiceText","source_sha256":"2016a49111c0e378b5ea2252d4064c4c5f7a62e4ed79eaae8662cf72dc6a5c5f","translation":"Indulj el"}
+{"id":"sharedassets0.assets:5192:dialogueText","source_sha256":"a32faf3b66bd59971e95a42a53cd5f652790075f9eb7dd545ad0bf992b0ab852","translation":"Jó! <page>Kész is vagyunk!<page>\nDeee… nem bánnám, ha előre dolgoznánk egy kicsit holnapra.<page>\nMár ha neked is van kedved."}
+{"id":"sharedassets0.assets:3397:dialogueText","source_sha256":"cd8c257fe577cb095c1cd5174cf21e8c218da7b181d4191af3562ef2aba36245","translation":"Igen, tovább maradhatok, ha neked jó.<page>\nTalán találunk majd valami mást is, amivel foglalkozhatunk… később."}
+{"id":"sharedassets0.assets:9757:dialogueText","source_sha256":"7653237bb39ae3bcc69a6abf45597fab1f9618d2424ea73256090f41668db025","translation":"Hm, van még pár elintéznivalóm.<page>\nTalán máskor?"}
+{"id":"sharedassets0.assets:4183:dialogueText","source_sha256":"ae7f77fc151b9865d3a23dc600b6ae835bf5edd2afc03fc5babfc5b1d137e34a","translation":"Persze, és köszi a segítséget!"}
+{"id":"sharedassets0.assets:2862:dialogueText","source_sha256":"64bc207b49ad98ce2a56e5b29defeb283d435952da0ff47e066df9e5d4ed7f4a","translation":"Kissé elpirul."}
+{"id":"sharedassets0.assets:5333:dialogueText","source_sha256":"2ac780fcc0ec98daa4724f50eb1bd75000cb58ea3b1eb4df8f294c39bec76c02","translation":"Ó, igen!<page>\n…Lássunk neki!"}
+{"id":"sharedassets0.assets:8724:dialogueText","source_sha256":"aed083ddc1240454003f9e05d765b2685af940b4581da541bdb1096b3226d443","translation":"Igazából, öö… hoztam neked valamit."}
+{"id":"sharedassets0.assets:2008:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"Hm?"}
+{"id":"sharedassets0.assets:4779:dialogueText","source_sha256":"e4b231b729390853d022be92000868bcad5f000c74abacc01d33a7af3774c224","translation":"Megláttam őket, és hát… te jutottál eszembe."}
+{"id":"sharedassets0.assets:7171:dialogueText","source_sha256":"55e93f530406138fba379bae9bfa37d06b010f7cd34f85aa1f061469ccd1885e","translation":"Felé nyújtod a virágcsokrot, és látod, ahogy felcsillan a szeme."}
+{"id":"sharedassets0.assets:6619:dialogueText","source_sha256":"ed311136ed4f3b72223933cf69ab19ec1b74a99f99a384959bc637f06318278a","translation":"<emotion=shocked>Te jó ég! Köszönöm!"}
+{"id":"sharedassets0.assets:3309:dialogueText","source_sha256":"196b1464f266f3b6441885db0ccbbd2c07b2e068b0cf8bf4eafa9bf424563fb1","translation":"Magához öleli a csokrot, és mélyen beszívja a virágok illatát."}
+{"id":"sharedassets0.assets:10631:dialogueText","source_sha256":"07c7059accc2baa5429e8cc4d941b5e95b6fc956fef7178fbd3f207636c1ed80","translation":"Hű, az illatuk is csodás!<page>\nNagyon köszönöm!"}
+{"id":"sharedassets0.assets:3873:dialogueText","source_sha256":"223587748ee5ba7426148350af3405ea6faa0605f4b7a31275f9e3538b1683c6","translation":"Közelebb húzódik, szorosan megölel, és szájon csókol. Egészen felvillanyoz, ahogy hozzád simul.<page>\nFülig pirulva felkuncog, majd elenged, és visszatér a virágok csodálásához."}
+{"id":"sharedassets0.assets:2980:dialogueText","source_sha256":"3f4603b9429e6f5278faa003e29264c73847c4883b4cad845d7cd3fffde9e321","translation":"Szeretettel megölel, és érzed, ahogy a hatalmas melle hozzád préselődik."}
+{"id":"sharedassets0.assets:4445:dialogueText","source_sha256":"f141f5f8fb7d243f8137aa1fa023d944b7efc99ceb83f750667760593a5a3e2b","translation":"Na, akkor vissza a munkához. Még egyszer köszi!"}
+{"id":"sharedassets0.assets:2544:dialogueText","source_sha256":"96638be6e16fd9bd6a2f79a2f099858f73f0077fcebb76cbdede7e7b0d1cf027","translation":"Előveszed a doboz kekszet. Sammy a dobozt nézi, és láthatóan sejti, mi van benne."}
+{"id":"sharedassets0.assets:6808:dialogueText","source_sha256":"f67fb7cb03d614ecf5e3a5a4e6cfb5c9df02312c4aced1fab5ffa87db78591b3","translation":"Előveszed a gyertyákat, Sammy pedig érdeklődve figyel."}
+{"id":"sharedassets0.assets:10779:dialogueText","source_sha256":"cba7df6ed2682a633cbb8f30d2eeee69e73289caafb72c979ba2fa39ed828617","translation":"<i>Hű!</i>"}
+{"id":"sharedassets0.assets:10659:dialogueText","source_sha256":"9c2b5ef969565682f69c1c6dbf5e5556888cfef63299009ba6d28cf6c8c21ba0","translation":"Gondoltam, hátha ízlenek."}
+{"id":"sharedassets0.assets:2015:dialogueText","source_sha256":"f5f2b96601aa3ab373b543dfc05380fb91d36d57c815a67fa4eb513f0a598121","translation":"<emotion=nervous><i>Hé…</i>"}
+{"id":"sharedassets0.assets:6408:dialogueText","source_sha256":"bd4f825cdd8ae50216c7b6012df3165d6a05a046ddaf3ae11ee03f8e1def5274","translation":"Ó, dehogy, nem úgy értettem!"}
+{"id":"sharedassets0.assets:9532:dialogueText","source_sha256":"9461414f4a7d347affab6b6ea5eac650ade6621fb69e5b517a6255ceed25914f","translation":"Haha, semmi baj. <i>Tényleg</i> szeretem.<page>\nCsak nem ehetek ilyet túl gyakran. Így is jó nagydarab vagyok."}
+{"id":"sharedassets0.assets:10098:dialogueText","source_sha256":"9c335472b47f94f5d2b1043214c4b0bdde072ebfce5adec6b795ac5691f8fcc2","translation":"Ugyan… így csak még több mindent lehet szeretni rajtad."}
+{"id":"sharedassets0.assets:9620:dialogueText","source_sha256":"65139b652e326f334ad3e93e4605a6b4cacc08c0ab2c446d2e98ccf46d9b2f84","translation":"Elpirul, és átveszi tőled a kekszet."}
+{"id":"sharedassets0.assets:4532:dialogueText","source_sha256":"76b3a41c26013216cc439948bbc10afb0e005a307ee7539822f4077a371065e5","translation":"Jó, elég lesz, te kis sármőr…<page>\nKöszi, (you)!"}
+{"id":"sharedassets0.assets:1966:dialogueText","source_sha256":"6e81e7942d428c62dff83b01ba0354c0355f19800831fcbdc7d7efe0e1336c1d","translation":"Nagyon szívesen.<page>\nHagylak visszatérni a munkához."}
+{"id":"sharedassets0.assets:7174:dialogueText","source_sha256":"545fee5da115965e557c1bf2cad15d19a12a474ee26825fd5776e3258f6e6428","translation":"Rád mosolyog, elővesz egy kekszet, és munkához lát, miközben elropogtatja."}
+{"id":"sharedassets0.assets:9080:dialogueText","source_sha256":"0668414700c7a212a508b76f17a5e846eb8a97743cff411cdf26b0348a6ef657","translation":"Ó, gyertyák?"}
+{"id":"sharedassets0.assets:6521:dialogueText","source_sha256":"65a3cef3991ecefd90a79aa4bd099f5b72a65542324311d2361010865ddd4a0c","translation":"Igen. Tetszenek?"}
+{"id":"sharedassets0.assets:4778:dialogueText","source_sha256":"223c1a2dea176de6b599b8ec73dcb9db44ecb3b0c74a572f2cab87afb94f4480","translation":"Igen!<page>\nNagyon köszönöm, (you)! Ha nem szabályozott környezetben dolgoznánk, biztos itt gyújtanám meg őket."}
+{"id":"sharedassets0.assets:6972:dialogueText","source_sha256":"a812721388fd489370fcfe359c91e182655c8734dbcd48ed517c5199ce189128","translation":"Akkor majd otthon kipróbálod őket. Örülök, hogy tetszenek!"}

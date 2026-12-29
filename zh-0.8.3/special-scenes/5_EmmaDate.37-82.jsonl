@@ -1,0 +1,54 @@
+{"id":"sharedassets0.assets:2143:dialogueText","source_sha256":"3335def1a6ca71b95427903c9f59986b9a5650e86dbe97ab3969d917aee82d7a","translation":"<position=left><show=Dana>达娜插进了你们的谈话。"}
+{"id":"sharedassets0.assets:4633:dialogueText","source_sha256":"786083778922ad120671bf348293b3f1c60dca90961e88c459fee687cd1fb36d","translation":"打断一下，(you)，能跟你说两句吗？"}
+{"id":"sharedassets0.assets:1257:dialogueText","source_sha256":"8d842f9be9d300f9ece4fb5c4665b3cfad4c645ff9d6abfe363d66f587658526","translation":"呃，行，没问题。<page>\n抱歉，艾玛，等我一下。"}
+{"id":"sharedassets0.assets:2760:dialogueText","source_sha256":"7605475794321ea064990eef67b1dff4c378331cb6605f511b585f0238a27478","translation":"哦，好，没问题。"}
+{"id":"sharedassets0.assets:3000:dialogueText","source_sha256":"c22d36c6be3774b21a3a11b2067941fa1dee7e96b4e3e6112b8cd1ea25ed4e53","translation":"<hide=emma><position=center>喂……"}
+{"id":"sharedassets0.assets:4104:dialogueText","source_sha256":"074a3d062d3ef906616594c55a6f929bb9cd7e136ee4962eed96ba77b7146e65","translation":"达娜凑过来，把声音压得很低。"}
+{"id":"sharedassets0.assets:3904:dialogueText","source_sha256":"118ecc0d6328674c1fc3985e042762eb1a6d4e6fdfbe40e7e0ac4ba1dce7dc1b","translation":"<music=groovegrove>跟她出去。"}
+{"id":"sharedassets0.assets:3032:dialogueText","source_sha256":"3e24ee85f847bfeefe37302b7822b0aacfea099d5849dadbaeba541550c2928c","translation":"<i>啊？？</i>"}
+{"id":"sharedassets0.assets:10062:dialogueText","source_sha256":"aad39d9ac428ab56f8927d217456c25e5ab47ec05cc85b61ab02b99654801ffc","translation":"你小声点！"}
+{"id":"sharedassets0.assets:1117:dialogueText","source_sha256":"ed2df1edab0c2f079ae31f7a03c44efb254cefac7e5febdca03a552d24c9222a","translation":"等等，你要我跟她出去？为什么？"}
+{"id":"sharedassets0.assets:3961:dialogueText","source_sha256":"d457639d9fbdff5d56adaec0a6ed91981d74b455746b1b38c33d0e120e76acdb","translation":"我在分局的联系人给我回了消息。<page>\n目前只是个猜测，不过…… <page>\n你那几个同事里，她的嫌疑最大。<page>\n跟她多待一会儿，打听打听，想办法让她敞开点儿。"}
+{"id":"sharedassets0.assets:8225:dialogueText","source_sha256":"ea5bcade45c369cee0ae9d696ae8f4fe444af2d592d12245128989e43c502ab6","translation":"「敞开点儿」，是吧？"}
+{"id":"sharedassets0.assets:4827:dialogueText","source_sha256":"23e02800a976f82e35476320164d7a934f3cf9caebd20f38e8c37a8a7c8debc2","translation":"<hide=dana>达娜进了你的公寓，留下你和艾玛。"}
+{"id":"sharedassets0.assets:10208:dialogueText","source_sha256":"586831800c70c8efcd4e02ba65228a11d0dc3d7d932a03d878b85da32fddddac","translation":"<music=smoothlovin><position=center><show=emma><emotion=talking>嘿。<page>\n我好像听见你们说有什么东西？"}
+{"id":"sharedassets0.assets:10123:choices[0].choiceText","source_sha256":"e982256a8757352e0ecad24f75858230ba09ccb73473480f6893561fe1cf1b01","translation":"撒谎"}
+{"id":"sharedassets0.assets:10123:choices[1].choiceText","source_sha256":"cc3a062a97bf2935e0e12e1aee3bed944a81e1f4e4ca21eaa03b07be38628686","translation":"说实话"}
+{"id":"sharedassets0.assets:10123:dialogueText","source_sha256":"ae63a4b9940b374ec231b3aa3dee4de78b257fd36ffe90624fda535c90c24268","translation":"哦，呃，对，那个……有个……"}
+{"id":"sharedassets0.assets:9637:dialogueText","source_sha256":"de6ab89e870d2869eaecdb630673a5bd57c290d5c12c91ab73020f5426145324","translation":"<hide=emma>你们俩下了楼，沿主街走到公交站。"}
+{"id":"sharedassets0.assets:7442:choices[0].choiceText","source_sha256":"69420422cf58e62480aec40a88f44ea9f3e07b461daff65b0f70d9af231a5cf0","translation":"坦诚相告"}
+{"id":"sharedassets0.assets:7442:choices[1].choiceText","source_sha256":"c85362185bd99d0bfb37ace6205a43f657080a627790505b3d42bcaa9c53143a","translation":"卖个关子"}
+{"id":"sharedassets0.assets:7442:dialogueText","source_sha256":"3c5f49ea83677282e5f2162386e9cdf0fb3f1f44351a613dde9ab8c7b8cae06e","translation":"<show=emma><emotion=talking>所以，(you)，你是怎么进 TGI 的？"}
+{"id":"sharedassets0.assets:1877:dialogueText","source_sha256":"0b006d624fa7ef1f4bfe676e89bd2b34e59bbd75e9db5ec7a54565335e5d5712","translation":"哦，你懂的，就随便混混，碰巧有几门考试考得不错，就到这儿来了。"}
+{"id":"sharedassets0.assets:4960:dialogueText","source_sha256":"9f616b3a0e09731a903dd3fb4216bab57a796f142bf0ea2c5f7bdeb171b92957","translation":"啊，我高中一毕业就进了四年本科加一年硕士的项目。大家都说我对化学反应很有悟性，尤其是有机化合物的反应。<page>\n我的化学老师魏斯先生一直很支持我。他在我毕业前不久去世了。我总觉得得做点什么，才不辜负他。<page>\n所以我一头扎了进去。"}
+{"id":"sharedassets0.assets:6187:dialogueText","source_sha256":"387e2e97085039753c3f54f6bff65b076b5ae87e5b7e0b7b07af2c410e821ce9","translation":"哇，这…… <page>\n真厉害！<page>\n可惜他没能看到你走到今天这一步。"}
+{"id":"sharedassets0.assets:5572:dialogueText","source_sha256":"92bc849046e071e4469ceb1cb60f8bcd6290dc47ae329d6f64266183796c57b1","translation":"嗯哼……好吧。"}
+{"id":"sharedassets0.assets:2726:dialogueText","source_sha256":"dff6d1959eacd5d40880646a1fc96d9f0cd494179793f0f3fbbf7328929bf330","translation":"那你呢？"}
+{"id":"sharedassets0.assets:8044:dialogueText","source_sha256":"dff6d1959eacd5d40880646a1fc96d9f0cd494179793f0f3fbbf7328929bf330","translation":"那你呢？"}
+{"id":"sharedassets0.assets:3441:dialogueText","source_sha256":"fd0403c563ced41303247284d4a07166101368d816b366c858b2e5d5054c93e8","translation":"我小时候老爱把东西混在一起。最早是吃的，后来就开始拿牙膏、漱口水之类的东西试。<page>\n我记得我总是端着一碗自己调的东西跑去找我爸，让他尝尝。"}
+{"id":"sharedassets0.assets:3815:choices[0].choiceText","source_sha256":"d51afbe2170ab0d54652b17b302f5f1bbd23e98c2c7f6cce8fd4b5c73f24bdbe","translation":"求她说说"}
+{"id":"sharedassets0.assets:3815:choices[1].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"就此打住"}
+{"id":"sharedassets0.assets:3815:dialogueText","source_sha256":"3c20628aa307c545deb2b61283e3c84c3c0c6ac64d18610c2291f1b300f91067","translation":"我也能尽量说得含糊一点吗？"}
+{"id":"sharedassets0.assets:5849:dialogueText","source_sha256":"afccd2879f20651e7b9bfe9bfc40116f9fff795ed060ca3e3e0935925003d9b3","translation":"哦……好吧。"}
+{"id":"sharedassets0.assets:7680:dialogueText","source_sha256":"e54fd7ec13382ef7508f68ed86ada86dadd493ca59f15586e6288970a64e6e6b","translation":"啊，也是，这才公平。"}
+{"id":"sharedassets0.assets:5052:dialogueText","source_sha256":"8256bdfe399bc3c8d2daeec6008c7abae6b8aa954d54819e72d074d8e1aa7655","translation":"哎呀，说说嘛。我就是不太擅长聊自己。 "}
+{"id":"sharedassets0.assets:9379:dialogueText","source_sha256":"c89287cfacee495c0ff289580f02e50feac2e276c1d6a1b6c34c4dae89f1932b","translation":"唉，行吧。"}
+{"id":"sharedassets0.assets:3398:dialogueText","source_sha256":"a1d9bfd5217720fe947b2779a85c11178d98506ae151c1dc867b964376ec9c59","translation":"他从来没拒绝过我。<page>\n<ov=none><emotion=smile>不过他经常一尝就后悔。<page>\n他叫我小炼金术士。"}
+{"id":"sharedassets0.assets:3936:dialogueText","source_sha256":"4995b3474dd9ea1ee029b82b76b6f48adac85bc534667e7aac6f5b08d6202443","translation":"<ov=nervous>她微微别过脸，忽然有些害羞，又或许……有些难过？"}
+{"id":"sharedassets0.assets:7489:dialogueText","source_sha256":"e77f97270c8c4a393bc62eb439a88838333b44b3042838678e42aee515858e45","translation":"他现在肯定为你骄傲吧？"}
+{"id":"sharedassets0.assets:3595:choices[0].choiceText","source_sha256":"07442bf5d90940f86ecf5cad3d736aba09f6ec33e09723620eba298e92519852","translation":"追问"}
+{"id":"sharedassets0.assets:3595:choices[1].choiceText","source_sha256":"77096d0263e97483f083ffa3894f4620ba9b9110cfab30b0224f25707e7519ef","translation":"就此打住"}
+{"id":"sharedassets0.assets:3595:dialogueText","source_sha256":"1bb8582f8115588fb1bd3e94ba3d20668df7c970ad8381e89f756a19c07ff46a","translation":"<music=none>他，呃……他已经不在了。"}
+{"id":"sharedassets0.assets:10911:dialogueText","source_sha256":"0b9d108de6ca478f3d87c9ec84e8929e1167bc13fd949bbb80d3f91972120951","translation":"<ov=nervous>她一下僵住了，又把脸转开。"}
+{"id":"sharedassets0.assets:6279:dialogueText","source_sha256":"a6fa2223c38ffa122b44a4a99290211c0ed43ab86df493017de8b9a2c460d8c1","translation":"他出什么事了？"}
+{"id":"sharedassets0.assets:10310:dialogueText","source_sha256":"6b9dfb149dca2ef7d49a8cf41190a6d691c60f483ae7f5fe5b78f4b1caa5f468","translation":"哦……抱歉。"}
+{"id":"sharedassets0.assets:9568:dialogueText","source_sha256":"4d2b9e5ce6eb4a94669f89abf7703ef086a08d2a0c5dace35709afb69e9b5a4f","translation":"<hide=emma>你们接着往前走，渐渐没了话说。"}
+{"id":"sharedassets0.assets:10939:dialogueText","source_sha256":"b5cec7150883df7e17fabcf82d30f95fcddc94612a50c25f0360058ea277f2f7","translation":"我……<page>\n我不想说这个。"}
+{"id":"sharedassets0.assets:9800:choices[0].choiceText","source_sha256":"6df9a5cbb36ad256ffeba928335a46f514f199841d517973ae6d130ff398d256","translation":"继续追问详情"}
+{"id":"sharedassets0.assets:9800:choices[1].choiceText","source_sha256":"8f309550c642315a86902b44f4a7c28267185480c093598820d48819840f61e5","translation":"体谅她"}
+{"id":"sharedassets0.assets:9800:dialogueText","source_sha256":"5979c78dd7d9557f8a7bd58dd3c4297936040fb33b42b220ee0c9000d7105db5","translation":"没事，他……呃。<page>\n他在跟人类权益阵线打仗的时候牺牲了。"}
+{"id":"sharedassets0.assets:9323:dialogueText","source_sha256":"7d3fc5ca620107f787ce3251ae1b01e348d8e40ed62222c6b75f863a64d507fa","translation":"他是哪边的？"}
+{"id":"sharedassets0.assets:7942:dialogueText","source_sha256":"29d9dce205baf0ab577b7cf5ca418b7f76fa26c6c3d187a6429ace09872062d4","translation":"唉……没关系，你不用往下说。<page>\n我也……因为那场仗失去了一个人。"}
+{"id":"sharedassets0.assets:1124:dialogueText","source_sha256":"2770196fafb0f4179695089c8a209032c164d4b4f38c5e9be98da93ad43da14f","translation":"我能问问是谁吗？"}
+{"id":"sharedassets0.assets:4997:dialogueText","source_sha256":"fdede1dd41c5de2a3f2632a6b1277840503ebee60d03587ee98f1a8f20e74f48","translation":"联……联合国家那边的……呃，我不太想再说了。"}
+{"id":"sharedassets0.assets:8434:dialogueText","source_sha256":"6344923965664e2639d83e224350805d0b8e3804f7bae2892295e3307d6926e8","translation":"我的一个朋友……一个特别亲近的朋友。<page>\n塔尼娅，她，呃……<page>\n我和她算是在交往吧。<page>\n可她不是人类，然后…… "}

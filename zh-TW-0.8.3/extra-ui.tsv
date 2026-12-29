@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	剩餘配對數： 
+ui	gene.required-stability	Required Stability: 	所需穩定度： 
+ui	gene.sequence-stability	Sequence Stability: 	序列穩定度： 
+ui	gene.bypassed	Bypassed	已略過
+ui	gene.bypassed	Success?	成功？
+ui	gene.success	Success!	成功！
+ui	gene.failed	Failed	失敗
+ui	name.too-long	Name too long!	名字太長了！
+ui	contact.height	{0} cm / {1}' {2}"	{0} 公分 / {1} 英尺 {2} 英吋
+ui	contact.weight	{0} kg / {1} lbs	{0} 公斤 / {1} 磅
+ui	save.new	New Save	新存檔
+ui	save.overwrite-prefix	Overwrite Save:\n	覆寫存檔：\n
+ui	save.load-prefix	Load Save:\n	載入存檔：\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	？\n未儲存的進度將會遺失。
+ui	save.notice-saved-prefix	Saved to 	已儲存至 
+ui	save.notice-loaded-prefix	Loaded from 	已從下列存檔載入： 
+ui	gallery.page	Page {0} of {1}	第 {0} 頁，共 {1} 頁
+ui	gallery.unlocked	{0} of {1} Unlocked	已解鎖 {0} / {1}
+ui	gallery.unlocks-version	Unlocks in v	解鎖版本 v
+ui	cardio.target	Target: {0}	目標：{0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	每分鐘步數：{0}
+ui	log.you	You	你
+ui	clock.am	AM	上午
+ui	clock.pm	PM	下午
+ui	clock.day-prefix	Day {0}, 	第 {0} 天， 
+ui	language.version-warning-start	Warning: This language pack was made for version 	注意：此語言套件適用的版本是 
+ui	language.version-warning-current	.\nCurrent version is 	。\n目前版本是 
+ui	language.version-warning-end	. Some text may not be translated.	。部分文字可能尚未翻譯。

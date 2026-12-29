@@ -1,0 +1,9 @@
+{"id":"sharedassets0.assets:6687:dialogueText","source_sha256":"b93120d2993b284f98b9c347cc64689f13885e916a0c5cc3f88b8b2cf590bf99","translation":"Kalau mau, aku juga bisa ambilin makanan. "}
+{"id":"sharedassets0.assets:10565:dialogueText","source_sha256":"21ef769777c5f358511bc0e2a716b892f8ee7fe5a55fa3f27540eb6a385982f1","translation":"<vfast>Auggie!!"}
+{"id":"sharedassets0.assets:5718:dialogueText","source_sha256":"52cb1a534db330607e57d9da2a26733529903c183a23f34d0919998a8633f252","translation":"Ayolah, Dana, santai. Lihat dia. Nyakitin lalat saja kayaknya nggak sanggup. <page>\nKalau mau pesan dari kantin, bilang aja."}
+{"id":"sharedassets0.assets:3714:dialogueText","source_sha256":"98820f6c26c4842411f7bdc4c012593d06f3b172f3dbab096d453603b43cbc00","translation":"...<page>\n<fast>Ugh, ya sudah!"}
+{"id":"sharedassets0.assets:3866:dialogueText","source_sha256":"69cd0593d141269075b71321f6a005cacaedc5a8db72cf8dd04387d1046a09ae","translation":"<vfast>Auggie!!!<page>\n<vast>Berhenti membocorkan kegiatan polisi!!!<page>\n<i><b>RAHH!</b></i>"}
+{"id":"sharedassets0.assets:10883:dialogueText","source_sha256":"c0e15ab83f8b9b83e23033c3fb3cb8145bc0d678776d512731879e966c766562","translation":"August dan Dana masih saja berdebat. Kau pikir lebih baik kembali dulu ke kamarmu. "}
+{"id":"sharedassets0.assets:2602:dialogueText","source_sha256":"97f76ea2293d115e34089afd700e8a66e214460ec24f66cb2ad8445a4857ae87","translation":"<call=HideAllChars>Kau memikirkan mau pesan apa, tapi masih bingung mau minta tolong siapa."}
+{"id":"sharedassets0.assets:2602:choices[0].choiceText","source_sha256":"ddbe01fec5b0501d26ba29c6038da9c78719f11031d24ca63d4be96f96fb2112","translation":"Minta tolong Mercedes"}
+{"id":"sharedassets0.assets:2602:choices[1].choiceText","source_sha256":"113da443a019b4c9f4354ef4304e6c6a089c29e1692dd194eb40966496e633c7","translation":"Minta tolong August"}

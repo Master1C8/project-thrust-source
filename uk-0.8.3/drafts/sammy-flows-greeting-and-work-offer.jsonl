@@ -1,0 +1,18 @@
+{"id": "sharedassets0.assets:4954:dialogueText", "source_sha256": "5222a81fc601666ab617477c06051d387cfc85ed0665f7f898a7632c45214e34", "translation": "О, привіт, (you)."}
+{"id": "sharedassets0.assets:4102:dialogueText", "source_sha256": "2384cd9d2a19ab4a312e9c0dd8bedbf114a65f8e3a473934fdfb3df524170608", "translation": "Ти наче народився, щоб працювати з приладом повторного секвенування!<page>\nТреба, щоб ти якось показав мені, як це в тебе виходить."}
+{"id": "sharedassets0.assets:9584:dialogueText", "source_sha256": "9774bd1649fe0d940299881e7aece3af2087efcd1a402afc00ccd6a21c8ffad2", "translation": "Дякую. Так, якось знайдемо час."}
+{"id": "sharedassets0.assets:7232:dialogueText", "source_sha256": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe", "translation": "Отже..."}
+{"id": "sharedassets0.assets:1614:dialogueText", "source_sha256": "317f918f8238c3252b626c355601610f6d6e7d597f70cd626b1725b59b94ebf8", "translation": "Просто хотів заскочити й привітатися. "}
+{"id": "sharedassets0.assets:3959:dialogueText", "source_sha256": "1630be15076456df1550d8bbc5b60e31663a321a2204dc7f2bb1406e10f32a37", "translation": "Ох, ну що ти. Дякую, (you)."}
+{"id": "sharedassets0.assets:6367:dialogueText", "source_sha256": "bbcae2c9ea0f51746a2398135e589a34412a4b9c42df7ca19cad864d95667ab7", "translation": "Власне, мені б знадобилася допомога з однією справою, якщо маєш хвилинку."}
+{"id": "sharedassets0.assets:6367:choices[0].choiceText", "source_sha256": "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc", "translation": "Допомогти"}
+{"id": "sharedassets0.assets:6367:choices[1].choiceText", "source_sha256": "768bbe974f79b87316d3e88734231b8d74c19814963e68f25d0fe1daab6e3a5d", "translation": "Відмовитися допомогти"}
+{"id": "sharedassets0.assets:10987:dialogueText", "source_sha256": "0ecc6cf1592a6ece23c50b6b9637b9f54b0008fd3a8e7cf1256b2c6d7b77b53f", "translation": "Звісно. Що там?"}
+{"id": "sharedassets0.assets:3935:dialogueText", "source_sha256": "37a883ff7519d84e3c05241941d51f0dec78ab657b0de435600b5154dcae7a25", "translation": "Семмі показує тобі плани закупівлі обладнання, списки запасів реактивів і плани впровадження.<page>\n<advancetime>Ви разом розбираєтеся з кожним питанням. Коли закінчуєте, вона тихенько зітхає з полегшенням."}
+{"id": "sharedassets0.assets:10913:dialogueText", "source_sha256": "74e1046287cdb98cbe7ed71a3f418b7ef1603cdd5237fd715a76b47c7ffcf757", "translation": "Фух!<page>\nДякую, що допоміг переглянути цифри. У мене очі <vslow><i>страше-е-енно</i></vslow> втомлюються, коли довго читаю.<page>\nОкуляри, звісно, допомагають, але..."}
+{"id": "sharedassets0.assets:10913:choices[0].choiceText", "source_sha256": "ee5f630f5f5c6f374fb2a507cff8bc1e2daec581bc7be51f4f9f6193abfcd705", "translation": "Спитати про рецепт"}
+{"id": "sharedassets0.assets:10913:choices[1].choiceText", "source_sha256": "792fbacfe787d67595dd4eb38ac308e14b3bbc810393db56f477a92e5ac8764b", "translation": "Заспокоїти"}
+{"id": "sharedassets0.assets:10913:choices[2].choiceText", "source_sha256": "3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32", "translation": "Дорікнути"}
+{"id": "sharedassets0.assets:10298:dialogueText", "source_sha256": "5a5ef91904439a98a90abdc353f3175dfa84c58ce88e3d49620c2bce27ef532b", "translation": "Який у тебе рецепт? Може, його просто пора оновити. "}
+{"id": "sharedassets0.assets:2737:dialogueText", "source_sha256": "3c22315c014866b42417b5d5818264f702fced244629cb9df63035857d1a297a", "translation": "Ой! Я така роззява."}
+{"id": "sharedassets0.assets:9016:dialogueText", "source_sha256": "fb8a7c12491d320ce6c3553f74e1d9f9e0dde8d2fb266b53db973b0598dd9109", "translation": "Вона дістає з лабораторного халата картку."}

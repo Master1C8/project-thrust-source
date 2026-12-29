@@ -1,0 +1,73 @@
+{"id":"sharedassets0.assets:10281:dialogueText","source_sha256":"9da4111290ab263dfe19d13b9ee2b5803f0a0ee44c43631c35a1955dd0208a53","translation":"시간이 좀 늦었네. 다음에 다시 오는 게 좋겠다. "}
+{"id":"sharedassets0.assets:5363:dialogueText","source_sha256":"6b9d870a9f20029933bba046860c35dec2121f787854925aef432a5e38ab0142","translation":"초대도 없이 불쑥 찾아가기 전에 다시 놀러 가도 되는지 칼라에게 먼저 물어보는 게 좋겠다."}
+{"id":"sharedassets0.assets:10691:dialogueText","source_sha256":"2359a54427941567efc7908a46e844a86becb50fb6aa091810de7c76e2ced362","translation":"<show=carla>아, 어서 와요, (you) 씨.<page>\n공부 도와줄 준비됐어요?"}
+{"id":"sharedassets0.assets:10691:choices[0].choiceText","source_sha256":"5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f","translation":"준비됐어요"}
+{"id":"sharedassets0.assets:10691:choices[1].choiceText","source_sha256":"60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061","translation":"다시 생각해 보니…"}
+{"id":"sharedassets0.assets:9233:dialogueText","source_sha256":"d939af6f0cc03d57017444888605cfdc288e5f7f0bc6ae578be3c146baf76981","translation":"칼라네 문을 두드리고 누가 나오기를 기다린다."}
+{"id":"sharedassets0.assets:3862:dialogueText","source_sha256":"6bd632db2abc9ead9c8c89c5d35cf3dec8f07f305efb11d932ba28dc50e53ee6","translation":"당연하죠!"}
+{"id":"sharedassets0.assets:989:dialogueText","source_sha256":"ca6a83a20f3232786838c79181f9aa0801c486ca02ec2f2e03c249a37083a3af","translation":"아, 실은 잊어버린 게 있어요. 죄송해요. 다시 올게요."}
+{"id":"sharedassets0.assets:5330:dialogueText","source_sha256":"0eff7e99d9f1e1c8b544129318876d4caa1a007cb4b8d9cafa9a20cf1a110fd0","translation":"아, 알겠어요. 괜찮아요."}
+{"id":"sharedassets0.assets:2122:dialogueText","source_sha256":"ab0a54d0311482924ad69899f406216ac99740d5d07858a609d9727045ed0388","translation":"좋아요, 들어와요!"}
+{"id":"sharedassets0.assets:3098:dialogueText","source_sha256":"7ef2b723f52ca6d6719b9177ba2f423afc725352996045f2ad17ee9965c7c367","translation":"<outfit=home,carla><show=carla>문을 두드리자 칼라가 밖으로 나온다."}
+{"id":"sharedassets0.assets:3727:dialogueText","source_sha256":"c87f2da72821939e1c49a25f132884b7195e0085e12db0609d5c16e3ed680fd1","translation":"먼저 데이나한테 꼭 얘기해 봐야겠다… 아무 도움도 안 되는 상태로 찾아가고 싶지는 않다."}
+{"id":"sharedassets0.assets:5522:dialogueText","source_sha256":"601dc028428e9a6bdc6c57b22e5040f7d5da8de0eec09b350c56e272c36705e2","translation":"지금 칼라는 집에 없다. 나중에 다시 와야겠다. "}
+{"id":"sharedassets0.assets:10993:dialogueText","source_sha256":"0a5eec951559cfad019c6cd18d60f9b5c5c5021cf7eedaa0ed43b658a1f43ea0","translation":"안녕하세요, (you) 씨."}
+{"id":"sharedassets0.assets:10446:dialogueText","source_sha256":"f85e5eea0c33e25a17a593f49442ab8679dd11acf2b02483870732df12c17742","translation":"안녕하세요, (you) 씨, 무슨 일이에요?"}
+{"id":"sharedassets0.assets:10446:choices[0].choiceText","source_sha256":"9c6063b0a3de56ca61947d168d4a3ee9b1b282e982d1c94e9c3e440536fc6b5e","translation":"스트레스 풀기"}
+{"id":"sharedassets0.assets:10446:choices[1].choiceText","source_sha256":"5b6d831cc3fece492edc455273c8ef7145ed39635ca21553f067da3cda202add","translation":"사건 진행 상황"}
+{"id":"sharedassets0.assets:10446:choices[2].choiceText","source_sha256":"19a10fb6be4018ea6e832382488276593dd956e5dd2f8fa40f9f624986cc0e67","translation":"학교생활 안부"}
+{"id":"sharedassets0.assets:10446:choices[3].choiceText","source_sha256":"895f267486700e72f0762218046b5f0039a02de9d1716b1df3ab5075c692347b","translation":"안부 묻기"}
+{"id":"sharedassets0.assets:7724:dialogueText","source_sha256":"6c010f316ce9964c56231f6ba5cf5dcd2262b2c4a71335661b4f612fa838e442","translation":"혹시… \"스트레스 좀 풀고\" 싶지 않아요?"}
+{"id":"sharedassets0.assets:9134:dialogueText","source_sha256":"2000c32ce36ad8c6bbee6bd721306c39d003ebe4ce5a718c15055f8743f40d71","translation":"도움이 될 만한 증거를 좀 찾았어요."}
+{"id":"sharedassets0.assets:4327:dialogueText","source_sha256":"575b3bbde989ae35892aa32ed79022440c064cec11875e5710af74d291f9509e","translation":"그냥 어떻게 지내나 궁금해서요."}
+{"id":"sharedassets0.assets:1811:choices[0].choiceText","source_sha256":"9e203d8bb467d12cabd0edb91568b54d0eba11f9d569fb7b3aea2237c4f5b339","translation":"찢어진 가방"}
+{"id":"sharedassets0.assets:1811:choices[1].choiceText","source_sha256":"5d515e62518c970755aa8752c5895b69123aa6196fea48f9823ad9dd75dd47eb","translation":"커터칼"}
+{"id":"sharedassets0.assets:1811:choices[2].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"손자국"}
+{"id":"sharedassets0.assets:1811:choices[3].choiceText","source_sha256":"f2caa535d334c752d3845f38ccd4a942fc785cce95ea8902a612ac27faa4c97b","translation":"일단 이게 전부예요"}
+{"id":"sharedassets0.assets:5752:dialogueText","source_sha256":"814c2e3cb54a5b326550b28ec6ec2d03cd904f94fdc68f96762b57ea0fb06da6","translation":"정말요?"}
+{"id":"sharedassets0.assets:5560:dialogueText","source_sha256":"e9af68693a7db3309a49d63e832c276845f6e4e69a6ba49560456c9713d3cbe1","translation":"아버지의 공구 가방이 찢어져 있었어요. 렌치가 거기서 쉽게 빠졌을 수도 있어요."}
+{"id":"sharedassets0.assets:6373:dialogueText","source_sha256":"2eb1170c9b7b012e73f21dc1aafb8dbe995d67222e5077421c1cadf47f37686a","translation":"틀림없이 그랬을 거예요… 고마워요, (you) 씨…<page>\n또 다른 건 있었어요?"}
+{"id":"sharedassets0.assets:6345:dialogueText","source_sha256":"d07823555ee8c6826e9a513898e601f6f9ffae420357e841d023f788f34f20a8","translation":"그 말을 듣고 안도하는 눈치다."}
+{"id":"sharedassets0.assets:9860:dialogueText","source_sha256":"133d943e02787ac1ffd9da4481c1382a8e9a7b1e1ae89e608dc44ec99c75b57c","translation":"고소 작업차에 손자국이 좀 있었는데 하나가 이상한 자리에 있었어요. 모스가 작업차에 손을 댔다는 걸 입증하는 데 도움이 될 것 같아요."}
+{"id":"sharedassets0.assets:4175:dialogueText","source_sha256":"2dbef2a21c7e104b57f56f5ae5d8dfc2e1dd8efbc93996df2df704b34d0c6122","translation":"일단 이게 전부예요. 어떻게 생각해요?"}
+{"id":"sharedassets0.assets:1236:dialogueText","source_sha256":"b52d166cd05afde4cec9985f28eb5af6d4fd0e0dc89b56efd7a6279b02d11256","translation":"하지만 그러면 자기 아내를 자기가 다치게 했다는 거잖아요!"}
+{"id":"sharedassets0.assets:4277:dialogueText","source_sha256":"cdcfef7134bf6d4f3889c0b91b5ec2e747212756fb6cb4b91494788672ccfcd2","translation":"도움이 될진 모르지만, 일부러 다치게 한 건 아닌 것 같아요."}
+{"id":"sharedassets0.assets:2842:dialogueText","source_sha256":"ddd2b071d3610bca65cf0dfdfecde68c7b66afd6ba846529fc9cc6a060971edb","translation":"세상에… 그래요… 그건 큰 단서네요.<page>\n또 뭐가 있었어요?"}
+{"id":"sharedassets0.assets:7710:dialogueText","source_sha256":"479760ca8bef797d45f4414bc25ca526a9ccc21f403f8f38e5589e15806aae60","translation":"하지만… 왜요? 왜 그랬대요?"}
+{"id":"sharedassets0.assets:1817:dialogueText","source_sha256":"031a01106f960bde6312e4e2672da440f09f390681810552174e83532ca12c57","translation":"잘 모르겠어요…<page>\n어쨌든요…"}
+{"id":"sharedassets0.assets:8526:dialogueText","source_sha256":"18949c30bbad917d961e669ba7013b28cdc3800c00d0037f354db99880331cb4","translation":"증거가 충분한 것 같아요. 이대로 진행하죠."}
+{"id":"sharedassets0.assets:4287:dialogueText","source_sha256":"de8360e3a2a5cce32d310e585c4d5063998dc9e4f805cb4ee7a9da510f1a5548","translation":"그럴듯하지만, 확신하려면 증거가 더 필요할 것 같아요."}
+{"id":"sharedassets0.assets:4204:dialogueText","source_sha256":"78829ec6639598d5337116acd4804a30d7c5ac4a589d60f66e7701086742942d","translation":"별로 없네요… 더 찾아야겠어요."}
+{"id":"sharedassets0.assets:9178:dialogueText","source_sha256":"4cebe6feb32f4daeb2a03a225c7385ced52a792269f02353eaed56c170c72072","translation":"예이츠에게 알릴게요. 준비됐으면 재판을 진행할 수 있어요.<page>\n이 정도면 충분히 변호할 수 있을까요?"}
+{"id":"sharedassets0.assets:9178:choices[0].choiceText","source_sha256":"5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f","translation":"준비됐어요"}
+{"id":"sharedassets0.assets:9178:choices[1].choiceText","source_sha256":"3f1b3e9b0c0254073f21fbdffae447274e8346f0e995a5ff18ce1ecb4c7d06a6","translation":"아직 준비가 안 됐어요"}
+{"id":"sharedassets0.assets:7087:dialogueText","source_sha256":"8ad373ceec34a451f461f3aa51b6b87d74c9d1394a553640e6ffae7c15698117","translation":"전… 으… 스트레스 받아요.<page>\n스파에서 하루 쉬면 좋겠는데요."}
+{"id":"sharedassets0.assets:4113:dialogueText","source_sha256":"392c7be6cd036a7f248ce77157ea944494174f243e612f304dc3a9f693b7a12a","translation":"그럭저럭… 버티고 있어요. 물어봐 줘서 고마워요."}
+{"id":"sharedassets0.assets:1425:dialogueText","source_sha256":"cfa582a236e41b8f31b5f45845fd5672c7f71b2e57befa77c5eaa550bc4da640","translation":"칼라가 당신의 뺨에 입을 맞춘다."}
+{"id":"sharedassets0.assets:10876:dialogueText","source_sha256":"677569556400370c71dc7a1d345e9950309c3b7e494709cdbbd9a67a3d7dd09b","translation":"다시 사건 자료를 찾아봐야겠어요. 뭐라도 발견하면 알려 주세요."}
+{"id":"sharedassets0.assets:6517:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"그럴게요."}
+{"id":"sharedassets0.assets:5631:dialogueText","source_sha256":"9282ce1839b37190316c527d9631333a9b5274fc4be8b3c87f4d2878c5b0f4d9","translation":"세상에… 제가 도울 일이 있을까요?<page>\n전문가는 아니지만 등은 주물러 드릴 수 있어요."}
+{"id":"sharedassets0.assets:8033:dialogueText","source_sha256":"a859be17f4c1fabfece917d33f6626bf396a40dfbddf4b2738943cf0b39a04b9","translation":"표정에 짓궂은 기색이 돈다."}
+{"id":"sharedassets0.assets:1284:dialogueText","source_sha256":"efa27b1bd6b4344391f246c6ff1b4a618630bb68c3f5f7a89b58cbb38a708cf0","translation":"으음… 네, 사실 도와줄 만한 게 떠올랐어요. 안으로 들어와요."}
+{"id":"sharedassets0.assets:9700:dialogueText","source_sha256":"9f5e067ccecefc2059546bc2fd10c980180bef31ed1a154932d80807a83b9911","translation":"<hide=carla>칼라를 따라 집 안으로 들어간다. 아버지가 안 계신데도 집이 잘 정돈돼 있다는 생각이 든다."}
+{"id":"sharedassets0.assets:9143:dialogueText","source_sha256":"6da18948c7e923f9ca17e065f85ddc782f1d2e213b06dfa226a3ad63d3ad919a","translation":"<show=carla>여기서 잠깐 기다려요."}
+{"id":"sharedassets0.assets:6478:dialogueText","source_sha256":"5b5e962888e10538be9a2f53222a1428edce694c92f490a1c170a8836b3bc9bf","translation":"<hide=carla>칼라가 자리를 떠나 자기 방으로 간다.<page>\n일 분 정도 지나자 당신을 부른다."}
+{"id":"sharedassets0.assets:7039:dialogueText","source_sha256":"0b6c804a445c6ceeb23d24f0cc533f79d655917b0ee20a64f17d67c748702450","translation":"으음, 지금은 괜찮아요. 그래도 제 \"스트레스\"를 생각해 줘서 고마워요."}
+{"id":"sharedassets0.assets:7591:dialogueText","source_sha256":"c4c52c350bf736c672906437b627fc6d7cbcd1afa11ca810fdfe9f0581e896a4","translation":"준비된 것 같아요."}
+{"id":"sharedassets0.assets:3829:dialogueText","source_sha256":"370de358d7473f7439616fd96c7fe63fcd00d51c4ab0545313093d054cd0f7e8","translation":"조금 더 둘러보고 싶어요. 알아내는 게 있으면 알려 드릴게요."}
+{"id":"sharedassets0.assets:8624:dialogueText","source_sha256":"4b3ebf589153e20150b5076ed78601cf54b3f1509220cc15abad9a8706563724","translation":"좋아요."}
+{"id":"sharedassets0.assets:8627:dialogueText","source_sha256":"d785f05ebb66cd5c96604ed3139325c1f4a3f58dda5fb2070b19439f388fccc0","translation":"알겠어요… 국선변호인한테 전화할게요. 잠깐만 여기 있어요…"}
+{"id":"sharedassets0.assets:4541:dialogueText","source_sha256":"eb5e629fde65c8d2a1603ce1902a0854116737f7ed6728ba6d17f1429a7d66dc","translation":"<hide=carla>칼라가 안으로 들어간다. 잠시 뒤 누군가와 통화하는 소리가 들린다.<page>\n<show=carla>얼마 지나지 않아 칼라가 돌아온다."}
+{"id":"sharedassets0.assets:7944:dialogueText","source_sha256":"ba14f5937d44c22b3c415fc8a9dbc5cf5d72a95ff8943beab6e4c5ccc6bb5223","translation":"이런 와중에 학교는 어때요?"}
+{"id":"sharedassets0.assets:3413:dialogueText","source_sha256":"f37719ef300f80dcb5527e9e8aa7e180613b58f6d7ff667e67bb5700db5ad297","translation":"<i>*한숨*</i> 그럭저럭 괜찮아요.<page>\n일이 일이다 보니 잠깐 쉬도록 해 줬는데, 복귀하면 밀린 과제가 엄청 많겠죠."}
+{"id":"sharedassets0.assets:3938:dialogueText","source_sha256":"4a46a549374e61af04d452b26721570d66c01d2d56234e69a24c327e98ffbacd","translation":"흠, 이 일이 끝나면 제가 공부를 좀 도와줘야겠네요."}
+{"id":"sharedassets0.assets:7509:dialogueText","source_sha256":"3884fe34d85d4989f7fc77894e5a37d000196c518b82a1da68adaccb1dbd8b9c","translation":"네… \"공부\"라는 핑계 없이, <i>진짜 공부</i>요.  "}
+{"id":"sharedassets0.assets:10698:dialogueText","source_sha256":"e58725cf782edd88b90ac44d06aecf587d638fb6eb31c1380cdc71f9c078e3b8","translation":"굳은 표정 사이로 모처럼 환한 미소를 짓는다."}
+{"id":"sharedassets0.assets:8348:dialogueText","source_sha256":"ce646ccff0322f3ba1b9381d3b7d8a1e236bdcc5564aab2436650a5b49841459","translation":"최선을 다해 볼게요."}
+{"id":"sharedassets0.assets:1809:dialogueText","source_sha256":"918884788ba8396e07ef782d586a279b36042a398708ded16316f5bb161bd647","translation":"하하! 어디 두고 보죠…"}
+{"id":"sharedassets0.assets:2431:dialogueText","source_sha256":"603f95265a402ebe1dc4c689efb9f41d1bc63df8bbc5145320623cd0578aba97","translation":"좋은 소식이에요. 내일 재판을 할 수 있대요."}
+{"id":"sharedassets0.assets:3821:dialogueText","source_sha256":"0421480154f41646046ae483d9c9f5b02ceee215196c06fa5532b599bbeab46e","translation":"오, 빠르네요!"}
+{"id":"sharedassets0.assets:10513:dialogueText","source_sha256":"b6e7d613549b4812c0d2c345c8a465d74f3e83b950f1bf718e3aea113bcb9d08","translation":"요즘 사건이 별로 없나 봐요.<page>\n(you) 씨… 이 일 도와줘서 정말 뭐라고 감사해야 할지 모르겠어요…<page>\n으음… 마음이 불안한데 다른 일도 좀 도와줄 수 있어요?"}
+{"id":"sharedassets0.assets:10276:dialogueText","source_sha256":"c1928e23e7ff7c52f82c133a7a2eece12080c21d0d127e3e3439b73dd64687e2","translation":"어, 그럼요!"}
+{"id":"sharedassets0.assets:6962:dialogueText","source_sha256":"9f75d4929fea1378a0b66e53e3cc2dcdbc60f5ddf4361df596d950d291274b99","translation":"들어와요."}
+{"id":"sharedassets0.assets:5879:dialogueText","source_sha256":"9354724cc3ad8bde4ecf4420426cfca6dd43cdb21e04b25ca63dd0c244657178","translation":"흠, 알겠어요. 조금 더 알아볼게요."}

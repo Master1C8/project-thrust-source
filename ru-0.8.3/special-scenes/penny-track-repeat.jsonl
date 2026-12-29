@@ -1,0 +1,9 @@
+{"id":"sharedassets0.assets:3123:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Да"}
+{"id":"sharedassets0.assets:3123:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Нет"}
+{"id":"sharedassets0.assets:3123:dialogueText","source_sha256":"d9af073ef766a28484d524c0de959e6ecf65a608b7070a93b06a6b0388f49b57","translation":"Теперь понимаешь, почему я спросила?<page>\nИнтересно?"}
+{"id":"sharedassets0.assets:3322:dialogueText","source_sha256":"6b50dc13989496071d578a307fdb0d3857c2cdfd89f553e9b2620170bad39a4b","translation":"А... может, в другой раз?"}
+{"id":"sharedassets0.assets:3365:dialogueText","source_sha256":"baa4e5457edc5bc61304856c51032fd83e3d0d60fa798d3de16143d378a059d5","translation":"Хм-м... ладно, но не заставляй меня ждать. Я ведь могу пойти и найти кого-нибудь другого!"}
+{"id":"sharedassets0.assets:1913:dialogueText","source_sha256":"220ea9999bbcdcc05788cb66b9ba8a01a398ae4abcaf7549e7422cd6fa58960f","translation":"Ура! Пошли!"}
+{"id":"sharedassets0.assets:5180:choices[0].choiceText","source_sha256":"aa4265287ef6fe02433622cd052cb203e8b58570dce859c064bae4bda2868b9b","translation":"Секс с Пенни"}
+{"id":"sharedassets0.assets:5180:choices[1].choiceText","source_sha256":"ccb4c324f516c63335c648ee08a66b8cc78737d26156f0c84707cd0ee4235492","translation":"Не сейчас"}
+{"id":"sharedassets0.assets:5180:dialogueText","source_sha256":"b53790b91b2f2d340f4978b33710fe640c8a9e6fc3fee5ed21c0744978ec69e0","translation":"Довольно хорошо, но я всё ещё хочу добавить немного <i>«кардио»</i>, если ты не против."}

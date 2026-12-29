@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:9469:dialogueText","source_sha256":"f2563734615555595b432538bae93a374ca81539b7f97d50c7133df408c0398c","translation":"Уровень воды сейчас как раз такой, что можно пробраться мимо скал к укромному мысу у края пляжа."}
+{"id":"sharedassets0.assets:7734:dialogueText","source_sha256":"bca8250e9df676682955dd9eaeb53d9b304cb2d8e3a72958a3265213f25c5caf","translation":"Ты несколько минут отдыхаешь и любуешься видом, когда вдруг слышишь всплеск."}
+{"id":"sharedassets0.assets:10736:dialogueText","source_sha256":"2c932bf74d2865da2962a8f193016dfa8a398f78d9730522a2151518d428ae06","translation":"Похоже, здесь больше никого нет."}
+{"id":"sharedassets0.assets:1279:dialogueText","source_sha256":"3d574368ae1fd3e8426cd99bd4ceb3c39f5b083d72244e74ad334bc922aa3b77","translation":"Изящная <i>обнажённая</i> женщина выскальзывает из воды и взбирается на камни перед тобой."}
+{"id":"sharedassets0.assets:7012:dialogueText","source_sha256":"5bc1c7c0816bf3b62378758ec69bd5c6efd1010d89872bd2728dc60b4fbdc0a5","translation":"Валери выскальзывает из воды и забирается на камень перед тобой."}
+{"id":"sharedassets0.assets:2819:choices[0].choiceText","source_sha256":"ea41abe045db190f060c2b69d66e8bd65483d296aa53e9991ba230574ccba3d3","translation":"Растеряться"}
+{"id":"sharedassets0.assets:2819:choices[1].choiceText","source_sha256":"5ddbb89a3343587241056ff5899ead47a7b452974307b2e23c5ec730d507700c","translation":"Запаниковать"}
+{"id":"sharedassets0.assets:2819:choices[2].choiceText","source_sha256":"93018be273e653440fa8b52406d97722004db459c78561d2bdee488741393868","translation":"Заговорить с ней"}
+{"id":"sharedassets0.assets:2819:dialogueText","source_sha256":"d451d2a79e0a1f87270b313ca7d9e589359cb3d2aa906594529dcbc0535fd0f3","translation":"Привет!"}
+{"id":"sharedassets0.assets:10260:dialogueText","source_sha256":"aab17de353b813ac152a6e9bd9adee6738fc427a92f902c2d50c0bf8a9ca06b7","translation":"Э... привет?<page>\nМожно спросить, почему ты голая?"}
+{"id":"sharedassets0.assets:6955:dialogueText","source_sha256":"dcd69592ca3fc38252bf29b79695b41d95d9bb1d7e26b0e328f266bf8a887056","translation":"<i>Какого хрена!?</i><page>\nПочему, блядь... <b>кто</b> на х...<page>\n...а??"}
+{"id":"sharedassets0.assets:9053:dialogueText","source_sha256":"b529239429e338cc73e164050d1f937564a33c83f1039e79d5a693b3ecd2b4cf","translation":"И <i>тебе</i> привет."}
+{"id":"sharedassets0.assets:1989:dialogueText","source_sha256":"0911722a4c765ac8febf5ee7b42a60f9714c27ba0b43ba3c56b3815b1f1418c9","translation":"Она с хихиканьем осматривает тебя с головы до ног, а потом протягивает перепончатую руку.<page>\nТы пожимаешь её, чтобы не показаться грубым, и заодно замечаешь, что её грудь у тебя прямо перед глазами."}
+{"id":"sharedassets0.assets:1322:dialogueText","source_sha256":"f76a703d4b26e79e4e04020a003873d1788136608ee03ec5d5bf9fcbfc525bed","translation":"Ну, я живу здесь, на мысе. Считай, ты ко мне в спальню завалился...<page>\n...или в гардеробную.<page>\nТы мало знаком с девушками-рыбами, да?"}
+{"id":"sharedassets0.assets:5083:dialogueText","source_sha256":"bc34953f5cc6daf5273e20fda2aec615231fda1dc0bc2658f997ec692b67307e","translation":"Хм-м, ну, <i>одну</i> знаю.<page>\nТолько она голой не ходит...<page>\nЭ, ну ладно. <i>Привет.</i>"}
+{"id":"sharedassets0.assets:4263:dialogueText","source_sha256":"2e167a1c0129f7ac7bb01bcfb5b2383716c298af8f332305437d0e659f0b9240","translation":"Приятно познакомиться, я Валери."}
+{"id":"sharedassets0.assets:1558:dialogueText","source_sha256":"3794366690f2a4454c9df9fe01e6124f52bd9ab24f35b11f5ee64f9bff70bdea","translation":"(you). Э, взаимно!"}
+{"id":"sharedassets0.assets:9855:choices[0].choiceText","source_sha256":"39c32394761c042bafddebed718e62ebeaa15c090f7ab5ec3f30038a04f8fc5f","translation":"Осматриваю окрестности"}
+{"id":"sharedassets0.assets:9855:choices[1].choiceText","source_sha256":"8e05e1aafe93c9138a616f797eb7ea0fe38dff56dcfc76ad8470a8d86614d6a5","translation":"Ищу развлечений"}
+{"id":"sharedassets0.assets:9855:dialogueText","source_sha256":"abdc344b453a249410f4eb87c48f8ab6e3f091881b99d4a271c749735189f100","translation":"Так что привело тебя на мой мыс?"}
+{"id":"sharedassets0.assets:1294:dialogueText","source_sha256":"44707e8f8cd0b90d8a7378674026a916327e783bd2c552bb5b27b777190ee06a","translation":"<i>Приве-е-ет!</i><page>\nКак дела?"}
+{"id":"sharedassets0.assets:2504:dialogueText","source_sha256":"4b20785a809f36a8b70f962e32df012932da349ba372a257c8ec50490d12fb2d","translation":"Опять принёс мне угощение?"}
+{"id":"sharedassets0.assets:10477:dialogueText","source_sha256":"81824bac578b80767611bca80742cf5234ff09a5d0612295e303b46f9476726a","translation":"Ты передумал насчёт моего предложения?"}
+{"id":"sharedassets0.assets:7999:choices[0].choiceText","source_sha256":"17bd1e46c4e0741c6087d2529cb944885182b8e1647d8dd0144c5cada1f9f2fa","translation":"Просто зашёл"}
+{"id":"sharedassets0.assets:7999:choices[1].choiceText","source_sha256":"e88b054e8e7e32176d1066ed3df61bfb1395727f976ffbc70bf9135a4279f3ed","translation":"Дать себя выжать"}
+{"id":"sharedassets0.assets:8996:dialogueText","source_sha256":"b9d59ceebc2e91fc4b68a48ed9c5e643d2189d712632f27904cba5f8525109de","translation":"Просто заметил, что в это время сюда можно добраться.<page>\nВиды красивые."}
+{"id":"sharedassets0.assets:3218:dialogueText","source_sha256":"cf1266f67efcdd7bde3354ba64e48a30569ef5478f546a1c6c1707e6336f3dec","translation":"Слышал, что здесь водятся очаровательные дамы, которые любят повеселиться.<page>\nПохоже, мне не соврали."}
+{"id":"sharedassets0.assets:1900:dialogueText","source_sha256":"9542cc50a6e7f65c4785e3cf45010b0efff670135ba9cbd05042732319344969","translation":"Ты указываешь на закат и спокойные волны, но она, кажется, принимает комплимент на свой счёт."}

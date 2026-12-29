@@ -1,0 +1,20 @@
+{"id":"sharedassets0.assets:10217:dialogueText","source_sha256":"2fe9e5273f965989fdb250699e780c1c48eef4df5f1045d6afa02e1def53ea0a","translation":"Hai, Carla."}
+{"id":"sharedassets0.assets:5317:dialogueText","source_sha256":"e83c4208dfe453c2ebb78aac659b5b51e2fa4e18198707a6bab7cc78d9fb1176","translation":"Oh, hai, (you)!<page>"}
+{"id":"sharedassets0.assets:4430:dialogueText","source_sha256":"2416896796e9f7fd10d884d8f6180a498078f4bb3255701e8205ff99606798de","translation":"Nggak nyangka bakal ketemu kamu di sini."}
+{"id":"sharedassets0.assets:3633:dialogueText","source_sha256":"e83c4208dfe453c2ebb78aac659b5b51e2fa4e18198707a6bab7cc78d9fb1176","translation":"Oh, hai, (you)!<page>"}
+{"id":"sharedassets0.assets:8276:dialogueText","source_sha256":"2be2da908daa8df3bd718f4d90cc141aa74d33a31b95306634ce34da3691f13c","translation":"Kamu ke sini buat fisioterapi?"}
+{"id":"sharedassets0.assets:8276:choices[0].choiceText","source_sha256":"d1b5c0fe0c0ba1c335864b2275d817016a31c803e8e3a01e62fe8389bf704b85","translation":"Untuk Fisioterapi"}
+{"id":"sharedassets0.assets:8276:choices[1].choiceText","source_sha256":"97f1d02fceff3c54d7ca8a77fbebee175c0ee6297870e43ce3d16b0afa2fb498","translation":"Untuk Menemani Carla"}
+{"id":"sharedassets0.assets:8276:choices[2].choiceText","source_sha256":"02ad2aa4b4157783870f4dc2d7f6a55420a98530eaab1fc9af9dfd4b8f0e948a","translation":"Cuma Lewat"}
+{"id":"sharedassets0.assets:5262:dialogueText","source_sha256":"ea54c25d138f2d1902f61261bfba0f64a8efaa9f318c3cd1e5b8b36b0eccba64","translation":"Iya, mau sehat lagi!"}
+{"id":"sharedassets0.assets:8657:dialogueText","source_sha256":"fe8ab2aff9402647bc75ffbb8ff5facc7c7b506fd69b0ca1cae04227230e1171","translation":"Asyik!<page>\nMau latihan bareng? Pasti ada latihan yang bisa kita lakukan sama-sama."}
+{"id":"sharedassets0.assets:8657:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"sharedassets0.assets:8657:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"sharedassets0.assets:3459:dialogueText","source_sha256":"f1e5a998caa23b8eee70d1de55ddebb049ceab705b333461a9cf2df3f3f7ccb2","translation":"Tentu! Ayo, kita sampai berkeringat!"}
+{"id":"sharedassets0.assets:7416:dialogueText","source_sha256":"b2804349472361ca7f3de1d572589ba6672971d14041f5c4a7ca2f5fa56aa5af","translation":"Mantep!"}
+{"id":"sharedassets0.assets:6694:dialogueText","source_sha256":"a65f1a130f18bd2c1a1ce347488263c4ca160ed13b7c967ebef3fdd82e869858","translation":"<hide=Carla>Kalian mulai pemanasan sambil mengobrol."}
+{"id":"sharedassets0.assets:3516:dialogueText","source_sha256":"8e9a524d01947186c6900dbdeb50a6e8b187d56646d1acea9290541a470d844c","translation":"Kayaknya aku mesti ikut program dari pelatihku dulu.<page>\nAku nggak mau bikin masalah."}
+{"id":"sharedassets0.assets:2645:dialogueText","source_sha256":"e14c35aed0a7ff0c728f1b495587104faed5ef850f48fa695ddebad9fc6ccca0","translation":"Nggak, aku cuma lewat."}
+{"id":"sharedassets0.assets:7894:dialogueText","source_sha256":"80290ed742fdfb724c76b903e7e3a4e02e7427fbc71f902b500e20ab6031ef8c","translation":"Oh, oke.<page>\nAku masih di sini sebentar kalau kamu mau ikut latihan."}
+{"id":"sharedassets0.assets:4291:dialogueText","source_sha256":"2c3185be96a29150151afac76d796a03f2f22999c7265374102c589cfe3500d2","translation":"Oke, aku ingat. Makasih!"}
+{"id":"sharedassets0.assets:2558:dialogueText","source_sha256":"d36e52c1d0d61950460f9ad29506729252261e665fbc9adb0f3dd2e71e5ff890","translation":"Sebenarnya aku mau nemenin kamu.<page>\nMumpung kita sama-sama di sini, kupikir kita bisa latihan bareng."}

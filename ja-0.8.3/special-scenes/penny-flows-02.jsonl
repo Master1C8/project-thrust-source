@@ -1,0 +1,27 @@
+{"id": "sharedassets0.assets:5091:dialogueText", "source_sha256": "828c61a1733c191371c4fb821971685082295a40c108defc2d74b210f6816d71", "translation": "彼女は足を止めて伸びをする。汗ばんだ体が目に入る。"}
+{"id": "sharedassets0.assets:9163:dialogueText", "source_sha256": "28ae3f0fb20d2b6ab8bb25e338ff30bf7179709599ff1758c8c94fd081b53da3", "translation": "あー、走ってると飽きちゃうのが困るんだよね。<page>\n最近は面白いポッドキャストも聴き尽くしたし。"}
+{"id": "sharedassets0.assets:9330:dialogueText", "source_sha256": "140dd3d496077f090ebe7743ebac98f636891cac43c284b7218bb6ab87662b4c", "translation": "ああ、それは残念だな。"}
+{"id": "sharedassets0.assets:9714:dialogueText", "source_sha256": "c0e9514e241ffaa9d8f3480c2b8b7d5408e4484f419223e9953155f8419e8d31", "translation": "会話が途切れかけたところで、彼女は息を吸い込んで止めた。"}
+{"id": "sharedassets0.assets:8511:dialogueText", "source_sha256": "43879980684c4791aad38b24ad50ea354ab0d53e0c0e262c9481f7e1a50c04bb", "translation": "ねえ、えっと、普段はこんなこと聞かないんだけど……<page>\n付き合ってる人、いる？"}
+{"id": "sharedassets0.assets:8511:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "いる"}
+{"id": "sharedassets0.assets:8511:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "いない"}
+{"id": "sharedassets0.assets:10564:dialogueText", "source_sha256": "c3837243e5869c2fe346a968a2329a5eb40f32ceca67adecb93c75ed0847716a", "translation": "ああ、まあ…… "}
+{"id": "sharedassets0.assets:8902:dialogueText", "source_sha256": "507e6ac2671c34e3a369601082fdf7c91c06cab9af325740f50956c3c1944d0c", "translation": "いや、いない……<i>と思う。</i>"}
+{"id": "sharedassets0.assets:7527:dialogueText", "source_sha256": "c507ce811bdf576d34284bf12f2d07192d9734e28c612677e7a60e7ff1da940a", "translation": "ちょっと複雑でさ…… "}
+{"id": "sharedassets0.assets:10015:dialogueText", "source_sha256": "35a6c7323e10502d82671e929ef12d2584864440aeb526857ce7c8e4b239d3cc", "translation": "複雑でも、あたしはいいよ。"}
+{"id": "sharedassets0.assets:7305:dialogueText", "source_sha256": "b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748", "translation": "え？"}
+{"id": "sharedassets0.assets:10710:dialogueText", "source_sha256": "c142d46e6360cb1b9c5d0fee98886d9d57ee590ffdfbffb94700583b4bfe3384", "translation": "ほら、ちょっと退屈だって言ったでしょ……<page>\nまとまった有酸素運動ができる、<i>すごくいい</i>方法を知ってるんだ。 "}
+{"id": "sharedassets0.assets:1778:dialogueText", "source_sha256": "7ba1fb7d2aa58b87ddd8ec9cb4ba8bcc8e728032302a96450305cc1263231e1b", "translation": "<i>ああ……</i><page>\nでも、ほら。人前だろ。"}
+{"id": "sharedassets0.assets:6350:dialogueText", "source_sha256": "6f4224a5899526b6f887996d0e3d2db104dcfa164ff9a148613868ac962a8c39", "translation": "近くに茂みがあるんだ。<i>けっこう</i>人目につかないよ……"}
+{"id": "sharedassets0.assets:9467:dialogueText", "source_sha256": "4a29735d5b44c75e5e668a0fd26ef546dcb182c2822709f8985a37b383b773c7", "translation": "なんで知ってるんだ？"}
+{"id": "sharedassets0.assets:9281:dialogueText", "source_sha256": "c2219a54ba7502809e1b30cbcf4b8af5198ce66615aed10a1cb3c65649441470", "translation": "前に付き合ってた人が、走ってる途中でよく……「待ち合わせ」して遊んだんだ。"}
+{"id": "sharedassets0.assets:6498:dialogueText", "source_sha256": "4601ddc0c3c1dc7909af092c6e50333d69b5dc7a16702fa4a02875a00d51750f", "translation": "ああ、別れたってことは、その……今はそういう遊びもしてないのか？"}
+{"id": "sharedassets0.assets:3123:dialogueText", "source_sha256": "d9af073ef766a28484d524c0de959e6ecf65a608b7070a93b06a6b0388f49b57", "translation": "なんで聞いたか、分かった？<page>\n興味ある？"}
+{"id": "sharedassets0.assets:3123:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "ある"}
+{"id": "sharedassets0.assets:3123:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "ない"}
+{"id": "sharedassets0.assets:3322:dialogueText", "source_sha256": "6b50dc13989496071d578a307fdb0d3857c2cdfd89f553e9b2620170bad39a4b", "translation": "あー……また今度でもいいか？"}
+{"id": "sharedassets0.assets:3365:dialogueText", "source_sha256": "baa4e5457edc5bc61304856c51032fd83e3d0d60fa798d3de16143d378a059d5", "translation": "うーん……いいけど、あんまり待たせないでね。他の人を探しに行っちゃうかもよ！"}
+{"id": "sharedassets0.assets:1913:dialogueText", "source_sha256": "220ea9999bbcdcc05788cb66b9ba8a01a398ae4abcaf7549e7422cd6fa58960f", "translation": "やった！　行こう！"}
+{"id": "sharedassets0.assets:5180:dialogueText", "source_sha256": "b53790b91b2f2d340f4978b33710fe640c8a9e6fc3fee5ed21c0744978ec69e0", "translation": "元気だよ。まだ<i>「有酸素運動」</i>を追加したいところなんだけど、興味ある？"}
+{"id": "sharedassets0.assets:5180:choices[0].choiceText", "source_sha256": "aa4265287ef6fe02433622cd052cb203e8b58570dce859c064bae4bda2868b9b", "translation": "ペニーとセックスする"}
+{"id": "sharedassets0.assets:5180:choices[1].choiceText", "source_sha256": "ccb4c324f516c63335c648ee08a66b8cc78737d26156f0c84707cd0ee4235492", "translation": "今はやめておく"}

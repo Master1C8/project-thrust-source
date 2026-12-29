@@ -1,0 +1,3 @@
+{"id":"resources.assets:2484:dialogueText","source_sha256":"c5391f815e715ae141c0d6e85002bf92a3787ac6de2ba291ecabe67571372f6a","translation":"Sóhajtva leül veled szemben. "}
+{"id":"resources.assets:3266:dialogueText","source_sha256":"0badbb1d593d84b9eae20cd69e17a7515993d3e8b3b7bca152b71ed4f67ed87e","translation":"<hide=summer><position=center,0><override=none>Magadra hagy, hogy befejezd az étkezést."}
+{"id":"resources.assets:3224:dialogueText","source_sha256":"5ef951d3377c039a0fea3ea11185dd44b46be83f59b654867b3bd8ade7da88fb","translation":"<emotion=standing><advancetime><music=none>Miután befejezted az evést és fizettél, kimész. Már indulsz vissza a laborba, amikor észreveszed, hogy Emma feléd tart.<page>\n<show=emma>Úgy tűnik, a buszmegállóba megy."}

@@ -1,0 +1,37 @@
+{"id":"sharedassets0.assets:10609:dialogueText","source_sha256":"eb6a59547e7acbda7edbda2bf00cfe676efb6e0db409957b6c8dca2f712c3ccc","translation":"Bekopogsz, és egy pillanat múlva Gigi nyit ajtót."}
+{"id":"sharedassets0.assets:9820:dialogueText","source_sha256":"96269eb43199da979de745a5484fbd1aa4a6471dd08a14cdf0f3e9af94e44873","translation":"<show=gigi>Szia, szomszéd!"}
+{"id":"sharedassets0.assets:8439:dialogueText","source_sha256":"c39c0486671c89164c23023132e740fa5f78f2756bbf9106deb53ab6a52a04b0","translation":"Közelebb hajol és megcsókol. Még csak úgy sem tesz, mintha puszit akarna adni az arcodra.<page>\nÁtkarol, jólesően magához ölel, és elégedetten duruzsol, mintha egész nap erre várt volna."}
+{"id":"sharedassets0.assets:3399:dialogueText","source_sha256":"ef4861506e4001ce76d7345afa2b4e6e10750ad2b7188f8c9ccd171445ac0404","translation":"Hehe, neked is szia… Minden rendben?"}
+{"id":"sharedassets0.assets:3230:dialogueText","source_sha256":"beb26329c5e84e585b950f2ac88c1b08b90a8ed0f1b45267df8f65c5d58fb6de","translation":"Hm? Ó…"}
+{"id":"sharedassets0.assets:4894:dialogueText","source_sha256":"f6e7435a68f97531a0e8c72992f7f03462e86a784437227c5fef6d71ec579983","translation":"Kissé elhúzódik, és megigazítja a haját."}
+{"id":"sharedassets0.assets:9018:dialogueText","source_sha256":"b7014703f2ec3125480b8de5c5acc5b8447dd31911bb1c7aa3e23193ee2716fe","translation":"Csak elgondolkodtam egy kicsit, ennyi az egész."}
+{"id":"sharedassets0.assets:4202:dialogueText","source_sha256":"2e21aa0b86c092fbcdfb76ca2b1c3a6d76d7782863afcc1ac2c7bc93973910e5","translation":"Min gondolkodtál?"}
+{"id":"sharedassets0.assets:10892:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Menj be"}
+{"id":"sharedassets0.assets:10892:choices[1].choiceText","source_sha256":"42f56fa90fd50aed5882b6ad42f2928cb93c19bc5c755dd222712778aef1037e","translation":"Tréfálkozz"}
+{"id":"sharedassets0.assets:10892:choices[2].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Menj el"}
+{"id":"sharedassets0.assets:10892:dialogueText","source_sha256":"27ac2d145458771aadb5b4fc3c2175d7b131bd4661071e4375a19f801b5ef970","translation":"Hm… Nem jössz be?"}
+{"id":"sharedassets0.assets:3556:dialogueText","source_sha256":"8dd22952456a064a4d010c509cc9ce27e4b3948f0aa7b55b8a332b13e2536b23","translation":"Öö… persze. Miről van szó?"}
+{"id":"sharedassets0.assets:5224:dialogueText","source_sha256":"af7e884a5c9920792926d62616e1970699b3dafdeef47fab31b80684c06199d4","translation":"Á… igazából most nincs időm beszélgetni, csak be akartam ugrani köszönni."}
+{"id":"sharedassets0.assets:2638:dialogueText","source_sha256":"5302818a88c776784ae4d28edc9ccc9af7568d3fbc3d4b1386c8f51e6b537489","translation":"Hát nem mindig bemegyek?"}
+{"id":"sharedassets0.assets:7010:dialogueText","source_sha256":"866e672f1a884c93e1fed977296e2b574a52566772f7f952bcf3feb27b2196a9","translation":"Jaj, te, <i>hagyd máár!</i>"}
+{"id":"sharedassets0.assets:9380:dialogueText","source_sha256":"8eca76baeff0d73a8c3aa5c77dbeea9751f391bf02dbf3d0e1d4842e7aa853a4","translation":"Játékosan a válladra csap, és betessékel. "}
+{"id":"sharedassets0.assets:5392:dialogueText","source_sha256":"8966cd5f6452f13c02b5a99b48e92b31cff5cebe5227a90f91cae36ca8b23253","translation":"Kitárja előtted az ajtót, te pedig bemész."}
+{"id":"sharedassets0.assets:3511:dialogueText","source_sha256":"364677ff7c1657d84b9186e399c4b70d09f1325a10b2425d0d4c7de4caffbba0","translation":"Ó… hát jól van.<page>\nDe legközelebb aztán gyere be rendesen dumálni, jó?"}
+{"id":"sharedassets0.assets:8137:dialogueText","source_sha256":"6a2e8c43455b585291f93a2b237579e7cf43edfe71c200736b2812545024027a","translation":"Jó, igyekszem. Szép napot!"}
+{"id":"sharedassets0.assets:4645:dialogueText","source_sha256":"5b669ac0aab54de09f629cf0c3cd2c1180c760011dcd83a0acf450cb2237fa92","translation":"<hide=gigi>Halványan rád mosolyog, aztán becsukja az ajtót."}
+{"id":"sharedassets0.assets:4849:dialogueText","source_sha256":"42f0e6a5a31e4d8a699a7777d92fb1961b19bcc96794ea7f5d1818a1cb21d261","translation":"Miért…<page>\nMiért nem vagyok még terhes?"}
+{"id":"sharedassets0.assets:9101:dialogueText","source_sha256":"001d5b78180c1ab01da49e523a75f19c81c41c802d101731df5029ce4cf3bd57","translation":"Lassan járkálni kezd a lakásban. Csendben megvárod, amíg összeszedi a bátorságát, hogy kimondja, amit szeretne."}
+{"id":"sharedassets0.assets:8961:dialogueText","source_sha256":"9f4c105ccc95809d0b9d73086f446e32cd5ac1a1c60532fa648ad5a0bbfbf4e2","translation":"<i>Hogy mi?</i>"}
+{"id":"sharedassets0.assets:8075:dialogueText","source_sha256":"a2cdb1ca003c2092279a7107275888b3ce9d1bb45e71a36d6e067d664b98b6d2","translation":"Hát, jól elszórakoztunk, nem?<page>\nTudok a szérumról meg minden… de… még mindig nem…"}
+{"id":"sharedassets0.assets:3566:dialogueText","source_sha256":"828654142f82a32afbfdb7909ab2146e2973f326171e5718db03e271c3f1f8b5","translation":"<ov=sad,gigi>A hasára teszi a kezét, és lenéz… Legalábbis először ezt hiszed, aztán rájössz, hogy szégyenében hajtja le a fejét."}
+{"id":"sharedassets0.assets:7424:dialogueText","source_sha256":"91ac895d04438430481a62cbdb5ee44debf2a7699705aadc81fcf9a320a7fc01","translation":"Ó… Gigi, ez… ez bánt már ilyen régóta?"}
+{"id":"sharedassets0.assets:4147:dialogueText","source_sha256":"1de9f603e61c860c6543fb483adc11a72c9472f0a05494f175b4867bc07e35f5","translation":"Erőtlenül bólint. Egy könnycsepp gördül végig az arcán, átsiklik a bundáján, és a mellkasára hullik."}
+{"id":"sharedassets0.assets:5570:dialogueText","source_sha256":"d3dc218844ed18ae003aaf137254bc887ad022a434c9a86c790f34191894e8e4","translation":"<i>Ó…</i> a fenébe az egésszel."}
+{"id":"sharedassets0.assets:10550:dialogueText","source_sha256":"3a8668a3b2bef2169b62b43073d7f78abe4f69ac4bf4544d76c255f6fa32cdfe","translation":"Elővesz egy zsebkendőt, és letörli a könnyeit."}
+{"id":"sharedassets0.assets:9445:choices[0].choiceText","source_sha256":"bf290c2751ce350fdfe69e320d2c3626578375e79ba9707e111a2d08c3ab0197","translation":"Vigasztald meg"}
+{"id":"sharedassets0.assets:9445:choices[1].choiceText","source_sha256":"84990b2e38564bac650d8a4fc6559ef5046e0c685bcd9a2266d2fd37b8256e20","translation":"Keress megoldást"}
+{"id":"sharedassets0.assets:9445:dialogueText","source_sha256":"b77222e6779a15460d4d3579738afa2c7e4eb07808750a0e97cb2055a25d9a88","translation":"Azt hittem, ha eljárok itthonról, könnyebben túlteszem magam rajta… hátha újra fiatalnak érzem magam, de…<page>\nMár kifutottam az időből, igaz?"}
+{"id":"sharedassets0.assets:2231:dialogueText","source_sha256":"1f1fde933f92f111834ebc459aa5ec7f49bff228b22c4315353561861b8519c8","translation":"Gigi…"}
+{"id":"sharedassets0.assets:1434:dialogueText","source_sha256":"cd9b1686e68dd904b729e063508b0cd65559a3a2fde34a8802e8580c268c09cf","translation":"Dehogy, itt valami más lehet a háttérben… Te még fiatal vagy!"}
+{"id":"sharedassets0.assets:9023:dialogueText","source_sha256":"1b66ade17bb9aa382a94484dcbf85fb07984792f3950d5a72d44d0a53edba2a1","translation":"Szorosan magadhoz öleled. Hiába magasabb nálad, a nyakadba fúrja az arcát, és egész testében rázza a zokogás.<page>\nRá figyelsz, de közben az is feltűnik, hogy Lilly nincs itthon…"}
+{"id":"sharedassets0.assets:8605:dialogueText","source_sha256":"3449f2095b6d5c14947dfaaf1710796ee6c1b312ec5ea666a0b35a3cf80342a4","translation":"Ó, ne hazudj nekem, drágám.<page>\nTudom én, hogy elmúltak a legszebb éveim."}

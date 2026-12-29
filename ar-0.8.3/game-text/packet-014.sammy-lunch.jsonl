@@ -1,0 +1,19 @@
+{"id":"sharedassets0.assets:1515:dialogueText","source_sha256":"9c83d2068d1e799e8fb284181ab45b7cd80929dc50623da08fb64ab8ad1db35c","translation":"<show=summer>تخلع قميصك فتلفّه حولها. ما زالت محرجة، لكن من الواضح أن شهامتك أعجبتها."}
+{"id":"sharedassets0.assets:1849:dialogueText","source_sha256":"6a5ae7dd0865eba3068ddbb9993d86e04d61794fbcf2baee70423561d400fa12","translation":"...حسنًا."}
+{"id":"sharedassets0.assets:2028:dialogueText","source_sha256":"ab78ab9d393f1ef2fe3af34e8fbae942eb9bf2aa1f470c656c52c5f7dd165237","translation":"يا رجل، يعجبني المشهد، لكن مديري يكاد يجنّ.<page>\nممكن، يعني، تغادر؟<page>\nسأهدّئ الأمر معه بعد ذلك. لا أريد أن يمنعك من دخول المطعم. "}
+{"id":"sharedassets0.assets:2885:dialogueText","source_sha256":"5dda84c9c6c57d7fad734eab559d350179a53b2cde6966b26311f5cd07308cc1","translation":"يمكننا أن نتغدّى في مكان آخر إذًا. لا أريدك أن تبقي منزعجة. "}
+{"id":"sharedassets0.assets:3494:dialogueText","source_sha256":"0bde25d0dcfe36450fca268f4369ef0638a31e21294654125c26111da3ea0721","translation":"هه، نعم، فهمت. غداءً هنيئًا يا سامي، وآسف على الإزعاج."}
+{"id":"sharedassets0.assets:4713:dialogueText","source_sha256":"1211a509cec259082aec74e2aa14a87533015a9774e8093f6e71b8de537c6eb9","translation":"<position=center,0>نعم... أريد ذلك."}
+{"id":"sharedassets0.assets:6951:dialogueText","source_sha256":"7aa6142de8d5952294d695b93e7786e4081df894c4bd583f7a7c7a0ed3e58176","translation":"<music=daybreeze>لا بأس، يمكننا أن نعود غدًا."}
+{"id":"sharedassets0.assets:7226:dialogueText","source_sha256":"ba2656733431e8d0c7788f9260ff4f67558971708455184d4ce933766bfdadca","translation":"آسف لأننا اضطررنا إلى قطع الغداء. "}
+{"id":"sharedassets0.assets:7838:dialogueText","source_sha256":"cda47c89fccf107402d1ddbce7072f38385dc559f0458e0e4ec28e42c73f1e27","translation":"صحيح... حسنًا، معكِ حق."}
+{"id":"sharedassets0.assets:8015:dialogueText","source_sha256":"935b4669b7c7e6c2b7d6aef84f5b4637c7c1422b9cc78d3f4049fff72464789c","translation":"لحظة، سأخرج معك!"}
+{"id":"sharedassets0.assets:8015:choices[0].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"ارفض مرافقتها"}
+{"id":"sharedassets0.assets:8015:choices[1].choiceText","source_sha256":"89713b9c9c1b8f659c9f49db25e4a47886dd673fee248c3f650391f09a759cef","translation":"اقبل مرافقتها"}
+{"id":"sharedassets0.assets:8095:dialogueText","source_sha256":"ae9ad312a42a0113d2fa453db54ce70f86cb83fbc507b34389f2c163c6874c42","translation":"لستِ مضطرّة إلى المغادرة يا سامي. أعرف كم تحبّين هذا المكان."}
+{"id":"sharedassets0.assets:8874:dialogueText","source_sha256":"0ed5f71ad3452b4038f165e7a80111e4cfa9374f2277aa5b566b67ac7aee3eec","translation":"أتريدين أن نغادر؟ "}
+{"id":"sharedassets0.assets:9602:dialogueText","source_sha256":"9f6b4429a40b60585c3e0317a628ac005f5f1ddc369b25cd76026cacdd29d41e","translation":"<call=HideSummer><position=center,1><advancetime><music=none>تدفع ثمن وجبتك وتخرج. "}
+{"id":"sharedassets0.assets:10571:dialogueText","source_sha256":"8d5534bc291e4d5153bba152b777c71ca107085332406af677b5cc950cf07617","translation":"...شكرًا يا سامي، أقدّر لكِ هذا."}
+{"id":"sharedassets0.assets:10687:dialogueText","source_sha256":"a75b16391fef7bb46710020d697f60dedc7def45a26d8a35397b4fab1ae74b11","translation":"اهدأ، إنه مجرّد غداء. وسأتذكّر أن أحضر معطفًا معي المرّة المقبلة."}
+{"id":"sharedassets0.assets:10758:dialogueText","source_sha256":"9aef7b90aa121b22abe53a4cef6783270aa767ebc6af71e54a5ffa81e8677dbf","translation":"تعود سامر إليكما وتجدك عاري الصدر."}
+{"id":"sharedassets0.assets:10960:dialogueText","source_sha256":"7b96df684f5f0a33aa0a8c5a2add844c1735ecb300b93129c5c2ac67db51472f","translation":"<call=ShowSammy>شكرًا... هذا يعني لي الكثير. "}

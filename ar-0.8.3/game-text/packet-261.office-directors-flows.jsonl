@@ -1,0 +1,27 @@
+{"id":"sharedassets0.assets:1329:dialogueText","source_sha256":"ac2f0030c3fcfbba52bbf93e9b898ff5248f96ec7ac77b84b3f6c8a8be3b94d6","translation":"آه يا (you)، كفّ! أشعر بالذنب لأنني اصطدمت بك هكذا!"}
+{"id":"sharedassets0.assets:2564:dialogueText","source_sha256":"f9152142debb81a289337d5a8e1a536b1f24169aa6ad2e0228d0274af1061175","translation":"أفّ... لا بأس يا (you)، ساعدني هنا أرجوك..."}
+{"id":"sharedassets0.assets:3779:dialogueText","source_sha256":"c7e055a695603f2b666bfcbba6246749e004349e5303065a42025e99e0a4ea67","translation":"هل أنتِ بخير؟"}
+{"id":"sharedassets0.assets:3796:dialogueText","source_sha256":"02dde238d25faa291cda9f516f88c631292f497ab05331923ab313bce6250996","translation":"ترتسم ابتسامة على وجهها وتضحك بخفوت، فيهتزّ صدرها ويعلو ويهبط مع ضحكتها. "}
+{"id":"sharedassets0.assets:3859:dialogueText","source_sha256":"f6962936b65d15c7ea119f676064b74d0562c46ae947a1d6850cf530b1c8cf79","translation":"يبدو أن هذا سيعلّمني ألّا أقرأ وأنا أمشي."}
+{"id":"sharedassets0.assets:3859:choices[0].choiceText","source_sha256":"73b4e516aa5c67cf92f6a86f276c3cb63a2f86dafb7146c0e0644fc5672f6ba9","translation":"اسألها عن المستندات"}
+{"id":"sharedassets0.assets:3859:choices[1].choiceText","source_sha256":"9ea49a41f500f3c3c1d8095df62e416c259b97a5c03b1b9e28467da2d3bae4fa","translation":"أكمل مساعدتها"}
+{"id":"sharedassets0.assets:4146:dialogueText","source_sha256":"8397b0f029994e3d2715c2302e66598d5fa3cdd3857ecbbed5541dafa3b75e9b","translation":"أبدًا، فقد سُحق رأسي تمامًا. قد لا أنجو. "}
+{"id":"sharedassets0.assets:4209:dialogueText","source_sha256":"14414c55e29c0fef662f93f1265845d97eecd29cad7a1349e9ceeaeb76e94f62","translation":"تتساقط الأوراق على الأرض وأنتما ترتدّان عن بعضكما، وقد طار كل ما كانت بريدجيت تحمله من يديها جرّاء الاصطدام.<page>\n<music=ValseGymnopedie>تستعيد توازنها بسرعة وتمدّ يدها لتجمع المستندات.\n"}
+{"id":"sharedassets0.assets:4209:choices[0].choiceText","source_sha256":"e2508497ce5a53269e27c4b7a952461fc1f3198717499dacacbe2a53a0a1905b","translation":"ساعدها أولًا"}
+{"id":"sharedassets0.assets:4209:choices[1].choiceText","source_sha256":"c6245eef1a3391cbce44529749acc601e264b26804cc270167145990f5e1b7cc","translation":"اعتذر أولًا"}
+{"id":"sharedassets0.assets:4866:dialogueText","source_sha256":"42c6fcb8651b75a3d3b12d685eee9e24f4bedc2a188e989981ea6a5f2a727a2d","translation":"<i>أوف!</i>"}
+{"id":"sharedassets0.assets:5422:dialogueText","source_sha256":"2ee8cda7e56f6b5f02c31e151e568152a33f9c074333d4a8b1fe5cffcd0313ff","translation":"تنحني وتشرع في مساعدتها على جمع بحر الأوراق الذي يغطي الأرض."}
+{"id":"sharedassets0.assets:7456:dialogueText","source_sha256":"a160d86d120a0fe3b5ff809a2efcffcb4103a404abf62778c650252b0268c662","translation":"هذا يطمئنني."}
+{"id":"sharedassets0.assets:7533:dialogueText","source_sha256":"bc961c4569ac8d3e7eede60bbfe1b1d26333b340561dd5a11286068a5403b2ae","translation":"آه، أظنّ أن رأسي سيؤلمني..."}
+{"id":"sharedassets0.assets:7848:dialogueText","source_sha256":"cfcb81e058bad20816b9ed3b2e5c271f9de10cfcba6eee8addcc4c963aebb78d","translation":"أجل، آسفة. كان عليّ الانتباه إلى طريقي.<page>\nوأنت يا (you)، هل أنت بخير؟"}
+{"id":"sharedassets0.assets:7848:choices[0].choiceText","source_sha256":"9242b7c1c2264ac9ea066e03d151b71fb6e2053e666d95e5c81edaf6dd432461","translation":"أنا بخير"}
+{"id":"sharedassets0.assets:7848:choices[1].choiceText","source_sha256":"a65e13a22dcee9ade6084472e168194a00123109fae7faf6238c25c8237ad193","translation":"هوّل الأمر"}
+{"id":"sharedassets0.assets:7848:choices[2].choiceText","source_sha256":"f47a0abd734fa16686394cb576f86055531f968a9c4ab144d53fe362bd260af7","translation":"تظاهر بالألم"}
+{"id":"sharedassets0.assets:8259:dialogueText","source_sha256":"442e345d470e2cf5910b93d458402d7c094a8e080008ae33c9aee35a434e1cb3","translation":"تبًّا، أنا آسف!"}
+{"id":"sharedassets0.assets:8350:dialogueText","source_sha256":"e05f6bb57663a00a812c694347c45b85d6014d4a139af982d8e27c6b57ec4eb6","translation":"<music=none><sfx=paperslam><vfast><b><i>طَخّ!</i></b></vfast><page>\n<show=bridgette>وفجأة تجد وجهك مدفونًا بين ثديين هائلين."}
+{"id":"sharedassets0.assets:8472:dialogueText","source_sha256":"719a707ed44d60452d400d0e7428aaf071ebdb0efba402efb7845f3b8769be5b","translation":"أنا بخير، لا تقلقي."}
+{"id":"sharedassets0.assets:8721:dialogueText","source_sha256":"b16983b3118add4dd49929f0c028fbfb087895e54d17da689c940f621e3855e1","translation":"<i>آخ!</i>"}
+{"id":"sharedassets0.assets:8924:dialogueText","source_sha256":"49a8393201285945c6c5ecd62f1f1528591b858d4415ca991a1fda469507d178","translation":"أوه، تبًّا! أنا آسفة حقًّا."}
+{"id":"sharedassets0.assets:9591:dialogueText","source_sha256":"e67f1de42d22e1a2488868f651dae07e2f1e86d0f892095c82731bd99e3e773a","translation":"بعد قليل تنتهيان من جمع كل شيء."}
+{"id":"sharedassets0.assets:9864:dialogueText","source_sha256":"129f8a6ef68f5d87ebeaeea4a1e077bffc55bf059518aadc08abc40c96d1b259","translation":"وما هذه الأوراق كلّها؟"}
+{"id":"sharedassets0.assets:10485:dialogueText","source_sha256":"9a1b9cacc72ed3344dda5a9782c602a5164a5bec1f48fe25205e9c08cdb67690","translation":"لا بأس، قليل من الأسبرين سيفي بالغرض."}

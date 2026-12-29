@@ -1,0 +1,93 @@
+{
+  "project": "project-thrust",
+  "edition": "Windows Private 0.8.3",
+  "model": "gpt-6.2-sol",
+  "reasoningEffort": "high",
+  "modelProvider": "openai",
+  "fallbackAllowed": false,
+  "englishGlossaryCliSha256": "356319f68b7430f8d0201d0295d83af7c3e26fc30b7dad6700d006d12e19ada4",
+  "sourceFiles": {
+    "english-0.8.3/export/source-current/translation-index/units.jsonl": "4b0f4c9140d076f0f4356992c9c2d278a16eeb78e4f77bab2dbf0c3d534f2ed5",
+    "english-0.8.3/export/source-current/coverage.json": "2c9c64f850faa2dc020daa77b88ee539bb8f91d1ef64c771f5834b42cd33f2bf",
+    "english-0.8.3/export/source-current/translation-index/preserve-exactly.jsonl": "703c9b951847de0753f322fb3f5cc9a767201c5cba332e07fd2d1d2fb8fc2aa0",
+    "english-0.8.3/export/source-revision/translation-index/ui-template.tsv": "6b2aab88d0e8b8c025ea52118c2a21247f4edbeeb1d953fbcf9954b8481bba22",
+    "english-0.8.3/export/source-current/translation-index/summary.json": "dfe25420a3ceabf885195eca5c4a635be767a205c46e057cea89c5522bff066e",
+    "english-0.8.3/export/source-current/translation-index/case-units.json": "f9f9f753da652d1b22db8a9984f4aeef0f12d9230fc03bb861c0441fbac9f47f",
+    "../SiteForMods/data/games/project-thrust/glossary.json": "a028f987523e76818bfac461639314c50112f921fae5528c5b67dd60fb50aae7",
+    "../SiteForMods/data/games/project-thrust/glossary-review/special-cases.json": "1d2c0412f3a5be5511af624b6d8064a67a80637125f468cf0896a8a23567c724",
+    "../SiteForMods/data/games/project-thrust/glossary-review/source-review.md": "e867caaee30e957c19bd2bb9a192264af150f5719d16f1d53b83458f463079bc",
+    "LOCALIZATION.md": "dd03a1037f20f291f5996d57909744f933f972b8cba745711b0d1fe4e771a346",
+    "english-0.8.3/inventory.py": "cbc6d2cd7c8ee62434ada9c804f4e3d180f9b6d58f70975c6148f379a7f3d997",
+    "../SiteForMods/docs/GLOSSARY-WORKFLOW.md": "ff539799f9791a10fc9a498b7afec98a95de6e53bfa1fa989af0828d9df6604a",
+    "../SiteForMods/tools/codex-skills/shared/EXECUTION.md": "aa2ca2ca645b862bbdfbfe06c6e924730037e2b259ffc3be64438d212b76c075",
+    "../SiteForMods/tools/codex-skills/shared/GLOSSARY-REVIEW.md": "9a77e6fc05c2c9a6b1858f1d2208b51ba924510e1961fdac50cbec0531c248a2",
+    "../SiteForMods/tools/codex-skills/shared/ROUTING.md": "75fac761503c8cfdeee6281629fa158ce6661f8acaf02e225cee4a66861aa093",
+    "../SiteForMods/tools/codex-skills/shared/CHECKPOINT.md": "fdb88111908321723457532f3e282ac71af8748723db955d6fd21cc3c6ea4712",
+    "../SiteForMods/tools/codex-skills/shared/SPECIAL-SCENES.md": "905db2df1eaf945ec3a7c45e45c2478e2496bd98618464f5d9bcb0495861cc60"
+  },
+  "tasks": [
+    {
+      "locale": "fa",
+      "language": "Persian",
+      "output": "fa-0.8.3",
+      "glossaryLayerSha256": "7fbc4ebe4f0f98214af0ec26b6c79f1b72436c09832b1fc98aaf3c993870f8a4",
+      "glossaryReviewSha256": "9570a88f88ce26fc00354a5bd973b63f3f3aa542f4bc248606b8a622c4bf9d7f"
+    },
+    {
+      "locale": "ro",
+      "language": "Romanian",
+      "output": "ro-0.8.3",
+      "glossaryLayerSha256": "3bf4334c85306e6055dc8bfb99a71819bcbf935f517955c1b01fa5253a321203",
+      "glossaryReviewSha256": "164635d6aac6b149ef7e5e4e95effd6dfdd5605cf5b583256ff71a7b9ce08c45"
+    },
+    {
+      "locale": "hi",
+      "language": "Hindi",
+      "output": "hi-0.8.3",
+      "glossaryLayerSha256": "614b5e0f999dda37ab9815f4fe61fcac91c9a1f34deab2de70fa6030ab520334",
+      "glossaryReviewSha256": "c48efcfb0d14878fb07e89ab5e680fab7984cec7eaac72e47b95b0098b17cd68"
+    },
+    {
+      "locale": "fil",
+      "language": "Filipino",
+      "output": "fil-0.8.3",
+      "glossaryLayerSha256": "a73f2e2a50ea5fc73d773e56bb5e1d99fba4b8998be799bd68932523225cf70f",
+      "glossaryReviewSha256": "f39aebe1858a8f02ef743bada26851c8f26fcbb3623cccfa38f5588923b24800"
+    },
+    {
+      "locale": "el",
+      "language": "Greek",
+      "output": "el-0.8.3",
+      "glossaryLayerSha256": "ee35eba65f64d6a87a793d6c11ea794bf85fe2a1a918f714b7c681c7eb44b01b",
+      "glossaryReviewSha256": "363fbdada1603c6fec10e1462bbedf00b42793018194fab7445e9ccb9def62f0"
+    },
+    {
+      "locale": "bg",
+      "language": "Bulgarian",
+      "output": "bg-0.8.3",
+      "glossaryLayerSha256": "2e1c11cea90efa83bcd2c7c751467bf53862631436e8f42d7bb942d0829deb37",
+      "glossaryReviewSha256": "755048b22247de5eab781137be93b7d20f375ab439cc0ea06516f7687cf4a3f7"
+    },
+    {
+      "locale": "sr",
+      "language": "Serbian (Cyrillic)",
+      "output": "sr-0.8.3",
+      "glossaryLayerSha256": "f3d4e73c70ca3a479cae1ee2d9565231fbe33e6ddd9c18c9fa1c22e472236f80",
+      "glossaryReviewSha256": "833431fbdc926dac7135c06c52f36b54d9e92bb0f788de9f9576f38915f10a11"
+    },
+    {
+      "locale": "sw",
+      "language": "Swahili",
+      "output": "sw-0.8.3",
+      "glossaryLayerSha256": "ba6d6cc0b52e6ec9f7e6d93d20b729bdf14e82106f5f1a507037ec5edb28c608",
+      "glossaryReviewSha256": "47b93caed03082f2a364da2faffeaa8ed4371f64860183088c563d8fc63c2c7a"
+    },
+    {
+      "locale": "he",
+      "language": "Hebrew",
+      "output": "he-0.8.3",
+      "glossaryLayerSha256": "159e553f72b8b56507b27e8fa1af463c0f8cc6f8e93f91c24861777efd90eaac",
+      "glossaryReviewSha256": "227cee5315d9bf7db87fcc109196487f06dbc5eaab56abe7e2a5d7abd0103359"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{"id":"sharedassets0.assets:3237:dialogueText","source_sha256":"5d8a995a6fa7cf7c577cc9d49ca9e00d4aee4d0bcd5e2ad5caff27e2a8097276","translation":"¿Para qué?"}
+{"id":"sharedassets0.assets:5823:dialogueText","source_sha256":"a20cc0a3637eb7963974fc02fe38b3cbaf6c2cc399964f77d7dad803ee779b09","translation":"Porque lo digo yo. <page>\n¿O quieres que te detenga por obstrucción a la justicia?"}
+{"id":"sharedassets0.assets:5652:dialogueText","source_sha256":"156087f3163e32694520b0c66ed71fda1153daaef55e674b01d45aba46d2785d","translation":"Madre mía, <i>para ya.</i>"}
+{"id":"sharedassets0.assets:2477:dialogueText","source_sha256":"7bbf9059cb7222c2031c95c1237d53df6dd15773ff624e21d00b43a2613565fc","translation":"Jolín. Vale, vale."}
+{"id":"sharedassets0.assets:1829:dialogueText","source_sha256":"ca6c836e2a39642e5fb50544e118189a8b0be85a481f45f67cbe55a4b677786a","translation":"Fluidos, ¿eh?"}
+{"id":"sharedassets0.assets:10745:dialogueText","source_sha256":"d0edff84ab244a4d6de965a30672d6f6633103eb3c270b7d4193bd91ceb5d633","translation":"Te <i>voy</i> a dar con la culata."}
+{"id":"sharedassets0.assets:10407:dialogueText","source_sha256":"39aace26478b925acfe32a42cfe0089aa01c22754e98612b2df40a46b1c34177","translation":"Tiene que haber alguna prueba por la oficina. Algo que demuestre que alguien estuvo donde no debía o tocó algo que no debía tocar.<page>\nÉchale un vistazo cuando cierre y dime qué encuentras."}
+{"id":"sharedassets0.assets:4542:dialogueText","source_sha256":"ad4ff18237de2737a3880356f160908cf5d52760183f9b905804bce707f70307","translation":"Vale, lo pillo.<page>\nO sea, ¿quieres que use esto para fisgar?<page>\n¿Por dónde empiezo?"}
+{"id":"sharedassets0.assets:10184:dialogueText","source_sha256":"72e7f07c52b4cc35cf9fa5e5dea6d32cd8a13b3f36cd1e02f87d33aa27e6cb2a","translation":"Vale, echaré un vistazo y te diré qué encuentro."}
+{"id":"sharedassets0.assets:4433:dialogueText","source_sha256":"46d51b25f416faa6930cdd479b7c2a5a263b48ab9eaa8d78986aba7177a0da5d","translation":"<show=dana><emtion=talking>¿Cómo va la investigación?"}
+{"id":"sharedassets0.assets:4346:dialogueText","source_sha256":"7adb7ccac65d28cb9578f455ad91d22c8dcead8cb821ff8780c30f4ded735929","translation":"¿Algo más?"}
+{"id":"sharedassets0.assets:4346:choices[0].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"No"}
+{"id":"sharedassets0.assets:4346:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Sobre tu puesto"}
+{"id":"sharedassets0.assets:2768:dialogueText","source_sha256":"dfdb5f04aa092104c0aeda4108dd15a0b2a0c53a8edf236c690bb6e26155e989","translation":"Bueno, pues buena caza."}
+{"id":"sharedassets0.assets:3506:dialogueText","source_sha256":"1a2285b4ee2c621da15ed7973bafaf0b5b8a42beebab4de8937004d528b855ed","translation":"No, eso es todo."}
+{"id":"sharedassets0.assets:10693:dialogueText","source_sha256":"cf3505a04205cedad90ca69bb0bd8b77ad8613f415f797d6c4112a09da59beff","translation":"Esto es... "}
+{"id":"sharedassets0.assets:5798:dialogueText","source_sha256":"5fecc67f5fda6c847a1c079901dd65b7ce7c7c83ad7b9177a986eb89641d1510","translation":"Le das las fotos que has sacado."}
+{"id":"sharedassets0.assets:9896:dialogueText","source_sha256":"857a06dca2d73be14c8a98a15206371a0aa845f4068cf9d0c924e8d26e05c5ba","translation":"...¡Un trabajo estupendo!<page>\nTe había subestimado."}
+{"id":"sharedassets0.assets:6463:dialogueText","source_sha256":"fc0d0f5e137d38fbea73d196e3a7a1b66a3f1f66ecb3432c45a80ec575b6f897","translation":"Igual tendría que hacerme policía."}
+{"id":"sharedassets0.assets:4091:dialogueText","source_sha256":"314ac0f5412b2ce109f2542d375efe0e4a72588c89ec6c608a0b197505902ab1","translation":"No estropees el momento.<page>\nVoy a arriesgarme a llevarlas a comisaría.<page>\nLes pediré a unos amigos que examinen las huellas."}
+{"id":"sharedassets0.assets:1571:dialogueText","source_sha256":"050ca15977803e2c4312402cc7be3b0f6e6e34e8737727964966c58b934190c8","translation":"¿Con las fotos te basta?"}
+{"id":"sharedassets0.assets:1788:dialogueText","source_sha256":"9784102a6d0fbdca0b56f96f37dd4fc614c4f07e5f0462eb99dfb90441e83c4c","translation":"Se ven unas cicatrices claras en la mano. Por algo se empieza.<page>\nSe las pasaré.<page>\nY... oye..."}
+{"id":"sharedassets0.assets:7409:dialogueText","source_sha256":"91b059c41d93459fa5f5210c8fae0088c3901e2eaa4f8f35505b194575288251","translation":"Te pone una mano en el hombro y te mira con una ternura que no esperabas."}
+{"id":"sharedassets0.assets:4942:dialogueText","source_sha256":"997c47f30ad6be53977cc7c1f486bd4d8159d548b02b5b2c5fbfdb8e017e623d","translation":"Vamos a encontrar a quien haya hecho esto. ¿Vale?"}
+{"id":"sharedassets0.assets:7718:dialogueText","source_sha256":"c5ea78a4c8d52fbd4c0b49e4bd864c77afe36601572ccc96356dd39f06530066","translation":"Vale. Sí.<page>\nGracias."}
+{"id":"sharedassets0.assets:3179:dialogueText","source_sha256":"d86e465b1deb9274b0d56fdf3c0e9558f24f30dc053a3429e5e0b8bb99309c0a","translation":"Te suelta y te deja seguir con lo tuyo."}
+{"id":"sharedassets0.assets:8478:dialogueText","source_sha256":"42e67e52710601ab6fc9e9b81ab90d969209fbaa766fa627e80e0683279f4ccf","translation":"<show=dana><emotion=talking>Hola, (you). <page>\nSigo esperando noticias de mis amigos de la comisaría."}
+{"id":"sharedassets0.assets:2826:dialogueText","source_sha256":"0fb15fc5ce93252510a566f235ae00f5ae18e3219d320b27f82cc9d5cbc4bf83","translation":"Gracias por ocuparte."}
+{"id":"sharedassets0.assets:9587:dialogueText","source_sha256":"d548d62edd2fd901de72155ba6cb11caf0abefcbada7f3295bbef117f3720cc2","translation":"La dejas en su puesto."}
+{"id":"sharedassets0.assets:4659:dialogueText","source_sha256":"65631c50a14a2fadcec6c80d325a8fd53456f46805a1d15d2bd09128df6f388e","translation":"Ah, solo venía a saludar."}
+{"id":"sharedassets0.assets:7783:dialogueText","source_sha256":"f485d94046297c1b357f56a641b74f8964cd3b29d6cc2784b8c01224c7b60d59","translation":"Je, gracias, (you). A veces es un rollo estar aquí plantada.<page>\nPásate a charlar cuando quieras."}
+{"id":"sharedassets0.assets:6515:dialogueText","source_sha256":"e187b83de1c865ddf55d61cd06b1b86c08123255cc4c17d7627e080fe3b2b172","translation":"<show=dana><emotion=talking>Hola, (you). <page>\n¿Cómo estás?"}
+{"id":"sharedassets0.assets:1504:dialogueText","source_sha256":"66d562a33ec6a5f9cbd321ec0f0c379e557635c9e5852be12d43cb14ff6fd926","translation":"Bien. ¿Y tú?"}
+{"id":"sharedassets0.assets:10467:dialogueText","source_sha256":"9235e51e94e4b6c6b82d532ac935b453e7eafb31a515a7ec2c5893e2eb6f4f48","translation":"No me puedo quejar."}
+{"id":"sharedassets0.assets:6905:dialogueText","source_sha256":"f53d50b5f65870cd95a7878e3bfe60ef5e6d2308498491a7dee2bc51c5f4229b","translation":"Te guiña un ojo."}
+{"id":"sharedassets0.assets:9193:dialogueText","source_sha256":"a8fae095d607a8a22028b1a1f3eb90fba472c912ec72c52f8dbb769415bf7806","translation":"<show=dana>Hola, Dana."}
+{"id":"sharedassets0.assets:6459:dialogueText","source_sha256":"b659f0bcb379a900fe7f6abc65877f6c8e9b79eecb579542ece88f781c2fb493","translation":"Bien, bien. Solo pasaba a saludar."}
+{"id":"sharedassets0.assets:2596:dialogueText","source_sha256":"3e1935dc17659fc4a80a3a064a39b7e419beb35369bc05b36e59c5d66b869948","translation":"Oye, eh... ¿Te apetece que nos divirtamos un poco?"}
+{"id":"sharedassets0.assets:7777:dialogueText","source_sha256":"0c32bf3d9980a4d60463c319ab70ea040a0c70008c55203b126103a33f5b7292","translation":"Je, vale, merluzo.<page>\nNo te metas en demasiados líos. "}
+{"id":"sharedassets0.assets:10215:dialogueText","source_sha256":"9ddb62c79a41de3be59bc402c4d67c32f47a98a494fff80ebb87daa2c90b4d04","translation":"No prometo nada."}
+{"id":"sharedassets0.assets:3378:dialogueText","source_sha256":"431c84699d6542ee8dfe661327e92fdb068a9261b54125399ce80571185d772d","translation":"¿Ah, sí?<page>\nClaro, me apetecen unas caricias subidas de tono. "}
+{"id":"sharedassets0.assets:2961:dialogueText","source_sha256":"0b0d50c7e888a1a4d0cfadfd493d16bd69537248e5ccecfd7f78f35c6c395bf7","translation":"<hide=dana>Te da un besito antes de acercarse al sofá y desnudarse."}
+{"id":"sharedassets0.assets:8948:dialogueText","source_sha256":"4f15c7c428ecbf23f127a2bccee59da28ecb108ef2b9d88e512e6f8f444cd611","translation":"<hide=dana>Te da un besito y entráis en el piso. No pierde un segundo, va derecha al sofá y se desnuda."}
+{"id":"sharedassets0.assets:4994:dialogueText","source_sha256":"6f812e8c88ff1bcfa38cdb5f38b7b0c413952d6b745cde0df33d9e353cf755c5","translation":"¿Necesitas algo más?"}
+{"id":"sharedassets0.assets:4994:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"Solo estoy de visita"}
+{"id":"sharedassets0.assets:4994:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Sobre tu puesto"}
+{"id":"sharedassets0.assets:1142:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"¿Mmm?"}
+{"id":"sharedassets0.assets:3982:dialogueText","source_sha256":"04b44d3520ce2ae5156b9c05b7a4e0ebfa115a9e028d81d2f567e4fd0375826a","translation":"...Eeeh... Me he dado cuenta de que estás un poco..."}
+{"id":"sharedassets0.assets:5029:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"¿Mmm?"}
+{"id":"sharedassets0.assets:6788:dialogueText","source_sha256":"0f98bf82781b71332d5243c170790f3faa57a1b3f166a4db4379f061af4e79bd","translation":"Dana no se inmuta y se pregunta a qué te refieres hasta que sigue tu mirada."}
+{"id":"sharedassets0.assets:2172:dialogueText","source_sha256":"7d3ad3b50c10806a562654fbc5e8ffce35337b94353453a4c8c72090f293f411","translation":"Ah, sí.<page>\nEstoy embarazada, por tu culpa, gracias."}
+{"id":"sharedassets0.assets:6777:dialogueText","source_sha256":"2c7e7b61b24f4d1dff99d0e2c48af4a198d2123eb596e7f760ad520742a68165","translation":"Pone un poco los ojos en blanco al ver que te has quedado boquiabierto."}
+{"id":"sharedassets0.assets:9153:dialogueText","source_sha256":"1a14c982a34d8a02ae3b47ab5c4b09013f65a4e86f53ed3dd4dc301ec0dce1e8","translation":"Difícil no quedarme después de cómo me llenaste.<page>\nAnduve raro todo el día siguiente."}
+{"id":"sharedassets0.assets:1403:dialogueText","source_sha256":"1ce20e2e6574e178e4b9eadf85c9cebc6cc628d68c02d15164ee08bedeb568f8","translation":"Ah... claro, pero... eh... ¿Cómo es que está tan avanzado tan pronto?"}
+{"id":"sharedassets0.assets:5305:dialogueText","source_sha256":"b1a0799e2407d61788bd34d8f4077e9862c904c8d7650248bf32c6fe17c03c1d","translation":"¿Mmm?<page>\n¿No sabes cómo funciona con nosotros?<page>\nBueno, sí, en general es una gestación bastante rápida hasta para los antros, pero supongo que el suero tendrá algo que ver.<page>\nPor el lado bueno, menos tiempo con dolor de espalda."}
+{"id":"sharedassets0.assets:10784:dialogueText","source_sha256":"195b4c9f8cd8d066013a99f94fa869e3539dc16ec79e18ea9ff3a8522948a568","translation":"Se acaricia el vientre con ternura mientras se lleva la otra mano a la espalda y se endereza un poco."}
+{"id":"sharedassets0.assets:5040:dialogueText","source_sha256":"c9368b9d8b689f8c776d912d012dafe4d932ea7c8aaea8710f4e68655a4cfe44","translation":"En fin..."}
+{"id":"sharedassets0.assets:4977:dialogueText","source_sha256":"0869efb4fa1bb04efdc32a67e1ec1ab90ac3fef9b3bb1137dde22f9bb0898d04","translation":"Hola, (you)."}
+{"id":"sharedassets0.assets:10161:dialogueText","source_sha256":"b86971f0953fc58f284a1453f287604a370d5c302a24628a3ce18ddd5be1c40a","translation":"¿Qué tal?"}
+{"id":"sharedassets0.assets:10161:choices[0].choiceText","source_sha256":"ce786ad1e3f5dbed710a6bf4f6d65f09f1eedf2cce13ed8b6ede06bbb49a15ee","translation":"Saludar"}
+{"id":"sharedassets0.assets:10161:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Sobre tu puesto"}
+{"id":"sharedassets0.assets:10161:choices[2].choiceText","source_sha256":"0cbc9ba91da2e3ec5d77907a952a4ed0e7a796a9c0403c6757d0e187ab2787db","translation":"Divertiros un rato"}
+{"id":"sharedassets0.assets:10161:choices[3].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Darle flores"}
+{"id":"sharedassets0.assets:10161:choices[4].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Darle galletas"}
+{"id":"sharedassets0.assets:10161:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Darle velas"}
+{"id":"sharedassets0.assets:6789:dialogueText","source_sha256":"baf2520fbaf99a3ac5c4078fac17dd7b3ff47ae61aed2c2de964f81ab83806b4","translation":"Suena bien, pero por ahora paso.<page>\nQuizá cuando nazca el peque."}
+{"id":"sharedassets0.assets:8922:dialogueText","source_sha256":"c7a605370a28ce854d63c3c73617838a67303f44a75941c9dd8a715ff47dabd2","translation":"Bueno, valía la pena intentarlo, ¿no?"}

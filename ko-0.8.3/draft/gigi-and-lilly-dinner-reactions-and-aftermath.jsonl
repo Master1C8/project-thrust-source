@@ -1,0 +1,86 @@
+{"id":"sharedassets0.assets:9043:dialogueText","source_sha256":"b75eb328e26a018a71b51316cb15f7544f46e9a39427bd8f6b21cc68721da9a2","translation":"<position=left><music=smoothlovin>아파트에 들어서자 맛있는 음식 냄새에 라일락 향이 은은히 섞여 있다.<page>\n"}
+{"id":"sharedassets0.assets:2100:dialogueText","source_sha256":"620e368ddb08eb83c272afbf3be32d03ac74543a54fda38f94a5f9d2f364aca9","translation":"<position=right>라일락 향이 섞인 탓에 무슨 음식인지는 감이 잘 안 오지만, 어차피 곧 알게 될 거다.<page>\n"}
+{"id":"sharedassets0.assets:9549:dialogueText","source_sha256":"4be489a5c191f1722668fe5bc156be110479779c2345f3853f6328b422f642d7","translation":"<show=lilly><show=gigi>모녀가 기다리고 있고, 식탁에는 딱 세 사람 몫이 차려져 있다."}
+{"id":"sharedassets0.assets:5039:dialogueText","source_sha256":"261668425856c2157f2f3fea5679503eae8237eaffc31faa4ec6b5aed66dc02c","translation":"어서 와요, (you)!"}
+{"id":"sharedassets0.assets:1380:dialogueText","source_sha256":"e3c67871f335c950e00f23b0ba8f421b7f76967f8897cfccd0b89dcd46452ef6","translation":"<emotion=standing>…"}
+{"id":"sharedassets0.assets:8229:dialogueText","source_sha256":"b840d157028be764c1a66e3c88209c46c9d2fb9628a92ae32b74d804fd5eb865","translation":"릴리는 휴대전화를 내려다보며 화면을 넘기고 있다. 여기선 뭘 보는지 잘 안 보이지만 굳이 엿볼 생각도 없다."}
+{"id":"sharedassets0.assets:6480:dialogueText","source_sha256":"cc92a755d1d496322dd6d8638ed67e19ee9be33465a094273f2c6daf77173dc5","translation":"릴리야, 손님한테 제대로 인사해야지!"}
+{"id":"sharedassets0.assets:2916:dialogueText","source_sha256":"ba2b5437befb2b6d99b3068a34ac6faa36d93fe10722dc8b136c4469bcba07cd","translation":"아, 어, 안녕하세요?"}
+{"id":"sharedassets0.assets:3867:dialogueText","source_sha256":"b0f6a035d967156765337599328ba5bf8a7bd01eec9b50128826cf7dd3c196fb","translation":"속이 상한 지지는 화를 꾹 참고 너에게 시선을 돌린다."}
+{"id":"sharedassets0.assets:8339:dialogueText","source_sha256":"f037db99ce5cbd4a57ef0e9346d6857c8aefff41f72239b92f5b45e47f79219c","translation":"괜찮을지 모르겠는데 좀 말이 나올 만한 음식을 해 봤어요.<page>\n<ov=shocked, lily><i>진짜</i> 오리 구이예요."}
+{"id":"sharedassets0.assets:8339:choices[0].choiceText","source_sha256":"37657fda24480dadac7668eb44b5eac5fcca73ee36ecc55dc64c802c18bf4416","translation":"아무렇지 않게"}
+{"id":"sharedassets0.assets:8339:choices[1].choiceText","source_sha256":"8d68845f7d507807c7b1651ee6ca5c748cdb909d1ccf3e9a0b87da859ddd648f","translation":"꺼림칙해하며"}
+{"id":"sharedassets0.assets:8339:choices[2].choiceText","source_sha256":"3fd57fb1efa3b52aba62fd0413801c260d9e311f8507555848fc500044f64dd8","translation":"질색하며"}
+{"id":"sharedassets0.assets:4851:dialogueText","source_sha256":"f96313288ff2b76cf68611f56e3b513feb8000e3847943ade78e018e946e3e82","translation":"아, 괜찮아요.<page>\n동물 복지를 챙기는 곳에서 구하신 거겠죠?"}
+{"id":"sharedassets0.assets:8057:dialogueText","source_sha256":"856adc6dca1d5146224d9a83d4baf8bbd5b91455cccdac308a4e19727b38e420","translation":"아, 어… 그거… <i>합법이에요?</i>"}
+{"id":"sharedassets0.assets:5791:dialogueText","source_sha256":"763c5098372c9ea1a9f77994c4655c88b5a7c1a3fff3be9b194e74493fa930e9","translation":"<music=none>잠깐, 뭐라고요? <page>\n제발 농담이라고 해 주세요."}
+{"id":"sharedassets0.assets:8362:dialogueText","source_sha256":"ff52acbb4e3b79b6a72bea828024990a0fa2114f938cbfdf48c4e078dbd075b9","translation":"합법이에요! <page>\n이 근처 야생 동물 개체 수를 관리하는 센터가 있는데, 개체 수를 줄여야 할 때<autoadvance>"}
+{"id":"sharedassets0.assets:9190:dialogueText","source_sha256":"4e06893501581c1f803bb92807b99b6d22a9ff489c160c6151cd1e270664497a","translation":"릴리는 엄마의 말에 놀란 듯하다. 네 대답도 예상 밖이었던 모양이다."}
+{"id":"sharedassets0.assets:9071:dialogueText","source_sha256":"e3762f5da860dbab05f2a08cadf6155ae43bace47a162a79edb84f394f9c465d","translation":"릴리는 자기 방으로 돌아가려 한다."}
+{"id":"sharedassets0.assets:7797:dialogueText","source_sha256":"c4b905b8b088b283d95c0895ad23025bbd34f20d9ac2050b8dad2d60d08f41ba","translation":"<ov=annoyed><music=none><i>나 배 안 고프다고.</i>"}
+{"id":"sharedassets0.assets:1852:dialogueText","source_sha256":"048f297e331a60752b098c03a7c696c992e7504f3b0107ae4bd0171559d65cdb","translation":"릴리! 무례하게 굴지 마! 손님이시잖아. 인간 손님한테 맞춰 드려야지!"}
+{"id":"sharedassets0.assets:1562:dialogueText","source_sha256":"7bc7ab7943b3376d75e0f94d8b06fa93f4d77345acdc283a825d29ab8fedbaf6","translation":"난 그거 안 먹어. 내가 그런 거 어떻게 생각하는지 알잖아."}
+{"id":"sharedassets0.assets:2155:dialogueText","source_sha256":"37351ce85f27e1695087956579fe9af9e707d4143b3ad7aacab3d092b4f07448","translation":"<hide=lilly>릴리는 씩씩대며 자리를 뜬다."}
+{"id":"sharedassets0.assets:5141:dialogueText","source_sha256":"2965e9ccf70a30e824cb441961902ab7b50ed952e47a77103d7e50fac2f8db17","translation":"<ov=annoyed>엄마, 씨발 <i>뭐 하는 거야?</i>"}
+{"id":"sharedassets0.assets:3878:dialogueText","source_sha256":"a90c5d4ee4e1bce780ee6666f57391c9cba76a1f48c35ad0855804c9cfd9f766","translation":"왜? 윤리적으로 구한 고기야!<page>\n얘야, 우리는 포식자니까 이런 음식을 먹어야지.<page>\n그리고 (you), 그쪽도 괜찮을 줄 알았어요. 인간은 고기를 먹잖아요?"}
+{"id":"sharedassets0.assets:1324:dialogueText","source_sha256":"9fa6d9cd807b8876a9ce51111e1cd98722d2aeccc49f087f6183af41916ae1b7","translation":"먹긴 하죠. 아니, 옛날에는 먹었죠. 그런데 요즘은 배양기에서 키운 것만 먹는 사람이 많아요… 한 번도 살아 본 적 없는 고기요.<page>\n진짜 고기는 질색하는 인간이 많거든요."}
+{"id":"sharedassets0.assets:4993:dialogueText","source_sha256":"b75c7460b60494dd0dcd75b1946c0923b4dbce3b1028552e2cd386ed0c99a1e8","translation":"아… 미, 미안해요. 그 생각을 못 했네요…"}
+{"id":"sharedassets0.assets:10100:dialogueText","source_sha256":"08582412dd0fd44e5a4bbf109c09807335329875fc9ccf839008247675da46c0","translation":"늘 그렇지. 생각을 <i>안</i> 하잖아."}
+{"id":"sharedassets0.assets:10100:choices[0].choiceText","source_sha256":"5398c4f6934bc3c55f82cf253fc92362a24febae49ad7508fd795e63c9192dba","translation":"지지 편들기"}
+{"id":"sharedassets0.assets:10100:choices[1].choiceText","source_sha256":"862d4787a41aa6fe4a4a46f37ab00eb42dd1d77ddf2e6df0adad4ae0509d74d8","translation":"중재하기"}
+{"id":"sharedassets0.assets:10100:choices[2].choiceText","source_sha256":"daba2ebf19c1eca2fef7a5ef36ee709749a2e52430e92537e05dbdc122bebc80","translation":"릴리 말에 동의하기"}
+{"id":"sharedassets0.assets:8926:dialogueText","source_sha256":"b25e7a915e41d7c3d8258eac6c300688b30c0f55990ec82b1948258d44e4eda8","translation":"지지, 말이 좀 심하긴 해도 틀린 말은 아니에요.<page>\n이런 거라면 저나 릴리한테 괜찮은지 미리 물어보셨어야죠."}
+{"id":"sharedassets0.assets:7292:dialogueText","source_sha256":"eb46a867162b34088ed6d88c57d39b879dea4354cd9c24a5ec28032a5f8f626c","translation":"잠깐, 실수하셨다고 그렇게 몰아붙일 건 없잖아.<page>\n네 어머니잖아. 조금은 예의를 갖춰야지."}
+{"id":"sharedassets0.assets:6839:dialogueText","source_sha256":"80b37a202ec9195de4b72f6e7454ab023f0e474f6c34ca9922a8db047bdc3841","translation":"잠깐, 잠깐만요.<page>\n두 분 다 조금만 진정해요.<page>\n윤리적으로 구한 거라면 이해해요. 그래도 지지, 릴리 생각도 좀 헤아려 주세요. 이런 걸 싫어하는 게 뻔히 보이잖아요. "}
+{"id":"sharedassets0.assets:10789:dialogueText","source_sha256":"520a12363d56e30c4c3f1bb0fb33091cb1706a0448d39af56b13a98daebb1832","translation":"아무래도 좋아. 난 갈래. "}
+{"id":"sharedassets0.assets:2140:dialogueText","source_sha256":"9d855fe8233a9ca9967fca3785bae4d51dc903feefb4944fff86defb675a04ed","translation":"나… 아, 기분 상하게 할 생각은 없었는데."}
+{"id":"sharedassets0.assets:6647:dialogueText","source_sha256":"7b6fe3d6ecba8c96c66c330c4f723bda632d8949736672045131246eceac3251","translation":"<position=center,1><music=latenightradio><emotion=talking>아, (you)…<page>\n…내가 다 망쳤죠?<page>\n우리 딸한테 좋은 청년이랑 맛있는 저녁 한번 먹게 해 주고 싶었을 뿐인데…<page>\n정말 미안해요.\n"}
+{"id":"sharedassets0.assets:6647:choices[0].choiceText","source_sha256":"040d4645676f60263590e3ab16aee921bdcda42e1e49816792f1d3ecaf693d0e","translation":"위로하기"}
+{"id":"sharedassets0.assets:6647:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"떠나기"}
+{"id":"sharedassets0.assets:9198:dialogueText","source_sha256":"dbf5a58262db2a0de13814aff36716a651bd15a3762d9445a503787cde72ca2c","translation":"릴리야… 그러지 마…"}
+{"id":"sharedassets0.assets:7716:dialogueText","source_sha256":"c0ccb81e986e8e5fda3de363c3c39d980fe23cb8d9646614e74db0cd758b58c2","translation":"저기, 괜찮아요. 괜찮으니까요."}
+{"id":"sharedassets0.assets:5669:dialogueText","source_sha256":"1328b259e01f5cc2cda0ff778b83d082d06abd11b0dc883bdc605f1418984d84","translation":"저기, 어, 저는 이제 가 봐야겠어요."}
+{"id":"sharedassets0.assets:1768:dialogueText","source_sha256":"80af8ca205fd5246fc824f5e957d6ba30a9df3709c34640057ca3cff33671d07","translation":"아니, 제발 나 때문에 가진 말아요."}
+{"id":"sharedassets0.assets:9972:dialogueText","source_sha256":"08f10eda89d75a2fe93845b924350106fcad314a25580eed99193685cb741f98","translation":"지지가 네 셔츠를 살짝 잡아당긴다. 가지 말라고 애원하는 눈빛이다."}
+{"id":"sharedassets0.assets:9972:choices[0].choiceText","source_sha256":"08fd1de4b04df4a2fe763ac67ade9d0fd7c65202c49be6adb5397717fa96504e","translation":"남기"}
+{"id":"sharedassets0.assets:9972:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"떠나기"}
+{"id":"sharedassets0.assets:10990:dialogueText","source_sha256":"1eb01fa5f917559416538132b913e9202dd6e0c3b47ace3acfa957698aca6a1e","translation":"죄송해요, 저… 지금은 안 돼요.<page>\n그래도 다음에 다른 걸 같이 해 보면 어때요?"}
+{"id":"sharedassets0.assets:5586:dialogueText","source_sha256":"f57f26bdbb4f069aa100c90f487560b2d6d24a54bc8f1010442e8365f83aa308","translation":"알았어요. 있을게요."}
+{"id":"sharedassets0.assets:1249:dialogueText","source_sha256":"9b4c7cb962b2c124d93cde63c241ee039b8ee1d1847dd2286ef3bd956d3f6be4","translation":"고마워요… 가지 않아 줘서."}
+{"id":"sharedassets0.assets:8735:dialogueText","source_sha256":"9923b9eec2fc63b53ff43a12bcb122d8def9bbb35004ec1debe4a4e1eb321300","translation":"지지는 너를 끌어당겨 꼭 안고 조금 훌쩍인다.<page>\n몸을 꼭 붙이고 전해 오는 온기가 뜻밖에도 마음을 편안하게 해 준다."}
+{"id":"sharedassets0.assets:3330:dialogueText","source_sha256":"4485f365df5b669a769aeb739b4a1554202c480c82a90e6e34d3f86b42cacd32","translation":"지지에게 손을 내밀어 진정시키려 한다."}
+{"id":"sharedassets0.assets:7064:dialogueText","source_sha256":"e768e6e9339386c2ff08f83f047e7178cc938c8961a81246d3063372b2273873","translation":"아… 저… 그래요."}
+{"id":"sharedassets0.assets:9031:dialogueText","source_sha256":"13fc85f09af5f44c7a0879022801fdbe2748df162fc668830ba59abdf1ea70a7","translation":"아직 속상해하는 게 보이지만 조금씩 진정하는 것 같다."}
+{"id":"sharedassets0.assets:5214:dialogueText","source_sha256":"6892fbacf9b46aeaceb2e81f54b790d1f3db76a505eebd8f72b999cd8845f1e7","translation":"릴리랑 얘기해 볼게요.<page>\n그리고 우리도 뭐 다른 걸 해 봐요."}
+{"id":"sharedassets0.assets:8962:dialogueText","source_sha256":"176dd54f41ab5a79c5d7557a73660de7e415e6786eaebcc859ed2a0ef57bbf40","translation":"릴리는 별로 관심이 없는 것 같아요.<page>\n그래도 지지가 괜찮다면 저랑 둘이 시간 보내는 것도 좋고요."}
+{"id":"sharedassets0.assets:7159:dialogueText","source_sha256":"0d52d2782cfd390824a767ba9ab089a90287091ef4c97647a186532ac4e6fc32","translation":"화들짝 놀란 지지는 갑자기 네 쪽만 빼고 사방을 쳐다본다."}
+{"id":"sharedassets0.assets:4371:dialogueText","source_sha256":"15df7234b446a42c7369bbe21dfb680b56579a486b5a5a3e6d886a98ed0c203e","translation":"어머! 아, 그… 그럴 수도 있죠. 이웃 좋다는 게 뭐겠어요.<page>\n그래요, 언제 꼭 뭐라도 같이 해요… 아마도."}
+{"id":"sharedassets0.assets:10034:dialogueText","source_sha256":"27ff8b88500bce8dd5ed9fcbfad1bad09a152101cad8f971282e4327b41ecdf5","translation":"지지가 이렇게 당황하는 건 처음 본다.<page>\n지금 온갖 감정이 뒤섞였을 테니 얼른 자리를 뜨는 게 좋겠다."}
+{"id":"sharedassets0.assets:7441:dialogueText","source_sha256":"64ab5edd6de7653f22458ba5d7a4df6e15ba47c8f16d105bc67dcd1944558045","translation":"아무튼 초대해 주셔서 감사합니다. 일이 이렇게 돼서 죄송해요.<page>\n좋은 밤 보내세요, 지지."}
+{"id":"sharedassets0.assets:4700:dialogueText","source_sha256":"6b337534fe62b1549f139d3f190596e21582dfcabc20bb724682dfbae185f29b","translation":"<settime=22>그쪽도 좋은 밤 보내요."}
+{"id":"sharedassets0.assets:4775:dialogueText","source_sha256":"3cac82156bfff774158a07485d6f6a1d5bf4436214323f99bb3422bb6d4fddfc","translation":"지지는 다시 정신을 차리고 힘없이 미소 짓는다."}
+{"id":"sharedassets0.assets:7788:dialogueText","source_sha256":"19cfeb9e140d230ca8c901b74e1d135a7b438cacf78a3c9f236f35b6bd3e6920","translation":"<hide=gigi>아파트를 나와 문이 닫히자 그 뒤로 지지가 릴리를 부르는 소리가 들린다."}
+{"id":"sharedassets0.assets:3276:dialogueText","source_sha256":"fe5320f06e64e3c2080534c90d0a3880f71595d0dac90e23490ebf921d33628b","translation":"지지가 말하는 투를 보니 사정이 더 있는 것 같다.<page>\n한번 물어볼까 싶다."}
+{"id":"sharedassets0.assets:3276:choices[0].choiceText","source_sha256":"b8c209cdead61a095ec097b7a13c4fc9264c04b3e3bd0fca42ec8dbaeebeeafe","translation":"물어보기"}
+{"id":"sharedassets0.assets:3276:choices[1].choiceText","source_sha256":"916b0a531165cbd76446c74d69ff6108878e17bdae14ba62408bf390899093f9","translation":"묻지 않기"}
+{"id":"sharedassets0.assets:2121:dialogueText","source_sha256":"3b511a85c760d9906068aecfc7c341eca40b4c36d82d6ebaa1d460d7a319b255","translation":"그냥 릴리 얘기만 하는 건 아닌 것 같네요.<page>\n…말해 주실래요?"}
+{"id":"sharedassets0.assets:4241:dialogueText","source_sha256":"aeca113f9e0df90bda660aaf6041c23a1f114ab3c1cf8b0c5c185c0795863b9e","translation":"지금은 때가 아니라고 생각하고 계속 설거지를 돕는다."}
+{"id":"sharedassets0.assets:5063:dialogueText","source_sha256":"91f8fef774ef280060176041aa1baf0a9dec5dcd4c3e582ca28432eded68c246","translation":"어, 저… 네. 얘기할래요."}
+{"id":"sharedassets0.assets:7492:dialogueText","source_sha256":"d0f3a8d4d51a5f00c5bdbef76078d5bd6f0b18a59c2e6fd9551be7167f10cb85","translation":"지지는 수세미질을 멈춘다. 할 말을 고르는 사이 눈에 눈물이 차오른다."}
+{"id":"sharedassets0.assets:4932:dialogueText","source_sha256":"7048d026d60b270290f3b2fa2da7780e93c49efc973a139c7515887073935a17","translation":"그릇을 거품 낀 물속에 내려놓고 길게 숨을 내쉰다. 어깨에서 힘이 빠진다."}
+{"id":"sharedassets0.assets:4986:dialogueText","source_sha256":"5e22d44776c53a051a7545ddd0b845e0810b893f2b5a1718e5524093d8994bf7","translation":"아, 전 정말 몰랐어요. 그냥…"}
+{"id":"sharedassets0.assets:10090:dialogueText","source_sha256":"ddffb914da0e7703dfbc9c8daa34145bc8c0ded23eb400ddeaf566515ccb828b","translation":"지지는 말을 꺼내려 떨리는 숨을 내쉰다. 이제는 눈물이 뺨을 타고 흐른다."}
+{"id":"sharedassets0.assets:2585:dialogueText","source_sha256":"6477f87975bbccdadd8e99b3892286e25d3c39d2c585bc0449f952008a29e923","translation":"지지, 꼭 말씀 안 하셔도 돼요."}
+{"id":"sharedassets0.assets:4709:dialogueText","source_sha256":"19357a696b842d273bf7a92692a3096ff5179e5ee01361329ccefb7cfa10fca2","translation":"저기, 정리 좀 도와드릴까요?"}
+{"id":"sharedassets0.assets:1108:dialogueText","source_sha256":"a9be03eb1d220a35fcd7b99900b34c4116f96d0bbeaa8101155596c4afbee5a6","translation":"뭐라고요!? 아유, 괜찮아요. 나 때문에 그렇게까지 할 필요는 없어요."}
+{"id":"sharedassets0.assets:2463:dialogueText","source_sha256":"d63d3ee1791950f427b5bed4e754dae27c657407ca388de1934dd827cfa16c35","translation":"꼭 도와드리고 싶어요."}
+{"id":"sharedassets0.assets:7940:dialogueText","source_sha256":"607160b139a9f39714804d3d8e30d8062206cec6aa994b8e1128cb2c8381e818","translation":"그래요. 하지만 설거지는 내가 할 테니까 그릇만 닦아 줘요."}
+{"id":"sharedassets0.assets:10460:dialogueText","source_sha256":"82a36c0f35b66f5aea3509a2af54d4703f87fe293d06331a680c31697530b082","translation":"지지는 고민하다가 결국 받아들인다."}
+{"id":"sharedassets0.assets:3632:dialogueText","source_sha256":"9f93361e700449d1fabc0dea15b16a5cfb491d248e2654b605c850d34fbb62b4","translation":"둘은 그릇을 거두어 싱크대로 옮긴 뒤 함께 설거지를 시작한다.<page>\n지지는 수세미에 거품을 내 접시를 씻고 네게 건넨다. 너는 수건으로 물기를 닦아 건조대에 올린다.<page>\n손은 움직이지만 지지는 생각에 잠겨 먼 곳에 가 있는 듯하다."}
+{"id":"sharedassets0.assets:7706:dialogueText","source_sha256":"acd46a2ec5b23ac2d4fa90170087f0a4beb64c444748d75d74cf60c93e3cf714","translation":"그게… 무슨 일이 생긴다는 거예요?"}
+{"id":"sharedassets0.assets:1619:dialogueText","source_sha256":"44a655bcb10d186d6fc364edaf594307cbbce0daf5153ddc39280a149baf791a","translation":"지지는 눈물을 훔치며 목소리를 낮춘다."}
+{"id":"sharedassets0.assets:6305:dialogueText","source_sha256":"76f47679d14498b0494a11c077e76438be75db57d84fededf7c8a8d9038c8dbe","translation":"지지가 손에 힘을 주자 발톱이 살짝 나온다. 마음속에서 떠올린 악당이 누구든 당장 찢어 버릴 기세다."}
+{"id":"sharedassets0.assets:8561:dialogueText","source_sha256":"929caa7faaf8e99de8b1fd91c21002d01ab0b989f71910427123df3346e1ad68","translation":"<i>나쁜 사람들이에요.</i><page>\n…그렇다고 내가 그 애 인생을 대신 살 수는 없잖아요. 릴리도 자기 생각이 있는 사람이고. <page>\n내 말은 잘 안 듣고… 이런 일이 생기면 그 무리랑 점점 더 많이 어울려요.<page>\n그래서 두 사람이 잘됐으면 하는 거예요.<page>\n그쪽은 착하고 훌륭한 청년이니까 곁에서 받쳐 준다면 그 애가 굳이 그… <i>몹쓸 인간들</i>이랑 어울릴 필요가 없잖아요."}
+{"id":"sharedassets0.assets:9924:dialogueText","source_sha256":"c57bb474855d929ac5b5178311cf6d530a643a5f9d5ef06c256b73a2bd65a872","translation":"지지의 독기 어린 말투에 너는 조금 겁이 난다. 목소리에 저런 증오가 실린 건 처음 듣는다.<page>\n솔직히 지지가 진심으로 화난 건 처음 보는 것 같다.<page>\n지지는 아까 닦던 접시를 물에서 건져 다시 문지른다. 눈물이 마르자 헛기침을 한다."}
+{"id":"sharedassets0.assets:8102:dialogueText","source_sha256":"8eeee807628f81cbd401d1384916ceab85e07be9103317b7d6fe4472173cb48f","translation":"마음대로 시킬 수 없다는 건 알아요. 릴리도 자기 생각이 있으니까요.<page>\n그냥 내 눈에 들어온 좋은 점이 릴리 눈에도 보이면 좋겠어요."}
+{"id":"sharedassets0.assets:7188:dialogueText","source_sha256":"83eea9aee18dd05a84e4e9e9e9258ea8722bd5590585c4733390748cf6666a97","translation":"지지가 네 쪽으로 눈을 돌려 위아래를 훑는다. 허기마저 느껴지는 눈빛이다. <page>\n지지가 손을 뻗어 수도꼭지를 돌리는 순간<autoadvance>"}

@@ -1,0 +1,17 @@
+{"id":"sharedassets0.assets:2892:dialogueText","source_sha256":"3661b524019c63f1e5f6131db23f3a6c889930cd139df8434c4f477a0f108738","translation":"<sfx=phonevibe>전화기가 울려 발신자를 확인한다.<page>\n하비의 전화라 받기로 한다."}
+{"id":"sharedassets0.assets:2851:dialogueText","source_sha256":"0da72197e898ebe1814471a76048ed137a089f595c1e7038f2b70e98645e7652","translation":"여보세요?"}
+{"id":"sharedassets0.assets:5485:dialogueText","source_sha256":"a843103a02cbab1d7726e9a51946491e10d18218e38dfe0b721df2b2a30a6569","translation":"어이, 젊은이, 잘 지내?"}
+{"id":"sharedassets0.assets:6429:dialogueText","source_sha256":"fce3dc19ac3e2a65866c0416143f2fd6c365874a15fdf237a74e3817f8753141","translation":"그럭저럭요… 제 번호는 어떻게 아셨어요?"}
+{"id":"sharedassets0.assets:3917:dialogueText","source_sha256":"16b8cfd3f20077d668959e3ac76928453dcd40c86472b53b5bdc9f9ab13e63b9","translation":"릴리가 알려 줬어. 시간 바뀌거나 촬영 취소하거나 할 때 필요하잖아.<page>\n걔가 말 안 해 줬어?"}
+{"id":"sharedassets0.assets:3756:dialogueText","source_sha256":"fd6a429ecaceb12cebcd326e35c984dfb785e21ffee6f9adecd46e2f9d531312","translation":"아, 아니요."}
+{"id":"sharedassets0.assets:2540:dialogueText","source_sha256":"a3d0971c4416cbae79b5d912ed5c879a6c82425fa0442a1599ab7227972dd07e","translation":"뭐, 아무래도 좋아…<page>\n들어 봐. 배우 하나가 펑크를 내서 아가씨들이랑 찍을 남자가 없어.<page>\n부수입 좀 챙기고 곁다리로 재미도 보면 좋아할 것 같아서 전화했어.<page>\n관심 있어?"}
+{"id":"sharedassets0.assets:2540:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:2540:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:8430:dialogueText","source_sha256":"f3266ffc7b3809b5a3a63ffb3b11c688edb0f31eddb491250bf4dd21c2321caf","translation":"네, 좋아요!"}
+{"id":"sharedassets0.assets:8712:dialogueText","source_sha256":"c0e588ca8ec0c628126e2b6f02101449d394ed4963cc46fdcc21ed4f46d21ce4","translation":"어… 전 릴리 때문에 하는 거라서요."}
+{"id":"sharedassets0.assets:3743:dialogueText","source_sha256":"3765ea16037b1bc3a463f8fe8b02e133ab6d3eb72d7cb4748dacec664684bc1f","translation":"잘됐군!"}
+{"id":"sharedassets0.assets:4964:dialogueText","source_sha256":"db8792fa8344966b09a5bcf395ee76bacbe2a2ace99981d10331f8cf52f48be5","translation":"주말에 해 떠 있는 동안 여기에 있어. 너무 늦기 전에 들르면 촬영할 수 있을 거야."}
+{"id":"sharedassets0.assets:2939:dialogueText","source_sha256":"92e5cae73c9bcaed2c40efda45ce7e7048c019012c36414543dc35ee90487a8d","translation":"아, 그래. 혹시 마음 바뀌면…"}
+{"id":"sharedassets0.assets:10829:dialogueText","source_sha256":"32e0d4783e87758ed522b1d61150fa8eeeddea25320bb2928ac04788b3545bdf","translation":"네, 좋아요.<page>\n고마워요, 하비. 그때 봐요."}
+{"id":"sharedassets0.assets:6330:dialogueText","source_sha256":"840a58ce30bd70cb3426e12b25b36eb910740768158b65727c1c127ad7165756","translation":"네, 뭐… 안녕히 계세요, 하비."}
+{"id":"sharedassets0.assets:8921:dialogueText","source_sha256":"7ba19f420e7c91daf34e6f8fd5a5f18674eb722d470e5d8f208faa85d96f1f00","translation":"하비가 작별 인사를 하고 통화를 끊는다.<page>\n가 보면 돈을 얼마나 벌 수 있을지 궁금하다."}

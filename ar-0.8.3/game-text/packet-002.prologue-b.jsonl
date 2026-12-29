@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:1656:dialogueText","source_sha256":"0fb57820744c53ca18ee3d2f9474877c448d123a835143c10c9c72f62a838303","translation":"<emotion=talking>صباح الخير، أهلًا بك في TGI! عذرًا، كنت أرتّب المكان فحسب.<page>\nكيف أساعدك؟"}
+{"id":"sharedassets0.assets:2440:dialogueText","source_sha256":"8ae38abce1fd75213c130604cab6d1d0932832a90f82ae14796c9f2b4139d2d0","translation":"ربما في وقت آخر. إنه يومي الأول على أيّ حال. "}
+{"id":"sharedassets0.assets:3108:dialogueText","source_sha256":"020ace74c8e514d6279999b74c2cb35e77def0d96a066f225e5c825f9df25e56","translation":"<override=none><emotion=talking>حسنًا إذًا، أخبرني إن احتجت إلى شيء آخر!"}
+{"id":"sharedassets0.assets:3750:dialogueText","source_sha256":"9281ffe78a045bd748959ef1d92ee8a0e0cb2dcea14a0503a63750d8a3700b87","translation":"طبعًا. ستجدها بعد المنعطف مباشرةً."}
+{"id":"sharedassets0.assets:3763:dialogueText","source_sha256":"5b7775596c10cfa7dbddfa777d4ae4ff908631742f69451f67b24bb95be2b4e2","translation":"<vfast>أتريدني أن أمسكه وأصوّب لك؟</vfast>"}
+{"id":"sharedassets0.assets:3863:dialogueText","source_sha256":"6b0013af2c94c2006a9a8191ad6eb28f28a366d890c115fee73b30f14213584f","translation":"<call=HideAllChars><advancetime=1>بعد ذلك تتّجه إلى دورة المياه لتنتعش قليلًا قبل لقاء مديرتك الجديدة."}
+{"id":"sharedassets0.assets:5496:dialogueText","source_sha256":"6a43a2cdd07467cf8e048c784a254e69c925ce7b2736f7b03740bb747c67fb1b","translation":"لا.... شكرًا."}
+{"id":"sharedassets0.assets:5650:dialogueText","source_sha256":"52c109c8bfc0e3b09c65a11a2a13ec2220503712d95b45cd0cc71b9eec936b9c","translation":"لا عليكِ، ظننت أنني سمعتكِ تقولين.... انسي الأمر."}
+{"id":"sharedassets0.assets:5743:dialogueText","source_sha256":"b3e45257c955e3d68948523e15b247d36f6fbecc4bc1e4a167d562be6a42da29","translation":"مرحبًا. هذا أول يوم لي هنا. قيل لي أن أسأل عن السيدة ويبر؟ "}
+{"id":"sharedassets0.assets:6329:dialogueText","source_sha256":"f51bead488e14b656af3a13e33eb1d6fa9580832cbb9d7a20061f84c4b1c160f","translation":"شكرًا."}
+{"id":"sharedassets0.assets:7045:dialogueText","source_sha256":"3eedaac4c3e2da95f138b53b645e7e5393dca330f6aeadfb6eb1aec27782a457","translation":"عفوًا؟ ماذا قلتِ للتوّ؟ "}
+{"id":"sharedassets0.assets:7124:dialogueText","source_sha256":"5ad315b5b91933b81e15801355ab08e3b94a95d573f630da02c380cddab854d4","translation":"<override=hungry>ترتسم على وجهها نظرة جائعة وهي تتأمّلك من رأسك إلى قدميك."}
+{"id":"sharedassets0.assets:7587:dialogueText","source_sha256":"0f67e51028ef95298c83e5a7957bba76f2b6c8dc1beba211e83d8276cf2d39a8","translation":"<override=none><emotion=talking>أفّ، أثرتَ حماسي على الفاضي."}
+{"id":"sharedassets0.assets:7640:dialogueText","source_sha256":"cf07f80462a6f1cddb7ed18568b0cc938cb7a82f9b70153d9cad4624e1aa2455","translation":"<override=hungry>همم، أراهن أنني سأجد صعوبة، أليس كذلك؟<page>\nاسمع، سآخذ استراحة الغداء بعد أن تنتهي من حديثك مع السيدة ويبر. ما رأيك أن «نتناول شيئًا» معًا وقتها؟"}
+{"id":"sharedassets0.assets:7640:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"وافق"}
+{"id":"sharedassets0.assets:7640:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"ارفض"}
+{"id":"sharedassets0.assets:8133:dialogueText","source_sha256":"684bc14f8fbc125b042af6d74430d4d7d911dc955cfc1a4dc02a5cc29a239a2e","translation":"يبدو أن وجبة شهيّة بانتظاري."}
+{"id":"sharedassets0.assets:9203:dialogueText","source_sha256":"4d68151a2fbeb1acace82d509186c5a10c74353f510c53beccc9b35227f7e2cb","translation":"آه، أنت الموظّف الجديد إذًا؟ رائع! أهلًا بانضمامك إلينا. أنا ميل، تشرفت بمعرفتك!"}
+{"id":"sharedassets0.assets:9675:dialogueText","source_sha256":"629dab400df549f5d06377e3586116c150e5533845f1f7ba2212a3a0ada5443c","translation":"قلتُ... أتريدني أن أريك الطريق؟ "}
+{"id":"sharedassets0.assets:9899:dialogueText","source_sha256":"e4648c8789188087eda0c77e1e477f1cbadec0ba201bc24f33818ac6ce04dec2","translation":"بريدجيت، أعني السيدة ويبر، في اجتماع الآن، لكن يُفترض أن تنتهي قريبًا. هل هناك... شيء أستطيع مساعدتك فيه إلى أن تفرغ؟ "}
+{"id":"sharedassets0.assets:10134:dialogueText","source_sha256":"b9eac21bb5cbf621de41994166d4d67f0a0260da21b683f91b9c3693af05a578","translation":"<override=nervous><vfast>هاه؟</vfast>"}
+{"id":"sharedassets0.assets:10134:choices[0].choiceText","source_sha256":"3831b4c6751f837662c7737654599732099b227befb4be7042455d5eadcbccea","translation":"بادلها المغازلة"}
+{"id":"sharedassets0.assets:10134:choices[1].choiceText","source_sha256":"86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b","translation":"تجاهل ما قالته"}
+{"id":"sharedassets0.assets:10134:choices[2].choiceText","source_sha256":"7d09ffc7bacb948a9a221dc0cfb1eb430996b7e376d20e0d2877342479efb15a","translation":"واجهها"}
+{"id":"sharedassets0.assets:10392:dialogueText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"ماذا؟"}
+{"id":"sharedassets0.assets:10645:dialogueText","source_sha256":"bfef18204ae56ad8d945cc2cbb27e4e83af0294a43ce6834fa9d6e0ed110e3cb","translation":"هل أنتِ واثقة بأنكِ تستطيعين التعامل معه؟ "}
+{"id":"sharedassets0.assets:10681:dialogueText","source_sha256":"17af50181944113d1f4a44f6f108e94862a80ee5a8add1bfd511e93f29d316cb","translation":"وأنا كذلك. أراك حينها يا بطل."}
+{"id":"sharedassets0.assets:10800:dialogueText","source_sha256":"f013402f56f0fc063b427595ac296ba564daf7f4bcc65fa381695aebdabdfd05","translation":"أجل، هل تدلّينني على دورة المياه؟ "}

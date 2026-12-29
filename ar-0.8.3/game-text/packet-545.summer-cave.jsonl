@@ -1,0 +1,21 @@
+{"id":"resources.assets:2488:dialogueText","source_sha256":"c1bc2e1a3e6a3c3b06a6992063c35b000d2295515da00be4a37bc73343df3038","translation":"حسناً، لا! لم ألاحظ! كيف لي أن أعرف وأنتِ تخفين عينيكِ طوال الوقت؟؟<page>\nليس هذا عادلاً تماماً. لا أستطيع أن أتبين شعوركِ حقاً. أعني... <i>أعرف</i> أنكِ هادئة الطبع، لكنني لا أعرف إن كنتِ أقرب إلى الغضب أو الحزن أو السعادة أو... أيّ شيء آخر.<page>\nماذا يُفترض أن أفعل؟"}
+{"id":"resources.assets:2513:dialogueText","source_sha256":"1c1cea0e45b53b92f46f5d7b92f7f91275988f4b5164a71424fb38bb404ac177","translation":"آه صحيح، نستطيع دائماً أن-<autoadvance><page>\nلحظة، <i>ماذا؟؟؟</i>"}
+{"id":"resources.assets:2517:dialogueText","source_sha256":"e5c3b1c4897c96a7124587da8050720f8e5f1949452fbe0c77b8e1923de56d9b","translation":"حقاً؟؟"}
+{"id":"resources.assets:2551:dialogueText","source_sha256":"36654c5b5f5725000162a03828d965e81c5f7a2ab069a3ad25194946d0eaac55","translation":"تبتسم لك ابتسامة من يعرف ما تفكّر به وأنت تستقرّ قربها."}
+{"id":"resources.assets:2568:dialogueText","source_sha256":"bc90cf5f1ccce7b305854f69ef976e9dde55052137910b8c21cfd2b4a3f89c70","translation":"<music=none,2>آه، طيب، دايم نقدر نتضاجع.<page>\nفكرة ممتعة."}
+{"id":"resources.assets:2591:dialogueText","source_sha256":"c5244a144dab456de6af19e0798d980eef8ef442a54746e4c853f996298811aa","translation":"آسفة، أنا بس، آه.<page>\nالموضوع شخصي، فاهم؟<page>\nيمكن أحكي لك عنه أكثر، بس... مو الحين.<page>\nوبحاول ما أخفي عيوني كثير، لو هذا يساعد."}
+{"id":"resources.assets:2594:dialogueText","source_sha256":"045b06ff9751eb50a5aff19f1d867ec1835c931d83a1cef8dfeec62e09e306c0","translation":"لا، كنت فقط... أفكّر كيف نقضي الوقت..."}
+{"id":"resources.assets:2608:dialogueText","source_sha256":"d46470d56dda6684deb732ad530a1add48210ae44d0e3fb13d61265ff4fbf803","translation":"أجل، إلى حدّ ما."}
+{"id":"resources.assets:2661:dialogueText","source_sha256":"18f2216bfef19b8850d090629c8a783d4b33d0a2455e3cb120e1e94c0cca222b","translation":"عادي يا صاح.<page>\nوأنا كمان كنت أتطلّع فيك بإعجاب."}
+{"id":"resources.assets:2681:dialogueText","source_sha256":"efe4bf51458626085711f5d1141e270d76cca26ddecc8214122cb068cdb22de9","translation":"أكيد!<page>\nمعقولة ما لاحظت يا صاح؟"}
+{"id":"resources.assets:2681:choices[0].choiceText","source_sha256":"1f954b0ba63a37c3950dad8bcd23b29576587c9b79dba6e9969e664a37ec9964","translation":"لم ألاحظ (عيناها)"}
+{"id":"resources.assets:2681:choices[1].choiceText","source_sha256":"17ea9c987cd2eac22d2379e9f2f955337fd9f226c3f2d8539c4e7ea19c35dc51","translation":"لم ألاحظ"}
+{"id":"resources.assets:2681:choices[2].choiceText","source_sha256":"57c7680bab28ca7c7d5cdd963f3fcb15fd9faac285e6ae5930951b0b5dbdbbe1","translation":"لاحظت"}
+{"id":"resources.assets:3198:dialogueText","source_sha256":"9c95cfce948d8df95b142272af789ddd926e67a8883c45037568fe257fc7823e","translation":"لا، آسف، لم أعرف.<page>\nأظنّ أنني لم أنتبه فعلاً."}
+{"id":"resources.assets:3210:dialogueText","source_sha256":"9416149b09dd5f34d1e14255d18a2df2aa9e1a7e45e001901a2eaa8979008f2d","translation":"تبّاً يا صاح... الموضوع يضايقك لهالدرجة؟"}
+{"id":"resources.assets:3236:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"همم؟"}
+{"id":"resources.assets:3238:dialogueText","source_sha256":"74b67a07fc6e723035b81bf711576f68a1ad9b5f007c064563d501d06c8b3de7","translation":"تسند سامر ظهرها إلى جدار الكهف في استرخاء تامّ."}
+{"id":"resources.assets:3248:dialogueText","source_sha256":"f95276c3cae01c3567ae39710e652f215cc4f2acef5b427fc6a064f7050639f9","translation":"<music=marchofthespoons>هاه، روّق يا صاح، مجرد جنس.<page>\nوبعدين، وأنت من أول ما تقابلنا تتطلّع فيّ بإعجاب."}
+{"id":"resources.assets:3259:dialogueText","source_sha256":"e5d86de8dd292704ee81abbd58b67c915e95d35ad976c483462ccb13ff8cf894","translation":"آه، إيه... إلى حدّ ما، آسف."}
+{"id":"resources.assets:3326:dialogueText","source_sha256":"99f4ad3451c2d2c97094a10e1c2012d8ecd870c718633f0edb49c2b14ce1e8bb","translation":"آه، أجل، بالتأكيد.<page>\nأقصد أنّ من الصعب ألا تنجذبي إليّ، أليس كذلك."}
+{"id":"resources.assets:3334:dialogueText","source_sha256":"285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe","translation":"إذاً..."}

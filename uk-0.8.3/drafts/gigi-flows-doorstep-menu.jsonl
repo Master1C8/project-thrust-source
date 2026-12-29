@@ -1,0 +1,18 @@
+{"id": "sharedassets0.assets:3889:dialogueText", "source_sha256": "c37877316f10a460ce7a1a5f235f8fece4370f9ff825cfdb89e835370f573a34", "translation": "Джіджі вдома?"}
+{"id": "sharedassets0.assets:6508:dialogueText", "source_sha256": "6b091d71dfd0898cf8d2d19e1aa80f020ccf308e699cbc03f6fcd253b2b3a7ab", "translation": "Ага.<page>\n<i>МАМО!</i><page>\nТут той хлопець із сусідньої квартири."}
+{"id": "sharedassets0.assets:1737:dialogueText", "source_sha256": "e52df26d3001f73f293c1be7c7741c038d929e2c85441640ed0edea2272ea10a", "translation": "<hide=lilly>Вона зникає у квартирі, залишивши двері прочиненими. За мить ти чуєш кроки."}
+{"id": "sharedassets0.assets:4306:dialogueText", "source_sha256": "61648be208c3d935f50cbc5acdda93f62d680363705de1871b07421c601dbca1", "translation": "<show=gigi>За кілька митей до дверей підходить Джіджі."}
+{"id": "sharedassets0.assets:6468:dialogueText", "source_sha256": "d7dada3a44b5012548f57fe9a8b607d486c4fb1e544181392d7047404ff1104d", "translation": "Привіт, сусіде! "}
+{"id": "sharedassets0.assets:10917:dialogueText", "source_sha256": "79c227d737ea848a4664c761a1e14442c494d1e1ae1cf5a91a780a75f3d5d2ea", "translation": "Чим тобі Джіджі може допомогти?"}
+{"id": "sharedassets0.assets:10917:choices[0].choiceText", "source_sha256": "4a1cd3c744efdca95b4c9c32bbbbb5007e76d880acf43bc42b1d41b0057dcc35", "translation": "Просто зайшов привітатися"}
+{"id": "sharedassets0.assets:10917:choices[1].choiceText", "source_sha256": "961481a822997c7739d1508d615ec30b9c341a6a21b8a1b523975f021ed8b187", "translation": "Поговорити про Ліллі"}
+{"id": "sharedassets0.assets:10917:choices[2].choiceText", "source_sha256": "c82d588da90f328ff3db3da7aa4a6a94a65e3cf19d56952866adc5757c248ed9", "translation": "Спитати, чи Ліллі вдома"}
+{"id": "sharedassets0.assets:10917:choices[3].choiceText", "source_sha256": "631e92bb5ec76216dda2b84d4b141e9eadd07aa5458b01760549b87bc2f56196", "translation": "Зламаний кран"}
+{"id": "sharedassets0.assets:10917:choices[4].choiceText", "source_sha256": "941de4447b2ec0d282b3bc0070cb8fb3b08085ebe8745c59d78bf4e7db453e35", "translation": "Кіно"}
+{"id": "sharedassets0.assets:10917:choices[5].choiceText", "source_sha256": "0b00c3c0127f9cf8dfd7dc7893dfaaa9d170bc54108c8716e726ff3a12174e5d", "translation": "Трохи розважитися"}
+{"id": "sharedassets0.assets:10917:choices[6].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "Подарувати квіти"}
+{"id": "sharedassets0.assets:10917:choices[7].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "Подарувати свічки"}
+{"id": "sharedassets0.assets:10917:choices[8].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "Подарувати печиво"}
+{"id": "sharedassets0.assets:9017:dialogueText", "source_sha256": "38e7fe8d89367eed0b518ffdc7dee1a20b1e836c8ec18ed0affd646c9825131e", "translation": "Та нічого, просто хотів зайти й привітатися."}
+{"id": "sharedassets0.assets:8998:dialogueText", "source_sha256": "961c6106a010f4101c0c174ee8431a18c511da50ea8baa878ed6bcc8ac924038", "translation": "Ой, як мило! Дякую, що зайшов. Якщо тобі знадобиться допомога, <i>хоч із чим</i>, кажи."}
+{"id": "sharedassets0.assets:4092:dialogueText", "source_sha256": "5510796f8d023280f76ad8f2913debf35d16ee15991db7ddf65e5670521018aa", "translation": "<hide=gigi>Вона лукаво підморгує тобі й заходить до квартири."}

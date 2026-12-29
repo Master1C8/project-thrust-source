@@ -1,0 +1,11 @@
+{"id":"sharedassets0.assets:8666:dialogueText","source_sha256":"4d7ec4f32d27b94816d91f53a9b8a84195431a52adb6d93eb50fd088f6a9930e","translation":"<position=center><outfit=none><show=mercedes>Kamu menemukan Mercedes di ruang klinik."}
+{"id":"sharedassets0.assets:3979:dialogueText","source_sha256":"abc9a26df240dc2b57f7ba0483bcfe45fccd2c49080ae59aea0b78b2c7a0b519","translation":"Hola, (you)..."}
+{"id":"sharedassets0.assets:10284:dialogueText","source_sha256":"9229d9156c03c1a481b27c5bc68dae994b87222c0a0678b95feb8170b767b98a","translation":"Hei...<page>\nAku mau minta maaf soal kemarin."}
+{"id":"sharedassets0.assets:5251:dialogueText","source_sha256":"d7e173d00c5a962f24888367995315f01b759a876933af082d0156d201f72323","translation":"¿Que?<page>\nBukan, mi amor, ini salahku.<page>\nHarusnya aku bilang padamu.<page>\nHarusnya aku nggak selingkuh... cuma..."}
+{"id":"sharedassets0.assets:9322:dialogueText","source_sha256":"2d1a0f8d635ab0cd98256673e6a62a15897ec96e611f2a42bd519f65eaac6a91","translation":"Cuma...?"}
+{"id":"sharedassets0.assets:4503:dialogueText","source_sha256":"fd0c19ec93057eb80315fb1c27f89a6c86177b94b7bb4db541af2b3f94eb8ac5","translation":"Suamiku dan aku...<page>\nAku nggak bahagia.<page>\nSudah lama sekali..."}
+{"id":"sharedassets0.assets:4503:choices[0].choiceText","source_sha256":"6820c216931b07eb1bf57bd2b027c7af9a12c405d06ba1cce087619d91970b83","translation":"Dengarkan Saja"}
+{"id":"sharedassets0.assets:4503:choices[1].choiceText","source_sha256":"25ce58eb58f9d3d3fbfe67611788ac92f6bae108114f81034da381ea2c91f635","translation":"Sarankan Cerai"}
+{"id":"sharedassets0.assets:1327:dialogueText","source_sha256":"0c34417550b95ac17617468f0b0c4b0fd1e1b4ce170b3d0f5e751ca275ddc07d","translation":"(you)!"}
+{"id":"sharedassets0.assets:4095:dialogueText","source_sha256":"c4afbd726802a0f7cd61b908f78d31964ce52c9f16298569e363dc67db718851","translation":"Mercedes mencuri kecupan darimu.\n"}
+{"id":"sharedassets0.assets:2571:dialogueText","source_sha256":"392bbf5830a6a25635654c4eadf3792c7df3f1cb8dfd5b06c526798084b0c78d","translation":"Apa kabar?<page>\n...Kamu butuh <i>perawatan</i>?"}

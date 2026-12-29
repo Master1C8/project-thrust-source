@@ -1,0 +1,15 @@
+{"id":"sharedassets0.assets:7975:dialogueText","source_sha256":"36ec31810f532463ec62f53337b15fc5073e8286de615e3e2ac6e40e2e3cb3ba","translation":"<sfx=phonevibe>你正经过金红餐厅，手机忽然震了起来。<page>\n号码你不认识，但来电显示写着「NPCF」。"}
+{"id":"sharedassets0.assets:6286:dialogueText","source_sha256":"f77858e7e378acab95ed0e79e5d18dcbca5c7fceae28a7d2e28ca5356eb85019","translation":"<sfx=phonevibe>对方一直打个不停。你也有点好奇，就接了起来。"}
+{"id":"sharedassets0.assets:7334:dialogueText","source_sha256":"0da72197e898ebe1814471a76048ed137a089f595c1e7038f2b70e98645e7652","translation":"喂？"}
+{"id":"sharedassets0.assets:6541:dialogueText","source_sha256":"a96e554c1b0f9b8c8ad798ec557ce16ff7dcae404f1c76c48597c69fbff9aedd","translation":"你好，(you)。我想跟你谈谈我女儿的事。"}
+{"id":"sharedassets0.assets:4723:dialogueText","source_sha256":"1a670ec2710b739404fc14ec840c148068ea33f538a20e7e23aabb10da97f45f","translation":"电话那头是个女人，声音妩媚，还透着……一丝<i>危险？</i><page>\n<music=groovegrove>你说不上来为什么，可那女人的声音就是让你起了一身鸡皮疙瘩。"}
+{"id":"sharedassets0.assets:9326:dialogueText","source_sha256":"9ad38808c99cef92411936664bdd1df2c6a1b237cad7ba03e24f66b44ccbcdee","translation":"你……女儿？<page>\n等等，你怎么知道我的名字？你是哪位？"}
+{"id":"sharedassets0.assets:10711:dialogueText","source_sha256":"c71f69882d77dd25cb01709ee98b9ffe173367b83346e64cb6228ead726502f5","translation":"一个关心此事的人。<page>\n我把地址发给你了，白天过来。<page>\n你要是不来，我保证你再也见不到她。"}
+{"id":"sharedassets0.assets:5511:dialogueText","source_sha256":"9a706a884c064caed6b849fa1c438e43fc9367ea4e0e2abab1a217b76fa78c4f","translation":"电话挂断了。你低头一看，手机上果然收到一个地址。"}
+{"id":"sharedassets0.assets:2011:dialogueText","source_sha256":"69811b1d15022ba89e6b8b003b901c15a01fb5f01b774629220f6d203cb8cc7c","translation":"对方似乎想先让楼里的人撤光，好让袭击者不声不响地毁掉血清……<page>\n偏偏我犯傻，把你派进去了。"}
+{"id":"sharedassets0.assets:2011:choices[0].choiceText","source_sha256":"040d4645676f60263590e3ab16aee921bdcda42e1e49816792f1d3ecaf693d0e","translation":"安慰她"}
+{"id":"sharedassets0.assets:2011:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"责备她"}
+{"id":"sharedassets0.assets:1816:dialogueText","source_sha256":"ab438541989ce1bb091fc26430a9f58b300bc09058f5d497a5909d0add4f0e7d","translation":"那怪物俯身把你压住，一边扭动胯部，毫不费力地把你纳入体内，骑在你身上猛烈起伏。那条阴森的舌头垂在外面，仿佛在嘲弄你的挣扎。<page>\n舌头在你脸上抽过。她凑得更近，那张骨相嶙峋的脸贴上来，强行给了你一个令人不安的吻。<page>\n她的舌尖钻进你嘴里，带来同样诱人的味道，同时猛地向下一压，几乎要压碎你的骨盆。<page>\n彻底没入她体内时，你触到了她深处那紧紧裹住你的温热。那股力量绞紧你的阴茎，她浑身都在动，仿佛要把你的欲望逼到发疯。<page>\n你的防线崩塌了，双手无力地抓着她毛茸茸的腿，胯部也试着向上挺，只想赶快结束这场美妙的噩梦。<page>\n第一股精液喷出，袭击你的怪物发出一声欢愉的呻吟，舌头兴奋地在你嘴里扭动。"}
+{"id":"sharedassets0.assets:1054:dialogueText","source_sha256":"5bd043a273f745648baca8e9dc7f924ccff0944086211a4d5056d0db48701911","translation":"<call=HideMel>我要报警吗？<page>\n……<page>\n……<page>\n……唉。只要让大家回家？<page>\n……对。可能这样最好……艾玛准会气坏的。<page>\n呼……好，就这么办。"}
+{"id":"sharedassets0.assets:4018:dialogueText","source_sha256":"0c4f1cc8887c9d1f787bae3b28588539f6bf4132a4f989266ec5da6f97f3e799","translation":"等等……所以，你没报警？"}
+{"id":"sharedassets0.assets:9005:dialogueText","source_sha256":"65e50c05e91cf738bfef74dc19b05681ef7db1001accfb511b418046057c8b38","translation":"大概吧…… <page>\n总之，布里奇特报警后，过了几个小时才打给我。她当时心里特别不好受。<page>\n除此之外，我一整晚都在家。"}

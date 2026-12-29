@@ -1,0 +1,56 @@
+{"id": "sharedassets0.assets:5153:dialogueText", "source_sha256": "0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3", "translation": "<outfit=work><ov=none><show=summer>やっほー、(you)。 <page>\nどうしたの？"}
+{"id": "sharedassets0.assets:7877:dialogueText", "source_sha256": "ba691d089fbfd38f85c67c5067e3db0828c9a8fbed372bd19c7c915c38ae0ac3", "translation": "通りかかったから、ちょっと挨拶しようと思って。"}
+{"id": "sharedassets0.assets:5665:dialogueText", "source_sha256": "66ff6b1f8855491ca26d23bf7a2c33b1a7eaf5a01467213e0f5f60d9df025f80", "translation": "へえ、そっか。<page>\n寄ってくれてありがとね。"}
+{"id": "sharedassets0.assets:4718:dialogueText", "source_sha256": "0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3", "translation": "<outfit=work><ov=none><show=summer>やっほー、(you)。 <page>\nどうしたの？"}
+{"id": "sharedassets0.assets:4718:choices[0].choiceText", "source_sha256": "bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42", "translation": "挨拶するだけ"}
+{"id": "sharedassets0.assets:4718:choices[1].choiceText", "source_sha256": "460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c", "translation": "話す"}
+{"id": "sharedassets0.assets:4718:choices[2].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "花を渡す"}
+{"id": "sharedassets0.assets:4718:choices[3].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "クッキーを渡す"}
+{"id": "sharedassets0.assets:4718:choices[4].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "キャンドルを渡す"}
+{"id": "sharedassets0.assets:4718:choices[5].choiceText", "source_sha256": "49002043d291182536e9a1ad0f78fb129af140c5f6c13b7ae2f9f0d14effb473", "translation": "ヘアクリップを渡す"}
+{"id": "sharedassets0.assets:4718:choices[6].choiceText", "source_sha256": "ee2e561111b39268d824b6d3bc76623a80ab700915aef91562d120ad14052c0f", "translation": "彼女の目のこと"}
+{"id": "sharedassets0.assets:4718:choices[7].choiceText", "source_sha256": "ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de", "translation": "ヘアクリップのこと"}
+{"id": "sharedassets0.assets:2721:dialogueText", "source_sha256": "84d3e709c05d2be265003f88d275dd7f66a50d6895266c11235c80232c089274", "translation": "あ、どうも……サマーだよね？<page>\n外で何してるの？"}
+{"id": "sharedassets0.assets:4650:dialogueText", "source_sha256": "ea0069cfb45efa290f29f41124f7df7784355d037fda99e75d1054e82f3f32bc", "translation": "休憩できるうちに満喫してるの。<page>\nちょっと話してく？"}
+{"id": "sharedassets0.assets:4650:choices[0].choiceText", "source_sha256": "fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3", "translation": "立ち去る"}
+{"id": "sharedassets0.assets:4650:choices[1].choiceText", "source_sha256": "460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c", "translation": "話す"}
+{"id": "sharedassets0.assets:2589:dialogueText", "source_sha256": "65212c1e6eb1319b403df73e60fcae95e32ae5c57523293b9cbc310a9268baeb", "translation": "少し時間があるし、話そうか。"}
+{"id": "sharedassets0.assets:7589:dialogueText", "source_sha256": "cdd753179aeec82e02e433af6dd555d68b45a1b967ed6d5077c47dedffd45906", "translation": "いいね。で、何の話？"}
+{"id": "sharedassets0.assets:7589:choices[0].choiceText", "source_sha256": "67bd8f7c3fcb96d427465b4f9f6477ec543c63e643054e1e9d4f9fda3091fbb9", "translation": "彼女のことを聞く"}
+{"id": "sharedassets0.assets:7589:choices[1].choiceText", "source_sha256": "fb16fe4709f32c9e0e4736cb271d7e7ebd9ce4aa37482f29bb1370fdf7021b50", "translation": "セックスに誘う"}
+{"id": "sharedassets0.assets:7589:choices[2].choiceText", "source_sha256": "1898ed4c7b42722fdc5e146431c3030bc9d6eea8180a86f4e4fac4960ff866af", "translation": "遊びに誘う"}
+{"id": "sharedassets0.assets:2069:dialogueText", "source_sha256": "60a5add3135ffef71bc4c6a4c6b006567655ee5bce6303cb47cc3ad4e98083ca", "translation": "その唇、もうちょっと楽しいことに使ってみない？"}
+{"id": "sharedassets0.assets:2909:dialogueText", "source_sha256": "8e82452640971a94e928c848b4eb7e11dfe039e75eca4ebd90e247ab219968e4", "translation": "ねえ、今度二人でどこか行かない？"}
+{"id": "sharedassets0.assets:5876:dialogueText", "source_sha256": "f4c29706e835831c8639a6fb320c9cce90acf1292783eb11fcb92337ea54f13f", "translation": "ねえ、何するのが好き？　その……イタリア料理店で仕事してないときはさ。"}
+{"id": "sharedassets0.assets:6822:dialogueText", "source_sha256": "49418ca8caea45e1c873c5fd26613a3b6c212e22dc04c4cd735bc3be9d92120d", "translation": "彼女が手に持つタバコを指し示す。"}
+{"id": "sharedassets0.assets:3346:dialogueText", "source_sha256": "b703c322bf9bda956583a86d9daab4b7ae142b40d1b23f5b9895d30e3a39f36c", "translation": "はは、分かった。また今度ね。"}
+{"id": "sharedassets0.assets:1244:dialogueText", "source_sha256": "c046b1d280da13b8621cb2ea962cf807d0e1fb2ee39d2ca3290054bda6c0a81e", "translation": "あはは、いいけど仕事着を汚したくないんだよね……<page>\nまた今度かな。"}
+{"id": "sharedassets0.assets:8889:dialogueText", "source_sha256": "2b0cfdbe6d6d0959f6ef4f328ac30bee71467950ab49450d63a5e4560e2b652e", "translation": "えっと……それは無理。<page>\nあんたはイケてるけど、あたし誰とでも寝るわけじゃないから。"}
+{"id": "sharedassets0.assets:8228:dialogueText", "source_sha256": "9a04e0dee008645b408c1207e9b3a300c39c0a340ea33e4021a07d3fb446848a", "translation": "言ってみるだけならいいだろ？"}
+{"id": "sharedassets0.assets:7973:dialogueText", "source_sha256": "a083f1ff1a069eefba846bdf2b1faa70e66d6d35b378f8a274999e1649e6302f", "translation": "はっ、無理だって……<i>無理</i>。<page>\nそろそろ仕事戻らなきゃ。じゃあね。"}
+{"id": "sharedassets0.assets:10686:dialogueText", "source_sha256": "63925ba4b3d394164223e25632aa47e4fd8010c59cb6b1421e611628f20410e7", "translation": "<hide=summer>彼女はまっすぐ仕事に戻っていった。 "}
+{"id": "sharedassets0.assets:8869:dialogueText", "source_sha256": "0f1e39e9fcf13621532e8e3b7a3ee0c46a4cb1145d58f717d9a049b88f0b9090", "translation": "ふふ、えっと……今まさにそうしてない？"}
+{"id": "sharedassets0.assets:10584:dialogueText", "source_sha256": "a212adf686d9bcc4974b32b3dad064d13590af0b1e53d3bd8ceb15a2890d62a0", "translation": "え、デートってこと？<page>\nうーん、そうやって二人で出かけるほど、まだあんたのこと<i>知らない</i>し。<page>\nあんたはいいやつだけど、ほぼ初対面の人とサシでは遊ばないかな。"}
+{"id": "sharedassets0.assets:10933:dialogueText", "source_sha256": "9a471bdf9781ba0c1a03d93bfc1e612f2dfcaf0451bd1d29d4134a4304908400", "translation": "いや、二人でどこか行ってのんびりさ……もっと気軽な感じで。"}
+{"id": "sharedassets0.assets:1871:dialogueText", "source_sha256": "b088be8a0ceadb08ac09faa8c14dd0386de734b5fcaaa4d9d8285806246ad21d", "translation": "そういう誘い方、いいね。かわいい。<page>\nうん、それならいいよ。 <page>\nビーチのほうにバーガー屋があるし、そこで遊ぼう。 <page>\n火曜と水曜なら空いてるよ。"}
+{"id": "sharedassets0.assets:6863:dialogueText", "source_sha256": "b0be16a95882b5696eb6fd0b91912f88d3b09b2264789faa8eb60ced740256d4", "translation": "あはは、誘い方ヘタだね……"}
+{"id": "sharedassets0.assets:6260:dialogueText", "source_sha256": "be0ac65579d07d689f132672d9436443bf750b70aa8fa5d33f3321e2b987de5d", "translation": "え、いいよってもう言ったじゃん。<page>\n物覚え悪いの……？<page>\n気にしないで。あたしのおじさんなんて、自分の誕生日も覚えられなかったから。<page>\nビーチ、バーガー屋、火曜か水曜。できれば昼間ね。<page>\nあの辺によくいるから、すぐ見つかるよ。"}
+{"id": "sharedassets0.assets:4783:dialogueText", "source_sha256": "2778e1a72ec5ee9b17806c090710e15697249e3e0fb128d4032bc5cc283ea4d8", "translation": "いいよ。火曜と水曜は空いてるって知ってるでしょ。ビーチのバーガー屋でのんびりしよ。<page>\n天気がよければ波にも乗れるかも。"}
+{"id": "sharedassets0.assets:1438:dialogueText", "source_sha256": "bc0587d0f00095d6bd781831fa073aa2571bffea5f87c87b017b32b0f86cd26b", "translation": "決まりだな。じゃあ向こうで。"}
+{"id": "sharedassets0.assets:10440:dialogueText", "source_sha256": "876719d06d7f14699f26aa01332824d30152f4aedfdf34cc2a506724dd4cc92b", "translation": "よし。じゃ、あたしは仕事に戻るね。いい一日を。"}
+{"id": "sharedassets0.assets:7387:dialogueText", "source_sha256": "fbd17e73062082d41dfeae172d7798cc5470b4858ff4ed254108a4e8e05a45ed", "translation": "そっちもね！"}
+{"id": "sharedassets0.assets:4013:dialogueText", "source_sha256": "d1cb23c99e6985915420c499ec55430b405dd51b560a4ce20bd704b9fb8c4e65", "translation": "まあ、そりゃそうだよな。<page>\n話すだけならいいだろ？"}
+{"id": "sharedassets0.assets:3336:dialogueText", "source_sha256": "7374ebda632de6111d1fa68cb4eb667b2bf8b9219a8cc9f7e5d0b896c82124fb", "translation": "もちろん。ほかに用がなければね。"}
+{"id": "sharedassets0.assets:3689:dialogueText", "source_sha256": "1dea406b54094f5defbebea22f032e25012b29c6dd106c1a96724b3b19f3930f", "translation": "ないよ。ちょっと楽しく話したいだけだから。"}
+{"id": "sharedassets0.assets:2532:dialogueText", "source_sha256": "8fe07851fe279a3c473ba4c41b4807c833587b55cfd3b2b7d2dfc9c4a7225029", "translation": "あはは、大して何も。<page>\nでも休みの日に波に乗るのは好き。<page>\nサーフィンやる？ "}
+{"id": "sharedassets0.assets:7281:dialogueText", "source_sha256": "8445d6eb05a3c003dc2f1a9883de472e275e8b213247dac5e9a5b2f908f550be", "translation": "サーフィン以外にも、君のことをもっと知りたいな。 "}
+{"id": "sharedassets0.assets:3080:dialogueText", "source_sha256": "4dd76d4ca2748a822f744fafa2c4c38ec383c26037c726229548613cb0352219", "translation": "んー……正直、大したことはないよ。 <page>\nのんびり、でっかい謎の中を漂ってるのが好きなだけ。"}
+{"id": "sharedassets0.assets:7668:dialogueText", "source_sha256": "5aa3c1f13ec7c99c045bc9192bc24630a3fc0c55151dea906e08ce31178af2f7", "translation": "でっかい謎？"}
+{"id": "sharedassets0.assets:10093:dialogueText", "source_sha256": "925b22db424066a33d77917221cb61b5029a2670e15f860e6e66ebc8b0f35741", "translation": "人生だよ、<i>人生</i>。"}
+{"id": "sharedassets0.assets:10520:dialogueText", "source_sha256": "b85888bf373ae8e069cd779b48292d0bb01342df760b32e417d9e498814d018e", "translation": "彼女はそれきり黙ってしまう。自分のことはあまり話したくないようだ。"}
+{"id": "sharedassets0.assets:7578:dialogueText", "source_sha256": "e0204b9acd9e59b5c45c161e33a53f547d5810865d573462f0bf8864b4fd95ff", "translation": "じゃ、仕事戻るね。 <page>\nいい一日を。"}
+{"id": "sharedassets0.assets:10484:dialogueText", "source_sha256": "6dddbb7544791c0e7156e2b77bf0c597cf0ebd937edac8cd33ecb08c70860c55", "translation": "何年か前はやってたよ。"}
+{"id": "sharedassets0.assets:5690:dialogueText", "source_sha256": "50f05c41bfe204d8051ee28922c9f0ecd34a87cfd92d55113626ec56386e742b", "translation": "最高じゃん。<page>\nあたしと海の付き合いは長いんだよね。<page>\n波が全然ない日も海に出て、ボードの上で寝そべったりするよ。<page>\nすごく……<i>心が洗われる</i>っていうか。\n"}
+{"id": "sharedassets0.assets:7989:dialogueText", "source_sha256": "ef5d3d09dc29638407b23fb76782c007767dc424eca6cd729262c72110f2e4ca", "translation": "ああ、うん、分かった。そっちも元気で！"}
+{"id": "sharedassets0.assets:7814:dialogueText", "source_sha256": "66071caa3cb215d0f292af0327670c9489ff633e940f15da9d0d92bbc0793c46", "translation": "いいじゃん。<page>\n思ったほど堅物じゃないんだね。悪い意味じゃないよ。"}
+{"id": "sharedassets0.assets:8279:dialogueText", "source_sha256": "e008d75e640696356087fd67f7a86a58407782b4aa643844fdb13aa5034df738", "translation": "あっ、やば！　ごめん、もう戻んなきゃ。でも楽しかったよ。<page>\n暇なとき、また声かけてね。\n"}

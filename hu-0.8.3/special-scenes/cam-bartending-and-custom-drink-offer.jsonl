@@ -1,0 +1,29 @@
+{"id":"sharedassets0.assets:9713:dialogueText","source_sha256":"7223f1eebc953f8d6beaa7e085ad3c8896adee7b6467fd5db1c3b18f2d2fa12a","translation":"<show=cam>Szia, Cam."}
+{"id":"sharedassets0.assets:5505:choices[0].choiceText","source_sha256":"49780701dc2d7cc65cb60e61a79e282a7f062cadaf32890796c36723f277f236","translation":"Nem, köszi"}
+{"id":"sharedassets0.assets:5505:choices[1].choiceText","source_sha256":"d02760b2baebd0960ecc614e33c4dcbe6c0d61e17dbdb60aed4d778f192b81f4","translation":"Nem ihatsz"}
+{"id":"sharedassets0.assets:5505:choices[2].choiceText","source_sha256":"496b16e2c83d09c112c2d030e29a9c9b2d43de7bc1c337a13305d5aeceb90b3f","translation":"Különleges ital"}
+{"id":"sharedassets0.assets:5505:dialogueText","source_sha256":"1601aa76866317ff758f57ef3d9d463adf6cf3397c06ad73ff1946beacefe6c2","translation":"Szia, (you).<page>\nInni jöttél?"}
+{"id":"sharedassets0.assets:10743:dialogueText","source_sha256":"87f5b42b794102cd8edc0c3074ccb36056d384f91dfbec263c640ab49c86a7f9","translation":"Á, csak benéztem."}
+{"id":"sharedassets0.assets:5339:dialogueText","source_sha256":"7d13722b95ece972b3648bda35be5f36b23e81fd8ef15a936449e1f1e405629f","translation":"Maradj, ameddig jólesik."}
+{"id":"sharedassets0.assets:9252:dialogueText","source_sha256":"41407770b910a56fbe275246edeece416cb15678119cfdcbc3e82a991cc99bcd","translation":"Cam szótlanul bólint, és a következő pohárért nyúl, hogy megtisztítsa. "}
+{"id":"sharedassets0.assets:9353:dialogueText","source_sha256":"2631c829387f0ee614b1f05ab2a914500244b88bdb19dd399a5645c2ddf5976e","translation":"Á, nem ihatok… <page>\nVan egyfajta… <i>egészségi gondom.</i>"}
+{"id":"sharedassets0.assets:10562:dialogueText","source_sha256":"07061a0dab9ca6d0e8273f2653431d7310d16c03df9e990a4000048e66027938","translation":"Figyu, igen, arra gondoltam, kérnék abból a különleges italból."}
+{"id":"sharedassets0.assets:7054:dialogueText","source_sha256":"ee82c09835127b4b1f92dd2f9cb0f43f4e23a3a1e6c8939323490b1452eae749","translation":"Hm, igen, Bridgette említette.<page>\nAkkor nagyon megviselte a dolog."}
+{"id":"sharedassets0.assets:10738:dialogueText","source_sha256":"102582826c19007ce91fac21d8a36730ffa69c0d4e603c37eff98dd13a9ea1eb","translation":"Heh, ja, ez rávall…"}
+{"id":"sharedassets0.assets:3731:choices[0].choiceText","source_sha256":"e54c04483d6376eda02871cc3f43bc7d5f729cd231c4c2ea02b709ec8583b561","translation":"Kíváncsi vagy"}
+{"id":"sharedassets0.assets:3731:choices[1].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"Kételkedsz"}
+{"id":"sharedassets0.assets:3731:dialogueText","source_sha256":"43287771259cc2da00873b70e8804b47f71a9df24d7e1954c88a2be07f87e971","translation":"Figyu, van egy ötletem. Van nálam egy… <i>különleges ital.</i><page>\nAmolyan kísérlet. Egy ideje dolgozom rajta."}
+{"id":"sharedassets0.assets:9794:dialogueText","source_sha256":"75af9243c005ea6d5a0b828238612e8809c9d00fe465eccfa7e9476e92dbb56f","translation":"Látja, hogy elkomorodsz. Talán észreveszi, mennyire megviselt téged és Bridgette-et az egész…<page>\nVagy csak azt hiszi, hogy <i>nagyon</i> le vagy törve attól, hogy többé nem ihatsz."}
+{"id":"sharedassets0.assets:8464:dialogueText","source_sha256":"2230a245336a934380989935827473181e69fe9e744d0df458a798ff5c330904","translation":"Ó?<page>\nÉs mondd csak, mi van ebben a… „különleges italban”?"}
+{"id":"sharedassets0.assets:3637:dialogueText","source_sha256":"2e82c625fa408f50b440b64f95a32dcd9f3b763cf33e182015dda7ce05b53a6e","translation":"Ööö… én nem vagyok kísérleti alany, akivel mindenféle fura italokat próbáltathatsz ki."}
+{"id":"sharedassets0.assets:2200:dialogueText","source_sha256":"7122bfcec8e9018de04967fa88abd455a739a4fbef9b4f9479beea0e9bc90ad9","translation":"Hé, nyugi. Ígérem, nem rossz, és nem te leszel az első, aki megkóstolja."}
+{"id":"sharedassets0.assets:5373:dialogueText","source_sha256":"3b3f00aed9e538d33cc3f1b0c2781e86b387b502dd22e3c9edb84ea71aecec8e","translation":"Olyanoknak dolgoztam ki, akik nem isznak alkoholt. Hasonló a hatása, csak a májad… meg az agysejtjeid nem sínylik meg.<page>\nVan egy kis… <i>gyógynövényes</i> beütése… igazából inkább teának mondanám.<page>\n<i>És</i>… azt mondják, ízlik nekik."}
+{"id":"sharedassets0.assets:10229:dialogueText","source_sha256":"8982de21f7e711e490d9a5c6dd02ed79cefea7889fbae8cadd7c0905b5bb4850","translation":"Várj, ha olyan jó, miért titok? Miért nem ez a legmenőbb ital az itallapon?"}
+{"id":"sharedassets0.assets:7675:dialogueText","source_sha256":"d39b247a9fe35798a06ace6759684e8a9cd28b50521b8d11544de87ecbbeb67e","translation":"Hát, a fő kifogás az, hogy öö… az árához képest gyenge.<page>\nMi értelme dupla árat fizetni egy bárban valamiért, amitől még be se csiccsentesz, igaz?"}
+{"id":"sharedassets0.assets:8306:dialogueText","source_sha256":"67db5d5c2c8830626dcc5c6a85760358cc34fabbc47ea2227552a38c37c8fbf2","translation":"Hm… gondolom."}
+{"id":"sharedassets0.assets:1460:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Igen"}
+{"id":"sharedassets0.assets:1460:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nem"}
+{"id":"sharedassets0.assets:1460:dialogueText","source_sha256":"792a4056c973beadc50b475ec672459ed1875ae0df182cb42465ed31ee33a4c4","translation":"Szóval üzletileg bukás, de a helyzetedben neked talán pont jó.<page>\nMegkóstolod?"}
+{"id":"sharedassets0.assets:9697:dialogueText","source_sha256":"911d08d27f7d1452023837a8d97410591b2a264a9d7a02eca501d33a2a41e4fc","translation":"Persze, jöhet."}
+{"id":"sharedassets0.assets:3405:dialogueText","source_sha256":"6482d15ac8022971e86d943ad11473728e55ca45e8a98ab9546ad613503c4748","translation":"Á… talán majd máskor."}
+{"id":"sharedassets0.assets:9387:dialogueText","source_sha256":"a541c51e03ebd93cc82539b666e93ff2548ef6e6b6f3ac4a8bdeb086ebe15d83","translation":"Máris hozom!"}

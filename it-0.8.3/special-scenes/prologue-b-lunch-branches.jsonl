@@ -1,0 +1,26 @@
+{"id":"sharedassets0.assets:9973:dialogueText","source_sha256":"e38767cf7314d0ac48a3deff088bdae7afc22a71f49533b7def2591e671f2626","translation":"Mi sa che farò del mio meglio per darle una mano... o per non intralciarla."}
+{"id":"sharedassets0.assets:5342:dialogueText","source_sha256":"27aabe6c8240d9f9ff58be10b43aa257bb536d7ec46053134629644bc69a61ea","translation":"Uff, bene. Per un attimo mi sono preoccupato. "}
+{"id":"sharedassets0.assets:8169:dialogueText","source_sha256":"59559dcc68137fec01d159bce48381a028cdd1c97e4774f5ed6c3cd2b38d087c","translation":"Niente male. Comodissimo."}
+{"id":"sharedassets0.assets:6887:dialogueText","source_sha256":"dd7d0fc9171549dfe49bfd24bc1138d6274a92c3521a687b2022f2d48c911f7d","translation":"Decisamente!"}
+{"id":"sharedassets0.assets:5443:dialogueText","source_sha256":"f70deb6427b823e3fc696810e693aa1bc6a2dd3a170b639a88a62c9d865d8a77","translation":"Sì, Sammy mi parlava di un ristorante italiano molto carino qui vicino."}
+{"id":"sharedassets0.assets:7654:dialogueText","source_sha256":"52c3a863725a069211abd9929f32c2ff68bc4f9c7222421e4e0fcf485331f3a0","translation":"Eeehm... sì, Mel mi ha invitato prima."}
+{"id":"sharedassets0.assets:6380:dialogueText","source_sha256":"4d906a1bc86261f315923b1e27af8314ace985f1edbfa35f1a5fc9ee5c6367a2","translation":"<call=ShowBridgette><position=right,1,sine>Oh, ciao, capa. Tutto a posto?"}
+{"id":"sharedassets0.assets:8768:dialogueText","source_sha256":"5963ea8908a1157be2ba8e4a6d4ba5c0940c85d542924037693897ba1e02d26f","translation":"Mmm... no, nessun piano. "}
+{"id":"sharedassets0.assets:10878:dialogueText","source_sha256":"3a136cfad18e0abd0a31b79c2d99849c1406d0a668ba3d3e37e67d49a461fe15","translation":"Peccato. Scusa, pensavo di portarti a pranzo per parlarti meglio del tuo ruolo, ma mi sa che dovrò rimandare. Tieni, prenditi qualcosa di buono. Offro io."}
+{"id":"sharedassets0.assets:7868:dialogueText","source_sha256":"552825444a2ced59c590e1248406a02e65cae37137e08dcb8a58697de835f401","translation":"Ti consegna $200 in contanti, ben più di quanto basti per mangiare qualcosa di decente."}
+{"id":"sharedassets0.assets:6397:dialogueText","source_sha256":"5bd0fdeeec818ffd429a2b73d561474404c87928d2d1a643bdb3076d8cd20937","translation":"Caspita, ehm, sei sicura??"}
+{"id":"sharedassets0.assets:9068:dialogueText","source_sha256":"ec6939748c9ee60323bef9915e434b5bfe58caf00e54109af4a014eba3aedd7b","translation":"Certo. Consideralo un regalino di benvenuto. Buon pranzo!"}
+{"id":"sharedassets0.assets:3728:dialogueText","source_sha256":"8977063aa10a1b00d05bb2b348da70304c7c5140787c2eeef89d920dfcfcce6d","translation":"Oh? Sembra carino. Trattamelo bene, Sammy."}
+{"id":"sharedassets0.assets:2366:dialogueText","source_sha256":"566bfabad781137e381584672e65392917374ce58a21b36450e855a412a59d34","translation":"Mel? Sta' attento, quella è scatenata."}
+{"id":"sharedassets0.assets:5835:dialogueText","source_sha256":"e6d364b7c7deeb81ae97cb01b8f1dc50bd2c0b15f037b5e4f7505f074add5518","translation":"S-sì, signora!"}
+{"id":"sharedassets0.assets:2624:dialogueText","source_sha256":"817ab5013585d3709066794ec27f3dac9160b9b53a3855700e71983dc84fc1fc","translation":"<call=HideAllChars><music=none>Prendi i soldi e cerchi un bel posto qui vicino dove mangiare."}
+{"id":"sharedassets0.assets:9883:dialogueText","source_sha256":"ae1173c59632ca630c558d471bb033548d34f0167c27683db49a08d285828ba1","translation":"Farò del mio meglio."}
+{"id":"sharedassets0.assets:8063:dialogueText","source_sha256":"81c76fb0c7829eaa7f124eea0277d522f44e12a4d4406371c3e43f7a8d8bb3e7","translation":"<call=HideAllChars>Torni verso l'atrio per cercare Mel."}
+{"id":"sharedassets0.assets:5345:dialogueText","source_sha256":"b44e36024e477d6a494b5c472fa95be7be76509006a96504730fbf5d6b7b7ee4","translation":"<call=HideAllChars><music=none>Esci dal laboratorio e ti dirigi verso il ristorante."}
+{"id":"sharedassets0.assets:3777:dialogueText","source_sha256":"009795e9c38f837be5461f315232290310e3f67b68123492add2f496b6a73383","translation":"Qui devo finire un paio di cose. Ci vediamo là? "}
+{"id":"sharedassets0.assets:7421:dialogueText","source_sha256":"25958323046edb6cea4b7a0efca7a8d5f0ec425f4ac00a6e4b25cd03849e92a9","translation":"Certo!"}
+{"id":"sharedassets0.assets:6416:dialogueText","source_sha256":"9ebc5d5829d4ce8efa350fd6cea50b78b74adced4420d999ad6ac625e0fec20b","translation":"<show=mel,center><music=pleasantporridge>Una giovane donna sbuca da dietro il banco."}
+{"id":"sharedassets0.assets:1496:choices[0].choiceText","source_sha256":"3015d791d13408e2b143a1d4127e9d8c3f1ab8057f8610cbe16ea452003e8ba5","translation":"Pranzo con Sammy"}
+{"id":"sharedassets0.assets:1496:choices[1].choiceText","source_sha256":"6e88ac9670a1df56371bf99234110c74494d26907c474880eb441709e21a8dea","translation":"«Pranzo» con Mel"}
+{"id":"sharedassets0.assets:1496:choices[2].choiceText","source_sha256":"69ed7485e45bccc3624602269d11f215972634017ec29c77ecfa05d67cdb1740","translation":"Nessun piano"}
+{"id":"sharedassets0.assets:1496:dialogueText","source_sha256":"1b30577592b4ceb813b72f1b8701265e07a1b79030b5f7465a2d02ac7593acac","translation":"Hai già programmi?"}

@@ -1,0 +1,44 @@
+{"id":"sharedassets0.assets:1908:dialogueText","source_sha256":"ecb429037f499a9a58049047fe0a8321caed23e4c9c3f3b7de35acecdec2f5db","translation":"말도 마요… 어떻게 빠져나왔어요?"}
+{"id":"sharedassets0.assets:3827:dialogueText","source_sha256":"7408dbf42a6dd5bebd5348c6aedef002e687ba5887498468d0260df0765a6cf9","translation":"아, 거기서 폭탄 좀 투하하느라 냄새 맡는 사람이 없으면 좋겠다고 했어요. 그냥 보내 주던데요."}
+{"id":"sharedassets0.assets:1409:dialogueText","source_sha256":"3b2c947c9a977c09fc41a1d5e265cae9a8d5ef339a2a4ee2d096a85cf1aba2de","translation":"뭐, 통했으면 됐죠!<page>\n마저 즐기지 못하게 해서 미안해요… 다른 데 찾아서 계속할까요…?"}
+{"id":"sharedassets0.assets:4065:dialogueText","source_sha256":"0eb54a1191e5c988f717fc95742df2e4a8bccdbaf113b1de33c966b72078ae7f","translation":"아, 괜찮아요. 오늘은 이 정도로도 충분히 짜릿했는걸요!<page>\n<emotion=hungry>게다가 이제 여기서 일하시니까 기회는 얼마든지 있고요."}
+{"id":"sharedassets0.assets:2169:dialogueText","source_sha256":"ad0322878fce28254bddf35b6675a873e6cc3b6fdb124bf14c4531569675dbed","translation":"제발 그랬으면 좋겠네요!"}
+{"id":"sharedassets0.assets:8548:dialogueText","source_sha256":"c335976e5ca895d2846ba86c9e291251541b063d4e85f1034a8e661ed5a835f9","translation":"그나저나 브리짓이 \"점심\" 먹고 돌아오면 집에 보내라고 했어요. 큰일이 생겨서 오늘은 이만 문 닫는대요. "}
+{"id":"sharedassets0.assets:7617:dialogueText","source_sha256":"7a4f14518319390b4c7986b3628def1f5d39f3be0faf74f7bcd5d6b0d974799d","translation":"아, 세상에. 무슨 일인지 말했어요? "}
+{"id":"sharedassets0.assets:1381:dialogueText","source_sha256":"1058dff555dc4708f18334225f00f153e6bfd4d482c2a51455159b494a1c94fb","translation":"아뇨, 기분이 안 좋아 보여서 캐묻지 않는 게 좋겠다 싶었어요. 그리고 반나절만 일하고 가라는데 제가 거절할 리 없잖아요."}
+{"id":"sharedassets0.assets:8323:dialogueText","source_sha256":"117d77494f27aaa79d8cf50c49a34bbb3880bce63d69b7436e6d0bb307fdf53c","translation":"그렇군요. 그럼 내일 보겠네요?"}
+{"id":"sharedassets0.assets:2053:dialogueText","source_sha256":"3229a3909b940800601c9ec32840247b634a201a3407d6d4367b9045cb728a41","translation":"좋아요, 멋쟁이. 돌아가는 길에 그 괴물 밟고 넘어지지 마요!"}
+{"id":"sharedassets0.assets:9752:dialogueText","source_sha256":"e42df8c6c20effc056044f53af080ea53721221a28dee6490fcbec299b28e025","translation":"<call=HideAllChars><music=none>무슨 일이 있길래 브리짓이 근무를 일찍 끝냈을까 생각하며 집으로 향한다."}
+{"id":"sharedassets0.assets:3653:dialogueText","source_sha256":"9b9e113c0bed17945568b9345b461bda307c1c7849a9ac02790b8bb624e11dbe","translation":"좋아요, 알겠어요!"}
+{"id":"sharedassets0.assets:1765:dialogueText","source_sha256":"b3700b6394a5e323a734676e74538c61a446f14c95763e1ed28d32f210d18f2f","translation":"<music=none>다 쓰셨으면 이제 제가 화장실을 쓰고 싶은데요."}
+{"id":"sharedassets0.assets:3094:dialogueText","source_sha256":"0df339f7f3d6a02f306d1c9368c2a861285cf010f1f5b2cd1c62dfe3d4fadd58","translation":"네, 네, 쓰세요!"}
+{"id":"sharedassets0.assets:2287:dialogueText","source_sha256":"46e475efe53e0e3dcbc138bd78e47e3e3c25725d4a14caf96df088f06af89ca7","translation":"멜이 나가고 나니 이게 꽤 엿 같은 생각이었다는 걸 깨닫는다.<page>\n이제 변태처럼 화장실에 갇혀 브리짓이 볼일 보는 소리를 듣게 생겼다. 최악이다.<page>\n얼마나 좆됐는지 제대로 실감하기도 전에 브리짓이 깊이 한숨 쉬는 소리가 들린다."}
+{"id":"sharedassets0.assets:4229:dialogueText","source_sha256":"39fa4199fdbd7b270f8250d7442a59e8fa52ee25b900504a1b66b116fc2ddb2f","translation":"<call=HideMel><position=center,1>정말 고마워요."}
+{"id":"sharedassets0.assets:5552:dialogueText","source_sha256":"e318308a93c251d3d7ae059da267fc80bdced722e6561388b98cae5efc160cca","translation":"<call=HideMel><override=worry><music=groovegrove>어쩌다 이런 일에 말려든 거야?"}
+{"id":"sharedassets0.assets:3104:dialogueText","source_sha256":"2a5262b9b3a2a1cf378005a830e346866dd77a0c574f28abd616d71cfd9a2fd6","translation":"혼잣말하는 건가???"}
+{"id":"sharedassets0.assets:5058:dialogueText","source_sha256":"0c36674e9d23dddb314bb0342f3169a068c0b374e2d05c5d4132958ed626d790","translation":"깊이 숨을 들이쉬고 문을 나선다."}
+{"id":"sharedassets0.assets:8248:dialogueText","source_sha256":"047b53bce116ff0b4d172c7bc6ba04c0da3055cc292e0554bf0f5454f92d27ca","translation":"<call=HideAllChars>대체 무슨 소리지?<page>\n경찰에 신고한다고?<page>\n<music=none>일 분쯤 시간을 둔 뒤 화장실에서 슬쩍 빠져나온다."}
+{"id":"sharedassets0.assets:10894:dialogueText","source_sha256":"b9253273158b5dc142052dba5cfaddda054ff9c3a60c50cb62f1085a9f6a9988","translation":"<call=ShowMel><music=pleasantporridge>멜이 문 바로 밖에서 기다리고 있다."}
+{"id":"sharedassets0.assets:6740:dialogueText","source_sha256":"234a801bcc9bb82db4ed6083abb28c9c7bc8600da18d309f2ef7eb9cf802262d","translation":"<position=center,2><override=none><emotion=talking>거기 빠지기라도 했어요, 멋쟁이?"}
+{"id":"sharedassets0.assets:6740:choices[0].choiceText","source_sha256":"63e6f84f8b6125656faf20ed5f6b73adc36d9287a9dcc9a5a2bcea754c2f0f2f","translation":"브리짓이 한 말 꺼내기"}
+{"id":"sharedassets0.assets:6740:choices[1].choiceText","source_sha256":"a188963564547c2efb3cc24f1403a29cfc67981a60fdc3807c0f11ed7bfcc23b","translation":"그냥 잊기"}
+{"id":"sharedassets0.assets:10212:dialogueText","source_sha256":"b45a2cd9e842235c9c50be9dae1fa21b4c5e1b80c63c73bf39419b87ed74802f","translation":"아뇨. 그게… 브리짓이 혼잣말을 했는데 신경이 곤두서 보였어요.<page>\n멜한테는 뭐라고 했어요?"}
+{"id":"sharedassets0.assets:2022:dialogueText","source_sha256":"22914b26e9b7b220e23ec4325fbb33bf4b4e6fdb94024456c28a3c955d6a159d","translation":"아뇨. 그냥 브리짓이 볼일을 다 볼 때까지 안에 갇혀 있겠다는 멍청한 생각을 후회하고 있었어요."}
+{"id":"sharedassets0.assets:3255:dialogueText","source_sha256":"61f455907b8ed4dbab5b8b2a7f40286c4c0aef25499921ef4a1f482b8bafcc0e","translation":"꽤 멍청했죠. 그래도 제가 여기서 배 잡고 조용히 웃었으니까, 잘했어요!"}
+{"id":"sharedassets0.assets:6318:dialogueText","source_sha256":"49447638161624d9db29584db5cf32273590efbfef27997c87bdd50abf1f0ed3","translation":"그냥 몸이 좀 안 좋으니까 다들 일찌감치 가 보래요. 그러고는 에마를 찾으러 갔고요.<page>\n전 당신이랑 다른 사람들 점심 먹고 돌아오면 퇴근하라고 전하려고 남아 있었어요. "}
+{"id":"sharedassets0.assets:2745:dialogueText","source_sha256":"59348a64d2f0d757573f86231a2bbe60931053f4148b13655211705b3ceaa4ae","translation":"이상하네요… 경찰에 전화한다는 얘기를 했는데요."}
+{"id":"sharedassets0.assets:3112:dialogueText","source_sha256":"68cfa5119e05e73aaa2ec1a4c5a2c1bd94c1439924378cfc3ab28d891dc356ed","translation":"<emotion=nervous>와…"}
+{"id":"sharedassets0.assets:2718:dialogueText","source_sha256":"1aeaa2e09102ce26bacecfc6dd76d7b0fdc60af89ffcb3f370ce5e9564cf3e3f","translation":"그 얘기를 브리짓에게 물어볼까요?"}
+{"id":"sharedassets0.assets:3070:dialogueText","source_sha256":"a132c905cc0bca62acb952885b011cd6928b3ea34dc401941661180b98996415","translation":"그래서 화장실에서 몰래 훔쳐봤다고 털어놓게요? 멍청해요?"}
+{"id":"sharedassets0.assets:7237:dialogueText","source_sha256":"3dae98fef2071e560f87ca66a7c85aadeab4eaae6707e7cc6b308a79c55abf66","translation":"네… 그건 별로 좋은 생각이 아니겠네요. 그럼 뭐, 그냥 집에 가요? "}
+{"id":"sharedassets0.assets:3140:dialogueText","source_sha256":"facade735c4549d3c8d815d07389e889d498cb2bbddd8efb3b6e272551edd54d","translation":"<emotion=talking>그래야죠…<page>\n<override=nervous><emotion=nervous>남은 하루 잘 보내요?"}
+{"id":"sharedassets0.assets:3976:dialogueText","source_sha256":"b99f5fa02597ba545ca89c3ef336e40c268822b358af9244301679acdda960de","translation":"<call=ShowEmmaM>떠나려는 순간 에마가 실험실로 통하는 복도에서 씩씩거리며 나온다."}
+{"id":"sharedassets0.assets:6776:dialogueText","source_sha256":"f61fd815256279da40482eecd0bf6410acccb6351b16ca8652e0e8485020428b","translation":"<override=none><emotion=upset><position=right,0><music=none>이게 무슨 개같은 소리야!"}
+{"id":"sharedassets0.assets:10138:dialogueText","source_sha256":"d77f6c37ae532e4e76c56656a71981e6736a6bdf80b7babc3dafa6382e304ae6","translation":"괜찮으세요? "}
+{"id":"sharedassets0.assets:3222:dialogueText","source_sha256":"cc93767e353419a8b8d059b02a3e405f7086b45c2939303c3208c9a1a69e6273","translation":"나한테. <delay=0.5><vfast>씨발.<delay=0.5> 말 걸지 마요.<delay=1><position=offleft,1>"}
+{"id":"sharedassets0.assets:1447:dialogueText","source_sha256":"536b72f93312c32c5687fad827ef897c418ce1db8145daee8e307bca4b525d3e","translation":"<call=HideEmma>더는 말없이 양쪽으로 열리는 문을 밀치고 나간다."}
+{"id":"sharedassets0.assets:2868:dialogueText","source_sha256":"7112e91d4372b1cad46384353e2b1c88a359d6c7d799bce74166af7acc375bdb","translation":"…와. 저렇게까지 화난 건 처음 봐요!"}
+{"id":"sharedassets0.assets:5657:dialogueText","source_sha256":"8e0185ad61d5d329ceca2cd79babe53b80d9706ab8fb24f4d66d0252566aaf9d","translation":"저는… 가 봐야겠어요."}
+{"id":"sharedassets0.assets:9413:dialogueText","source_sha256":"ddd17d2f2066b00d29958029667bf460efbefbcd227d249ada4a4fab9c4656e7","translation":"<call=HideAllChars><music=none>무슨 일이 있길래 브리짓이 근무를 일찍 끝냈고 에마는 그렇게 화가 났을까 생각하며 집으로 향한다."}
+{"id":"sharedassets0.assets:1158:dialogueText","source_sha256":"2f69846a2f07e574fd2f2551175f956cbd151413da04efd72a81736fafb7e989","translation":"…몸조심해요."}
+{"id":"sharedassets0.assets:8976:dialogueText","source_sha256":"4b4f2693ca6cf5e0a457508bd040a75458911fe11efbef2d39b3545c643c0f81","translation":"…멜도요."}

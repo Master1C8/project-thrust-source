@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	Преостали парови: 
+ui	gene.required-stability	Required Stability: 	Потребна стабилност: 
+ui	gene.sequence-stability	Sequence Stability: 	Стабилност секвенце: 
+ui	gene.bypassed	Bypassed	Прескочено
+ui	gene.bypassed	Success?	Успех?
+ui	gene.success	Success!	Успех!
+ui	gene.failed	Failed	Неуспех
+ui	name.too-long	Name too long!	Име је предугачко!
+ui	contact.height	{0} cm / {1}' {2}"	{0} cm / {1}' {2}"
+ui	contact.weight	{0} kg / {1} lbs	{0} kg / {1} lbs
+ui	save.new	New Save	Нова сачувана позиција
+ui	save.overwrite-prefix	Overwrite Save:\n	Замени сачувану позицију:\n
+ui	save.load-prefix	Load Save:\n	Учитај сачувану позицију:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\nНесачувани напредак ће бити изгубљен.
+ui	save.notice-saved-prefix	Saved to 	Сачувано у 
+ui	save.notice-loaded-prefix	Loaded from 	Учитано из 
+ui	gallery.page	Page {0} of {1}	Страна {0} од {1}
+ui	gallery.unlocked	{0} of {1} Unlocked	{0} од {1} откључано
+ui	gallery.unlocks-version	Unlocks in v	Откључава се у верзији v
+ui	cardio.target	Target: {0}	Циљ: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	Корака/мин: {0}
+ui	log.you	You	Ти
+ui	clock.am	AM	пре подне
+ui	clock.pm	PM	после подне
+ui	clock.day-prefix	Day {0}, 	Дан {0}, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	Упозорење: Овај језички пакет је направљен за верзију 
+ui	language.version-warning-current	.\nCurrent version is 	.\nТренутна верзија је 
+ui	language.version-warning-end	. Some text may not be translated.	. Део текста можда није преведен.

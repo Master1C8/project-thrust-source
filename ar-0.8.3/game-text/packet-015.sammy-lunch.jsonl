@@ -1,0 +1,18 @@
+{"id":"sharedassets0.assets:1296:dialogueText","source_sha256":"0551fc28637e293c883355c68a6d7f66695422c89f0769374027987b44770d68","translation":"حسنًا، ما دامت تصرّ. أتريدين أن أرافقكِ إلى البيت؟ "}
+{"id":"sharedassets0.assets:1746:dialogueText","source_sha256":"764aab6b6974ab163919dc7e8559e9d06faa58a36e7bfc8f89b5adde8cbd9153","translation":"أظنّ ذلك. قالت إن بوسعنا العودة إلى البيت مبكرًا اليوم. لست متأكّدة من السبب، لكنها بدت مصرّة جدًّا."}
+{"id":"sharedassets0.assets:2941:dialogueText","source_sha256":"e7a9768a499efa0086b064b27433438c3455de5bb40e37ec5cd6aa6bc7caf29c","translation":"آه، فهمت. أتمنّى لكِ بقيّة يوم طيّبة إذًا. "}
+{"id":"sharedassets0.assets:3189:dialogueText","source_sha256":"bbe494d220c15bfd294941fd879147098cd05dee659f40c349a1884c3615f035","translation":"تنهي المكالمة وعلى وجهها نظرة حائرة."}
+{"id":"sharedassets0.assets:3332:dialogueText","source_sha256":"8e19638c91eadd365b0b9a210e9a8b427f965f4026f87a9bf6487a18e16a8f1c","translation":"هه، سأحاول!"}
+{"id":"sharedassets0.assets:4754:dialogueText","source_sha256":"ff8538633c2fe1aacec5b16a0c06751822fa6fc754b25ae0e1d84b076603c1b1","translation":"<sfx=phonevibe>-بررر- -بررر- -بررر- تسمع رنين هاتف، فتُخرج سامي هاتفها وتردّ."}
+{"id":"sharedassets0.assets:5256:dialogueText","source_sha256":"7768d25c12cb929937907e448e33f18f10eee1f5deccfdc5f28c7a5e8e6d34cd","translation":"آه، أتعرف إحداكما الأخرى؟"}
+{"id":"sharedassets0.assets:7109:dialogueText","source_sha256":"252347039a3433ba2c368cd7899c2c3dcaf804f5748b747333fba2873edabde4","translation":"ألو؟ ... أهلًا يا بريدجيت، ما الأمر؟<page>\nهمم؟ نصف دوام اليوم؟ هل أنتِ متأكّدة؟<page>\n...حسنًا... حسنًا، سأخبره."}
+{"id":"sharedassets0.assets:7199:dialogueText","source_sha256":"d3aabbd643cf6f757b69e7c010cf60eb09b048c0557802f5f8a608498534af8f","translation":"<call=HideAllChars><music=none>تفترق أنت وسامي الآن، وتتّجه إلى البيت متسائلًا عمّا دفع بريدجيت إلى إنهاء دوام الجميع مبكرًا."}
+{"id":"sharedassets0.assets:7233:dialogueText","source_sha256":"c9e8e407d2a3431ed7c5957b4fae5a61f9ee5ab0e280285646d6a06fbdb877b6","translation":"<show=summer>ترى سامر فتناديها."}
+{"id":"sharedassets0.assets:9054:dialogueText","source_sha256":"5b0ce8db8a86f7bfae901cfbf98c4769dc0b80f1ff65d2f051ca850ee175a513","translation":"أهلًا يا سامر!"}
+{"id":"sharedassets0.assets:9244:dialogueText","source_sha256":"cf4abea6280dbce4b52be2cba72f806c4bd9814a0ed1dbb92f3f13dbc165b1d7","translation":"آه، أهلًا يا سامي.<page>\nعندكما موعد غرامي اليوم؟"}
+{"id":"sharedassets0.assets:9481:dialogueText","source_sha256":"ea0147170f9a845503c90e6a4dda48d28fe88335d7a22e115975fa7207bec6b9","translation":"شكرًا على القميص، أظنني سأكون بخير الآن."}
+{"id":"sharedassets0.assets:9663:dialogueText","source_sha256":"94bd67bebdc1acca593b85ea190e6155e2d55e2fa0086dabed9b8192b42a8a1f","translation":"كلّ شيء بخير؟"}
+{"id":"sharedassets0.assets:9815:dialogueText","source_sha256":"1c7baf4cadcac882c5bbb6ba3eef0d204588ab215f3326cf92285cad4210c392","translation":"آه، لا، أسكن بعيدًا. سأعود فقط لآخذ سيّارتي. شكرًا على العرض على أيّ حال!"}
+{"id":"sharedassets0.assets:10702:dialogueText","source_sha256":"b7a1258682d461d72e1304c520abf544a735ad91cd440d99809b221b368757e0","translation":"في الهواء الدافئ خارج المطعم، تخلع سامي قميصك وتعيده إليك. "}
+{"id":"sharedassets0.assets:10822:dialogueText","source_sha256":"62953c8ea1a8eb25c307fc12e931b68b23ee2b7b54cf0b7fce160cadbee759b9","translation":"<ov=none><emotion=talking>آه، أهلًا يا (you)... وأهلًا بكِ يا سامي!"}
+{"id":"sharedassets0.assets:10997:dialogueText","source_sha256":"9da6410ab76b849ee97c18e2d665f3f2f67e9e120466ad6e10c24502e02dbe02","translation":"لقد طاب يومي بالفعل!"}

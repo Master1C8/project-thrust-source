@@ -1,0 +1,8 @@
+{"id":"sharedassets0.assets:6324:dialogueText","source_sha256":"bb68f8c86a59938933962f269a80cb53b7f96d4fedcacd2376589054c9d08f1e","translation":"<music=daybreeze>Setibanya di halte, kamu kembali melihat gadis itu sedang menunggu bus."}
+{"id":"sharedassets0.assets:6561:dialogueText","source_sha256":"cb69c442a342512d046a8c50d96d53c5b71379988031fcd45e4ef7e7a8eb1ce3","translation":"<show=carla>... siapa ya namanya?"}
+{"id":"sharedassets0.assets:6561:choices[0].choiceText","source_sha256":"62de695c93b80996d0d5c8053c51e6220b60f5d48a35253212240dea5b77040d","translation":"Cheryl"}
+{"id":"sharedassets0.assets:6561:choices[1].choiceText","source_sha256":"fa3923098217521c3a20d59347f67e818b0051cde13b371c478cd5744aaef218","translation":"Cassie"}
+{"id":"sharedassets0.assets:6561:choices[2].choiceText","source_sha256":"ad8d83ffd82b5a8ed429e8592b5cb3e6e83a033770868a1a00c6fd1e7fae242c","translation":"Carla"}
+{"id":"sharedassets0.assets:9863:dialogueText","source_sha256":"3f9aefbd66e663f5adffde1d11fb44b4bf00ab76681eddb1b02187231931bad9","translation":"Hai, kamu Cheryl, kan?"}
+{"id":"sharedassets0.assets:7737:dialogueText","source_sha256":"3a1c5c193fcc38024295800a159de37d8dfebe865701d25b3c5360f836ee8358","translation":"Hai, kamu Cassie, kan?"}
+{"id":"sharedassets0.assets:3972:dialogueText","source_sha256":"94700d62249687781e1aa65736853045e380f6d934ed775ad12e38aef81f14a8","translation":"Hai, kamu Carla, kan?"}

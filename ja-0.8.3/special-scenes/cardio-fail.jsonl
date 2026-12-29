@@ -1,0 +1,13 @@
+{"id": "resources.assets:2576:dialogueText", "source_sha256": "edfc17411278207cc2f3da6d11330e7dea73bb3bfde48576c8c5003f49186e03", "translation": "<show=nerina>おっと、ちっちゃいの、大丈夫かい？"}
+{"id": "resources.assets:3218:dialogueText", "source_sha256": "19e7cfd12f30919357bbaa51882ebc40d3de16730251a622054938294f5c9ff8", "translation": "ああ、うん。ちょっと一息入れたかっただけだ。<page>\nもう続けられるよ。"}
+{"id": "resources.assets:2520:dialogueText", "source_sha256": "66c3f2de0b3978b9c97539014e4c665bb56ad4db3cdd87bde5968b8632eef81b", "translation": "うーん、いや、今日はもう安静にしたほうがいいよ。"}
+{"id": "resources.assets:2520:choices[0].choiceText", "source_sha256": "c223da60e152adf2e81d1cb7c9ee16f8af056bf13b632acd8ab8f1d5084a9f8e", "translation": "反論する"}
+{"id": "resources.assets:2520:choices[1].choiceText", "source_sha256": "89713b9c9c1b8f659c9f49db25e4a47886dd673fee248c3f650391f09a759cef", "translation": "受け入れる"}
+{"id": "resources.assets:2475:dialogueText", "source_sha256": "4603f611be837649db47833be2d0ecc37152f0a702e008bdfbd00b8c35b45003", "translation": "えっ？　いや、ネリーナ、大丈夫だって。"}
+{"id": "resources.assets:3182:dialogueText", "source_sha256": "80220ebba4732f6f974ba5192ff7fcb70f0f1e74dc4d0cec9f2841753cd1cf5c", "translation": "聞こえたよ。それでもダメ。 <page>\nリハビリに関しては、あたしの指示に従ってもらうよ。<page>\n運動を途中で切り上げるってことは、もっと大事な用があるか、体がもう無理だって言ってるか、どっちかでしょ。<page>\nどっちにしても今日はここまで。 <page><page>\n分かった？"}
+{"id": "resources.assets:2486:dialogueText", "source_sha256": "3f0e036b10e7b54e1c762cf297e7928d635c8b7306c5c82c67392607567d575d", "translation": "彼女は腰に手を当て、威圧するようにそびえ立つ。"}
+{"id": "resources.assets:3286:dialogueText", "source_sha256": "db8e427f436c3844677ebfb86f0f1af428bcc79e465619a16d91063679cdeb49", "translation": "はいはい……分かったよ。出直してくる。"}
+{"id": "resources.assets:2570:dialogueText", "source_sha256": "dfa14ef96144f10052448648922e849b03c2603b0e8e7a08de1e20f1e5bf4342", "translation": "彼女はいつもの明るい調子に戻る。"}
+{"id": "resources.assets:3343:dialogueText", "source_sha256": "7b268e914e0b43f36a4287f28d03d2bc29f5193dea5daa1728f5fda59d256510", "translation": "いい子だね！"}
+{"id": "resources.assets:3140:dialogueText", "source_sha256": "cfce0787b7be55d84055969ab3c48b4fb3455d571b736ebad8ce62d2d2c57070", "translation": "うーん……ああ、たぶんそれが一番だな。"}
+{"id": "resources.assets:2607:dialogueText", "source_sha256": "5b1bf9db86c043f7b8a70a00d4e4c57eb85086161ec2ff3a5fc0c57fb46db4fe", "translation": "そう、いい子だ！<page>\nまたね！"}

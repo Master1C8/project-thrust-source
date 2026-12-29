@@ -1,0 +1,6 @@
+{"id":"sharedassets0.assets:9623:dialogueText","source_sha256":"4f0b7f1a33df69a993597898d4ccfff2520995b5e22d1d63edcde3bc01d1e8d7","translation":"Ach, Halloween. Świetne święto!<page>\nSłodycze, przebrania, strachy!<page>\nCzego chcieć więcej...?"}
+{"id":"sharedassets0.assets:6316:dialogueText","source_sha256":"2372460b58b8a81a96766b6804560053159a8e8c567fd5698bd2fd191ce76c07","translation":"Patrzysz na kalendarz i czujesz, jak przebiega cię dreszcz. Przypomina ci się zły sen...<page>\nCoś cię ciągnie, żeby skupić się na tym uczuciu. Robisz to i przypominasz sobie koszmar.<page>\nChcesz go dziś przeżyć jeszcze raz?"}
+{"id":"sharedassets0.assets:6316:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Tak"}
+{"id":"sharedassets0.assets:6316:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nie"}
+{"id":"sharedassets0.assets:1670:dialogueText","source_sha256":"ea2c94202d3aa9e220b4b2fa1bed83673e0b044cdba81e389bf7795a9f79feb2","translation":"Skupiasz się na tym uczuciu, aż w końcu coś klika. To drzwi szafy.<page>\nMoże to był zły pomysł..."}
+{"id":"sharedassets0.assets:2772:dialogueText","source_sha256":"fd7f544283b4b6d3e0ace64ce8d06b6e7c8dd5b81b1caefccf50fce2bca8af93","translation":"Rezygnujesz z tego pomysłu."}

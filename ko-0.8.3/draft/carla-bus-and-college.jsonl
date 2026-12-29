@@ -1,0 +1,65 @@
+{"id":"sharedassets0.assets:9729:choices[0].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"이야기하기"}
+{"id":"sharedassets0.assets:9729:choices[1].choiceText","source_sha256":"bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42","translation":"그냥 인사하기"}
+{"id":"sharedassets0.assets:9729:dialogueText","source_sha256":"6d66c43d14d6628c893efd53d88ca16fb8c0ba743fb9c586099ccb839f1f011f","translation":"아, 안녕하세요, (you). 무슨 일이에요?"}
+{"id":"sharedassets0.assets:1454:dialogueText","source_sha256":"34dfea0ae849ed06f93a5b5a357959048a55c5179ae7f3d0daf7870fb13a493a","translation":"버스 기다리는 동안 말동무라도 해 드릴까 해서요."}
+{"id":"sharedassets0.assets:1868:dialogueText","source_sha256":"4a45c54cebf6d655aac55f4c722cda6739d31fd606c3699bd8acdddac5608a88","translation":"그냥 인사하고 싶어서요."}
+{"id":"sharedassets0.assets:4834:dialogueText","source_sha256":"f6a8bacdf78ca5034253483a5a48bec58ba2b373d7b58144ab49658219efe347","translation":"아, 그래요. 좋은 하루 보내요."}
+{"id":"sharedassets0.assets:3360:dialogueText","source_sha256":"0d7e51633a6b78b74eb85491de79eefa51574c88004c733275cc6068da81797a","translation":"그쪽도요."}
+{"id":"sharedassets0.assets:7343:dialogueText","source_sha256":"efd5fcd8569d1365f1b90e15d41dedf6bb7f402ec8084eee5d69c9fd3248f5dc","translation":"고마워요. 안 그래도 심심했어요."}
+{"id":"sharedassets0.assets:5712:choices[0].choiceText","source_sha256":"50f90734aeb5a4ff625ee1f34d83f441eeb1e52bab122eecf90c98628b5121d4","translation":"대학 생활 묻기"}
+{"id":"sharedassets0.assets:5712:choices[1].choiceText","source_sha256":"adff6a7784266ba59aa2d9151d630c01b9b3d3ae4727f7a4f3f72d71f7a496f7","translation":"계획 묻기"}
+{"id":"sharedassets0.assets:5712:choices[2].choiceText","source_sha256":"8ef18ef4b15fd1eb5284487753023be5592a518207da4d88cba9a1b34fd68d3f","translation":"취미 묻기"}
+{"id":"sharedassets0.assets:5712:choices[3].choiceText","source_sha256":"004aed3266619b057444e09bf12ecfefecab7413b67c09eab23432721c25f66d","translation":"요즘 사는 얘기 묻기"}
+{"id":"sharedassets0.assets:5712:choices[4].choiceText","source_sha256":"fda4312ad35f2f28bc8a8919b808b4c7282d792a09b2728a1b8175bc390baa0f","translation":"공부 돕기"}
+{"id":"sharedassets0.assets:5712:choices[5].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"꽃 선물하기"}
+{"id":"sharedassets0.assets:5712:choices[6].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"양초 선물하기"}
+{"id":"sharedassets0.assets:5712:choices[7].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"쿠키 선물하기"}
+{"id":"sharedassets0.assets:5712:dialogueText","source_sha256":"efd5fcd8569d1365f1b90e15d41dedf6bb7f402ec8084eee5d69c9fd3248f5dc","translation":"고마워요. 안 그래도 심심했어요."}
+{"id":"sharedassets0.assets:9779:dialogueText","source_sha256":"b2843ca7c94c3c060d7104c6d56babe666764a83e335faf7eaaa00e8ea39702d","translation":"<advancetime>칼라가 탈 버스가 도착할 때까지 둘이 이런저런 근황을 이야기한다."}
+{"id":"sharedassets0.assets:7590:dialogueText","source_sha256":"bfc85faf2a96c8eedf95e59029be8dcd69ce686b7eed92076367ab48813c1dae","translation":"대학 생활은 어때요? "}
+{"id":"sharedassets0.assets:8080:dialogueText","source_sha256":"daa471a6bb80e3503a9a2c7189370f57ee6982a79e9136d28994705c5b8403a3","translation":"수업이 끝나면 뭐 해요?"}
+{"id":"sharedassets0.assets:4296:dialogueText","source_sha256":"6d069679d7111b79877657096e7be1de1c0589b586bcab508b1704af9ae6fb8f","translation":"궁금했는데, 취미가 있나요? "}
+{"id":"sharedassets0.assets:3537:dialogueText","source_sha256":"0e462b243f8a212d11fe81ccf95b5e5eb922ac9039a6c29c3a64f61cfd276634","translation":"요즘 어떻게 지내요?"}
+{"id":"sharedassets0.assets:8292:dialogueText","source_sha256":"c77f65fdb2c07d7b7d9cfb6bb9f338527e090486d0a2ef75e7e9f85052735530","translation":"<sfx=busstop>아, 제 버스네요.<page>\n좋은 하루 보내요. "}
+{"id":"sharedassets0.assets:3542:dialogueText","source_sha256":"fbd17e73062082d41dfeae172d7798cc5470b4858ff4ed254108a4e8e05a45ed","translation":"그쪽도요!"}
+{"id":"sharedassets0.assets:9573:dialogueText","source_sha256":"085b9172c4f53609fc0903513bae59e231743584eefea06c9aa765f9432b543e","translation":"<hide=Carla>칼라가 버스에 오른다. 버스가 출발하자 창문 너머로 살짝 손을 흔들어 준다. "}
+{"id":"sharedassets0.assets:9485:dialogueText","source_sha256":"67bb10084183502d2a5cee24bb9924489abc49a0b904ee9d78553c1e40056513","translation":"<advancetime>이야기를 계속하다 버스가 모퉁이를 돌아 정류장에 들어오는 게 보인다. 이야기는 거기에서 끊긴다."}
+{"id":"sharedassets0.assets:10605:dialogueText","source_sha256":"5fe0fe9c85bd7f259439856fa69d27b97bc90f6a05ae676c5c6802c02b6f87b8","translation":"실은 <i>별로예요</i>.<page>\n두 전공에서 제법 큰 과제물을 거의 동시에 내라고 하더라고요.<page>\n너무 빨리 대학에 들어온 걸 조금 후회하고 있어요… 학위를 두 개 동시에 따겠다고 한 것도요…"}
+{"id":"sharedassets0.assets:4868:choices[0].choiceText","source_sha256":"ac9e2cacfba09524c9ce8f3c7ed4a567ddf99881b99e412423ed7d38a2dfc181","translation":"도움 주기"}
+{"id":"sharedassets0.assets:4868:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"나무라기"}
+{"id":"sharedassets0.assets:4868:choices[2].choiceText","source_sha256":"8c9e4500ef63e328a2ced6149fcb84e789f8d11abe8c6d71398be8e4acd1ff5c","translation":"화제 돌리기"}
+{"id":"sharedassets0.assets:4868:dialogueText","source_sha256":"93c101fc3adb9dba3c33df4318ac4a02c7658d3e50958d02013806bd0237f25a","translation":"힘들겠네요."}
+{"id":"sharedassets0.assets:2780:dialogueText","source_sha256":"d555b399bfac4c3ba3a9daf2ffdc3a1a94d1f219126e82dd94c0429e6df3e7a8","translation":"그렇게 무리하고도 버틸 수 있을 줄 알았어요? 그건 좀 무책임했네요."}
+{"id":"sharedassets0.assets:6192:dialogueText","source_sha256":"dc26c56a08d0ba3149397b9fe5c56f2290e278460c434243c94b102091b64fa7","translation":"그래서 어… 어젯밤 그 어처구니없는 경기 봤어요?"}
+{"id":"sharedassets0.assets:10483:dialogueText","source_sha256":"274377327acee1d94ca614268b6066e08f7dae3ece01c5a004842c53339abe3e","translation":"…그럴지도요. <page>\n하지만 움츠리고만 있으면 제가 원하는 곳에 절대 못 가요."}
+{"id":"sharedassets0.assets:7027:dialogueText","source_sha256":"4ad8c5e046da5e1dc35f10ebcf86359c0d011c3012440298ad5a69e1773649cc","translation":"그 말이 좀 아프게 들린 듯하지만, 칼라는 놀랄 만큼 강하고 동요하는 기색은 없다."}
+{"id":"sharedassets0.assets:5575:dialogueText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"뭐라고요?"}
+{"id":"sharedassets0.assets:7920:dialogueText","source_sha256":"3c5a752f9b58a8b21ee619193596db4f113bee97296057efcbc79c68a7c4a658","translation":"아, 옛날 드라마 대사예요. 미안해요."}
+{"id":"sharedassets0.assets:4220:dialogueText","source_sha256":"aed97059ab3c888a0dea32aa8edec32235fecff05e6addc6dada3769a1a2c4fb","translation":"괜찮아요. 가끔 추억에 잠기는 것도 좋죠.<page>\n무슨 드라마예요?"}
+{"id":"sharedassets0.assets:7462:dialogueText","source_sha256":"66c1f90e2f02f0ff09dfff4e5658f4991f943743b52812cba722c2267507706d","translation":"코미디인데 제목이…"}
+{"id":"sharedassets0.assets:5132:dialogueText","source_sha256":"6fbb619172c041545aba063b26e4a21958f58321a1536e42993e1b001c731422","translation":"문제없어요. 저는 스펀지처럼 뭐든 잘 흡수하거든요."}
+{"id":"sharedassets0.assets:6580:dialogueText","source_sha256":"fffbfe8e707b97d33c6d73f67193cd4d0a2689a1ad0368fee12489640c3f845d","translation":"그래요, 진정해요, 스폰지밥.<page>\n오늘 저녁에 집으로 부르고 싶지만 바쁠 것 같아요.<page>\n다음에 다시 얘기해 줘요."}
+{"id":"sharedassets0.assets:1758:choices[0].choiceText","source_sha256":"ce4d7895bd6f50b79620ea6bedef12308904690759957a834054ea389d925eb7","translation":"아버지 이야기"}
+{"id":"sharedassets0.assets:1758:choices[1].choiceText","source_sha256":"35aee4ab2cd5609de95c42f71d6f55e02fff7f81b2828e667a6a37879acdc063","translation":"헬스장 이야기"}
+{"id":"sharedassets0.assets:1758:dialogueText","source_sha256":"c150f0ea65884a1fb023fba76c1541084beb198fc95a9fbb15ba79fac35d8aca","translation":"낮 수업이 끝나면 뭐 좀 먹고 공부하다가 야간 수업을 들으러 돌아가요.<page>\n강의 끝나면 아빠가 차로 데리러 와요. 다른 사람들보다 늦게 퇴근해서 시간이 얼추 맞거든요.<page>\n주말에는 밀린 잠을 자거나 헬스장에 가요."}
+{"id":"sharedassets0.assets:6890:dialogueText","source_sha256":"0fb9b6b710e77a430d13c98e23470e85dd881e2149c916262baee477e431ac1b","translation":"아버지는 무슨 일 하세요?"}
+{"id":"sharedassets0.assets:1711:choices[0].choiceText","source_sha256":"e0dad0623c7d2d1683d9e99acfa5d0c0e27538e41de5f6ee6dd416a093f5ff1b","translation":"멋지다고 하기"}
+{"id":"sharedassets0.assets:1711:choices[1].choiceText","source_sha256":"a077262dfb0dd6e417f0260fe32d6a6691b01150eece38c2020264139a10b6b3","translation":"위험해 보인다고 하기"}
+{"id":"sharedassets0.assets:1711:dialogueText","source_sha256":"442a9a9ad4df10b199303d152862c7759083a94352bfe11a326d1f2559a5701a","translation":"펜들턴 전력의 계약직 작업자예요. 주로 호출을 받고 현장에 나가서 전력망을 수리하거나 새 장비를 설치하는 일을 해요."}
+{"id":"sharedassets0.assets:6476:dialogueText","source_sha256":"a4501d81d498402135b39121e25dcdac4349ccff581605db0271b5dd77019e26","translation":"전 마음에 안 들어요… 위험하기도 하고, 야간 수업 끝날 때 저를 데리러 오는 아빠 얼굴이 늘 지쳐 보이거든요."}
+{"id":"sharedassets0.assets:8509:dialogueText","source_sha256":"889ed5e2aaa7f0657dfd34f948e75e899c379d8064e14711bda812991116e595","translation":"그렇죠… 한순간에 목숨을 잃을 수도 있는 전력선을 다룬다는 게…"}
+{"id":"sharedassets0.assets:9821:dialogueText","source_sha256":"4c8a601dec48d05cc98d358362b5a31739cf8e86434188fabcfd095ef1f3c614","translation":"…그래도 아빠는 일이 좋대요. 우리 둘이 먹고살 만큼 돈도 벌 수 있고요. "}
+{"id":"sharedassets0.assets:3543:dialogueText","source_sha256":"9aacdae3a0ad7159e90118de8ab4a650b60d01fa32a39b6e186a0034d406ede5","translation":"좋은 분 같네요."}
+{"id":"sharedassets0.assets:1155:dialogueText","source_sha256":"7e79b34f009e97b13940866e2110b3294c299ebc27c40f6e88e0a4c1bdac4be9","translation":"고마워요. 맞아요."}
+{"id":"sharedassets0.assets:976:dialogueText","source_sha256":"e24c32a9800917cee1a28c6311ed4aae0d032d792e2dcde34d624f3ae3e4c1e5","translation":"헬스장이요? 68번가에 있는 곳이요?"}
+{"id":"sharedassets0.assets:9185:dialogueText","source_sha256":"476155eb4b032533e4669e3ad87e8d09af85b23aef05eadfe894a625628e9093","translation":"네, 거기 알아요? "}
+{"id":"sharedassets0.assets:7217:dialogueText","source_sha256":"f17ba1e96998bbefa1794b3756efeb12c9e3748c1370e6cc21982397b6e2766f","translation":"네, 물리치료 받으러 거기 다니고 있어요. "}
+{"id":"sharedassets0.assets:3198:choices[0].choiceText","source_sha256":"c939327ca16dcf97ca32521d8b834bf1de16573d21deda3bb2a337cf403787a6","translation":"잘되고 있다고 하기"}
+{"id":"sharedassets0.assets:3198:choices[1].choiceText","source_sha256":"6fe7d7112caaba1b1bc7bfa656974ac4016cc525a7286117494f5b29dfec1f77","translation":"힘들다고 하기"}
+{"id":"sharedassets0.assets:3198:dialogueText","source_sha256":"d8330e7db5a0fdac5771f66b378627a994d0e73e901a0ae770a2706f8f90a411","translation":"아, 맞다. 회복은 잘되고 있어요?"}
+{"id":"sharedassets0.assets:7775:dialogueText","source_sha256":"3c7f495d304c519822dfe890ecb7746bfc0d279dc9df102bb21dc80b67c60ff0","translation":"사실 잘되고 있어요. 힘들긴 했지만 여기까지 버텼고, 흉터 몇 개만 빼면 전보다 몸이 더 좋아질 수도 있겠어요. "}
+{"id":"sharedassets0.assets:6534:dialogueText","source_sha256":"6da8321163b46666c7c117331f5fb2abf157b7cb9ff013dbcce0b6cda0143620","translation":"<i>글쎄요</i>…"}
+{"id":"sharedassets0.assets:7659:dialogueText","source_sha256":"b21349bf86e2564c38bce1e00fd02955d7868c0165b24d2732778826dac31c84","translation":"회복 과정이 얼마나 힘든지 늘어놓기 시작하자 칼라의 표정이 조금 굳는다.<page>\n결국 제대로 듣고 있지도 않은 것 같다."}
+{"id":"sharedassets0.assets:10912:dialogueText","source_sha256":"81f4c098bd00d82ba3a45aeb7dee365f70d23ae044f4bd04b08b9e07a9a2d970","translation":"…그리고 아침에 일어나면 몸이 훨씬 더 쑤셔요."}
+{"id":"sharedassets0.assets:2727:dialogueText","source_sha256":"72d01ff61c0add32161b8467e86dbcb506b3ecbf1ae84edf3cda523314381f99","translation":"네, *와*. 음, 물리치료를 좀 더 꾸준히 받아야겠네요."}
+{"id":"sharedassets0.assets:1763:dialogueText","source_sha256":"c3cb566533f559a46d6c57106e2f442f473d89752a5164650b5e62370ca2568f","translation":"정말 잘 해내고 있나 보네요!<page>\n주말에 거기 가면 저도 마주칠 수 있을 거예요.<page>\n어떤 운동 하는지 보여 줘도 좋고요."}

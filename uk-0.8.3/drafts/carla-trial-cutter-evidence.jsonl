@@ -1,0 +1,13 @@
+{"id": "sharedassets0.assets:7036:dialogueText", "source_sha256": "96e86133343abcdc3f6c31d0626b38294fe43c4e922872cb55f3fc250b97c726", "translation": "Так, і що?"}
+{"id": "sharedassets0.assets:7190:dialogueText", "source_sha256": "176911cd0b95b660eefdeb3f38e0a61d0c863de93d33097b888a8ba3c1353fa4", "translation": "Ти помічаєш, що Єйтс тепер більше звертається до присяжних, а потім знову повертається до Морса."}
+{"id": "sharedassets0.assets:9174:dialogueText", "source_sha256": "5196eb3d2aa90b261dbef184a09e8ac3eb99337c90b760a8571516fd55987612", "translation": "Пане Морсе, пам’ятаєте, де ви востаннє бачили свій канцелярський ніж?"}
+{"id": "sharedassets0.assets:10879:dialogueText", "source_sha256": "d58a7b73013ccb9f0c01b99c5ec48097890d456da5181b4036e9fff9d0ff9bf8", "translation": "Морс бурчить, удаючи, що не пам’ятає."}
+{"id": "sharedassets0.assets:10886:dialogueText", "source_sha256": "48798c91687fc366a9866d84137d203cb9c8b7f0bfec4666823dc1e613d80563", "translation": "Щось не пригадую..."}
+{"id": "sharedassets0.assets:10886:choices[0].choiceText", "source_sha256": "e795c7b57ce53db8002bd6a5f4846c1eb26eb3a181dfe28ccde995e5dd479fd5", "translation": "Спитати прямо"}
+{"id": "sharedassets0.assets:10886:choices[1].choiceText", "source_sha256": "1a7b2266eddb757bafd29bf42b483baa56ba1e7684f7fc1c1b6122b6c319da57", "translation": "Спитати про відбитки"}
+{"id": "sharedassets0.assets:6246:dialogueText", "source_sha256": "43182f421b42cd55b5fe0e051c59fa4a2b0b46eccf6470108255a3370a28cf5b", "translation": "Пане Мартіне.<page>\nВи розрізали сумку з інструментами?"}
+{"id": "sharedassets0.assets:3588:dialogueText", "source_sha256": "8daa1248b9299999b6ed1c66e25393d3adea9e55dd388c0e23683de494da8056", "translation": "<ov=shocked>Що, я... ні!<page>\nЯ ж навіть не міг до неї дотягнутися!"}
+{"id": "sharedassets0.assets:6483:dialogueText", "source_sha256": "97dbce51991c8fae866e1a198f7ff0d1af58d383d66a4a39f28d26ba5e25ae1e", "translation": "То ви знали, де була сумка з інструментами?"}
+{"id": "sharedassets0.assets:8482:dialogueText", "source_sha256": "92d52a45f50b1f67e3aca3b96931759152450783aa3dcf59b7f02960106b5bc7", "translation": "З... звісно, її д-добре видно здалеку."}
+{"id": "sharedassets0.assets:8482:choices[0].choiceText", "source_sha256": "bd1ec2c3dba93b1fc2eb50bc698a2be32eb51e74747c3800aec904e3412911cd", "translation": "Звернути увагу на відстань"}
+{"id": "sharedassets0.assets:8482:choices[1].choiceText", "source_sha256": "f0bc5a90a5f33317eefa85c16cb2666313b49b37cef87405f5a11abacf0fd777", "translation": "Відбитки пальців!"}

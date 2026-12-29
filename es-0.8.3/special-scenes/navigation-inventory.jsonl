@@ -1,0 +1,227 @@
+{"id":"resources.assets:2693:itemName","source_sha256":"6402e74e14e3c756c4974e1eba2e8539be9d252b221e780a71f6146c182e8992","translation":"Velas"}
+{"id":"resources.assets:2694:itemName","source_sha256":"141395eb35564fe50baa1839eb43315ec1880ae19f53b926611a483029a5a603","translation":"Galletas"}
+{"id":"resources.assets:2695:itemName","source_sha256":"a3b6cb52ce986ff4ca5baa8a1051a42b2748d06b0f33b93a75a87add2a7d74d2","translation":"Flores"}
+{"id":"resources.assets:2696:itemName","source_sha256":"f1319bb238e3bc8ec47ca49dc0df031df391eca78cf1dd16b863da4c881fa5a9","translation":"Nota de Sammy"}
+{"id":"resources.assets:2702:itemName","source_sha256":"5ccc2e8715d7a17c3110afe37b8561b84b450db8efcf187d90649f212201050f","translation":"Dinero"}
+{"id":"resources.assets:2510:label","source_sha256":"76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769","translation":"Volver"}
+{"id":"resources.assets:2578:label","source_sha256":"4249a5b864b0f3382e9d29c6fd98065fdea6a0ec263fa691842e7e52787aa3e6","translation":"Calle Principal"}
+{"id":"sharedassets0.assets:994:label","source_sha256":"5c4a86a81eca111d4f09d9c877b5e3a0c5c0a713fd4834a66112807410d633cb","translation":"Guantes"}
+{"id":"sharedassets0.assets:1042:label","source_sha256":"529c3146271d02cb3aca154b07c979110f70117fa5c8eb6751033fd7b7220606","translation":"Penny"}
+{"id":"sharedassets0.assets:1042:alternateLabel","source_sha256":"2184a4e3f4ce0f213448243fb42d24df4b7763ce99f5fedd2e73b45194774678","translation":"Corredora"}
+{"id":"sharedassets0.assets:1044:label","source_sha256":"f7c05a68d8875c30948a0c82dbd9ad245e101fd96014c7f0b675dee2f44655d2","translation":"Ir a trabajar"}
+{"id":"sharedassets0.assets:1235:label","source_sha256":"0f46ded3684d00b0a0770339a2fafe1391f564d5831001d1b53ca6d48eac50ab","translation":"Centro oeste"}
+{"id":"sharedassets0.assets:1237:label","source_sha256":"8fe9f47783a1a3ddff3da8d78cc7cc238d71dabb7b287a6e3ef1c543da3116cf","translation":"Piso de Bridgette"}
+{"id":"sharedassets0.assets:1280:label","source_sha256":"106578033f736bd1f55ad689ecb1a5416c1cfd0fe4afc91b393610dfb0d40503","translation":"Laboratorios de TGI"}
+{"id":"sharedassets0.assets:1290:label","source_sha256":"1e1d00adc614aeeed85b8fe029d50849a6de6ef77552185e919aee9aad7c89a3","translation":"Departamento de Policía de New Pendleton"}
+{"id":"sharedassets0.assets:1292:label","source_sha256":"0409dd520942d248cb501518d1d7ba3ec1ff45bdd720e5cc0c6e45965809a131","translation":"Habitación de Carla"}
+{"id":"sharedassets0.assets:1459:label","source_sha256":"77cdd2206289c0439491b44d234b7cb287fda79b2ca0e5641cd62ee3ed8727b6","translation":"Mel"}
+{"id":"sharedassets0.assets:1511:label","source_sha256":"beda4c690534944ba9167ddb5cd5c56e2ac9a0a48aac58c15b6d9d2c87efb413","translation":"Ir al laboratorio"}
+{"id":"sharedassets0.assets:1535:label","source_sha256":"529c3146271d02cb3aca154b07c979110f70117fa5c8eb6751033fd7b7220606","translation":"Penny"}
+{"id":"sharedassets0.assets:1535:alternateLabel","source_sha256":"2184a4e3f4ce0f213448243fb42d24df4b7763ce99f5fedd2e73b45194774678","translation":"Corredora"}
+{"id":"sharedassets0.assets:1543:label","source_sha256":"76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769","translation":"Volver"}
+{"id":"sharedassets0.assets:1667:label","source_sha256":"5ae689f0dd5e36bc7e6084105bc7a23122a18d7aa6cb4aac56f3b35e11200132","translation":"Casa de Carla"}
+{"id":"sharedassets0.assets:1710:label","source_sha256":"c0862201e27e10f591cc0e3fb8d1dd4f6a4af2559d04a71fb0cb142d59b2f6b7","translation":"Matraz"}
+{"id":"sharedassets0.assets:1797:label","source_sha256":"76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769","translation":"Volver"}
+{"id":"sharedassets0.assets:1893:label","source_sha256":"aca5d8b98488d74f8fe3456e570f379cf76859ebcbd3d24e124628b58cc80f5a","translation":"Centro"}
+{"id":"sharedassets0.assets:1902:label","source_sha256":"b87dce49445df634e49a170fad08177e50f234d14fa2b99a4e0a2cdb0cdac9db","translation":"Ir al despacho de dirección"}
+{"id":"sharedassets0.assets:1932:label","source_sha256":"45345dd788a673cf0001da684b150d113b7b4b016e99662d3dccd6f157b7c118","translation":"Trabajar con secuencias genéticas"}
+{"id":"sharedassets0.assets:2019:label","source_sha256":"ad8d83ffd82b5a8ed429e8592b5cb3e6e83a033770868a1a00c6fd1e7fae242c","translation":"Carla"}
+{"id":"sharedassets0.assets:2131:label","source_sha256":"0d7b89bdb5a5916235aafb83a314fe334e14af39cefb2e2910e146f829f932d9","translation":"Cinta"}
+{"id":"sharedassets0.assets:2223:label","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Salir"}
+{"id":"sharedassets0.assets:2270:label","source_sha256":"4d37ea17edf60d98817b9d9f414cde3c15ff800096e42ae3148770607fc32aa5","translation":"Centro este"}
+{"id":"sharedassets0.assets:2311:label","source_sha256":"9e253d07bd7a3b597a47ffdd4e970acd6986e79ec68e112246de397fef120b43","translation":"Calle 68"}
+{"id":"sharedassets0.assets:2325:label","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Salir"}
+{"id":"sharedassets0.assets:2396:label","source_sha256":"bcf057618e03ffa76cb77982edeb81e8ee18255f82f50762650e1b5a9b2e501d","translation":"Llave"}
+{"id":"sharedassets0.assets:2468:label","source_sha256":"922d948c007f1514be24e214179522c36f034281630c9dc4f5a3a0842f5f2f67","translation":"Mostrador de recepción"}
+{"id":"sharedassets0.assets:2489:label","source_sha256":"f0887bafed525e1fc040d8d62c4638e64dbb0f26a848ddd9208eba4f2b94ba78","translation":"Bar de Cameron"}
+{"id":"sharedassets0.assets:2554:label","source_sha256":"ab971eaca4f145b33fbddad174ad030264ed583c9be24872a9aec10c4f6ce61f","translation":"Sauna"}
+{"id":"sharedassets0.assets:2594:label","source_sha256":"84a80433438115091d00e90972b13b3b3e543bb0cb45ef2cd733bc2a2f043e4f","translation":"Francine"}
+{"id":"sharedassets0.assets:2601:label","source_sha256":"cce9a330be4489640108d8e8e6819a9ce940439d346b7bd47e709250211c4aff","translation":"Flores - 20 $"}
+{"id":"sharedassets0.assets:2623:label","source_sha256":"4f646b9c50e71c307b4e88ac05fb5137757219c3f1f663e123cf60997c2cd6c2","translation":"Cabo"}
+{"id":"sharedassets0.assets:2629:label","source_sha256":"a822bf171b165b2a08075694871c345726a2abcb60270ec3317da198ee013dea","translation":"Tu piso"}
+{"id":"sharedassets0.assets:2652:label","source_sha256":"5b9b2e6e82cdf9a94cac57b023f57ae946857b28bcc9d997fe5f2a1fb30f1ed4","translation":"Ir al restaurante"}
+{"id":"sharedassets0.assets:2758:label","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Salir"}
+{"id":"sharedassets0.assets:2799:label","source_sha256":"8bd94c03b98b77ab0a3f1f6ea46ed870084dccdf8c7c1579896bba4fc024d230","translation":"Ir a la parada del autobús"}
+{"id":"sharedassets0.assets:2928:label","source_sha256":"ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de","translation":"Pasador para el pelo"}
+{"id":"sharedassets0.assets:2943:label","source_sha256":"4418c12a23e5bbd28f999ea7d150dfbe4fee430806911926f2d8b4106ce0124c","translation":"Salir fuera"}
+{"id":"sharedassets0.assets:3029:label","source_sha256":"9b33030e8ee88c9a34bb905a0a782a902d269a55697d81d20e4cfe39b995f16e","translation":"Camión con cesta"}
+{"id":"sharedassets0.assets:3044:label","source_sha256":"ad8d83ffd82b5a8ed429e8592b5cb3e6e83a033770868a1a00c6fd1e7fae242c","translation":"Carla"}
+{"id":"sharedassets0.assets:3059:label","source_sha256":"babbf29cf81580f1b5bb4684ddeef22302feaed8bad499da7173929c418ecd0d","translation":"Playa Fiesta"}
+{"id":"sharedassets0.assets:3093:label","source_sha256":"06fc5c2b5d9395b8c906cd6eac69b615cbccb4c30b13d6a400d12a7d14001f6f","translation":"Huella de la mano"}
+{"id":"sharedassets0.assets:3472:label","source_sha256":"585812aa3ed280d65477d98382605dedf3816c062a878e2bddc11619f4f40820","translation":"Bridgette"}
+{"id":"sharedassets0.assets:3505:label","source_sha256":"09fb9ff32c5aa81bf3cd060e82f8bdfe6fa40b933c00a3b83094a4a6a9c1db24","translation":"Dana"}
+{"id":"sharedassets0.assets:3584:label","source_sha256":"f0047c1aa78ce7543903dfab9783ceb5c05a6df540d4fe8f88ffc2e5c7118533","translation":"Ir al salón"}
+{"id":"sharedassets0.assets:3602:label","source_sha256":"7148863c0829ce498e8a4f2b617c1bfc31eb19ca224f2b777f119041cb5733df","translation":"Examinar el grifo"}
+{"id":"sharedassets0.assets:3661:label","source_sha256":"026cdef0904d004f58bc54cd2064c094da2347fb79edc3b62d1aa5bb1f0f6a8f","translation":"Parada de autobús"}
+{"id":"sharedassets0.assets:3697:label","source_sha256":"44ea81255a09ca1dcaadd4296a83e860b6fb161e66aab6cee068bf98aa2d3fdf","translation":"Ursala"}
+{"id":"sharedassets0.assets:3701:label","source_sha256":"e1cc8f7dce79a9f3c5c027b924d6cbf6384cf5ac70bfe1fdff96e94005209ae9","translation":"Izzy"}
+{"id":"sharedassets0.assets:3738:label","source_sha256":"42f8be2c3e1c00ccb0a76944c060c6e0144bf6de4f5e81c16fe14a82e5e90a53","translation":"Calle Coral - Escena del crimen"}
+{"id":"sharedassets0.assets:3885:label","source_sha256":"529c3146271d02cb3aca154b07c979110f70117fa5c8eb6751033fd7b7220606","translation":"Penny"}
+{"id":"sharedassets0.assets:3885:alternateLabel","source_sha256":"2184a4e3f4ce0f213448243fb42d24df4b7763ce99f5fedd2e73b45194774678","translation":"Corredora"}
+{"id":"sharedassets0.assets:4035:label","source_sha256":"ae043498212d933cc8b7d7df98c2870fa1cbd903b116b3f7e12e28a46b2f5384","translation":"Calle Dogan"}
+{"id":"sharedassets0.assets:4087:label","source_sha256":"1677098c4d3172c4c9add5786e31c708f6c8b8df17dcd150c6e7682f9ec0016b","translation":"Glory hole"}
+{"id":"sharedassets0.assets:4164:label","source_sha256":"3d0e65dfe82d2ab6ae3def37a3342a682f61a9be00bbbe052e4b0ae837ed8464","translation":"Mercedes"}
+{"id":"sharedassets0.assets:4470:label","source_sha256":"8bd94c03b98b77ab0a3f1f6ea46ed870084dccdf8c7c1579896bba4fc024d230","translation":"Ir a la parada del autobús"}
+{"id":"sharedassets0.assets:4485:label","source_sha256":"9f4e26ff0472f725ad95e950cf1d1e385faa59a09ac27c5cae4d774499615557","translation":"Joven cansada"}
+{"id":"sharedassets0.assets:4507:label","source_sha256":"b14dcfb86b728dab867ee2fa9691d810804d9190b41b5e9a21a28f5e6690dae5","translation":"Almacén"}
+{"id":"sharedassets0.assets:4597:label","source_sha256":"c0862201e27e10f591cc0e3fb8d1dd4f6a4af2559d04a71fb0cb142d59b2f6b7","translation":"Matraz"}
+{"id":"sharedassets0.assets:4624:label","source_sha256":"6e246c411acb698bc284d15ca72636d367c12bfee88fd95dc90d1b8a17301940","translation":"Velas - 15 $"}
+{"id":"sharedassets0.assets:4655:label","source_sha256":"32d8b23e39208707ba0abda01bc079b03771067ac866b0bc86f0c4cf09fe4f5d","translation":"Betty"}
+{"id":"sharedassets0.assets:4728:label","source_sha256":"026cdef0904d004f58bc54cd2064c094da2347fb79edc3b62d1aa5bb1f0f6a8f","translation":"Parada de autobús"}
+{"id":"sharedassets0.assets:4804:label","source_sha256":"8534c527c8ce304703876210f8ab418c4e6d4f074dbdbbc707dc2cf12bf0ad9b","translation":"Dormitorio"}
+{"id":"sharedassets0.assets:4840:label","source_sha256":"97e9623661f2970acb41495153876df0836f6894398e2c45bb5a29d109ba9a46","translation":"Hospital"}
+{"id":"sharedassets0.assets:4990:label","source_sha256":"0e0eace644497789663a31cf2d807efe868c30472743110305b1569d3b182ad5","translation":"Huella de la mano"}
+{"id":"sharedassets0.assets:4991:label","source_sha256":"026cdef0904d004f58bc54cd2064c094da2347fb79edc3b62d1aa5bb1f0f6a8f","translation":"Parada de autobús"}
+{"id":"sharedassets0.assets:5007:label","source_sha256":"0f46ded3684d00b0a0770339a2fafe1391f564d5831001d1b53ca6d48eac50ab","translation":"Centro oeste"}
+{"id":"sharedassets0.assets:5112:label","source_sha256":"455cf4a869f95a1043f7d0512f45d845d805012f7becf04fd8dee4a66b4ea921","translation":"Taquillas"}
+{"id":"sharedassets0.assets:5115:label","source_sha256":"cdce6bedf735d5d49d12cb9c956bf4c255801d1602d8c3de264bb13aafb7f044","translation":"Salir fuera"}
+{"id":"sharedassets0.assets:5123:label","source_sha256":"76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769","translation":"Volver"}
+{"id":"sharedassets0.assets:5170:label","source_sha256":"529c3146271d02cb3aca154b07c979110f70117fa5c8eb6751033fd7b7220606","translation":"Penny"}
+{"id":"sharedassets0.assets:5170:alternateLabel","source_sha256":"2184a4e3f4ce0f213448243fb42d24df4b7763ce99f5fedd2e73b45194774678","translation":"Corredora"}
+{"id":"sharedassets0.assets:5193:label","source_sha256":"d466bcf52eb6921b1e747e51bf2cc1441926455ba146ecc477bed1574e44f9c0","translation":"Dormir"}
+{"id":"sharedassets0.assets:5576:label","source_sha256":"beda4c690534944ba9167ddb5cd5c56e2ac9a0a48aac58c15b6d9d2c87efb413","translation":"Ir al laboratorio"}
+{"id":"sharedassets0.assets:5711:label","source_sha256":"b25bf7029992d45a05f4fec874f7510269cfa883e1bc17a6c123b38093fc6a41","translation":"Galletas - 15 $"}
+{"id":"sharedassets0.assets:5785:label","source_sha256":"41a612839dc010a9090fc9f6b0eb525c0f1104ff318c7e13263c6e5bf2f23d7e","translation":"Heller"}
+{"id":"sharedassets0.assets:5814:label","source_sha256":"aca5d8b98488d74f8fe3456e570f379cf76859ebcbd3d24e124628b58cc80f5a","translation":"Centro"}
+{"id":"sharedassets0.assets:5855:label","source_sha256":"ca66a852a9e96c40f4cce7972d994914909b646b2564e8d25dd4003656b3dd63","translation":"Oscar"}
+{"id":"sharedassets0.assets:6293:label","source_sha256":"0e0eace644497789663a31cf2d807efe868c30472743110305b1569d3b182ad5","translation":"Huella de la mano"}
+{"id":"sharedassets0.assets:6321:label","source_sha256":"106578033f736bd1f55ad689ecb1a5416c1cfd0fe4afc91b393610dfb0d40503","translation":"Laboratorios de TGI"}
+{"id":"sharedassets0.assets:6333:label","source_sha256":"8f8548a8c6415fb1ff03f9b75ed5b184f29a134522d7220b6440e3a228bdae8f","translation":"Hacer surf"}
+{"id":"sharedassets0.assets:6364:label","source_sha256":"026cdef0904d004f58bc54cd2064c094da2347fb79edc3b62d1aa5bb1f0f6a8f","translation":"Parada de autobús"}
+{"id":"sharedassets0.assets:6482:label","source_sha256":"9e253d07bd7a3b597a47ffdd4e970acd6986e79ec68e112246de397fef120b43","translation":"Calle 68"}
+{"id":"sharedassets0.assets:6549:label","source_sha256":"a7e601839bc42322a0ae6583d824f101898d42e45f0ec9fdf9cd595a74dfd4af","translation":"Sammy"}
+{"id":"sharedassets0.assets:6663:label","source_sha256":"4418c12a23e5bbd28f999ea7d150dfbe4fee430806911926f2d8b4106ce0124c","translation":"Salir fuera"}
+{"id":"sharedassets0.assets:6779:label","source_sha256":"4eb5eab8e211687f479b19b0d46062e1088b36065ac6dbaccae2425cc69a4d04","translation":"Playa Fiesta (Cerrada)"}
+{"id":"sharedassets0.assets:6913:label","source_sha256":"049566b6b12d6a618eadb364ed0e035f91b2f60e581643667285e1a1f79bb0a9","translation":"Halloween"}
+{"id":"sharedassets0.assets:6933:label","source_sha256":"b042b2ef135961bca8a415686e4e976de83fc93bb791048cb90d7135d1494c65","translation":"Ir al vestíbulo"}
+{"id":"sharedassets0.assets:6971:label","source_sha256":"2f7e1ce99d03bd62c974ef5a0055dae763ace99ee341cafdafb9e7c6452332b6","translation":"Aseos"}
+{"id":"sharedassets0.assets:7083:label","source_sha256":"aca5d8b98488d74f8fe3456e570f379cf76859ebcbd3d24e124628b58cc80f5a","translation":"Centro"}
+{"id":"sharedassets0.assets:7165:label","source_sha256":"42cc0a28d34f6120b38a96ca93fd3be312107da23c937c4f93b386d3ccb97bae","translation":"Rotura"}
+{"id":"sharedassets0.assets:7184:label","source_sha256":"ec320bb5c43d9d243b0cb8c78fcf75e9881d93a9fab542462ecb3b9ed952f6b7","translation":"Cabina de alivio del celo"}
+{"id":"sharedassets0.assets:7251:label","source_sha256":"8bd94c03b98b77ab0a3f1f6ea46ed870084dccdf8c7c1579896bba4fc024d230","translation":"Ir a la parada del autobús"}
+{"id":"sharedassets0.assets:7269:label","source_sha256":"b042b2ef135961bca8a415686e4e976de83fc93bb791048cb90d7135d1494c65","translation":"Ir al vestíbulo"}
+{"id":"sharedassets0.assets:7309:label","source_sha256":"529c3146271d02cb3aca154b07c979110f70117fa5c8eb6751033fd7b7220606","translation":"Penny"}
+{"id":"sharedassets0.assets:7309:alternateLabel","source_sha256":"2184a4e3f4ce0f213448243fb42d24df4b7763ce99f5fedd2e73b45194774678","translation":"Corredora"}
+{"id":"sharedassets0.assets:7348:label","source_sha256":"56cf5a737d83193ff90e2bb4ea6f75c6fcf197d1228b0afea2ed5f44e63d32ff","translation":"Tienda de Magnolia"}
+{"id":"sharedassets0.assets:7410:label","source_sha256":"0c157ccc2106ac58bcd314d7a37a89058e7ca50a73cc85852de89be120a64d11","translation":"Casa de los Morse"}
+{"id":"sharedassets0.assets:7479:label","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Salir"}
+{"id":"sharedassets0.assets:7709:label","source_sha256":"106578033f736bd1f55ad689ecb1a5416c1cfd0fe4afc91b393610dfb0d40503","translation":"Laboratorios de TGI"}
+{"id":"sharedassets0.assets:7729:label","source_sha256":"8bd94c03b98b77ab0a3f1f6ea46ed870084dccdf8c7c1579896bba4fc024d230","translation":"Ir a la parada del autobús"}
+{"id":"sharedassets0.assets:7821:label","source_sha256":"4418c12a23e5bbd28f999ea7d150dfbe4fee430806911926f2d8b4106ce0124c","translation":"Salir fuera"}
+{"id":"sharedassets0.assets:7834:label","source_sha256":"84716889ffe164da77e167e9d6da80a52d60e18a959275891e1306ddeeccc4e9","translation":"Ir a la parada del autobús"}
+{"id":"sharedassets0.assets:7841:label","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Salir"}
+{"id":"sharedassets0.assets:7961:label","source_sha256":"69bdd2907c0c1590df0f45cd2e45db9ac9a379f0e9da34fae56e626fb0ea083e","translation":"Estudio de Lilly"}
+{"id":"sharedassets0.assets:7981:label","source_sha256":"3e21b6da330217c7376e210a109705487e1b1f7285cfb8e10a4a7ac2d82386b3","translation":"Destornillador"}
+{"id":"sharedassets0.assets:8014:label","source_sha256":"97e9623661f2970acb41495153876df0836f6894398e2c45bb5a29d109ba9a46","translation":"Hospital"}
+{"id":"sharedassets0.assets:8142:label","source_sha256":"8def328a230aecd33ff353ced9b0b4584c23887c219f79d52be3670cb29898e5","translation":"C. 68"}
+{"id":"sharedassets0.assets:8206:label","source_sha256":"cb0cb96d5f55bb17cb89f51016c1e01dbf5090437ad72de82e6ee1d65e94f913","translation":"Motera detenida"}
+{"id":"sharedassets0.assets:8341:label","source_sha256":"6085adf9876e38116ac3f633d213fe78863cc740f38f944dfc62fc01e612d405","translation":"Auggie"}
+{"id":"sharedassets0.assets:8347:label","source_sha256":"6ba725c8f4e59e5fdf508eab9f24231d278972321e0299d4a7c63b5aa4d23545","translation":"Hospital General de New Pendleton"}
+{"id":"sharedassets0.assets:8395:label","source_sha256":"026cdef0904d004f58bc54cd2064c094da2347fb79edc3b62d1aa5bb1f0f6a8f","translation":"Parada de autobús"}
+{"id":"sharedassets0.assets:8453:label","source_sha256":"06fc5c2b5d9395b8c906cd6eac69b615cbccb4c30b13d6a400d12a7d14001f6f","translation":"Huella de la mano"}
+{"id":"sharedassets0.assets:8539:label","source_sha256":"585812aa3ed280d65477d98382605dedf3816c062a878e2bddc11619f4f40820","translation":"Bridgette"}
+{"id":"sharedassets0.assets:8563:label","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Salir"}
+{"id":"sharedassets0.assets:8633:label","source_sha256":"455cf4a869f95a1043f7d0512f45d845d805012f7becf04fd8dee4a66b4ea921","translation":"Taquillas"}
+{"id":"sharedassets0.assets:8694:label","source_sha256":"026cdef0904d004f58bc54cd2064c094da2347fb79edc3b62d1aa5bb1f0f6a8f","translation":"Parada de autobús"}
+{"id":"sharedassets0.assets:8749:label","source_sha256":"d5d0a30b517e3beab07609d7e54c378db5e15066f22280af453f587f7eec7474","translation":"Calendario"}
+{"id":"sharedassets0.assets:8755:label","source_sha256":"eb73707d5ade207549144f41e9fc7a82ed4fd57fd1007d6e5dd7f17efbd0d027","translation":"Piso de Gigi"}
+{"id":"sharedassets0.assets:8841:label","source_sha256":"b042b2ef135961bca8a415686e4e976de83fc93bb791048cb90d7135d1494c65","translation":"Ir al vestíbulo"}
+{"id":"sharedassets0.assets:8860:label","source_sha256":"b534c60ac2a2043e4fca5b60ccd6beefe6a911bd94491f250272f904cf8970ed","translation":"NPCF"}
+{"id":"sharedassets0.assets:8867:label","source_sha256":"c0de243c407c0e98ed0364e1d0c636d542318867862aac7e8ae2446d4a328dd6","translation":"Summer"}
+{"id":"sharedassets0.assets:8977:label","source_sha256":"82bc39f68192c34acd856492b182abf99cbb598ed049e4ad3234c8a347559cae","translation":"Ir a casa"}
+{"id":"sharedassets0.assets:9213:label","source_sha256":"d9dacb3ee168be4dbc39386975b6964d353c438d8f57a68914a3228b5385fe69","translation":"Emma"}
+{"id":"sharedassets0.assets:9265:label","source_sha256":"a1515174df381e6cc00300ca34844b8b6e932080a707684800400298e2c246c9","translation":"Nerina"}
+{"id":"sharedassets0.assets:9349:label","source_sha256":"cf8363970c5e12830b0f367d7e57921d2cd0c68238ff508275e085dc4ce9d2bb","translation":"Mazo"}
+{"id":"sharedassets0.assets:9419:label","source_sha256":"5ae689f0dd5e36bc7e6084105bc7a23122a18d7aa6cb4aac56f3b35e11200132","translation":"Casa de Carla"}
+{"id":"sharedassets0.assets:9458:label","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Salir"}
+{"id":"sharedassets0.assets:9545:label","source_sha256":"dd3b8d73630d80ca5658af2f1c38f239046e63cd4536600b0cc6a6606646120b","translation":"Ir a la entrada de la oficina"}
+{"id":"sharedassets0.assets:9606:label","source_sha256":"026cdef0904d004f58bc54cd2064c094da2347fb79edc3b62d1aa5bb1f0f6a8f","translation":"Parada de autobús"}
+{"id":"sharedassets0.assets:9955:label","source_sha256":"09fb9ff32c5aa81bf3cd060e82f8bdfe6fa40b933c00a3b83094a4a6a9c1db24","translation":"Dana"}
+{"id":"sharedassets0.assets:9956:label","source_sha256":"facd41c6ac45fd004c7b3e5c85d9cf38cd1e7e0b88745d15bb14de5b2b2a2fb8","translation":"Ir al gimnasio"}
+{"id":"sharedassets0.assets:10052:label","source_sha256":"f4a4136b4bd95d4097c3a6302b6df736aa629f564c7f6f735ca4c915ab5fd36b","translation":"Lenore"}
+{"id":"sharedassets0.assets:10105:label","source_sha256":"c6101c7f1eadeff563926d87a4c36dcf61b25bff1a2a61ce6b0de7990a4e9e47","translation":"Ir a la sala de cine"}
+{"id":"sharedassets0.assets:10110:label","source_sha256":"0aa91af2ec4c1fd761cc39b838088c06ef2190a5f72ab1e4f6fe7e7487bce5b7","translation":"Estudio"}
+{"id":"sharedassets0.assets:10206:label","source_sha256":"026cdef0904d004f58bc54cd2064c094da2347fb79edc3b62d1aa5bb1f0f6a8f","translation":"Parada de autobús"}
+{"id":"sharedassets0.assets:10264:label","source_sha256":"8a7961ab59837fd7340327fc375f3e5160cc2ec8cb38340de75e5055ee8ba271","translation":"Sangre"}
+{"id":"sharedassets0.assets:10551:label","source_sha256":"c0de243c407c0e98ed0364e1d0c636d542318867862aac7e8ae2446d4a328dd6","translation":"Summer"}
+{"id":"sharedassets0.assets:10568:label","source_sha256":"e032f4b13c0c699bb5296e9132d84f35aefba096423feb34642f46eade4d47a3","translation":"Piso de Betty"}
+{"id":"sharedassets0.assets:10576:label","source_sha256":"423c1b223848629e8deb6149f513274e8986eac8b480cff8119e56a00ba2a8a9","translation":"Cine Cosmos"}
+{"id":"sharedassets0.assets:10582:label","source_sha256":"cfe2da449702c2becf3f39a288064968ed7947e93a100cd3491e8423e75ee8e3","translation":"Piso de Summer"}
+{"id":"sharedassets0.assets:10734:label","source_sha256":"c0de243c407c0e98ed0364e1d0c636d542318867862aac7e8ae2446d4a328dd6","translation":"Summer"}
+{"id":"sharedassets0.assets:10771:label","source_sha256":"441830f84aaad99efb31206925018d73da6d19f056b19677c1a16f78a070ea96","translation":"Cam"}
+{"id":"sharedassets0.assets:10948:label","source_sha256":"4249a5b864b0f3382e9d29c6fd98065fdea6a0ec263fa691842e7e52787aa3e6","translation":"Calle Principal"}
+{"id":"resources.assets:2703:displayName","source_sha256":"f23785bf7c726caa51bdc72e08defd171500f99f00df201ac56ae319c0c6a3a4","translation":"NPPD - Calabozos"}
+{"id":"resources.assets:2704:displayName","source_sha256":"55d91dfb8d8e2f2326dc1158760deac550c80ae5febf587661a0cb43cdd0ab3f","translation":"Mapa de autobuses de la calle 68"}
+{"id":"sharedassets0.assets:6090:displayName","source_sha256":"a822bf171b165b2a08075694871c345726a2abcb60270ec3317da198ee013dea","translation":"Tu piso"}
+{"id":"sharedassets0.assets:6091:displayName","source_sha256":"4fa65ccd7190269fb7ffa2efda2d6c723f5e99dea37953a495c775396ffc2ea2","translation":"Bar de Cam"}
+{"id":"sharedassets0.assets:6092:displayName","source_sha256":"83868b47a7f277110f64a14eaaae2b927093f41db8e36fa6cebf291c00b7f0ca","translation":"Aseo"}
+{"id":"sharedassets0.assets:6093:displayName","source_sha256":"74faeeac4d575f3ad636cdf219ca6830235b5b35c39fd26c6a262c2aee3c1a08","translation":"Mi dormitorio"}
+{"id":"sharedassets0.assets:6095:displayName","source_sha256":"8fe9f47783a1a3ddff3da8d78cc7cc238d71dabb7b287a6e3ef1c543da3116cf","translation":"Piso de Bridgette"}
+{"id":"sharedassets0.assets:6096:displayName","source_sha256":"8534c527c8ce304703876210f8ab418c4e6d4f074dbdbbc707dc2cf12bf0ad9b","translation":"Dormitorio"}
+{"id":"sharedassets0.assets:6097:displayName","source_sha256":"5ae689f0dd5e36bc7e6084105bc7a23122a18d7aa6cb4aac56f3b35e11200132","translation":"Casa de Carla"}
+{"id":"sharedassets0.assets:6098:displayName","source_sha256":"bba9eaaaefa3dd5a30a3b4a118f0f63eec155d0e96ad5e56708362a47fba95df","translation":"NPPD - Celda"}
+{"id":"sharedassets0.assets:6099:displayName","source_sha256":"bba9eaaaefa3dd5a30a3b4a118f0f63eec155d0e96ad5e56708362a47fba95df","translation":"NPPD - Celda"}
+{"id":"sharedassets0.assets:6100:displayName","source_sha256":"5834e3de253061c7c9ded913221f00e206ffd637b80daf3bd1f6600e70f5e8bc","translation":"Baño"}
+{"id":"sharedassets0.assets:6101:displayName","source_sha256":"a663a384bb83d81e2713a2c5067e32e9fe9189b6fd91b6adf77540b4393602a5","translation":"Juzgado"}
+{"id":"sharedassets0.assets:6102:displayName","source_sha256":"b2872d503a29c1521f72e483143dddc64533e8ab7e7d802f0d6cc275326a82ff","translation":"Piso de Emma"}
+{"id":"sharedassets0.assets:6103:displayName","source_sha256":"56cf5a737d83193ff90e2bb4ea6f75c6fcf197d1228b0afea2ed5f44e63d32ff","translation":"Tienda de Magnolia"}
+{"id":"sharedassets0.assets:6104:displayName","source_sha256":"56cf5a737d83193ff90e2bb4ea6f75c6fcf197d1228b0afea2ed5f44e63d32ff","translation":"Tienda de Magnolia"}
+{"id":"sharedassets0.assets:6105:displayName","source_sha256":"eb73707d5ade207549144f41e9fc7a82ed4fd57fd1007d6e5dd7f17efbd0d027","translation":"Piso de Gigi"}
+{"id":"sharedassets0.assets:6106:displayName","source_sha256":"a9d0cf8091a9f0491e088993fba88fb83eb3ab72de631e6d82cccc26812085ab","translation":"Cocina de Gigi"}
+{"id":"sharedassets0.assets:6107:displayName","source_sha256":"9829065486f6ade979084a77951d19b83282d4a045fceb07a0dfba61b4d23f58","translation":"Pendleton Performance"}
+{"id":"sharedassets0.assets:6108:displayName","source_sha256":"29f981f0bfccd4c143885f79bce354133b9968ea00f169fa48ed8cfc40181f8a","translation":"Habitación del hospital"}
+{"id":"sharedassets0.assets:6109:displayName","source_sha256":"9e639d540e76b469f811a904ac1b7fe645d4b58e4930780110c35f4c9c83c5ac","translation":"Hospital General de New Pendleton - Consulta"}
+{"id":"sharedassets0.assets:6110:displayName","source_sha256":"ad3c79f0336b1d662179b03c48766f74d55551f386e9f4d24e4fe4d4ee4ab25a","translation":"Pasillo del hospital"}
+{"id":"sharedassets0.assets:6111:displayName","source_sha256":"86aa4a24224b6b7974a7a681de9d337b1b33e065a4a4921bd354fdb53632166e","translation":"Casa de Mercedes"}
+{"id":"sharedassets0.assets:6112:displayName","source_sha256":"be8e7e0dd143d0a599183841b53bc3c27b5cea216bf17f38aae86a295e2342e0","translation":"NPCF - Sala de visitas"}
+{"id":"sharedassets0.assets:6113:displayName","source_sha256":"a93633e2376e83f0979985d77c2b841c3744af92b32502b8f61451beb9f4803e","translation":"Restaurante"}
+{"id":"sharedassets0.assets:6114:displayName","source_sha256":"69bdd2907c0c1590df0f45cd2e45db9ac9a379f0e9da34fae56e626fb0ea083e","translation":"Estudio de Lilly"}
+{"id":"sharedassets0.assets:6115:displayName","source_sha256":"cfe2da449702c2becf3f39a288064968ed7947e93a100cd3491e8423e75ee8e3","translation":"Piso de Summer"}
+{"id":"sharedassets0.assets:6116:displayName","source_sha256":"423c1b223848629e8deb6149f513274e8986eac8b480cff8119e56a00ba2a8a9","translation":"Cine Cosmos"}
+{"id":"sharedassets0.assets:6117:displayName","source_sha256":"fa99a27b562b14408dbe59f48fd8dfcc1ea13e1949b23b968087bcf8cb0832b1","translation":"Sala de pruebas de TGI"}
+{"id":"sharedassets0.assets:6118:displayName","source_sha256":"c7f191c4d29633bc1f87da799ce21ee0142a3dce4b4f526128dd4cd2eba54ee4","translation":"Aseos"}
+{"id":"sharedassets0.assets:6119:displayName","source_sha256":"2a2f86e61be73d535da4542ac216575fd00f14cec20878a8a3931496dba94058","translation":"Despacho de dirección"}
+{"id":"sharedassets0.assets:6120:displayName","source_sha256":"790c9134a4150baa73b071ce9c0555c404c731aa66bd745f58801acbbaa48e33","translation":"Edificio de laboratorios de TGI"}
+{"id":"sharedassets0.assets:6121:displayName","source_sha256":"1fb409bdcf5ff603cf522036ab12fd958912e78d93fedabdf266c607d3764122","translation":"Laboratorio de la oficina"}
+{"id":"sharedassets0.assets:6122:displayName","source_sha256":"97fec5f90edfa9b7931fd8041d24568cfe59f7214d84a299210b256f1c867f06","translation":"Vestíbulo de TGI"}
+{"id":"sharedassets0.assets:6123:displayName","source_sha256":"b14dcfb86b728dab867ee2fa9691d810804d9190b41b5e9a21a28f5e6690dae5","translation":"Almacén"}
+{"id":"sharedassets0.assets:6124:displayName","source_sha256":"9e253d07bd7a3b597a47ffdd4e970acd6986e79ec68e112246de397fef120b43","translation":"Calle 68"}
+{"id":"sharedassets0.assets:6125:displayName","source_sha256":"dc3f10869375fd445ddd46bc59a39284612b01412fa8253dbb060ba94195d313","translation":"Pasillo de los pisos"}
+{"id":"sharedassets0.assets:6126:displayName","source_sha256":"babbf29cf81580f1b5bb4684ddeef22302feaed8bad499da7173929c418ecd0d","translation":"Playa Fiesta"}
+{"id":"sharedassets0.assets:6127:displayName","source_sha256":"9b33030e8ee88c9a34bb905a0a782a902d269a55697d81d20e4cfe39b995f16e","translation":"Camión con cesta"}
+{"id":"sharedassets0.assets:6128:displayName","source_sha256":"4f646b9c50e71c307b4e88ac05fb5137757219c3f1f663e123cf60997c2cd6c2","translation":"Cabo"}
+{"id":"sharedassets0.assets:6129:displayName","source_sha256":"5ae689f0dd5e36bc7e6084105bc7a23122a18d7aa6cb4aac56f3b35e11200132","translation":"Casa de Carla"}
+{"id":"sharedassets0.assets:6130:displayName","source_sha256":"aa8fd7757c34449695425fec5d9434b7592ca4fe1c7b9a708a36784691466d03","translation":"Calle Coral"}
+{"id":"sharedassets0.assets:6131:displayName","source_sha256":"4d37ea17edf60d98817b9d9f414cde3c15ff800096e42ae3148770607fc32aa5","translation":"Centro este"}
+{"id":"sharedassets0.assets:6132:displayName","source_sha256":"0f46ded3684d00b0a0770339a2fafe1391f564d5831001d1b53ca6d48eac50ab","translation":"Centro oeste"}
+{"id":"sharedassets0.assets:6133:displayName","source_sha256":"6ba725c8f4e59e5fdf508eab9f24231d278972321e0299d4a7c63b5aa4d23545","translation":"Hospital General de New Pendleton"}
+{"id":"sharedassets0.assets:6134:displayName","source_sha256":"b448ee95d259e440744f184f9b01901548d0017e5dd9c77f9d8dd1aa62825fb4","translation":"Mapa de autobuses de la calle Principal"}
+{"id":"sharedassets0.assets:6135:displayName","source_sha256":"026cdef0904d004f58bc54cd2064c094da2347fb79edc3b62d1aa5bb1f0f6a8f","translation":"Parada de autobús"}
+{"id":"sharedassets0.assets:6136:displayName","source_sha256":"9a8b70472c8f6b50f3d0eb0958e71957f80dab2d9dc0e8af9b1ee70cdb6dde31","translation":"Centro Penitenciario de New Pendleton"}
+{"id":"sharedassets0.assets:6137:displayName","source_sha256":"aca5d8b98488d74f8fe3456e570f379cf76859ebcbd3d24e124628b58cc80f5a","translation":"Centro"}
+{"id":"sharedassets0.assets:6138:displayName","source_sha256":"69bdd2907c0c1590df0f45cd2e45db9ac9a379f0e9da34fae56e626fb0ea083e","translation":"Estudio de Lilly"}
+{"id":"sharedassets0.assets:6139:displayName","source_sha256":"3a45db6e862fa866da163d1e9a71693ff9ae74cb24982a4f271dc7bf2c0f8e22","translation":"Cine Cosmos - Calle 68"}
+{"id":"sharedassets0.assets:6140:displayName","source_sha256":"ae043498212d933cc8b7d7df98c2870fa1cbd903b116b3f7e12e28a46b2f5384","translation":"Calle Dogan"}
+{"id":"level0:2467:tooltip","source_sha256":"983db6fd412694c33386c21ae523c9eac512d2966623cc11fcf3cc6e4e1268dc","translation":"Elige si quieres ver personajes animados cuando estén disponibles"}
+{"id":"level0:2489:tooltip","source_sha256":"8eb94d9d75742eb78892443c61565aca79ea0f918e147017a8cfc2739794df29","translation":"Elige si quieres ver ilustraciones animadas de escenas cuando estén disponibles"}
+{"id":"level0:2502:tooltip","source_sha256":"8557c3da31a2ecd32e02e843823042efd2a0272b5d22c275cc3ad411946c7432","translation":"Activa o desactiva la pantalla completa (solo en PC)"}
+{"id":"level0:2632:tooltip","source_sha256":"1a05a3275ca400f28fc5c9da89e953ac48afcc82d4eb64df12b9b78292fbfd8b","translation":"Afecta solo al sonido ambiental (tráfico, pájaros, maquinaria)"}
+{"id":"level0:2649:tooltip","source_sha256":"3227aa9666253f7a736509074fb83bc4d47b19582faaa0233f228746de29217a","translation":"Explorar"}
+{"id":"level0:2659:tooltip","source_sha256":"dc14b009d1879eb77102eb767f08d49b0bd94011aa08278795fcecbefddb4581","translation":"Reproducción automática"}
+{"id":"level0:2673:tooltip","source_sha256":"36339d97e32f55113d65047fe1d6211afe9704680c73e61355668772d4d51c58","translation":"Ajusta el volumen de todo el sonido"}
+{"id":"level0:2696:tooltip","source_sha256":"2afb8328081012cba1bee18427a58d583ba6675be680102fb937d8e7346e6cea","translation":"Tiempo hasta la siguiente intervención con la reproducción automática activada"}
+{"id":"level0:2752:tooltip","source_sha256":"aa188aa8de91d4c660736c5e6801e0b275cbec0b93f5f2a3411fa9fa84b034af","translation":"Adelantar 1 hora"}
+{"id":"level0:2757:tooltip","source_sha256":"d2f9ecbf6cc99b23d1fa70da020f2c7c93cc82a781a8be478d4f9658de6187ac","translation":"Volver a casa"}
+{"id":"level0:2789:tooltip","source_sha256":"41eecd2113b2e20b1d75ba20bbf67059f6487fa354f0fad78809511b206ca59d","translation":"Mostrar u ocultar la interfaz"}
+{"id":"level0:2810:tooltip","source_sha256":"0e91610117029a62a478b7fa7df0b8598bebe3ab1e192d4b1882e310719c9671","translation":"Actualizar"}
+{"id":"level0:2894:tooltip","source_sha256":"8323166b98792a5a4c308dcf40320603d739828b41ac29e1e3a470ed36fe4aea","translation":"Activar o desactivar el salto automático"}
+{"id":"level0:2896:tooltip","source_sha256":"34d0a143e669def077bec53fd4159c053dd19eca22dd6d839904bc18f160956a","translation":"Velocidad a la que el salto automático avanza por el texto ya visto"}
+{"id":"level0:2961:tooltip","source_sha256":"99af6606ff9d6cd5154d4d4e9c21e325086d3e904677cdb41d363c8a3480f862","translation":"Menú"}
+{"id":"level0:2979:tooltip","source_sha256":"b0ada549ab14f03b6fbc36ca4488ae694d4f93206293b9092a4220801a893f1b","translation":"Historial de conversaciones recientes"}
+{"id":"level0:2990:tooltip","source_sha256":"1509f561f2416598629b886ad7d3c05a7e221e4e0675c84bbff4ee6d9e03913d","translation":"Guardar"}
+{"id":"level0:3130:tooltip","source_sha256":"6fb5e34c44300d93b5917637c2e90025003773dbe29ef44897cfb8d6c325fb5a","translation":"Afecta a los efectos de sonido activos, como los de los minijuegos"}
+{"id":"level0:3140:tooltip","source_sha256":"43ca75f45c87de1d120aaf4a474e5154249427bba9d98c50cfc2882b7d9cc478","translation":"Velocidad a la que aparece el texto"}
+{"id":"level0:3148:tooltip","source_sha256":"fbbd1641544f9719ab50660f9a80291e44bc21d392b920e0e5196a4df7188b64","translation":"Afecta solo a la música"}
+{"id":"level0:3163:tooltip","source_sha256":"6cf04fb98fc739ba8b4bd621e4604ff7c9f47a0f18d509d0840d0ebd6c46c20c","translation":"Elige si quieres ver degradados de color detrás de los nombres de los personajes"}
+{"id":"level1:98:tooltip","source_sha256":"bbdf00c897d2e49cf8c505c1d24c3ea9967dda88c32499895bb1fa78fdebd8ed","translation":"Completar automáticamente la secuencia (sin cobrar)"}
+{"id":"sharedassets0.assets:11029:tooltip","source_sha256":"48f6be89c63ca39f6a5dc2cbc655007caed5f4077ccaa2883655dc85d18ad943","translation":"Objeto de prueba"}

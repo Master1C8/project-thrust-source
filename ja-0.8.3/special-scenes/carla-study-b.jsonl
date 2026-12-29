@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:6314:dialogueText","source_sha256":"6718b874d8bc0aa3319f6d5b4232eb59b20ec71d736e8f2bb66ab147a727451e","translation":"うん、分かる……<page>\nじゃあ、ちょっとゲームでもしない？"}
+{"id":"sharedassets0.assets:2217:dialogueText","source_sha256":"d9a22b1d300c76057756c9ad7f9e622cabea7f1e37ab9fec7681f6c30fa6f0d9","translation":"ゲーム？<page>\nどんな？"}
+{"id":"sharedassets0.assets:10176:dialogueText","source_sha256":"171d507cf577b0ef8c73a6375fcb628d8c185f9b6d3dfba6f1d85639d50bccfd","translation":"<i><b>ブッブー！</b></i><page>\n不正解！<page>\nじゃあ……<page>\n<i>上、脱いで<i>。"}
+{"id":"sharedassets0.assets:10176:choices[0].choiceText","source_sha256":"9f322b78b08501870b32fb2bdb7ce5b83bc40b927e995698224b9b77ee6b7fdd","translation":"付き合う"}
+{"id":"sharedassets0.assets:10176:choices[1].choiceText","source_sha256":"2631349bff4daf19b287ab6001f42bd858f85fd7869e9731bd12cc19893e6a3a","translation":"断る"}
+{"id":"sharedassets0.assets:9374:dialogueText","source_sha256":"8e3e86f9f0d003b5bcd928c546400268f85862660b58222e5e18e31ac5c865f6","translation":"シャツを脱ぐ。部屋は寒くないのに、妙に無防備な気分だ。"}
+{"id":"sharedassets0.assets:7626:dialogueText","source_sha256":"1ed7611bf8e39434160e6e16561184e310f198657ad628a532101b783dd91159","translation":"ええと……分かったよ……お手上げだ。"}
+{"id":"sharedassets0.assets:10131:dialogueText","source_sha256":"a2d6a104fb41a18d91752803259784b6af28ca10b99f051a15124c0b751e2cf1","translation":"あー……ごめん、無理……<page>\nそろそろ帰ろうかな。それ以外は結構はかどったと思うし。"}
+{"id":"sharedassets0.assets:4642:dialogueText","source_sha256":"4e06d3c73b51760843ea1412a222b362c850b61e97443fd16b8b75b2a84e97cf","translation":"このいたずらっ子！<page>\nそんなの分かるわけないだろ？ 勉強に付き合い始めたばっかりなのに！"}
+{"id":"sharedassets0.assets:8414:dialogueText","source_sha256":"9833cd149e5898a536069464fc565ddbd296c6292b932374f6e7b0da0622c39e","translation":"じゃあ、その法律の本を取って、私に出す問題を探して。<page>\n私が間違えたら、もう一枚脱ぐ……<page>\n正解したら私の勝ち。そこでおしまい、君は帰る。<page>\nそれで私が<i>三問</i>間違えたら、<i>君</i>の勝ちで……<page>\nまあ、私ってかなり負けず嫌いだから、そうはならないと思うけど……<page>\n面白そうでしょ？"}
+{"id":"sharedassets0.assets:8414:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"やろう"}
+{"id":"sharedassets0.assets:8414:choices[1].choiceText","source_sha256":"a2c7f230d712fc7cc1c38966801b154e8507305fa6d3cf4f461330d2df65f69a","translation":"もう帰ったほうが……"}
+{"id":"sharedassets0.assets:6219:dialogueText","source_sha256":"21eda0150e3efbd08f30c0e98b1c65e705049603fbcaff280acbc8a739179130","translation":"カーラは笑いをこらえている。気づけば、その視線は君の胸元に釘付けだ。"}
+{"id":"sharedassets0.assets:1589:dialogueText","source_sha256":"dfba86517a5d259e6ed0fddd4ed9556c561f6b5594c42bfde4eb45e0eb5beb2e","translation":"ぷっ、分かった、分かったって。<page>\nもうちょっと公平にしよっか……"}
+{"id":"sharedassets0.assets:1683:dialogueText","source_sha256":"0a287c475f937b57c03d1653cb52808b5f2b4712ee40f698e64a80b19474a93b","translation":"<music=ultralounge>どうやってと聞く間もなく、カーラはデニムのショートパンツのファスナーを下ろして脱ぎ、ベッドに座り直す。君は目を丸くして見つめる。"}
+{"id":"sharedassets0.assets:6934:dialogueText","source_sha256":"d843b92b0e53b2eab7c17e63332f80e983921c02ac6f5bbaf3c2b73d1240e719","translation":"あ……ちょっとやりすぎだと思う。やめといたほうが……"}
+{"id":"sharedassets0.assets:9110:dialogueText","source_sha256":"33e57cb25153f61ff2dd0fc8c44e5c636eb1c0c9c806f3152cc82f25fca9791b","translation":"<music=none>あ……えっと、分かった……<page>\n玄関まで送るね。"}
+{"id":"sharedassets0.assets:7929:dialogueText","source_sha256":"7a30d821294df9b35ec6c3d3c4f3803bfcf38a668531c52f5fc76c91b2b7b5e6","translation":"カーラはショートパンツをはき直し、君を外まで送り出す。"}
+{"id":"sharedassets0.assets:9866:dialogueText","source_sha256":"e2ef331956bcaf33aab1ff98c0818cf6bfcb2da002c9858eefc338dfc1b360b1","translation":"えっと……来てくれてありがと……かな。"}
+{"id":"sharedassets0.assets:8741:dialogueText","source_sha256":"6039e13a40b9c3de142d77e72f8c1adbb5bb9338c575efb6757500c042cf6f4f","translation":"ああ……うん。<page>\nじゃあ、おやすみ。"}
+{"id":"sharedassets0.assets:10904:dialogueText","source_sha256":"a92fa3d9bec311bbf576a92d47ad8fd03edda56c55ee504d726b5fccd6b0cfc2","translation":"<hide=carla>カーラは中へ戻り、何も言わずにドアを閉める。"}
+{"id":"sharedassets0.assets:3047:dialogueText","source_sha256":"b28391d527f2b7198941866c9b8f1d9dbf348b32811b6e8370ab0f2d7c7c4c1c","translation":"「偶然性の法理」って何？"}
+{"id":"sharedassets0.assets:8868:dialogueText","source_sha256":"66ff59d2312074221a485c79fafc17ea465843f19c8f0693dda8f8eed637fdb5","translation":"ウェルズ対ステーションではどういう判決が出た？"}
+{"id":"sharedassets0.assets:5854:dialogueText","source_sha256":"96c0602e7ab4fa20631f297c3492a32d714e5cf8b417dc92f96a40cc58089d39","translation":"敵対証人って何？"}
+{"id":"sharedassets0.assets:3688:dialogueText","source_sha256":"df788a41b3165502363338051545d569bdfa6ad253bae44528989fea044a1f8d","translation":"ええっと……それって……<page>\nほら、あの…… <page>\n降参。"}
+{"id":"sharedassets0.assets:1743:dialogueText","source_sha256":"93f40697c65c0f673d4c32a553ddde091d25740987f926ae8231ecb210be7806","translation":"ふーん、なるほど。じゃあ…… "}
+{"id":"sharedassets0.assets:5885:dialogueText","source_sha256":"a9e6dda8ae4b368c4240925112ad4a1c357552adcd232f2a4bb21e64ae321700","translation":"カーラがシャツを脱ぐ。ブラはつけていなかった。"}
+{"id":"sharedassets0.assets:1505:dialogueText","source_sha256":"74ac09a11c4163557b445be19810993aa5ea5971913370f0d1d2a9b0077a2a2c","translation":"あー、くそ……正解。"}

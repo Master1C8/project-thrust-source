@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	Số cặp còn lại: 
+ui	gene.required-stability	Required Stability: 	Độ ổn định cần đạt: 
+ui	gene.sequence-stability	Sequence Stability: 	Độ ổn định của trình tự: 
+ui	gene.bypassed	Bypassed	Đã bỏ qua
+ui	gene.bypassed	Success?	Thành công?
+ui	gene.success	Success!	Thành công!
+ui	gene.failed	Failed	Thất bại
+ui	name.too-long	Name too long!	Tên quá dài!
+ui	contact.height	{0} cm / {1}' {2}"	{0} cm / {1}' {2}"
+ui	contact.weight	{0} kg / {1} lbs	{0} kg / {1} lbs
+ui	save.new	New Save	Bản lưu mới
+ui	save.overwrite-prefix	Overwrite Save:\n	Ghi đè bản lưu:\n
+ui	save.load-prefix	Load Save:\n	Tải bản lưu:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\nTiến trình chưa lưu sẽ bị mất.
+ui	save.notice-saved-prefix	Saved to 	Đã lưu vào 
+ui	save.notice-loaded-prefix	Loaded from 	Đã tải từ 
+ui	gallery.page	Page {0} of {1}	Trang {0} / {1}
+ui	gallery.unlocked	{0} of {1} Unlocked	Đã mở khóa {0} / {1}
+ui	gallery.unlocks-version	Unlocks in v	Mở khóa từ v
+ui	cardio.target	Target: {0}	Mục tiêu: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	Bước/phút: {0}
+ui	log.you	You	Bạn
+ui	clock.am	AM	SA
+ui	clock.pm	PM	CH
+ui	clock.day-prefix	Day {0}, 	Ngày {0}, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	Cảnh báo: Gói ngôn ngữ này dành cho phiên bản 
+ui	language.version-warning-current	.\nCurrent version is 	.\nPhiên bản hiện tại là 
+ui	language.version-warning-end	. Some text may not be translated.	. Một số đoạn có thể chưa được dịch.

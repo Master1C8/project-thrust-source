@@ -1,0 +1,7 @@
+{"id":"sharedassets0.assets:8879:dialogueText","source_sha256":"b5f4fa917b6856de079e9d14ea155f25f18a51b048d504982db4b63249805500","translation":"Emma?"}
+{"id":"sharedassets0.assets:8677:dialogueText","source_sha256":"8bc22338861c1341e7cd7fdda086cbb00be33e86ca569a5cac35575446d33253","translation":"<music=pleasantporridge><emotion=shocked>Hah?<page>\n<emotion=talking>Oh... (you), kan?"}
+{"id":"sharedassets0.assets:9246:dialogueText","source_sha256":"1362ee44f0a847b1fcc0c077b6fa880bbeca389a627b82243a8a9721cdd6c079","translation":"Iya, betul! <page>\nKamu... keluar untuk makan siang?"}
+{"id":"sharedassets0.assets:4122:dialogueText","source_sha256":"acc9f7f2e5ebb748c390f6da1fae39201545813a445f762a2fc3ae6da3eb26ab","translation":"Mengingat sikapnya yang dingin tadi, kamu berusaha menjaga sikap seprofesional dan sesopan mungkin."}
+{"id":"sharedassets0.assets:10143:dialogueText","source_sha256":"ec6710df0fb95eeeb6a7a3cdb93918ea4abd9d025266b7f169a7ca93f5e147f3","translation":"Nggak, aku mau pulang. Hari ini lab tutup lebih awal.<page>\nKamu juga boleh pulang lebih awal."}
+{"id":"sharedassets0.assets:10143:choices[0].choiceText","source_sha256":"b39e75e9b73559b3ef56b972d3c402ca5e2d2a526aea964131d7b5efa38b4c00","translation":"Ragukan ucapannya"}
+{"id":"sharedassets0.assets:10143:choices[1].choiceText","source_sha256":"bc815f636bd19230e754e1d8e2c06a3e23e9d741751c27ce907dd64918c037b7","translation":"Percayai ucapannya"}

@@ -1,0 +1,20 @@
+{"id":"sharedassets0.assets:4038:dialogueText","source_sha256":"bc5acf953a3a95ea7cb791fa33ec7afc9f2e5b1bce7b7e5ebfdfa32f2511d2a5","translation":"<hide=bridgette>Sie zwinkert dir zu, lässt dir einen Ersatzschlüssel da und geht."}
+{"id":"sharedassets0.assets:10187:dialogueText","source_sha256":"8b36fa9e3419f7d73bb544a880a78f4cc3b74cbf4606d09f0f7a77dea2a0b7e2","translation":"Oh, toll, nicht schon wieder ..."}
+{"id":"sharedassets0.assets:966:dialogueText","source_sha256":"d458af87eb0ec382a3f6b636dfa56a62bb17f497dc5011493852e26a31401290","translation":"Kann ich dir die anvertrauen?"}
+{"id":"sharedassets0.assets:8499:dialogueText","source_sha256":"34253874166afbd7e08ce2372abe284be37b3961c8116ee5b8e4452488c6d0fb","translation":"J-ja, natürlich!"}
+{"id":"sharedassets0.assets:3981:dialogueText","source_sha256":"06ccd1c9c20836737e763890e9113e9bd50cf596799b41e470069e0fdc0864e0","translation":"Sie deutet träge zum Parkplatz.\n"}
+{"id":"sharedassets0.assets:7616:dialogueText","source_sha256":"eabc0c6f366b45003d70cf7867fee13ed5cb1b6ae4b0bbde9055c8ef8b6e5b4c","translation":"Du findest ihr Auto, hilfst ihr hinein und setzt dich ans Steuer.\n"}
+{"id":"sharedassets0.assets:2814:dialogueText","source_sha256":"55ab3e0cf33eddf62c7b5c080c2ec0dda096b959b745401262ac9b9781021f51","translation":"<music=latenightradio>Du fährst vor ihrem Wohnblock vor und hilfst ihr die Treppe zur Wohnung hoch. "}
+{"id":"sharedassets0.assets:10169:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ja"}
+{"id":"sharedassets0.assets:10169:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nein"}
+{"id":"sharedassets0.assets:10169:dialogueText","source_sha256":"3d99dd64c73b3b438ff7723b4494b1f32dfd1faa712be1699f71d1465e564acc","translation":"Willst du, äh ... über Nacht bleiben?"}
+{"id":"sharedassets0.assets:3400:dialogueText","source_sha256":"3b3f7ec412b4bb3d0216a7799b605d0f64d8ab5ebdf6f0b6e5d119777e5aa85a","translation":"Heute geht’s nicht, aber danke für das Angebot. "}
+{"id":"sharedassets0.assets:10747:dialogueText","source_sha256":"6e78abe1d3df631922cd8080ff512fa0532c690d0c52e373da033ff50b4caa75","translation":"Wenn wir dann noch ein bisschen Spaß haben, aber sowas von."}
+{"id":"sharedassets0.assets:1133:dialogueText","source_sha256":"d4a186d0f96a9da70dc5635d6526d5e1b35c7b97ba69989710d0c8e68b941c2f","translation":"Hmmm ... okay, du Hengst. Lass dich aber wieder blicken."}
+{"id":"sharedassets0.assets:1721:dialogueText","source_sha256":"e4786e39def2029e691ae6ce85860c199682fd546452f91b1e18ea97cf07384f","translation":"Hehe, mach ich."}
+{"id":"sharedassets0.assets:2754:dialogueText","source_sha256":"8fb9faa84138a06600953face64a7855fc4684ce381773f2618e78dd7807cf6e","translation":"Ich befehle dir hiermit offiziell, Spaß zu haben, haha."}
+{"id":"sharedassets0.assets:9741:dialogueText","source_sha256":"2b281f6fdb69fe7825249510e761b5790b7581a28b623f461c05e40640854bb7","translation":"Sie kichert und macht sich fertig."}
+{"id":"sharedassets0.assets:2630:dialogueText","source_sha256":"9bd0ef206c4e769ab8515f3260c7a93aa0b712a0285875638c73cca7cd525bce","translation":"Hehe, oh Mann ..."}
+{"id":"sharedassets0.assets:2114:dialogueText","source_sha256":"934eb74fe29e0f60df6924841e28c864adc831460c4c2fd8b0db79610a39347d","translation":"Nach einer Weile schläfst du ein"}
+{"id":"sharedassets0.assets:9823:dialogueText","source_sha256":"a95a7231ec0d451ee113d75254afa57439f11490e768b30b406bac8d3a937624","translation":"<call=NextDay><music=LateNightRadio>Am nächsten Morgen wacht ihr auf und macht euch fertig.<page>"}
+{"id":"sharedassets0.assets:8753:dialogueText","source_sha256":"89cc7bf507d1d256c343993cf49f2a6c6315a68bcfa42202726e590087273361","translation":"<motion=none><advancetime=2>Der Verkehr ist dicht, aber es geht. Schon nach ein paar Stunden seid ihr wieder bei ihr."}

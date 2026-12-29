@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	Zbývající páry: 
+ui	gene.required-stability	Required Stability: 	Požadovaná stabilita: 
+ui	gene.sequence-stability	Sequence Stability: 	Stabilita sekvence: 
+ui	gene.bypassed	Bypassed	Přeskočeno
+ui	gene.bypassed	Success?	Úspěch?
+ui	gene.success	Success!	Úspěch!
+ui	gene.failed	Failed	Neúspěch
+ui	name.too-long	Name too long!	Příliš dlouhé jméno!
+ui	contact.height	{0} cm / {1}' {2}"	{0} cm / {1}′ {2}″
+ui	contact.weight	{0} kg / {1} lbs	{0} kg / {1} lbs
+ui	save.new	New Save	Nové uložení
+ui	save.overwrite-prefix	Overwrite Save:\n	Přepsat uloženou pozici:\n
+ui	save.load-prefix	Load Save:\n	Načíst uloženou pozici:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\nNeuložený postup bude ztracen.
+ui	save.notice-saved-prefix	Saved to 	Uloženo do 
+ui	save.notice-loaded-prefix	Loaded from 	Načteno z 
+ui	gallery.page	Page {0} of {1}	Strana {0} z {1}
+ui	gallery.unlocked	{0} of {1} Unlocked	Odemčeno {0} z {1}
+ui	gallery.unlocks-version	Unlocks in v	Dostupné od v
+ui	cardio.target	Target: {0}	Cíl: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	Kroků/min: {0}
+ui	log.you	You	Ty
+ui	clock.am	AM	AM
+ui	clock.pm	PM	PM
+ui	clock.day-prefix	Day {0}, 	Den {0}, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	Upozornění: Tento jazykový balíček je určen pro verzi 
+ui	language.version-warning-current	.\nCurrent version is 	.\nAktuální verze je 
+ui	language.version-warning-end	. Some text may not be translated.	. Některé texty mohou zůstat nepřeložené.

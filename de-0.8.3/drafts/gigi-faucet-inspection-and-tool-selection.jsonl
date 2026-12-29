@@ -1,0 +1,31 @@
+{"id":"sharedassets0.assets:6667:dialogueText","source_sha256":"714bc115371fdd3821bb953de6273b0cfcfaa1775e99309a55349904307dd456","translation":"<music=smoothlovin>Du gehst in ihre Wohnung und sie zeigt dir den Wasserhahn. Das Werkzeug liegt schon für dich bereit."}
+{"id":"sharedassets0.assets:3785:dialogueText","source_sha256":"439edc67dc61cd84b9eb8d3574904f1eac2f6ff8f94597e7a69e37ee63500ee5","translation":"<show=gigi>Ich weiß nicht genau, was ihr für so was braucht, aber ich dachte, das hier müsste reichen."}
+{"id":"sharedassets0.assets:8243:dialogueText","source_sha256":"12e5adee9022b009854df17b08ee198035dff550bdfccfb84b10dfbfd8f76cdd","translation":"Das sollte reichen. Danke!"}
+{"id":"sharedassets0.assets:3526:dialogueText","source_sha256":"95835c80b2e67019b420e9b78a77e3e9a21630b5e3472eb723ee138fb48d107c","translation":"Na gut, dann ruf einfach, wenn du bei was Hilfe brauchst, Schätzchen. Ich bin im anderen Zimmer."}
+{"id":"sharedassets0.assets:1815:dialogueText","source_sha256":"1414bc97f31b67f50fa353e3e3cc1978b3d3e0cd977d4ed6e2e6be2f069018a1","translation":"<hide=gigi>Sie lässt dich in Ruhe arbeiten."}
+{"id":"sharedassets0.assets:2732:choices[0].choiceText","source_sha256":"682d339cf6d2252a617aa271436a7eec6ed24fbae479ccc195e09a2e3ba2b48a","translation":"Zuleitung zum Wasserhahn prüfen"}
+{"id":"sharedassets0.assets:2732:choices[1].choiceText","source_sha256":"ea93d6a262ecb87a9fa4d09edbd7654c046597936a8e235fc3949eb01775ff99","translation":"Werkzeug"}
+{"id":"sharedassets0.assets:2732:dialogueText","source_sha256":"7a94a03d67f81cc790adacd653d4289f899bf8c3a0f97007cc623e666644b741","translation":"Was machst du als Nächstes?"}
+{"id":"sharedassets0.assets:4682:dialogueText","source_sha256":"4b9db81fe875e73ce96e32fc2fa8f96eb2d088a3dbd62ab11b84047ba9fd0a1b","translation":"Die Zuleitung zum Wasserhahn ist zugedreht."}
+{"id":"sharedassets0.assets:8635:dialogueText","source_sha256":"63c85f5e1a33a88730274126020f140fc726304015fd0a2e3a96944caf38f889","translation":"Die Zuleitung zum Wasserhahn ist geöffnet und du siehst das Gewinde."}
+{"id":"sharedassets0.assets:7460:dialogueText","source_sha256":"281787ca93e064ad380355bd4a92730b90b7a7555c0f882cbbadf7df4e18a51d","translation":"Dir fällt auf, dass kein Teflonband um das Gewinde gewickelt ist.<page>\nDa kommt das Leck wahrscheinlich her."}
+{"id":"sharedassets0.assets:6392:dialogueText","source_sha256":"a413a0b6097c2496c2b0355daafee7acf5867e0b11ff822eb8c91f2e78a269da","translation":"Das Gewinde ist mit Teflonband umwickelt. Das sollte es dicht halten."}
+{"id":"sharedassets0.assets:1903:choices[0].choiceText","source_sha256":"5c4a86a81eca111d4f09d9c877b5e3a0c5c0a713fd4834a66112807410d633cb","translation":"Handschuhe"}
+{"id":"sharedassets0.assets:1903:choices[1].choiceText","source_sha256":"bcf057618e03ffa76cb77982edeb81e8ee18255f82f50762650e1b5a9b2e501d","translation":"Schraubenschlüssel"}
+{"id":"sharedassets0.assets:1903:choices[2].choiceText","source_sha256":"3e21b6da330217c7376e210a109705487e1b1f7285cfb8e10a4a7ac2d82386b3","translation":"Schraubendreher"}
+{"id":"sharedassets0.assets:1903:choices[3].choiceText","source_sha256":"cf8363970c5e12830b0f367d7e57921d2cd0c68238ff508275e085dc4ce9d2bb","translation":"Schlägel"}
+{"id":"sharedassets0.assets:1903:choices[4].choiceText","source_sha256":"0d7b89bdb5a5916235aafb83a314fe334e14af39cefb2e2910e146f829f932d9","translation":"Band"}
+{"id":"sharedassets0.assets:1903:choices[5].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Schon gut"}
+{"id":"sharedassets0.assets:1903:dialogueText","source_sha256":"354528c0598061b1bf70ae3b0f08ac47034b1e2e774bc8f09eb00353c7504d9c","translation":"Welches Werkzeug möchtest du benutzen?"}
+{"id":"sharedassets0.assets:10757:dialogueText","source_sha256":"b9166d0d337d61156a32863f6b9d7eb1e7c22545f847d6d3b9ccffc9a0bb6202","translation":"Du ziehst die Handschuhe an."}
+{"id":"sharedassets0.assets:5322:dialogueText","source_sha256":"717f7e7fdea8c27792fafd3fcb5e6b9867537dec99cb7e024e25af7b9be586a3","translation":"Du ziehst die Handschuhe aus."}
+{"id":"sharedassets0.assets:8006:dialogueText","source_sha256":"a42e4d0a5564819c333e2f318c5c3a8650aba0dd5594ac012cbdcd3a4a795855","translation":"Ich sollte wohl erst Handschuhe anziehen."}
+{"id":"sharedassets0.assets:1848:dialogueText","source_sha256":"f1eecf0d24ea76bf734668a65ecb4ad3de9a1f1cd5b12573bfde57e54a44864f","translation":"Mit Handschuhen komm ich schlecht an das Band auf der Rolle.<page>\nIch sollte sie erst ausziehen."}
+{"id":"sharedassets0.assets:7662:dialogueText","source_sha256":"5ca4555901d91e31108aaee1d1290d0567406a8eddf1d3bf0aae1d56d3b1f004","translation":"Du nimmst das Band."}
+{"id":"sharedassets0.assets:9118:dialogueText","source_sha256":"968be35fcca51d12fc46856308a05c9c62716355fc140a8dae964eeee6234f2b","translation":"Ein Schraubendreher hilft dir hier nicht weiter."}
+{"id":"sharedassets0.assets:3589:dialogueText","source_sha256":"54688c52bba1eedb5cf9b22563ea369e26ef0143872c3fdb95fefa3d240e3910","translation":"Du nimmst den Schlägel."}
+{"id":"sharedassets0.assets:1946:dialogueText","source_sha256":"739599ab23049e5acf7369b268202f99364e6e3cf5e46361a8320ee3a2ce10ac","translation":"Du nimmst den Schraubenschlüssel."}
+{"id":"sharedassets0.assets:4619:choices[0].choiceText","source_sha256":"525d221cbf57778dbcbc70c309631c63f8b773e1b68c501ee6c8bbe3dff92dcc","translation":"Werkzeug benutzen"}
+{"id":"sharedassets0.assets:4619:choices[1].choiceText","source_sha256":"ea93d6a262ecb87a9fa4d09edbd7654c046597936a8e235fc3949eb01775ff99","translation":"Werkzeug"}
+{"id":"sharedassets0.assets:4619:choices[2].choiceText","source_sha256":"76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769","translation":"Zurück"}
+{"id":"sharedassets0.assets:4619:dialogueText","source_sha256":"6a629fe795ac84d70f09c08acf95ffcc1005f3ea2c0c224efe00ed56100c9cb2","translation":"Was jetzt?"}

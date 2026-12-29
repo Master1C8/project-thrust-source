@@ -1,0 +1,17 @@
+{"id":"resources.assets:3341:dialogueText","source_sha256":"e79773fbd80689dc3382426ee218c3582f0208d69039b3837cb36f9f64e52d1b","translation":"Ang galing mo, (you)!<page>\nKumusta ang pakiramdam mo?"}
+{"id":"resources.assets:3329:dialogueText","source_sha256":"05d12fba910e9800b1313855a0e8791ec3165116cc7fe5c5b0cb58ab0d4db737","translation":"Ayos! Hah... grabe. Ang tagal ko nang hindi nagjo-jogging nang ganoon."}
+{"id":"resources.assets:2668:dialogueText","source_sha256":"01cff342bc944ead6b658e604a3a91663ff633238a65318f56883a531a72ea50","translation":"Mhm, at mukhang kaya mo na ring gawin ’yan nang regular!<page>\nAlam kong kaya ’yan ng good boy ko!"}
+{"id":"resources.assets:2624:dialogueText","source_sha256":"fa3befb660552495f2c1684db37726b6a201b8741fd010a14e13f5ba173442a6","translation":"Yinakap ka niya nang mariin, sakto sa pagitan ng malalaki niyang dibdib ang ulo mo."}
+{"id":"resources.assets:2491:dialogueText","source_sha256":"5a461efd86c07cfdda51fd78520ec19fbc337c4769fa5ec507dcd68a71e3824e","translation":"Hmmm... baka oras na para mag-sauna ulit...<page>\nGusto mo pang mag-enjoy?"}
+{"id":"resources.assets:2491:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Pumayag"}
+{"id":"resources.assets:2491:choices[1].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"Tumanggi"}
+{"id":"resources.assets:2538:dialogueText","source_sha256":"fd5d8e5fc2e4697dcd83ceb21f0e650656d5bea69632729bdf50450a66ec1781","translation":"Mukhang magandang plano ’yan!"}
+{"id":"resources.assets:3231:dialogueText","source_sha256":"508b21ac0cab4746a24fa226c63d76e4274d2858f036f196ba9fcba726f683b5","translation":"Napangisi siya at pinisil ang puwit mo nang may nakakagulat na lambing. "}
+{"id":"resources.assets:2487:dialogueText","source_sha256":"d771e577d927b349fbf10f08d3842f04e37a5e4c3bc3d2431ede3ea1200f6ffd","translation":"Ah, mag-sauna ka kaya. Masarap magrelaks pagkatapos mag-ehersisyo. "}
+{"id":"resources.assets:2487:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Oo"}
+{"id":"resources.assets:2487:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hindi"}
+{"id":"resources.assets:3201:dialogueText","source_sha256":"89ffd60296c4dd27e0ae70bc51d204e83f44eb81b01636401eacca1821c8635c","translation":"Oo, sige. Wala namang masama sa kaunting pagrerelaks."}
+{"id":"resources.assets:3188:dialogueText","source_sha256":"d3d5f3dbc3315554c785465dcda78397b2fdbecb007d1e00e4fee1172cde2930","translation":"Tara na, binata. "}
+{"id":"resources.assets:2463:dialogueText","source_sha256":"c90b3f02da44d68d5fcf0fb9861864632313869644c4df1dd1ddf5226c65e591","translation":"Ah, wala ako sa kondisyon ngayon. Sa susunod na lang siguro. "}
+{"id":"resources.assets:3331:dialogueText","source_sha256":"0cd476e43aa1579a4cbc338c87924125f4d098dd95261c7b947bde00b57ccb33","translation":"Bahala ka, pero huwag kang magrereklamo kapag masakit ang katawan mo bukas!"}
+{"id":"resources.assets:2667:dialogueText","source_sha256":"2107539fc535e42e271681293c826ccf5194b3cf52cb3b0c4923eeb41a1d578b","translation":"Hindi ko gagawin ’yon. Kita tayo mamaya!"}

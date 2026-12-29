@@ -1,0 +1,21 @@
+{"id":"sharedassets0.assets:1313:dialogueText","source_sha256":"b4ec7af0d642e4448d20a9a4dabb1340e0dc24543c481533b904aa6e1fdfffb9","translation":"أمم... حسنًا، طاب يومكِ."}
+{"id":"sharedassets0.assets:1633:dialogueText","source_sha256":"7b593e482f37c012472e13e5f8c7781a7af16c4c00f7b299c2bc916a6adfaa74","translation":"هي <i>جميلة فعلًا</i>... ثم ماذا قلتِ، <i>وسيم بلا عقل؟</i>"}
+{"id":"sharedassets0.assets:1806:dialogueText","source_sha256":"8ba979053f3ae5df61ddcd2e9a3461ca41560bda0a720219f66fc4c37f60e33f","translation":"أمم... <page>\nحسنًا، إذن... ر-ربما لست أحمق في نهاية المطاف..."}
+{"id":"sharedassets0.assets:2268:dialogueText","source_sha256":"5896d1cdf2a6d41192a9fd8af766a6033db9b7faa2d565934106271c2e0d46bc","translation":"هذه ليست أفضل طريقة لاستمالتي إن كنتِ تريدين تفاصيل عن ليلي."}
+{"id":"sharedassets0.assets:2428:dialogueText","source_sha256":"1a681ba1ea1d62fa1f2dec471b648df2e7fe3af4499d3815d6efc38c3c8debf2","translation":"همم، حسنًا... لا تجعل من الأمر حكاية."}
+{"id":"sharedassets0.assets:2428:choices[0].choiceText","source_sha256":"b529255945208641833b9fba7af63c88bd50cd6fa8b9bce0dafbba0ff315cfab","translation":"اتركها وشأنها"}
+{"id":"sharedassets0.assets:2428:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"عاتبها"}
+{"id":"sharedassets0.assets:3118:dialogueText","source_sha256":"02c6d18670b2b08c2d4b0b703b164475f6be985e8d5cbd26dea6ac50eaffc304","translation":"فجأةً تلمع عيناها."}
+{"id":"sharedassets0.assets:3629:dialogueText","source_sha256":"6328af395426bb592cfb2dddda2018f7d02169b8bc9ac9bb6868623247dfaee1","translation":"أمم، نعم، إنها جارتي.<page>\nلكن أعترف بأنني لم أتعرّف إليها أكثر إلّا مؤخرًا."}
+{"id":"sharedassets0.assets:4687:dialogueText","source_sha256":"663819b84ff938e58ecbffd63865196b7de09f3c33068e3f2fd2315eaa455845","translation":"يتقدّم بعض الزبائن خلفك فتلمح فرصةً لإنهاء الحديث."}
+{"id":"sharedassets0.assets:4750:dialogueText","source_sha256":"4bb54baaa7ebb2736fece38a28dcd0785655207a8c0fe80c4e149f4d881101b9","translation":"تبًّا، حقًّا؟ تعرفين، تذكّرينني بليلي. لا بدّ أنكِ قابلتِها. هي <i>أيضًا</i> ثقيلة الظلّ."}
+{"id":"sharedassets0.assets:5082:dialogueText","source_sha256":"13523a37d1464189e9f23c3fec48614731aa58c0cbf447cc23af2be753f9481b","translation":"يا إلهي، ما عملها؟ أيّ بلسم تستخدم لشعرها؟ آه! هل- هل لها حبيـ-<autoadvance>"}
+{"id":"sharedassets0.assets:5394:dialogueText","source_sha256":"d86ca0efd33f4c45019518e8348c7ff0b85aca1ea3861842a150fd7f12e90456","translation":"أنت... <i>أنت</i> تعرف ليلي؟"}
+{"id":"sharedassets0.assets:5630:dialogueText","source_sha256":"33e4c2af6140e38cf84f6351dbb9eb1435971ad28ca3c88e04492b03bcff1606","translation":"مهلًا، <i>مهلًا!</i> اهدئي!<page>\nما حكاية هذه الأسئلة؟ هل أنتِ... معجبة بها؟"}
+{"id":"sharedassets0.assets:7798:dialogueText","source_sha256":"d30844aeabc81929bd2d63352ac14083dfb0259ff0e8ebcea847ab2d6fe454f9","translation":"لا تردّ عليك وتتظاهر بأنك غير موجود."}
+{"id":"sharedassets0.assets:8261:dialogueText","source_sha256":"0d09fc9f913fb1a81ab035bd519ba40a818c7a025b96210047c0923a1a9f5e47","translation":"ماذا؟ لا، لست مثلية، لكنها... <i>قدوتي</i>."}
+{"id":"sharedassets0.assets:8451:dialogueText","source_sha256":"ef8916292f740ea4857d55bbf02528359a58a29f6b1ef4665647be61327ddf07","translation":"أمم، نعم. من الواضح أن نصيبك من الوسامة أكبر من نصيبك من الذكاء."}
+{"id":"sharedassets0.assets:9331:dialogueText","source_sha256":"04ee822c8eacfb48450a53cc0459267f3e2fa035556a7c13e994b41af38b29c3","translation":"أردت فقط أن نتعارف كما ينبغي. لم أكن أعرف حتى أنكِ جارتي."}
+{"id":"sharedassets0.assets:9367:dialogueText","source_sha256":"196845f2558f0734ecfa7647a69a9fb569747982ee9c0db1273929525c436c7e","translation":"نعم، حقًّا، يا وسيم يا بلا عقل. إنها رائعة وجميلة كأنها إلهة."}
+{"id":"sharedassets0.assets:10273:dialogueText","source_sha256":"554c96420d37c05dbf2c063680694e7848239316d18844dd3c42d855d7a16e7c","translation":"...حقًّا؟"}
+{"id":"sharedassets0.assets:10608:dialogueText","source_sha256":"d42384da398b15131d1a6bf827956b29a3dd604e27e4f6fe273326b398868ac2","translation":"<show=betty>أهلًا بك في كوزمـ- آه... <i>إنه أنت.</i><page>\nكيف أساعدك؟"}

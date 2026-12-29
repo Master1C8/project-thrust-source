@@ -1,0 +1,12 @@
+{"id":"sharedassets0.assets:4863:dialogueText","source_sha256":"c7e26ad3b851ff7c8d44ff626ce88ac3dbb293f2f947d38b32650db02270b425","translation":"Ada apa, penjahat?"}
+{"id":"sharedassets0.assets:4863:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"Cuma mampir"}
+{"id":"sharedassets0.assets:4863:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Soal tempat jagamu"}
+{"id":"sharedassets0.assets:4715:dialogueText","source_sha256":"6c0af1bf558297e2775b69d72778a77ea6ba68985bd1dc05170104554639034f","translation":"Aku mau ngomong soal tempat jagamu."}
+{"id":"sharedassets0.assets:8690:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"Oh?"}
+{"id":"sharedassets0.assets:8690:choices[0].choiceText","source_sha256":"632fe0aa9b9c3bf29dc62dc06b6d0910d78b626c6851b45599e992bf839a67d9","translation":"Tetap di luar"}
+{"id":"sharedassets0.assets:8690:choices[1].choiceText","source_sha256":"ab68a5b84cb20cfc37fcfcfcb6ff0115379a49920f3341416cfdc0214c2913e1","translation":"Ajak masuk"}
+{"id":"sharedassets0.assets:3130:dialogueText","source_sha256":"1777592eed9122af67dcd2fd64a8d2c61c22256244c29d36bbb7f0849ccd1f0d","translation":"Eh, nggak jadi. Nggak ada apa-apa."}
+{"id":"sharedassets0.assets:8955:dialogueText","source_sha256":"08f5da51b48b505e2a864087900fb3a2f847a3893f4f2f3cabafa20a70f06d7a","translation":"Terserah. Jangan cari masalah."}
+{"id":"sharedassets0.assets:4419:dialogueText","source_sha256":"cef7da3ad0614194471a4218d3d4e191f50d668ff43af039f4f10228481afad2","translation":"Menurutku kamu sebaiknya masuk. Nggak perlu berdiri di luar kedinginan."}
+{"id":"sharedassets0.assets:5240:dialogueText","source_sha256":"5be5f37c148465050faf794eb0e413fc22d213dae52e15b43dbae8fcab663a27","translation":"Bagus. Begini aku bisa lebih gampang mengawasimu."}
+{"id":"sharedassets0.assets:7367:dialogueText","source_sha256":"0ea206e7a1feb044ba011dc3272eff14f42096b063ab2e5427231fcb7f5c26a0","translation":"<hide=dana>Dia masuk dan berjaga di dalam."}

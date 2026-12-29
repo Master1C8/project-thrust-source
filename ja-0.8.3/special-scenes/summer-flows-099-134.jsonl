@@ -1,0 +1,35 @@
+{"id": "sharedassets0.assets:4317:dialogueText", "source_sha256": "fe2c5b12322b6265e2a173a00008812f2b5f00d4947473db48ad8e9a88577bd6", "translation": "……<i>なんだよ、これ？</i>"}
+{"id": "sharedassets0.assets:9403:dialogueText", "source_sha256": "b4ec253d9d23f84e0cad9ff1e0a2df05fd948965f93c39da4df1a19d746c5567", "translation": "マジで<i>黙って</i>よ。<page>\nもう聞かないで。<page>\n行くから。"}
+{"id": "sharedassets0.assets:8824:dialogueText", "source_sha256": "dc71be28d7823d23b30f60f1607404031d25deb1417fe9448031be9978926b13", "translation": "ねえ、そのさ……<page>\nなんであのクリップが嫌だったのか、分かった気がするんだ。"}
+{"id": "sharedassets0.assets:2271:dialogueText", "source_sha256": "44ecf6ce65ab2bedd6cdebb28b1b7f5857181ebf1fe1bc1abe771a2cf27ef77a", "translation": "……え？"}
+{"id": "sharedassets0.assets:1223:dialogueText", "source_sha256": "5b2eb1a6f33b9a8408e5a00184782c17492ddc86b20624d196119b0b8e25e4e1", "translation": "サミーとオーガストと話してさ、君はやっぱりそんな――<autoavance>"}
+{"id": "sharedassets0.assets:2077:dialogueText", "source_sha256": "ee2eb9637a946f754076e9383874f251edc403e6f7daed7e4bfd93c8cae264e4", "translation": "<ov=upset>ちょっと、<i>何やってんの？</i>"}
+{"id": "sharedassets0.assets:10316:dialogueText", "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e", "translation": "え？"}
+{"id": "sharedassets0.assets:1708:dialogueText", "source_sha256": "559782df2310bedeaee1cae578a94197647a9f2dc7dfced1da3a013ec20c6e41", "translation": "あたしの<i>兄貴</i>と<i>友達</i>に聞いたの？<page>\nこっちはまだ話す気になれないから、話さなかったんだよ！"}
+{"id": "sharedassets0.assets:9935:dialogueText", "source_sha256": "5947a1db12e17cf9d6f45352e5c8873be321acacd760bb9ce294ef792d0ee53c", "translation": "まずったな……サマー、そんなつもりじゃなかったんだ。話の流れで出てきただけで。"}
+{"id": "sharedassets0.assets:7308:dialogueText", "source_sha256": "9c7ea7ac47e9e1da9d81151330a19c61e76949322003a47d204acadd72a6a74f", "translation": "人の内緒話が、ただ「話の流れで出てきた」んだ？"}
+{"id": "sharedassets0.assets:6273:dialogueText", "source_sha256": "843256c5fdab70b1e376eb57c6886784aa1cc608cc09b62bea60b7aba656d1f4", "translation": "うん、<i>まあね</i>。<page>\n贈り物を気に入ってもらえなかったって言ったら、何をあげたのか聞かれたんだ。それで答えたら、オーギーが話しちゃってさ。<page>\n君に黙って探りを入れたわけじゃ<i>本当に</i>ない。誓うよ。"}
+{"id": "sharedassets0.assets:8353:dialogueText", "source_sha256": "3fe702706c262605cff98789f0a22984fde10f2f040210279475b02674da96bb", "translation": "<i>はあ……</i>最悪……。<page>\nそれで何、今度はお説教でもするわけ？ "}
+{"id": "sharedassets0.assets:8353:choices[0].choiceText", "source_sha256": "17b455d1619135b10a4818a2958467b4730f534c060f97e1200a01cef3f7d05d", "translation": "まあ、そんなところ"}
+{"id": "sharedassets0.assets:8353:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "そんなつもりはない"}
+{"id": "sharedassets0.assets:8599:dialogueText", "source_sha256": "e4f6c5bd023e373eef445fc55d766c1503b0e52ab992af2dfa3d206cef80539f", "translation": "いや、そんなつもりは全然ない。ただ…… <page>\n事情は分かったし、あの贈り物で嫌な思いをさせたなら謝りたかったんだ。何も知らなかったから。"}
+{"id": "sharedassets0.assets:9614:dialogueText", "source_sha256": "9a3b21263899facc2316de919746fe47bca3464e286a2a2ec677121cd5255578", "translation": "まあ、少しは？<page>\n<i>どうして</i>自分の目が気になるのか、詳しい事情は知らないけどさ。<page>\n誰かに相談してみたらどうかな？"}
+{"id": "sharedassets0.assets:9131:dialogueText", "source_sha256": "cf2d2864762d65b176a89e4e5ac1687ff03645feaa9889e1aa7264cb809ec02a", "translation": "ああ、そう。必要だって自分で思ったらそうするよ。"}
+{"id": "sharedassets0.assets:3715:dialogueText", "source_sha256": "e15c26f0c4a92ded8d8006aaa4f4a3094db51f0f68b15eb52f1fffc9d6ce1155", "translation": "彼女が近くの小石を蹴る。跳ね返った石はなんとなくこちらに飛んでくる。"}
+{"id": "sharedassets0.assets:9336:dialogueText", "source_sha256": "75d04ab943128492f646be0935681a419fc64c9ca1a6d26396406a63b736e0e9", "translation": "<i>くそっ……</i><page>\nいつ話そうかって、ずっと考えて、いっぱいいっぱいになって……もう行く。<page>\n頭冷やさないと。"}
+{"id": "sharedassets0.assets:8108:dialogueText", "source_sha256": "983985785e77b47e74640cc0ef55fa8d4316947108337181f9889f99d46fc773", "translation": "<hide=summer>彼女はあなたをバス停に置いたまま、仕事にも戻らず立ち去る。<page>\n追いかけたい気持ちが胸の中で叫んでいる。だが追えば、おそらく事態を悪化させるだけだ。"}
+{"id": "sharedassets0.assets:6543:dialogueText", "source_sha256": "b4da5bad6151505901bd620077eddec0f363feacbd6d45adf2bdc2a40dcb7fa3", "translation": "……<i>くそっ。</i>"}
+{"id": "sharedassets0.assets:5137:dialogueText", "source_sha256": "543669d8e32532d72d3f9686b5898f812fe210f9e7b1c5e0b61becfc55e01ddf", "translation": "ああ、着けたいのは山々なんだけどさ、お客さんに変な目で見られるようになっちゃって。<page>\n無意識にこう……人の気持ちに働きかけるのを抑えるの、あんまり得意じゃないみたい。"}
+{"id": "sharedassets0.assets:7550:dialogueText", "source_sha256": "0aae8df0436684b4054977272dbec4f48ce45cdaec1169baac5ccd234c2ac396", "translation": "そんなことがあるの？"}
+{"id": "sharedassets0.assets:4292:dialogueText", "source_sha256": "1f7d78253c44a8a43d625c7e3af3afabd182557ae21077904719f264745650c5", "translation": "うん。集中すれば大丈夫だと思うけど、仕事が忙しいと「さっさと帰れよ」って思うときあるじゃん。で、結局面倒が余計に増えるんだよね。"}
+{"id": "sharedassets0.assets:6963:dialogueText", "source_sha256": "b985b89b74cd4d0122a3793245915d63117630917721f559402274e3927ecb8c", "translation": "<show=summer>やあ、サマ――<i>うわっ</i>。"}
+{"id": "sharedassets0.assets:6901:dialogueText", "source_sha256": "fb09dd3b46806fc7ce63a19b476fe27aefbfb7f91d500cd14e0a52d1a7dd4f08", "translation": "やっほー！<page>\nああ、これね。あはは、あんたの仕業だよ。"}
+{"id": "sharedassets0.assets:5470:dialogueText", "source_sha256": "6c54231481cf85f8b7143532b2e61c09238ba79af2fcf814ff1751d6cb234701", "translation": "おいおい、「避妊してないけど中に出して」って言ったのは俺じゃないぞ。"}
+{"id": "sharedassets0.assets:7351:dialogueText", "source_sha256": "8ec0b31977897d648fe65942209af39a51d09365f64e4697e0569f84cc6511a3", "translation": "……<page>\nそりゃそうだ！"}
+{"id": "sharedassets0.assets:1820:dialogueText", "source_sha256": "94cbb07c61f0cb376b108295494bf7e34f90c639141e2791c25188a7266808fb", "translation": "まだ少し呆気にとられて立ち尽くすあなたをよそに、彼女は大笑いする。"}
+{"id": "sharedassets0.assets:10182:dialogueText", "source_sha256": "1d30a08ead3f9d72586d0109b49929f5fa49ffb4b3d5aa0575b55142aa9dc2fa", "translation": "でもちょっとすごくない？　あたし、人間製造工場みたい。<page>\nあ、やば。もう仕事戻らなきゃ。"}
+{"id": "sharedassets0.assets:9920:dialogueText", "source_sha256": "6f90d938e0c1b16fc896e56989ba8e4af43d995a10eaf468c3758cff8a4e5741", "translation": "え、ちょっと待って。その体でまだ働いてるのか？"}
+{"id": "sharedassets0.assets:7296:dialogueText", "source_sha256": "21f2c77918027bf0241262ae01592cdc853a53d4b92560acfef8c00050505ed8", "translation": "うん、生活費は稼がないとね。<page>\nそれに、あたしはタフだから。<page>\nじゃあ、またね！"}
+{"id": "sharedassets0.assets:3723:dialogueText", "source_sha256": "8fc4709f7c31140bef7125a593433cbe0c2f9bd7cfbbe6dd58b1cb1b16304506", "translation": "彼女は身を寄せ、唇に軽くキスをしてから仕事に戻る。"}
+{"id": "sharedassets0.assets:11009:dialogueText", "source_sha256": "7a1fb0c97edb2a8fd47aae60effd70937ef41d1f2377a75d10d92f6916f813a0", "translation": "うわ、それは大変そうだな。"}
+{"id": "sharedassets0.assets:5454:dialogueText", "source_sha256": "16790caaee222322887c7e1f6dea667893d7b0fe3bde87f4b788d8b5c29589ae", "translation": "ああ、大丈夫。クリップは家で大事にしまってるから。<page>\nずっと大切にするよ。<page>\nあ、やば。もう休憩終わる。ごめん！"}

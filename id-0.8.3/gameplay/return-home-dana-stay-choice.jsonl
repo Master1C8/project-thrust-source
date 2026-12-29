@@ -1,0 +1,6 @@
+{"id":"sharedassets0.assets:10071:dialogueText","source_sha256":"3e8bf4f1020c9e58935c99b9bdd5971076e7650267fb47929c0e6e419ed270d4","translation":"Tentu, begitu kamu pergi."}
+{"id":"sharedassets0.assets:7804:dialogueText","source_sha256":"027387c57792a5469fc56c517493be3778aeeb3641579e2c24113408c4ca8262","translation":"Percayalah, aku juga ingin pergi. Tapi aku nggak boleh meninggalkanmu tanpa pengawasan. "}
+{"id":"sharedassets0.assets:7566:dialogueText","source_sha256":"1b98f455991d933ea4b857a39b438f736a6c2ff24402667449eea3312558f3d8","translation":"Apa kamu harus ada di dalam rumahku buat mengawasiku? "}
+{"id":"sharedassets0.assets:6760:dialogueText","source_sha256":"ca7189b393a99ef18b1f2e2b0e9e11f91165fd8948d33dfc16f5078b7696df2e","translation":"Aku bisa menunggu di luar. Tapi bagaimana kalau kamu coba kabur lewat jendela?<page>\nAtau, kalau ternyata kamu bukan pelakunya, meski kecil sekali kemungkinannya, seseorang bisa masuk lewat jendelamu. Kamu lebih aman kalau aku di dalam."}
+{"id":"sharedassets0.assets:6760:choices[0].choiceText","source_sha256":"ecdf82aad3a42c0a13115887c4f498c3b5fc940e6a62d0f334cbceeac41bdc40","translation":"Sama sekali nggak boleh."}
+{"id":"sharedassets0.assets:6760:choices[1].choiceText","source_sha256":"cf49185f3776216083695418d1fd6fa89f86c62ccd1c484e7f007650e26eeecb","translation":"....Baiklah."}

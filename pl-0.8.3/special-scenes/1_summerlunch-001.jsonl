@@ -1,0 +1,34 @@
+{"id":"sharedassets0.assets:6282:dialogueText","source_sha256":"75b6743c42fa31a445d56076ebaca808da1190117a465bb5e01323d8ef1611eb","translation":"Przypominasz sobie, że niedaleko jest ceniona włoska restauracja. Postanawiasz wpaść tam na lunch. "}
+{"id":"sharedassets0.assets:7983:dialogueText","source_sha256":"9e1684e13ba8d5d339c2c8a1968a8127e20b4e49a317468ec10b1d7e4c52c58a","translation":"<music=crinolinedreams>Wchodzisz do środka. Zapach chleba, makaronu i sosów od razu uderza w nozdrza.<page>\n<show=Summer>Dostrzegasz kogoś z obsługi i próbujesz zwrócić na siebie uwagę. "}
+{"id":"sharedassets0.assets:972:dialogueText","source_sha256":"0b6a129165030e410ebe61fbf3c292609adea5137bb3f0ae3d737b42f603df99","translation":"Przepraszam, proszę pana, stolik dla jednej osoby."}
+{"id":"sharedassets0.assets:6302:dialogueText","source_sha256":"200ff7c444af65a0b93cda3e43cacccfad98e9ca67a5d0699f69eb5d7a1ee23b","translation":"<override=none><emotion=standing>Hm?"}
+{"id":"sharedassets0.assets:8399:dialogueText","source_sha256":"916becafcb3d0a5e2fa219664ebd5aeeca31725a742dc447f81f531d385d9ce6","translation":"Och, przepraszam. Proszę pani, stolik dla jednej osoby. "}
+{"id":"sharedassets0.assets:6886:dialogueText","source_sha256":"c8bed9e1a95304bad19f9d2b44702716168c03a1eef4caa822d4ca5fee74e31e","translation":"Nic się nie stało. Zapraszam za mną."}
+{"id":"sharedassets0.assets:1814:dialogueText","source_sha256":"60e432816d7cf90d5fbe276d62eb57b337584771e6aabb0e443ffe1d3bea9ef4","translation":"Prowadzi cię do małej dwuosobowej loży i kładzie przed tobą menu. <page>\nSięga po drugą kartę, ale się waha."}
+{"id":"sharedassets0.assets:8576:dialogueText","source_sha256":"927f79fde15b9954da545b8069a951b33573094cc292ce6e749d8a3c7904c006","translation":"Czy ktoś jeszcze do pana dołączy? "}
+{"id":"sharedassets0.assets:7399:dialogueText","source_sha256":"7777dd9059f860b50ca168477375b2a7dd71ade1bb0ef530ec7bd2b6020f2b6f","translation":"Och, ee, nie. Dzisiaj jestem sam, dziękuję."}
+{"id":"sharedassets0.assets:1337:dialogueText","source_sha256":"fd8b07b3f01328682428b6f4133767d26fdcd38d0372181a0259ce3c6d8d063f","translation":"Hm. Dobrze, dam panu chwilę na decyzję, a potem przyjmę zamówienie."}
+{"id":"sharedassets0.assets:7326:dialogueText","source_sha256":"b7a859930939644422e96b7548fb9b08fc529b6396aac9b6d94d049bef1ff007","translation":"<hide=summer>Po chwili zamawiasz, a niedługo potem dostajesz jedzenie.<page>\nDanie jest wyśmienite. Na pewno tu wrócisz... o ile rachunek nie będzie zbyt wysoki.<page>\n<show=summer>W połowie posiłku kelnerka wraca, oczywiście akurat wtedy, gdy masz pełne usta."}
+{"id":"sharedassets0.assets:4300:dialogueText","source_sha256":"9b8b1d1575444c857896b8698c96156b392bbe71789062150fed9c82eee3f614","translation":"Jak smakuje?"}
+{"id":"sharedassets0.assets:4724:dialogueText","source_sha256":"20a3a282b8683a3c30486c78cd1121f97d97b943b031f43a1f53b1f235fc9d81","translation":"Pyszne! Dziękuję!"}
+{"id":"sharedassets0.assets:10827:dialogueText","source_sha256":"c5391f815e715ae141c0d6e85002bf92a3787ac6de2ba291ecabe67571372f6a","translation":"Z westchnieniem siada naprzeciwko ciebie. "}
+{"id":"sharedassets0.assets:5252:dialogueText","source_sha256":"75603010f711f6008778f466197a9752d94b1712a5ab263f471de68ff435939c","translation":"Masz coś przeciwko, żebym się dosiadła? "}
+{"id":"sharedassets0.assets:5252:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Tak"}
+{"id":"sharedassets0.assets:5252:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nie"}
+{"id":"sharedassets0.assets:5252:choices[2].choiceText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"Co?"}
+{"id":"sharedassets0.assets:3280:dialogueText","source_sha256":"10be7aeb40b8e6caf99f230dcadf7d44f79f30f14284d710585e38884857b0e0","translation":"<hide=Summer>Eee... tak. Mam coś przeciwko."}
+{"id":"sharedassets0.assets:10280:dialogueText","source_sha256":"2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c","translation":"Wyglądałeś na samotnego, więc pomyślałam, że się dosiądę."}
+{"id":"sharedassets0.assets:10280:choices[0].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"Odmów"}
+{"id":"sharedassets0.assets:10280:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Przyjmij towarzystwo"}
+{"id":"sharedassets0.assets:5500:dialogueText","source_sha256":"0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd","translation":"Eee... co?"}
+{"id":"sharedassets0.assets:6147:dialogueText","source_sha256":"e7e77be68af568f077dffcf562430a6ca831129a39c040cd8e190f4c5738fc7f","translation":"O?<page>\nNo bo wyglądałeś na samotnego, więc pomyślałam, że dotrzymam ci towarzystwa. "}
+{"id":"sharedassets0.assets:6147:choices[0].choiceText","source_sha256":"6febd5eb46610c907f254c79639eb83ea334fe140e17de644bfc3d9d8c8e38fa","translation":"Odmów"}
+{"id":"sharedassets0.assets:6147:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Przyjmij towarzystwo"}
+{"id":"sharedassets0.assets:7450:dialogueText","source_sha256":"8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55","translation":"O, nie mam nic przeciwko."}
+{"id":"sharedassets0.assets:3732:dialogueText","source_sha256":"f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a","translation":"Super. Przydała mi się przerwa. <page>\n...Do tej pory cię tu nie widziałam. Jesteś nowy w mieście? "}
+{"id":"sharedassets0.assets:1266:dialogueText","source_sha256":"337b8ad7e0a613580eb476c6d45305630f97b0432014978daf979c8ad11b20b2","translation":"Hmm... dobra. Twoja strata, złotko."}
+{"id":"sharedassets0.assets:10505:dialogueText","source_sha256":"0badbb1d593d84b9eae20cd69e17a7515993d3e8b3b7bca152b71ed4f67ed87e","translation":"<hide=summer><position=center,0><override=none>Zostawia cię w spokoju, żebyś dokończył posiłek."}
+{"id":"sharedassets0.assets:6659:dialogueText","source_sha256":"ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba","translation":"Nie, mieszkam tu od jakiegoś czasu. Tylko pracę w okolicy dopiero zacząłem. W TGI. "}
+{"id":"sharedassets0.assets:4698:dialogueText","source_sha256":"b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0","translation":"To to laboratorium, prawda? Gotujecie tam dragi czy coś?"}
+{"id":"sharedassets0.assets:4698:choices[0].choiceText","source_sha256":"3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b","translation":"Odpowiedz poważnie"}
+{"id":"sharedassets0.assets:4698:choices[1].choiceText","source_sha256":"2099dd4a8e9f919c0eb782c7fd6340855b29ee0bcb1b7e34b3f97754c703978f","translation":"Podchwyć żart"}

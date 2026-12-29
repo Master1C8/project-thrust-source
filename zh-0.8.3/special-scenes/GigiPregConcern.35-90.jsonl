@@ -1,0 +1,31 @@
+{"id":"sharedassets0.assets:1931:dialogueText","source_sha256":"0f9f25b9c2dbcef9761715f8fcb0abad37cf0b3c6663d2d9f011a7701cb98c7a","translation":"她摇摇头，嘴唇扭曲，紧闭着双眼，像是要把痛苦的往事挡在外面。"}
+{"id":"sharedassets0.assets:8913:dialogueText","source_sha256":"8a77505ff03d8fb8e50bf48b58f371199376f9ec95e18ea2c42b4c6cd1997a97","translation":"她努力想说出口，看得你心都碎了。你从没见过她这么难过，也从没见她这样哭过。<page>\n但你还是忍住没打断她，让她把心里的话都说出来。"}
+{"id":"sharedassets0.assets:9971:dialogueText","source_sha256":"d111bf6a4ca2a93b1926bb15de6ef98c651d0b855b96257b763e767438610a8f","translation":"后来他走了……也算是我把他赶走的……说实话，两样都有吧……<page>\n……现在……现在我生不了孩子了。"}
+{"id":"sharedassets0.assets:1422:dialogueText","source_sha256":"db0236e4f31f46bfade44147a8afa1f5f924e8637229d4293abc32122cfa2dd5","translation":"她紧闭双眼，难受得双腿一软，踉跄了一下，被你扶住了。<page>\n她一边抽泣，一边大口吸气。"}
+{"id":"sharedassets0.assets:10087:dialogueText","source_sha256":"a4080b4501dd45c508f54cd920bcef1b6ec3be53fd0e11e10d484d1abcc595bd","translation":"这不是你的错，吉吉。"}
+{"id":"sharedassets0.assets:3285:dialogueText","source_sha256":"d2dbea328e87790d8ebe2c1a3bfd82ac42242c6093fcc7d268995aa0e4fb2057","translation":"<i>是我把他逼走的！</i>"}
+{"id":"sharedassets0.assets:3767:dialogueText","source_sha256":"78c2164c7fc9a9248ff43ff63592a8c0db9c5a34f99904ba834c00f04954849e","translation":"不，是他自己走的。<page>\n他要真是个好男人，无论如何都会留下来陪着你。"}
+{"id":"sharedassets0.assets:8127:dialogueText","source_sha256":"2876cad74f07711fdf5c2f9d8d13e80f0376ab99f324c0296573624832e75e9a","translation":"她又哭了好一会儿。你安慰着她，陪她把压了十年的委屈都哭了出来。<page>\n过了一阵，她平静下来，又用手帕擦了擦脸，抬头看进你的眼睛。<page>\n你被那双水蓝的眼睛吸引，两个人不由自主地吻在一起。<page>\n这个吻温柔而坦诚，没有你熟悉的情欲和玩笑。<page>\n她把头靠在你头上，两个人在屋里轻轻摇晃。<page>\n这一刻，世上只剩下你们俩。"}
+{"id":"sharedassets0.assets:10202:dialogueText","source_sha256":"bcfb7d406cf54c603ef4c39b06c7728057a7ef464bb439a29093e82a8dc55f19","translation":"……刚才那样，真不好意思。"}
+{"id":"sharedassets0.assets:9852:dialogueText","source_sha256":"9271d0f90cb7c4764076227ab8d8d500ed7fa81ee3eb4be2568395cb698a8744","translation":"你没什么好道歉的……<page>\n我会想出办法的。"}
+{"id":"sharedassets0.assets:1162:dialogueText","source_sha256":"a9cc838206140e099590fe02f41828581cb25558354b731f189257b913d5b2b5","translation":"想办法？"}
+{"id":"sharedassets0.assets:7392:dialogueText","source_sha256":"a5e4b261c4eacb22ac3bfb838a12b244494c5d9a8e6ff2dc9531be5feaa16da5","translation":"她不解地退开了一点。"}
+{"id":"sharedassets0.assets:1730:dialogueText","source_sha256":"3d3eb3effbc07fcdc4fa3559633e3b4fc76467203d76884d3a1609c78280c5ee","translation":"亲爱的，这事没什么可补救的，我就是生不了—— <autoadvance>"}
+{"id":"sharedassets0.assets:10076:dialogueText","source_sha256":"45b2aa828273c94be31b37b961436f80bb9cba94268547b065c69952cd7e3387","translation":"你能的……我知道肯定有办法。<page>\n让我去找几个认识的人问问。"}
+{"id":"sharedassets0.assets:10618:dialogueText","source_sha256":"8017dccdb1fb3b5dd729586986897a1652d0b0b6cf1849f7c283d0106070035f","translation":"你不是认真的吧，亲爱的……你<i>是</i>认真的吗？"}
+{"id":"sharedassets0.assets:7439:dialogueText","source_sha256":"af3fbda8e6222d9cf0c66c05538060bcfd7bd6267a38810831ee649e8379527d","translation":"嘿，我<i>好歹</i>是个遗传学家。<page>\n我肯定能查到一种靠谱的促育剂，也许是从研究论文里找，或者问问 TGI 的同事。"}
+{"id":"sharedassets0.assets:4085:dialogueText","source_sha256":"f127d4b1fac6dea7044ed0fa90f82826885f296de44e3092949ad75dcd93e73d","translation":"你肯……为了我去做这些？这样咱们就能……<page>\n<i>……一起生个孩子？</i>"}
+{"id":"sharedassets0.assets:8071:choices[0].choiceText","source_sha256":"dda54f33b61b041e2a6559ab11d55474dc5d59e806cdf63bed5ce0ada6d0e8bc","translation":"说出口"}
+{"id":"sharedassets0.assets:8071:choices[1].choiceText","source_sha256":"265ae69f63cf80c1f02447a2792dd355450a259f7d3c6ae8d0c14d315743f015","translation":"不说出口"}
+{"id":"sharedassets0.assets:8071:dialogueText","source_sha256":"a4ef0f2cb184600ff02f8a37d439a571dc699c03f058596f51a2b893e20931f1","translation":"当然……"}
+{"id":"sharedassets0.assets:8172:dialogueText","source_sha256":"387945ca2b69c0478a689ab3673b57b46753ae6cfbe962b6b6a2e3af3d2dd876","translation":"我爱你。"}
+{"id":"sharedassets0.assets:3058:dialogueText","source_sha256":"43b866e904110908849babf90bd878ec96caa5e66f82c1e60928f6da659ad22b","translation":"我先去查查。<page>\n现在……尽量打起精神来吧。就算要花些时间，我也会陪着你。"}
+{"id":"sharedassets0.assets:2397:dialogueText","source_sha256":"004600994e7a7e3f2d1fd311f501469bc51ba882e70629c5673e7e4242812cf7","translation":"她说到最后几乎是在低语，把从前只敢想想的事真的当成了一份希望。"}
+{"id":"sharedassets0.assets:7997:dialogueText","source_sha256":"1d50960a067b8c8f9132ea5d07f6141305c9c4f884d8cb432fb77c58150c95dc","translation":"……我也爱你。"}
+{"id":"sharedassets0.assets:2625:dialogueText","source_sha256":"0f1e1a77b26b1b57d87980f35affe2509770c5246a819e56e85d784c38a24181","translation":"你们的双唇再度相触，一如刚才那样纯粹而真实。"}
+{"id":"sharedassets0.assets:5880:dialogueText","source_sha256":"c805344906426555db35e66f9851ef7e43cfc075a350a560769960280cac479d","translation":"嗯……<page>\n<ov=none><emotion=talking>好吧，宝贝……我尽量。<page>\n不过一下说了这么多，我想自己缓口气，你不介意吧？"}
+{"id":"sharedassets0.assets:9483:dialogueText","source_sha256":"473ccde280195d098057b902cfc6ffce9175c23b21e7a8e7b92cb975ce7f9509","translation":"你摇摇头，示意不介意。她牵起你的手，把你送到门外。"}
+{"id":"sharedassets0.assets:1762:dialogueText","source_sha256":"85acbb943fa9a424de1c9170bf135a847829d151107cf9fb749b0421f736437d","translation":"谢谢你来看我，亲爱的。这些话终于说出来了。"}
+{"id":"sharedassets0.assets:6171:dialogueText","source_sha256":"c3ddc1d89808a239a9b5f34eb5029c9708200a5b0ef2364fa84fc5fcb8b3bf38","translation":"随时都可以，吉吉。有消息我就来告诉你。"}
+{"id":"sharedassets0.assets:10186:dialogueText","source_sha256":"559793c999ad73561804cfb3c061d5b6199e7f1085f5682c032fb941b60d172d","translation":"<hide=gigi>她点点头，关门前朝你微微一笑，眼里有了几分希望。"}
+{"id":"sharedassets0.assets:6823:dialogueText","source_sha256":"9461daf6183b5af586d3160c5db9ce0229a3733a25ce1081e240a84f5761d810","translation":"嗯，有办法。我还认识一个人，之前也很难怀上……那个办法对你也可能管用。<page>\n让我去找认识的人问问。"}

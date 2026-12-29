@@ -1,0 +1,62 @@
+{"id":"sharedassets0.assets:970:dialogueText","source_sha256":"2a886f341a1b8624ab2bae4bc28572e84742d94ce3ff3f2bbd52b58c360eff53","translation":"<emotion=talking>어이, (you)."}
+{"id":"sharedassets0.assets:1382:dialogueText","source_sha256":"3e5d278e6abb6a4aabac9f40e4d66aab7a88df7759452dbc5dd4f93d6d3bec04","translation":"거하게 먹을 준비됐어?"}
+{"id":"sharedassets0.assets:1382:choices[0].choiceText","source_sha256":"7b999e621945fe90362830e034ba335b52e762fe6c7f11c47eea545c9213c3e4","translation":"응!"}
+{"id":"sharedassets0.assets:1382:choices[1].choiceText","source_sha256":"60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061","translation":"다시 생각해 보니…"}
+{"id":"sharedassets0.assets:6285:dialogueText","source_sha256":"e1bf55b19d116cdf45d6bfdf6863940d03d32be86ea405fbc5b4fb096175e3a1","translation":"당연하지!<page>\n근데 여기 잘 몰라서, 혹시 먹어 볼 만한 버거 있어?"}
+{"id":"sharedassets0.assets:6686:dialogueText","source_sha256":"51c5b16a6ce64ab64014febb79a9bdae42df7bb15108b6ac5fe5220ef26e2a33","translation":"으음, 넌 히코리 버번 블래스터 좋아할 것 같아.<page>\n\"혀끝에서 폭발하는 맛!\" 하하!"}
+{"id":"sharedassets0.assets:6686:choices[0].choiceText","source_sha256":"6484efbaed2115efe5bdab6bbb55bec9ff7a9f624e1362f1289f5f759a94ca39","translation":"맛있겠다고 하기"}
+{"id":"sharedassets0.assets:6686:choices[1].choiceText","source_sha256":"580f4474021dc417f0c168f347d95acb1534002adf3fce59c5d735bfdba6b327","translation":"별로 같다고 하기"}
+{"id":"sharedassets0.assets:6976:dialogueText","source_sha256":"1e7125d3a53ed0070547b755a6bdbb4f84731bda1047d5ff83e887c4218ef367","translation":"과연 탁월한 선택이군."}
+{"id":"sharedassets0.assets:5254:dialogueText","source_sha256":"c1297461f90e1192acee5c4cc0d0c3fb24275d425f29ff0af185152cd66ee522","translation":"<i>우웩…</i>"}
+{"id":"sharedassets0.assets:7207:dialogueText","source_sha256":"72d50ab80ef2de569d281d8838a6f21418f2509752c0b3476d14822e1a6bd41e","translation":"어… 그래, 친구, 그럼 좋을 대로 골라?<page>\n난 뭐랄까… 자리부터 잡을게, 알았지?<page>\n그래도 내 건 하나 시켜. 네 입맛은 별로일지 몰라도 난 아니니까."}
+{"id":"sharedassets0.assets:3115:dialogueText","source_sha256":"75def92c1b9d0d8741ca35ea52c904daddb87380a40e0e42796d933387cf9de3","translation":"그래, 주문하고 갈게."}
+{"id":"sharedassets0.assets:7146:dialogueText","source_sha256":"bf997de3b44a856277569d6ce3ffbc91ddb163985cf0dfc81ef06ba1ddd27bba","translation":"<i>좋오아!</i><page>\n나도 하나 시켜 줘!<page>\n난 자리 잡아 둘 테니까 주문하고 와."}
+{"id":"sharedassets0.assets:2612:dialogueText","source_sha256":"175cf4027092ecffdc17e9ee408b39d1ae505a8965105dd908107c94960a3c66","translation":"알았어, 금방 갈게."}
+{"id":"sharedassets0.assets:3347:dialogueText","source_sha256":"6815d9888c81a47e7f44978bf9e659bca8fffdbf533e797d52f61f8215d8d7fd","translation":"<hide=summer>매점으로 가서 음식을 주문한다. <page>\n잠시 뒤 음식이 준비되면 알 수 있도록 테이블에 가져갈 작은 진동벨을 준다."}
+{"id":"sharedassets0.assets:3347:choices[0].choiceText","source_sha256":"93721e0afac69150c08a615dedbf7e81c2c8690d7409df0c46a51ba170a69792","translation":"서머가 있는 자리로 가기"}
+{"id":"sharedassets0.assets:3347:choices[1].choiceText","source_sha256":"6d17daa914b37b293eb9462580d21714b989e7546fb7414c4a6e5fae2c2ab275","translation":"여기서 기다리기"}
+{"id":"sharedassets0.assets:1190:dialogueText","source_sha256":"e39c7bead4c900a6c3c8addecd4f159a2739ec6e5ec6e269bad0f84868b96235","translation":"서머가 앉아 있는 곳으로 가서 맞은편 자리에 앉는다."}
+{"id":"sharedassets0.assets:1959:dialogueText","source_sha256":"538a781834188ffeac284d666e99e17033abd84b2cdc150c5e1d7c961eab0c07","translation":"잠시 기다리자 음식이 나온다. 직원이 두 사람 몫을 건네준다."}
+{"id":"sharedassets0.assets:6427:dialogueText","source_sha256":"f3502a28e19315090730eac36d1b1838a1db7fcdfb3d6755bce0212535be8f1d","translation":"음식을 들고 테이블에 돌아오자 서머가 자기 몫을 보고 감탄한다."}
+{"id":"sharedassets0.assets:2610:dialogueText","source_sha256":"316a83b2fc252953641daf71b6ce03b26a1e7889b3365d63f39ade96e5ee93d8","translation":"또 햇볕 쬐러 왔네. 반가워, 무슨 일이야?"}
+{"id":"sharedassets0.assets:3705:dialogueText","source_sha256":"93248addbd691df11b8db00d76e684afde376dc0a18666bfc953f372470e7e9d","translation":"뭐 좀 먹을래?"}
+{"id":"sharedassets0.assets:5738:dialogueText","source_sha256":"2c62e52b597715578cb5f6ae4a6c761c40b848d47087f45f4790d1bdd048f3ef","translation":"날씨 괜찮아 보이는데 서핑할래?"}
+{"id":"sharedassets0.assets:6715:dialogueText","source_sha256":"72c0e0e13e4a1585fbde130e03a37fef513857dc5d3f67cb39306125faa5b029","translation":"좋은 생각이네, 친구.<page>\n나는 지난번이랑 같은 걸로. 주문해, 난 자리 잡고 있을게."}
+{"id":"sharedassets0.assets:5371:dialogueText","source_sha256":"53663c903c411f1a642f5a631f240d417eb6fa294549a300ec43278034980df6","translation":"씨이이, 완전 좋지, 친구.<page>\n거치대에서 보드 하나 챙겨서 물가로 와."}
+{"id":"sharedassets0.assets:3350:dialogueText","source_sha256":"744906aa127019cf498a70c3ca402bc836926904b628b9ae90e1fc07f76ad643","translation":"좋지, 친구, 근데, 어…<page>\n정말 해도 되겠어?<page>\n총에 맞았다고 했던가… 어쨌든 그런 말 했던 것 같은데.<page>\n파도를 감당할 수 있겠어?"}
+{"id":"sharedassets0.assets:2935:dialogueText","source_sha256":"f36edf95371e94cadc099d2678d4426884332ccb6f6b49b3fbe54b28e7542fcc","translation":"흠, 맞는 말이네.<page>\n그래, 보드 올라타기 전에 개인 트레이너랑 운동을 조금 더 하는 게 좋겠어.<page>\n다음에 할까?"}
+{"id":"sharedassets0.assets:4407:dialogueText","source_sha256":"a5a81a432309d884b72d15c3ba79467214a7280a41c53aed4b42b2cd0c0532a0","translation":"그럼, 친구. 난 여기 있을 테니까."}
+{"id":"sharedassets0.assets:9660:dialogueText","source_sha256":"ecb78959f333c0336b309db551830a33306b5bea12a6b3e97638ea500a6ed7f5","translation":"돌아왔네, 친구. 분위기 마음에 들어?"}
+{"id":"sharedassets0.assets:9660:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"응"}
+{"id":"sharedassets0.assets:9660:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니"}
+{"id":"sharedassets0.assets:8515:dialogueText","source_sha256":"e0124b3a8da656a358d9bcc9ea98a05ee3201f9ab753e14b34f0d803857bd053","translation":"응, 정말 좋아. 그러니까…<page>\n해변을 누가 싫어하겠어?"}
+{"id":"sharedassets0.assets:3403:dialogueText","source_sha256":"5375973761ed2ee57cc7cade3f6b5fcd31b2cd184b4b36dfe0d46e416efadf9a","translation":"음, 모르겠네.<page>\n여기는 모래가 너무 많아.<page>\n거칠고 까끌까끌한 데다 어디에나 들어간다고."}
+{"id":"sharedassets0.assets:1010:dialogueText","source_sha256":"fe36d174bee8b2e2cba6c895b3cf05d24a279a0f668f4373b9d755268cbbb0d6","translation":"내 말이! 그런데 또 몰라, 그런 거에 까다로운 사람도 있거든.<page>\n해변이랑 안 맞는 사람은 나하고도 안 맞아."}
+{"id":"sharedassets0.assets:10962:dialogueText","source_sha256":"5e7c3319bec6eff688302af33d8d84f9881666277e0e88fb93ab6c18418ef605","translation":"진심이야, 친구? <i>그렇게</i>까지 나쁘진 않잖아.<page>\n무슨 영화에 나오는 악당처럼 말하네. "}
+{"id":"sharedassets0.assets:5882:dialogueText","source_sha256":"50550e7f2fb5c072b0b6b3f837570c1d0a99a82834bf2e401fd0783f7fbf2384","translation":"아, 뭐, 그게…"}
+{"id":"sharedassets0.assets:10696:dialogueText","source_sha256":"e2b57db8e27297ce560f525aff93f18f9bd8ab52915a71f019a6916652fb571a","translation":"여기는 얼마나 자주 와?"}
+{"id":"sharedassets0.assets:1940:dialogueText","source_sha256":"3005ff140806468d1e696485f4b798e5f9c18833928e7b646831a36034022d91","translation":"아, 맨날.<page>\n나 여기 그냥 산다고 보면 돼, 친구.<page>\n일하거나 자지 않을 때는 해변에서 놀거든.<page>\n날씨가 진짜 험악하지 않은 이상 여기 와서 놀지."}
+{"id":"sharedassets0.assets:5089:dialogueText","source_sha256":"b75ea38c3decf025fbe0ddfb2a54c6152b8f94bb069573f51299c29b6a6fa945","translation":"음식이 나왔다는 진동벨이 울리자 벌떡 일어나 가지러 간다."}
+{"id":"sharedassets0.assets:4475:dialogueText","source_sha256":"2aa5d3629f1e0f686b81b48df5793284d2aa4841cf721e02809186477a5e739f","translation":"세상에, 친구, 진짜 배고팠나 봐!"}
+{"id":"sharedassets0.assets:6261:dialogueText","source_sha256":"edd32f2778a42506350e7657885d1f4765dfbd7bfaec6cffc7ae1f3da8bbb819","translation":"헤, 그냥 너 안 기다리게 하려고."}
+{"id":"sharedassets0.assets:8122:dialogueText","source_sha256":"44dae253fba6ce55b5b5a6c469d02873a0589b9cb854d830c705be9ec0bef85c","translation":"하하, 알았어, 친구. 그렇게 움직이다 다치지만 마. "}
+{"id":"sharedassets0.assets:8222:dialogueText","source_sha256":"04503a3aceafba9ab1263574d6ac55f4c7e817ab52ae96aa066f4ff12fe3cf3d","translation":"오오오! 친구, 엄청 맛있겠다!<page>\n고마워!"}
+{"id":"sharedassets0.assets:6599:dialogueText","source_sha256":"f23a2eddd728a5796f21dac6c8b6b3feaf46b732cfc993336240a29380b0e5e2","translation":"헤, 괜찮아, 내가 만든 것도 아닌데."}
+{"id":"sharedassets0.assets:9368:dialogueText","source_sha256":"2890a9869a48c60a1ebc0059710dbb9eaf533145ea5558876d16947d1e492007","translation":"아니지, 네가 먹을 걸 가져왔잖아. 그럼 무조건 점수 땄어. "}
+{"id":"sharedassets0.assets:6281:dialogueText","source_sha256":"f9cf1ff20fad720e7821d962a25d4ef79b2eeec067d5b0224331ede84038eb80","translation":"서머가 버거를 베어 문다. 몇 입 먹고 나서야 전에는 못 봤던 무언가가 눈에 띈다.<page>\n머리카락이 얼굴에서 비켜나며 서머의 눈이 힐끗 보인다. 눈앞의 맛있는 음식에 꽂힌, 홀릴 듯한 보라색 수정 같은 눈이다.<page>\n전혀 다른 색일 거라고 생각했던 터라, 뜻밖의 선명한 색에 눈길을 빼앗긴다."}
+{"id":"sharedassets0.assets:6281:choices[0].choiceText","source_sha256":"0e8b360b5ab7857494dc9b3c17c75c1af02aa94501954ddaba1c1012d315a018","translation":"눈이 예쁘다고 말하기"}
+{"id":"sharedassets0.assets:6281:choices[1].choiceText","source_sha256":"86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b","translation":"모르는 척하기"}
+{"id":"sharedassets0.assets:3660:dialogueText","source_sha256":"8336d823023fb7241146624a8adc96457bc51e607c61f83658e6319f5fcfad19","translation":"아, 와… 서머, 너 눈이 정말 예쁘다. 그동안 제대로 못 봤는데… <i>와!</i>"}
+{"id":"sharedassets0.assets:8407:dialogueText","source_sha256":"47f6eab91bf918f01c183221d6c37d8d5bed8e659c7f95cdb0cb0ea2de1d72cb","translation":"굳이 얘기를 꺼내지 않기로 한다."}
+{"id":"sharedassets0.assets:2959:dialogueText","source_sha256":"218d56ade72fac0170afe929f6645f4904bbe8452936f09aea8a352c33c6dae2","translation":"서머가 버거를 세게 베어 물자 육즙과 소스가 탁자에 튄다. 그러고는 당신 쪽으로 시선을 고정한다."}
+{"id":"sharedassets0.assets:7717:dialogueText","source_sha256":"a38e4380c7036332f56877b92d93edc3950f5249b50182603e97aa6b0ff44e68","translation":"으응?"}
+{"id":"sharedassets0.assets:10946:dialogueText","source_sha256":"fe39b5d599a1392cbe4e79d72d5e80da4c456c7b0574e4a7df15dc4e8c763b93","translation":"서머가 입안 가득 음식을 넣고 열심히 씹는 걸 보니, 처음에 한 말을 들었는지 모르겠다. "}
+{"id":"sharedassets0.assets:5022:dialogueText","source_sha256":"ae7faa43b605962b1bad5c80f1ef9911a4e4b8605152cd2b6ea55ab25cf69475","translation":"이제야 네 눈이 보인다고. 색이 정말 좋아."}
+{"id":"sharedassets0.assets:4109:dialogueText","source_sha256":"493080395eb7936ff91adf37dc817df228f9ed545977463b7edaa7087065d779","translation":"서머가 음식을 내려놓고 쑥스러운 듯 다시 눈을 가린다. 서머가 저렇게 나올 거라고는 전혀 예상하지 못했다."}
+{"id":"sharedassets0.assets:1661:dialogueText","source_sha256":"703ccd9c8e02214792e474d51c5ff8776b094b8a261d8118c08f032b693f64f1","translation":"어… 고, 고마워.<page>\n나, 어… 별로…"}
+{"id":"sharedassets0.assets:1661:choices[0].choiceText","source_sha256":"30d9f4484072e303f47fa93eccf91757845b608f54c6d063cc4a16a6a6ff98eb","translation":"이유를 묻기"}
+{"id":"sharedassets0.assets:1661:choices[1].choiceText","source_sha256":"86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b","translation":"더 묻지 않기"}
+{"id":"sharedassets0.assets:3037:dialogueText","source_sha256":"4b0806f07b2ad107b605b6f5ffb9ddc169c3b575456de64e1cc743ebd079816d","translation":"뭘 별로…?"}
+{"id":"sharedassets0.assets:8523:dialogueText","source_sha256":"cfd86eecc2e83be7822551aa4174cf739424319ec8f1e297215085140fc4a929","translation":"아, 그래…"}
+{"id":"sharedassets0.assets:3011:dialogueText","source_sha256":"8a8b97991b11cae0517b3c421262d925613ab5172d9743ca3d9106d1bd7c7546","translation":"눈을 내보이기 싫어…<page>\n그냥… 내 눈이 좀 싫거든.<page>\n딱히 이 얘기는 하고 싶지 않아."}
+{"id":"sharedassets0.assets:1973:dialogueText","source_sha256":"795659c21584e4dfb7c40b4b0a1789b8b6bd295df31dcd71dbb3402a6a6abeab","translation":"아, 알겠어. 그럼, 완전히 이해해.<page>\n그럼, 어…"}

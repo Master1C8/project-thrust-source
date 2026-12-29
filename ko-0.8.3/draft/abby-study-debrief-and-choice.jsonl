@@ -1,0 +1,27 @@
+{"id":"sharedassets0.assets:8671:dialogueText","source_sha256":"d8227bdb8cadec081cca562d0b737f28b063d2def07859e8f2a2457a801e0732","translation":"저기… 애비는 어때요?"}
+{"id":"sharedassets0.assets:2685:dialogueText","source_sha256":"c7cbaae0b644a7d70c0f437f07c6fdd6529d284f219e1ec06b499de087e500d6","translation":"음, 괜찮아요.<page>\n그래도 당신이 나간 뒤에 몇 분이나 지나서야 말이 통했어요.<page>\n(you), 당신이 애비를 그렇게 만든 거예요… 방금 대체… <i>뭐였어요?</i>"}
+{"id":"sharedassets0.assets:2801:dialogueText","source_sha256":"e5b13c0bd98ae7cb25847c58b49cac1dccf9faa1ced3c7aaec2d337bd395533f","translation":"저… 저도 모르겠어요. 그냥…<page>\n애비와 아기를 만든다는 생각을 하니까 그냥… <i>정신이 나갔어요.</i><page>\n몸이 저절로 움직이더라고요."}
+{"id":"sharedassets0.assets:9825:dialogueText","source_sha256":"ebfef7f439b2b09b29971bfd9950e4ca0a1b6f8b78d18c51e794fda7c4eb2e53","translation":"그럼 당신도 의식을 잃었다고요??"}
+{"id":"sharedassets0.assets:2706:dialogueText","source_sha256":"0db6b11f1fd72afed934462166d2c49e97d24afc76c0fd92a3eba8fa05f98689","translation":"아뇨… 그런 건 아니에요. 그냥…<page>\n어… ‘맡은 일을 하는’ 것 외에는 아무것도 신경 쓰이지 않았어요."}
+{"id":"sharedassets0.assets:3605:dialogueText","source_sha256":"d7a797d0bff221c6396eb8d8988a9015ae6b547fbc3668d9aa54964190c8d12d","translation":"브리짓이 주의 깊게 너를 본다. 잠시 후 브리짓의 시선이 네 몸을 위아래로 훑는 게 느껴진다."}
+{"id":"sharedassets0.assets:9868:dialogueText","source_sha256":"b2d125a4689989d2a05eab6b80b785be1bb6d40f0f5267384f4cf27056fceab2","translation":"<i>*흠흠*</i> 자, 애비는 이제 괜찮고 검진을 받겠다고 약속했어요.<page>\n그리고, 어… 당신을 다시 봐도 되냐고 물었어요.<page>\n당신한테 물어봐야 한다고는 했는데…"}
+{"id":"sharedassets0.assets:3102:dialogueText","source_sha256":"dd88a3e8e6c32ee86f58b823781b5bb8d8d53e6d34d7d513201294a04e2e9744","translation":"왜요? 질투해요?"}
+{"id":"sharedassets0.assets:1785:choices[0].choiceText","source_sha256":"87d1208b9859efab3acd8bb05f05d0f316fbcc132b12eecc8ae41ce11574b16f","translation":"같이하자고 제안하기"}
+{"id":"sharedassets0.assets:1785:choices[1].choiceText","source_sha256":"bc1004406cf915f545a2e261b1f84f3576686e07906211231a2115b28cc2ae0c","translation":"이해한다고 하기"}
+{"id":"sharedassets0.assets:1785:dialogueText","source_sha256":"b8a9ca60be4a8437980808dfa6e2fa9d99e851243b0e004792d4ebcf0f582c67","translation":"(you), 그러는 거 불공평해요…<page>\n계속 당신이 이 여자들한테 원하는 걸 주는 모습을 봐야 하잖아요…<page>\n당신이 그 사람들을 정신없이 몰아붙이는 걸요…"}
+{"id":"sharedassets0.assets:3635:dialogueText","source_sha256":"1a7d191a5c128a8f394da476fba3875687f4dfbba3c4554ef269b5f7d9826a74","translation":"그래도 제가… 브리짓한테도 그렇게 해 줄 수 있는데요…<page>\n비밀로 해도 되고요."}
+{"id":"sharedassets0.assets:7905:dialogueText","source_sha256":"38bbc2d3f8503e0518cdcef43a30f8626226035c7fbf9d3f8f4282c3c0db2f58","translation":"…하지만 그러면 프로젝트가 물거품이 될 테니 그럴 수 없겠죠."}
+{"id":"sharedassets0.assets:2178:dialogueText","source_sha256":"2070a2a5c2b243322373d0b081b4998bc5fddca9c64990852ec873fb1432fa73","translation":"그러면 저야 너무 좋지만… 안 돼요.<page>\n제가 임신하면 사람들이 따지기 시작할 거예요.<page>\n저도 그냥 동료 중 한 명이라면 괜찮겠지만… 저는 공정해야 하는 자리에 있으니까요.<page>"}
+{"id":"sharedassets0.assets:9351:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"다시 만나고 싶다고 하기"}
+{"id":"sharedassets0.assets:9351:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"다시 만날 생각 없다고 하기"}
+{"id":"sharedassets0.assets:9351:dialogueText","source_sha256":"f46cb60c5ccb0368248bbf40745ad945b55dacf6c91ee254eb895094b38aca38","translation":"변명은 됐어요.<page>\n이제… 솔직하게 말해 줘요…<page>\n애비를 다시 만나고 싶어요?"}
+{"id":"sharedassets0.assets:6381:dialogueText","source_sha256":"2b43cfb0720fd86c1f1f033033b672d7e717899245abeb5c073e450a3a8f4df6","translation":"저… 솔직히 말하면, 네.<page>\n아주 아름다웠어요.<page>\n브리짓도 소중하지만…<page>\n우리가 함께할 수 없다면… "}
+{"id":"sharedassets0.assets:5308:dialogueText","source_sha256":"9c0acc2b0443113d3455c90b5732ea9c0da3f791de813321555566d145cab099","translation":"저… 아뇨. 프로젝트 때문에 하는 것뿐이에요.<page>\n애비는 정말 좋은 사람이지만… 지금 제 마음에서 첫 번째인 여자가 따로 있어요."}
+{"id":"sharedassets0.assets:8391:dialogueText","source_sha256":"13a1a0ebbcaf49467cc569c09e9adf4bd12484eb03625d45ec432de8b04e0af2","translation":"<ov=none><emotion=talking>하, 알겠어요, 말은 참 번지르르하네요. 진정해요."}
+{"id":"sharedassets0.assets:1870:dialogueText","source_sha256":"689bea8b35a452ea897a1cc84326984a51dab68bdda67869ed46890e20dd66bd","translation":"아, 괜찮아요.<page>\n당신 마음에 여자가 한 명 더 있어도… 그렇게 신경 쓰이진 않아요…<page>\n내 자리가 있기만 하면 돼요."}
+{"id":"sharedassets0.assets:7070:dialogueText","source_sha256":"9713d22c99e9dbec6c7f21f9831e6a00ec4482880f59eacea830679f2e3127b7","translation":"오늘도 수고했어요.<page>\n지금은 그냥 편히 쉬고 몸을 추슬러요."}
+{"id":"sharedassets0.assets:1167:dialogueText","source_sha256":"7493d637d481198494def9ad076ff41b0d87e27ace49bb96ad637cc6252e8c28","translation":"고개를 끄덕이자 브리짓이 네 뺨에 짧게 입을 맞추고 일로 돌아간다."}
+{"id":"sharedassets0.assets:8210:dialogueText","source_sha256":"54d98fdb0a7333f101edc2ef2add7894602d845f48ac7aca19324c7c9a08249f","translation":"미안해요, (you). 당신 탓이 아니에요.<page>\n내가 바보같이 직원한테 마음을 줘 버렸잖아요."}
+{"id":"sharedassets0.assets:7849:dialogueText","source_sha256":"2e95602d7233bf6a592d104efb35ec9f41632896889e2d773511a1b25fc67f00","translation":"저기, 브리짓, 그건—<autoadvance>"}
+{"id":"sharedassets0.assets:6727:dialogueText","source_sha256":"bf47ffb1fc9312c7703f9b08368cdbe15b5c8cd5b3b20564eea6881817c28e9d","translation":"쉿!<page>\n그런 말 하지 말아요."}
+{"id":"sharedassets0.assets:4601:dialogueText","source_sha256":"c73c9ca7b440ec297eb25fd7ab1ca5531e2a02f11e33a23d2690d61384b06fae","translation":"브리짓은 조금 속상한 얼굴로 매몰차게 말을 끊는다."}

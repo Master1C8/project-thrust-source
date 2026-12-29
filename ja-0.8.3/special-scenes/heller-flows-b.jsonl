@@ -1,0 +1,37 @@
+{"id":"sharedassets0.assets:6825:dialogueText","source_sha256":"9a34de8f027b81d6331299e6029952828613891f19a860d3fa4efff438dbb2d1","translation":"え？　ブームに？　それは妙ですね。見せてください。"}
+{"id":"sharedassets0.assets:9311:dialogueText","source_sha256":"31243189740867891a5ad0855375a7abb43fd4b5405174951acb599b149c71da","translation":"携帯で写真を見せる。"}
+{"id":"sharedassets0.assets:4501:dialogueText","source_sha256":"1766dc549938790e3d23c9db794dd97ffdac8f51d7d2e0eea0a3d339d923fe49","translation":"うーん……確かに、ちょっと変ですね。<page>\n私の知る限り、あそこは触るなということになってます。表示も出てますし。<page>\n少なくとも調べる価値はありますね。送ってください。鑑定に回します。"}
+{"id":"sharedassets0.assets:1726:dialogueText","source_sha256":"c10c037156053bfe962132f8eb70e273899bcbf44d3db5e8d88a465a07e84d9e","translation":"分かりました。"}
+{"id":"sharedassets0.assets:10425:dialogueText","source_sha256":"215bada9600272423596b2e852aad9752618b4844356f2cd6261e9fd3674ea99","translation":"おや、話せたんですか？<page>\n一筋縄じゃいかない人でしょう？<page>\n私には「連邦の捜査官なんかと話す気はない。家に入れるくらいなら死んだほうがマシだ」と。"}
+{"id":"sharedassets0.assets:3430:dialogueText","source_sha256":"52662e8532d74ef70299e5c7edc7ab031a014eb12d6aa6016fc4cbf8b938e167","translation":"ああ、はい。それより、あの人は何か隠してると思うんです。"}
+{"id":"sharedassets0.assets:7403:dialogueText","source_sha256":"73b870ad823df9b7c641acf11744adb128ac841344e5d55dc89efd419662c5b5","translation":"はは、ベッドの下にへそくりでも？"}
+{"id":"sharedassets0.assets:5783:dialogueText","source_sha256":"187e80612d26672e7352a60ecf69101ba3d40c466ebe04670db517c21dc1de2c","translation":"いや、本気ですよ。<page>\nダニエルズさんと車の話をしてて、破れた工具袋に触れたんです……<page>\n近くまで行って見なきゃ、どうして分かったんです？"}
+{"id":"sharedassets0.assets:9943:dialogueText","source_sha256":"5c56fa13cd04235007f334fb6cf83414f91852cb6204d62a62e3af8bd7c7b031","translation":"うーん……さあ……目がいいとか？"}
+{"id":"sharedassets0.assets:10380:dialogueText","source_sha256":"3a884271e002abd40a708624833543b4856647e22378e1f9cdeca3c621f41225","translation":"あの人の眼鏡、見ました？<page>\n玄関を開けたときなんて、俺を別人と間違えたんですよ。ほんの一、二メートルしか離れてなかったはずなのに。"}
+{"id":"sharedassets0.assets:10504:dialogueText","source_sha256":"4b5e4c7452f0b558ba9a231247cd2b69265ec5afb5a841fc6afb931d6d65fcbb","translation":"何を考えてるんです？"}
+{"id":"sharedassets0.assets:10521:dialogueText","source_sha256":"7c1f3dc838f99c4600104f0b04750e4381713f3d230c5eec39d2d014e752e3b1","translation":"警察をあそこまで家に入れたがらないのは、「何か隠してます」って言ってるようなものですよ……捜索令状は？"}
+{"id":"sharedassets0.assets:3367:dialogueText","source_sha256":"249bf0fda0fd379f57bc5be33aac66a05681c2d225d261c41dea10a9ea474ece","translation":"もし……<page>\n本人に気づかれずに、あなたを中に入れられるとしたら？"}
+{"id":"sharedassets0.assets:8266:dialogueText","source_sha256":"39a1743c70a4b5416f9e818bb4085eed583ca75ae9f8f0eb375d105b8ff43654","translation":"<emotion=standing>……。<page>\n<emotion=talking>絶対にだめです。"}
+{"id":"sharedassets0.assets:8254:dialogueText","source_sha256":"4a85019fa44ab0bc57d7da405241724787ea0c4937d23ef50c354134fc68c387","translation":"ここで手を貸さなかったらデイナがどうするか、念を押したほうがいいですか？"}
+{"id":"sharedassets0.assets:8660:dialogueText","source_sha256":"0573ff3e1b0e0759c400f0ba14ca2bf03a65547666f5351579b93d7d6733496d","translation":"<ov=nervous><i>ゴクリ</i>"}
+{"id":"sharedassets0.assets:9939:dialogueText","source_sha256":"b82db50c1261fa0c9d6375e055902822887d8196275aed5c46acbd0def9db6e0","translation":"それに、マーティンは嫌なやつだ。真相を知りたいなら、隠し事なんかしないでしょう。"}
+{"id":"sharedassets0.assets:10623:dialogueText","source_sha256":"e1edc40cd1d8420e7af1e912c84f3c874d711f43fa1593b7d5147fec5cdd3697","translation":"<ov=none><emotion=talking>分かりました、分かりました……どうするつもりです？"}
+{"id":"sharedassets0.assets:10177:dialogueText","source_sha256":"efd3633c97cde00bb218a88abae0aeb93f3ad99960a7ed52a495b37455aa63cc","translation":"うーん……俺が気を引くので、その隙に中へ。<page>\n何か手掛かりがないか見てきてください……"}
+{"id":"sharedassets0.assets:8132:dialogueText","source_sha256":"2fb4d8b2de700b9543fcf4ada85ea98fec64cdd47b7aaa127a59e9fd13a9ef23","translation":"分かった……分かりましたよ。<page>\nいつやるんです？"}
+{"id":"sharedassets0.assets:8132:choices[0].choiceText","source_sha256":"fe18013d93d22f4f2a70344d30c00fe62d2ef29189ae5d25ccbda81fbd9c92b0","translation":"今すぐ"}
+{"id":"sharedassets0.assets:8132:choices[1].choiceText","source_sha256":"73b6e48a1b552d112502d37a7b7870436efc5ea1de0bca58ccf12d6ae15d3a0c","translation":"後で"}
+{"id":"sharedassets0.assets:10173:dialogueText","source_sha256":"04ecebed4994ca34e7222f3675d0fde7014b9b24c7253b65a77c2001e893d7e9","translation":"今すぐやりましょう。"}
+{"id":"sharedassets0.assets:1889:dialogueText","source_sha256":"b522cbb6463e117a4af9b9eb85d717f4f39fb1393e1900d6572896598622e0fc","translation":"うーん……後で。先に片づけたいことがあります。"}
+{"id":"sharedassets0.assets:4211:dialogueText","source_sha256":"778b7aa1208a5322ccd06f3ed96668a16671e9548c59b7503b0d035a4b83e452","translation":"モースの件、こっちは準備できました。そっちはどうです？"}
+{"id":"sharedassets0.assets:2915:dialogueText","source_sha256":"1e2925306438250a8d891b06d674033b1a813e7099e30b20300ce90556301465","translation":"ああ……ええ、まあ？"}
+{"id":"sharedassets0.assets:8241:dialogueText","source_sha256":"2c33dcef91e066247cc05cc403f99dcf572e5bb8f45656fec462270e689916b6","translation":"よし。"}
+{"id":"sharedassets0.assets:2648:dialogueText","source_sha256":"1fa2ec27cdc7429c032d2632712027d2e3fd7037f4dc31e19840348b6d28ac42","translation":"<i>ふうっ！</i>"}
+{"id":"sharedassets0.assets:9890:dialogueText","source_sha256":"c69d153193d05d0abf690139670260ec72a245199efe29540e0145220837787a","translation":"じゃあ、また後で。"}
+{"id":"sharedassets0.assets:7776:dialogueText","source_sha256":"e7339f3c112ba698a3a784b8a123489922a664a2d04d594c2a0cfdc49de26bdd","translation":"分かりました。"}
+{"id":"sharedassets0.assets:4079:dialogueText","source_sha256":"d472c1c759cf9e7a46be061a2e622a0c495eff67bdf1c18e077b37e6a90451f0","translation":"ああ、もう……やるしかないか……"}
+{"id":"sharedassets0.assets:9987:dialogueText","source_sha256":"0d20135c4d43412379b418870cb8c155a210b2a69025856c45b5f3897d6f2b8c","translation":"ここで待っててください。隙ができたと思ったら入って。"}
+{"id":"sharedassets0.assets:3557:dialogueText","source_sha256":"b630349dee78c836385a7dfc57d3ffb816c7ebf42b956a4e02f6dcdbdf3ec253","translation":"<hide=heller>ヘラーを残してマーティンの玄関に向かう。ノックをし、あの喧嘩腰の男が出てくるのを待つ。<page>\n<show=martin>しばらくして出てきたマーティンは、相変わらず不機嫌そうだ。"}
+{"id":"sharedassets0.assets:10715:dialogueText","source_sha256":"0d2c84bff8ce6c04277b5a71c112fc5fd7e86fe6224cb3aa9805e19f6e0aea24","translation":"誰だ？<page>\nああ……また<i>お前</i>か。何だ？ "}
+{"id":"sharedassets0.assets:7946:dialogueText","source_sha256":"1f3c7522ae8e81943ad854a37ddc194cf31167c77b36f5fb19541851dea363cb","translation":"……ったく！<page>\n時間を取らせるな！"}
+{"id":"sharedassets0.assets:6338:dialogueText","source_sha256":"fa9e1c6e7ea51321ffd296810d2c79fb2f46178f2ce78723b6713b42b5acc524","translation":"<hide=martin>マーティンは家に戻り、勢いよくドアを閉める。"}
+{"id":"sharedassets0.assets:3974:dialogueText","source_sha256":"e5f35f056759da274930bdddcdaa3810a8cb39775d7a877e44c52ae71ef77e8a","translation":"こんにちは、あの……モースさん、ええと……"}

@@ -1,0 +1,10 @@
+{"id":"sharedassets0.assets:6776:dialogueText","source_sha256":"f61fd815256279da40482eecd0bf6410acccb6351b16ca8652e0e8485020428b","translation":"<override=none><emotion=upset><position=right,0><music=none>Ini BENER-BENER OMONG KOSONG!"}
+{"id":"sharedassets0.assets:3976:dialogueText","source_sha256":"b99f5fa02597ba545ca89c3ef336e40c268822b358af9244301679acdda960de","translation":"<call=ShowEmmaM>Sebelum kamu sempat pergi, Emma muncul dengan langkah menghentak dari lorong menuju lab."}
+{"id":"sharedassets0.assets:10138:dialogueText","source_sha256":"d77f6c37ae532e4e76c56656a71981e6736a6bdf80b7babc3dafa6382e304ae6","translation":"Kamu nggak apa-apa? "}
+{"id":"sharedassets0.assets:3222:dialogueText","source_sha256":"cc93767e353419a8b8d059b02a3e405f7086b45c2939303c3208c9a1a69e6273","translation":"JANGAN. <delay=0.5><vfast>ANJING.<delay=0.5> NGOMONG SAMA AKU.<delay=1><position=offleft,1>"}
+{"id":"sharedassets0.assets:1447:dialogueText","source_sha256":"536b72f93312c32c5687fad827ef897c418ce1db8145daee8e307bca4b525d3e","translation":"<call=HideEmma>Tanpa berkata apa-apa lagi, dia mendorong daun pintu ganda dan pergi."}
+{"id":"sharedassets0.assets:2868:dialogueText","source_sha256":"7112e91d4372b1cad46384353e2b1c88a359d6c7d799bce74166af7acc375bdb","translation":"...Buset. Aku belum pernah lihat dia semarah itu!"}
+{"id":"sharedassets0.assets:5657:dialogueText","source_sha256":"8e0185ad61d5d329ceca2cd79babe53b80d9706ab8fb24f4d66d0252566aaf9d","translation":"Aku... mesti pergi."}
+{"id":"sharedassets0.assets:1158:dialogueText","source_sha256":"2f69846a2f07e574fd2f2551175f956cbd151413da04efd72a81736fafb7e989","translation":"...Hati-hati, ya."}
+{"id":"sharedassets0.assets:8976:dialogueText","source_sha256":"4b4f2693ca6cf5e0a457508bd040a75458911fe11efbef2d39b3545c643c0f81","translation":"...Kamu juga."}
+{"id":"sharedassets0.assets:9413:dialogueText","source_sha256":"ddd17d2f2066b00d29958029667bf460efbefbcd227d249ada4a4fab9c4656e7","translation":"<call=HideAllChars><music=none>Kamu berjalan pulang sambil bertanya-tanya apa yang membuat Bridgette mengakhiri jam kerja lebih awal dan apa yang bikin Emma semarah itu."}

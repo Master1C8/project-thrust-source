@@ -1,0 +1,15 @@
+{"id":"sharedassets0.assets:1583:dialogueText","source_sha256":"65df3f5fbc815304a81f2258295efdb88348f2d9a0e45187909e375a8e55c14f","translation":"لا! تبًا!<page>\nأقول فقط إنك مثيرة."}
+{"id":"sharedassets0.assets:1766:dialogueText","source_sha256":"9a7ff87dcea6f5d5b629311afdbba7c4eb44bed412da278d7b117d9eaf20d603","translation":"حسنًا، في الحقيقة كان عندي-<autoadvance>"}
+{"id":"sharedassets0.assets:3768:dialogueText","source_sha256":"87cf5b537dee7097ec6be2e450a0f7a050071400f1e22bafafcd74e805f87d97","translation":"هل تحاول أن تقول إنني لا أستطيع الاحتفاظ برجل؟"}
+{"id":"sharedassets0.assets:3998:dialogueText","source_sha256":"7a6131e6fef1c463d66e09ebebc8a0bcba03cad40eea7878c888b083c5f01814","translation":"أتقول إنني كلبة مجنونة، هاه؟<page>\nهل عليّ أن أوسِعك ضربًا؟"}
+{"id":"sharedassets0.assets:4054:dialogueText","source_sha256":"4fcd81a46a54593391ca93dbdd7f635d0ae49056ae366c3aafc7a9ea4e9d1987","translation":"تنظر إليك مترقّبةً، وتبدو من النوع الذي سيهددك إن لم تجارها.<page>\nومع أنك لا ترضخ لأحد بسهولة، لا تجد سببًا يجعلك ترفض مضاجعتها من حين لآخر دون أي التزامات."}
+{"id":"sharedassets0.assets:6937:dialogueText","source_sha256":"c572e58ed34aba2e30fc000caf344c82571220deae673ea4a2dcaeb57c703ef8","translation":"لماذا تحتاجين إلى المقصورة أصلًا؟<page>\nأراهن أن هناك رجالًا كثيرين سيرضون بإشباعك باستمرار دون أي حرج."}
+{"id":"sharedassets0.assets:7388:dialogueText","source_sha256":"0c32c272207e1d4f0caeeda23eabf30a07eb58f8086852726693f54150c1e8c0","translation":"آه... أجل؟"}
+{"id":"sharedassets0.assets:8397:dialogueText","source_sha256":"09939b92ad06256639538e0c9660dd833d8adffd3c15716cc9738c1327fc5a8e","translation":"ماذا؟ لا... أنا-<autoadvance>"}
+{"id":"sharedassets0.assets:8442:dialogueText","source_sha256":"b4f4f628d378541612303e807398ff579ef9d50ae88ec7e58c6267f7b5e51cb1","translation":"لا يهمني.<page>\nما يهمني هو أن تعود إلى هنا وتثيرني كلما احتجت إلى بلوغ النشوة."}
+{"id":"sharedassets0.assets:9225:dialogueText","source_sha256":"d0121079357422011bf2e6830482cb2c142ff85556e877cce3368dd68f2081c6","translation":"جيد. أنت قطعًا أفضل من زبوني الدائم السابق.<page>\nلو لم يكن سيئًا في المضاجعة إلى هذا الحد، لكسرت صابونة ركبته جزاءً على عدم مجيئه."}
+{"id":"sharedassets0.assets:9225:choices[0].choiceText","source_sha256":"bf4811580e438fad27d074d667bef7c15aac218fd318cad0e4c8f68c3b3d56c8","translation":"لماذا تستخدمين المقصورة؟"}
+{"id":"sharedassets0.assets:9225:choices[1].choiceText","source_sha256":"e319702091a3220c5e890f1ea49dacfc610cd92bb660b481284b7f6570102ec8","translation":"لا تفتح الموضوع"}
+{"id":"sharedassets0.assets:10731:dialogueText","source_sha256":"a550b64a6ca630e770f760ad4f386ac4acfb57f982da28218f6a472a0584fd28","translation":"حسنًا، سأحاول ألا أخيّب ظنك."}
+{"id":"sharedassets0.assets:10741:dialogueText","source_sha256":"b2135424d1c4bcf9535d0308a76cb47ade2a2e346446d2a7609449ddb6119685","translation":"<show=zhara>حين تخرج، تجد زارا في انتظارك."}
+{"id":"sharedassets0.assets:10809:dialogueText","source_sha256":"5f1889af7becc474c15125bf6b118cf6e924abd24b4479530a070f368a58fb85","translation":"<show=zhara>حين تخرج، تجد نفسك وجهًا لوجه مع زارا مجددًا."}

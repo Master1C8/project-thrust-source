@@ -1,0 +1,4 @@
+{"id":"sharedassets0.assets:1238:dialogueText","source_sha256":"3c418889218a9098a6be2079213758054db4f9ad43697bf8ce998ed1aaeccc6c","translation":"จะไปที่ไหน?"}
+{"id":"sharedassets0.assets:1238:choices[0].choiceText","source_sha256":"5d34bf62178146a5d3b06e230018a25e72fd6983425d19d5d0b66e1a95eef279","translation":"แหลมคูเปอร์ (ง่าย)"}
+{"id":"sharedassets0.assets:1238:choices[1].choiceText","source_sha256":"b7ab818c316c1857c9fe86bf42e5092e472abc13b29cdf5dff7d4be4da337022","translation":"หาดเฟียสตา (ปกติ)"}
+{"id":"sharedassets0.assets:1238:choices[2].choiceText","source_sha256":"6302b7730794825a7b372bf4250ecc74f3be8cd01a538a8e83c26e5f6dfd013a","translation":"อ่าวหัวใจสลาย (ยาก)"}

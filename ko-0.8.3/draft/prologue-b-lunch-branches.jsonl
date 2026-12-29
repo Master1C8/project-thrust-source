@@ -1,0 +1,16 @@
+{"id":"sharedassets0.assets:6397:dialogueText","source_sha256":"5bd0fdeeec818ffd429a2b73d561474404c87928d2d1a643bdb3076d8cd20937","translation":"와, 어, 정말 괜찮으세요??"}
+{"id":"sharedassets0.assets:9068:dialogueText","source_sha256":"ec6939748c9ee60323bef9915e434b5bfe58caf00e54109af4a014eba3aedd7b","translation":"물론이죠. 소소한 입사 축하금이라고 생각하세요. 점심 즐겁게 드세요!"}
+{"id":"sharedassets0.assets:3728:dialogueText","source_sha256":"8977063aa10a1b00d05bb2b348da70304c7c5140787c2eeef89d920dfcfcce6d","translation":"아, 그래요? 좋겠네요. 새미, 잘 챙겨 드려요."}
+{"id":"sharedassets0.assets:2366:dialogueText","source_sha256":"566bfabad781137e381584672e65392917374ce58a21b36450e855a412a59d34","translation":"멜이요? 조심하세요. 그 친구 꽤 화끈해요."}
+{"id":"sharedassets0.assets:5835:dialogueText","source_sha256":"e6d364b7c7deeb81ae97cb01b8f1dc50bd2c0b15f037b5e4f7505f074add5518","translation":"네, 네, 사장님!"}
+{"id":"sharedassets0.assets:2624:dialogueText","source_sha256":"817ab5013585d3709066794ec27f3dac9160b9b53a3855700e71983dc84fc1fc","translation":"<call=HideAllChars><music=none>돈을 받아 들고 근처에 밥 먹을 만한 곳이 있는지 찾아본다."}
+{"id":"sharedassets0.assets:9883:dialogueText","source_sha256":"ae1173c59632ca630c558d471bb033548d34f0167c27683db49a08d285828ba1","translation":"최대한 조심해 볼게요."}
+{"id":"sharedassets0.assets:8063:dialogueText","source_sha256":"81c76fb0c7829eaa7f124eea0277d522f44e12a4d4406371c3e43f7a8d8bb3e7","translation":"<call=HideAllChars>멜을 찾으러 로비로 돌아간다."}
+{"id":"sharedassets0.assets:5345:dialogueText","source_sha256":"b44e36024e477d6a494b5c472fa95be7be76509006a96504730fbf5d6b7b7ee4","translation":"<call=HideAllChars><music=none>실험실을 나와 식당으로 향한다."}
+{"id":"sharedassets0.assets:3777:dialogueText","source_sha256":"009795e9c38f837be5461f315232290310e3f67b68123492add2f496b6a73383","translation":"저는 여기서 마무리할 게 있어서요. 거기서 만날까요? "}
+{"id":"sharedassets0.assets:7421:dialogueText","source_sha256":"25958323046edb6cea4b7a0efca7a8d5f0ec425f4ac00a6e4b25cd03849e92a9","translation":"좋아요!"}
+{"id":"sharedassets0.assets:6416:dialogueText","source_sha256":"9ebc5d5829d4ce8efa350fd6cea50b78b74adced4420d999ad6ac625e0fec20b","translation":"<show=mel,center><music=pleasantporridge>접수대 뒤에서 젊은 여성이 불쑥 고개를 내민다."}
+{"id":"sharedassets0.assets:1496:dialogueText","source_sha256":"1b30577592b4ceb813b72f1b8701265e07a1b79030b5f7465a2d02ac7593acac","translation":"무슨 계획이라도 있으세요?"}
+{"id":"sharedassets0.assets:1496:choices[0].choiceText","source_sha256":"3015d791d13408e2b143a1d4127e9d8c3f1ab8057f8610cbe16ea452003e8ba5","translation":"새미와 점심 먹기"}
+{"id":"sharedassets0.assets:1496:choices[1].choiceText","source_sha256":"6e88ac9670a1df56371bf99234110c74494d26907c474880eb441709e21a8dea","translation":"멜과 \"점심\" 먹기"}
+{"id":"sharedassets0.assets:1496:choices[2].choiceText","source_sha256":"69ed7485e45bccc3624602269d11f215972634017ec29c77ecfa05d67cdb1740","translation":"아무 약속 없음"}

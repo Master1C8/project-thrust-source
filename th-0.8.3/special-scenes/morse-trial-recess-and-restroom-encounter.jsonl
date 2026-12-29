@@ -1,0 +1,20 @@
+{"id":"sharedassets0.assets:5238:dialogueText","source_sha256":"ea29d1565c4001f32a21cd1d30558e89a5bb9e7a331d61dcf98129cb351b1abe","translation":"<hide=yates><show=lewis>ขอบคุณครับ คุณเยตส์<page>\nศาลจะพักสักครู่ก่อนเริ่มสืบพยาน คุณเฮล กรุณาเตรียมพยานของคุณให้พร้อมเมื่อกลับมาครับ"}
+{"id":"sharedassets0.assets:1899:choices[0].choiceText","source_sha256":"975d23d9d2a5d0456911ccb2b595abf5f376a59a397f47035a5809b9488e4eef","translation":"ไปห้องน้ำ"}
+{"id":"sharedassets0.assets:1899:choices[1].choiceText","source_sha256":"0292d3af0e0ab628edfe8315867b0b621da94f93d248f9565acd6301f467ce3f","translation":"อยู่แถวนี้"}
+{"id":"sharedassets0.assets:1899:dialogueText","source_sha256":"7dba5003e3ffb21d5ba607d2e33e039ef05028bdbf4f7cc49dfd886767b3944e","translation":"<hide=lewis>ผู้พิพากษาลูอิสเคาะค้อน หลังจากแสดงความเคารพศาลตามธรรมเนียม ทุกคนก็ลุกขึ้นพักกันสักครู่"}
+{"id":"sharedassets0.assets:10494:dialogueText","source_sha256":"678f62f40e288ea9a311f98e2dc182f028ce2b83df221f8990b1589719e92226","translation":"คุณเดินไปห้องน้ำ"}
+{"id":"sharedassets0.assets:2736:dialogueText","source_sha256":"aeb15b78fcf64590974217cca62737dccbed7d06e478de0e313dd35de383f7f3","translation":"ไม่นานผู้คนก็กลับเข้ามาในห้องพิจารณา แล้วการพิจารณาคดีก็ดำเนินต่อแทบจะทันที"}
+{"id":"sharedassets0.assets:3903:choices[0].choiceText","source_sha256":"a1ee129ed7e315e3d741db3d0ba06b955412b74e3a2f2b6e1975bb610d78802b","translation":"ส่งเสียงถาม"}
+{"id":"sharedassets0.assets:3903:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"ออกไป"}
+{"id":"sharedassets0.assets:3903:dialogueText","source_sha256":"7de5c8c08cb8b4303db33023c52ae5309af710ff405df31ce7e65853ab9fc85a","translation":"คุณเดินวนอยู่พักหนึ่งจนพบห้องน้ำที่ใช้ได้ทุกเพศและคนไม่แน่น<page>\nที่นี่มีห้องส้วมอยู่ห้องเดียว โชคดีที่ข้างนอกไม่มีคนอื่นอยู่เลย<page>\nคุณกำลังจะเดินเข้าไปในห้องส้วมก็ได้ยินเสียงครางเบา ๆ ของผู้หญิงดังมาจากข้างใน"}
+{"id":"sharedassets0.assets:4762:dialogueText","source_sha256":"0e821790110c099e4bde43224090a7e47c6702661b84ce00692c6c4a982db824","translation":"เอ่อ <i>มีใครอยู่ไหมครับ?</i>"}
+{"id":"sharedassets0.assets:10329:dialogueText","source_sha256":"64363ea7f70ef98047073d9059622bc3149cccf044b1083929119816df6496b3","translation":"คุณตัดสินใจปล่อยให้คนข้างในได้อยู่ตามลำพัง แล้วออกไปหาห้องน้ำอื่น\n"}
+{"id":"sharedassets0.assets:9083:dialogueText","source_sha256":"7a09ea2e8e51974c50200833cc3398e364c7a071b570d9bd9d25fdeee7a0ed70","translation":"<position=center,jasmine><i>เชี่ย!</i>"}
+{"id":"sharedassets0.assets:6290:dialogueText","source_sha256":"8af19e5958d969ccdb222403fa2f63692a11092133d34f3abfb330b8dfa63bf8","translation":"<show=jasmine>คุณได้ยินเสียงขลุกขลักก่อนที่แจสมีนจะก้าวออกมาจากห้องส้วม"}
+{"id":"sharedassets0.assets:10695:dialogueText","source_sha256":"99c678a618685ac0a98ccd0891c30aa34909ddc1af125e4a9593da929949504d","translation":"<ov=smug>นะ... นี่คุณมา<i>ถ้ำมอง</i>ฝ่ายตรงข้ามสินะ?"}
+{"id":"sharedassets0.assets:9774:dialogueText","source_sha256":"b97d000d6ffd0e72983958d9e6645cc9b8d89a1138f9a93a2ae54feb08edab6d","translation":"...ผมนึกว่าไม่มีคนอยู่ครับ ประตูก็ไม่ได้ล็อก"}
+{"id":"sharedassets0.assets:5480:dialogueText","source_sha256":"15d22f4096d86ea71502f9ebf4f9118164747996d8ee013fbba59680bfc6a82a","translation":"สีหน้าที่ยิ้มเยาะของเธอเริ่มเสียทรง คุณดูออกว่าเธอตั้งตัวไม่ทันเลย"}
+{"id":"sharedassets0.assets:8546:dialogueText","source_sha256":"085fa4d297905efba11c23b95963f6fe96564f64898d6469da6835b878656cb3","translation":"<ov=none><exp=talking><i>*กระแอม*</i>...ค่ะ คือ..."}
+{"id":"sharedassets0.assets:6770:dialogueText","source_sha256":"9d2f697ea3fb0f80ee80f5469008315e8a3060572ac02ccc96d825eeede32582","translation":"เมื่อกี้คุณ... ช่วยตัวเองอยู่เหรอครับ?"}
+{"id":"sharedassets0.assets:6551:dialogueText","source_sha256":"378a645fe9233a1a0f8388dd9d8c454a2a329d1fc14ce71bb9307d79fb9c679b","translation":"<ov=annoyed><i>ชิ</i>... ดูออกง่ายขนาดนั้นเลยเหรอ?"}
+{"id":"sharedassets0.assets:3975:dialogueText","source_sha256":"b5f2372213c177bd35230df896dce56a8fa6a9cfdec40d6d369c94e3fb110467","translation":"เอ่อ ก็ไม่เชิง แต่ผมว่าผมจำเสียงแบบนั้นได้ แล้วก็ เอ่อ... <i>กลิ่น</i>ด้วย"}

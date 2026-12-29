@@ -1,0 +1,21 @@
+{"id":"sharedassets0.assets:1170:dialogueText","source_sha256":"3341bd1852d8e24fa10f26975c57a77d585d3a0fa8153f2f6d89ea8d11cad11e","translation":"اسمع يا (you)..."}
+{"id":"sharedassets0.assets:2622:dialogueText","source_sha256":"f0e88f72fbd9a8639e35727ddcc01b02ce7f0af5f570b56ac9e30f9722108c27","translation":"مـ- أنا-... آه..."}
+{"id":"sharedassets0.assets:2622:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:2622:choices[1].choiceText","source_sha256":"efc11cde701d3a062d722ecaadb63283e6c995ffc8087f4beeee5113f58283b5","translation":"لا (اكذب)"}
+{"id":"sharedassets0.assets:3065:dialogueText","source_sha256":"327696ed6d876d614d11d86aec6ec966a530d3d49397576df55ac2bf6e5ca864","translation":"تنزع المنشفة تمامًا وتدع جسدها ينعم بالبخار.<page>\nالكلمة الوحيدة التي تخطر ببالك الآن هي \"مذهل\"."}
+{"id":"sharedassets0.assets:3228:dialogueText","source_sha256":"cfcfaa7512efdd54bee1f96cf63f8d04d34f39b40750b9de2a8758ebb11b6ca0","translation":"أحقًا؟<page>\nلا أصدقك.<page>\nخصوصًا وأنت تلتهمني بعينيك هكذا الآن."}
+{"id":"sharedassets0.assets:3351:dialogueText","source_sha256":"e91bf04d2d91d6b571cc91f3260cbec226d22faa1048cb5d1c82661601cb3af0","translation":"لـ-لا... لا أحاول أن أنظر إليكِ بهذه الطريقة. أنتِ مدرّبتي... أتفهمين؟"}
+{"id":"sharedassets0.assets:4524:dialogueText","source_sha256":"3fbd6635329826fc91b2f0b22a71cf5392ad764a784a10cf59a9f755129a7b99","translation":"لا تعبس ولا تغضب، لكنها تنهض من جديد."}
+{"id":"sharedassets0.assets:4582:dialogueText","source_sha256":"e036ca4e37adab5f580ab9a1965a83284b79f9d9ecaa20096729b0d3af4d9ed7","translation":"أنا، آه..."}
+{"id":"sharedassets0.assets:4602:dialogueText","source_sha256":"1203083ed27173bd7a0c175d4e7f241d1bb837bb16ed7599a114cfadc0ba6876","translation":"تحاول التركيز على الاسترخاء، لكنها تراقبك وأنت لا تستطيع أن تزيح عينيك عن جسدها."}
+{"id":"sharedassets0.assets:6575:dialogueText","source_sha256":"fdffd635ee775538e346388fadacd4a550fca650dab9693300507bdb7f8b8f0d","translation":"المكان مريح فعلًا، أجل..."}
+{"id":"sharedassets0.assets:7077:dialogueText","source_sha256":"df36ec9aa54821ad1d14a29de5bc723b0b74b8ae7f9c8af55dd5d8bbda1d09c4","translation":"ممم، هكذا أفضل <i>بكثير</i>.<page>\nمناشف هذا المكان ليست كبيرة بما يكفي لي على أي حال."}
+{"id":"sharedassets0.assets:7481:dialogueText","source_sha256":"4960c26f759d1f8162802120e9101a4d45aa64a8efef1638fb3412c40fce61d8","translation":"هاها، أأعجبك ما ترى يا صغير؟<page>\nأتريد أن تلقي نظرة؟"}
+{"id":"sharedassets0.assets:7481:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:7481:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:9039:dialogueText","source_sha256":"649e949ca190a31e7a2685cddfd2a5146b9efdfcaf623f11d8d06d6266ee88c9","translation":"في الواقع، لا. هذا يشتت انتباهي كثيرًا.<page>\nلا أستطيع أن أرتاح وأسترخي بوجودكِ هنا على هذه الحال."}
+{"id":"sharedassets0.assets:9954:dialogueText","source_sha256":"b06a5bd17247c079a2556182ca0fd832f179bbd359ce76dc5078f347286db320","translation":"أقصد... <page>\n...نعم؟"}
+{"id":"sharedassets0.assets:10233:dialogueText","source_sha256":"db95a6f3d7d5f354e0a81cbe90b577a46fd7bd93716e63244ad417fc7537ae49","translation":"تلاحظ أن المنشفة بالكاد تستر قوامها الضخم، فلا تملك إلا أن تختلس النظر إلى ما تكشّف من جسدها حين لا تنتبه إليك.<page>\nلكنك تخطئ وتطيل التحديق قليلًا، فتلتقي عيناها بعينيك."}
+{"id":"sharedassets0.assets:10439:dialogueText","source_sha256":"693289dd52a7f13ceb3dc5fb632a08b8b48979099846b4683eb7ba81f18b1c1b","translation":"حسنًا، فهمت.<page>\nاستمتع بوقتك واسترخِ، اتفقنا؟ سأدعك وشأنك."}
+{"id":"sharedassets0.assets:10701:dialogueText","source_sha256":"5ff7b90f4e2161c0a3866413ab8da186bab090d1cb4abe6974923f397f93c3c7","translation":"<music=ultralounge>هل تريد أن تضاجعني؟"}
+{"id":"sharedassets0.assets:10765:dialogueText","source_sha256":"1032684d93c794bf2aefb35d07bbfcc747f679b4b87e8b1e44526034e2627e43","translation":"نعم؟"}

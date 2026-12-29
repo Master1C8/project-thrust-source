@@ -1,0 +1,21 @@
+{"id":"sharedassets0.assets:10381:dialogueText","source_sha256":"fce46b6a174ce3b18cc88d2f2e1821aae9dcf3110631a073a750b7eabbc008df","translation":"Santai aja. Bilang kalau kamu perlu \"melepas stres\". "}
+{"id":"sharedassets0.assets:3234:dialogueText","source_sha256":"d6b200295bb5c45ddf7ba56cc9b398d83c904fb3febb7083e1a62f8d8921fdcd","translation":"<emotion=nervous>Oh. Oke, eh. Maaf. Ya, sampai nanti. "}
+{"id":"sharedassets0.assets:9032:dialogueText","source_sha256":"651e50e6c19b27cdd68b2e9327e3d3558ff462090752f9961cd08b17cbd15e18","translation":"Yah, sejujurnya, aku sudah agak naksir kamu sejak pertama kali kamu masuk.<page>\n...dan biasanya di sini lumayan membosankan.<page>\nKupikir, sekalian isi waktu sambil seru-seruan. Anggap saja... \"makan siang\"?"}
+{"id":"sharedassets0.assets:9032:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Setuju"}
+{"id":"sharedassets0.assets:9032:choices[1].choiceText","source_sha256":"7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d","translation":"Tolak (Halus)"}
+{"id":"sharedassets0.assets:9032:choices[2].choiceText","source_sha256":"25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472","translation":"Tolak (Tegas)"}
+{"id":"sharedassets0.assets:3799:dialogueText","source_sha256":"8f18e9eb0522238c6beecd968469ac112460a48527c5f603f82f9b2edf575671","translation":"Kamu menimbang ide untuk mesra-mesraan dengan gadis kelinci manis ini setiap hari saat \"makan siang\", dan rasanya nggak ada ruginya.<page>\nLagi pula, bijimu sudah nyeri sekarang, dan bantuan apa pun bakal kamu hargai."}
+{"id":"sharedassets0.assets:5194:dialogueText","source_sha256":"105286b0eaaacccca59150a4277895d668e64fa0c37803f44bd70c24afc2c87d","translation":"Dia menepuk-nepuk perutnya dengan jenaka."}
+{"id":"sharedassets0.assets:3307:dialogueText","source_sha256":"e00902f7bc055e4367bcb495c6c49da7ed40fcd19a02108e2bc003c00b69dcd6","translation":"<ov=hungry>Aku sudah kenyang.<page>\nMampir besok kalau mau seru-seruan lagi."}
+{"id":"sharedassets0.assets:5604:dialogueText","source_sha256":"f608bd2a0906bbb864cfa81dc08ce0b80b2f9f717592ed80d21be762508657fb","translation":"Dia mengedipkan sebelah mata dengan jahil lalu pergi meninggalkanmu."}
+{"id":"sharedassets0.assets:2017:dialogueText","source_sha256":"b9632f5566e79f947a9e9c4f578bc2519426413764e26b15c57bc3e6c065a046","translation":"<ov=none><emotion=talking>Apa kabar, Sob?"}
+{"id":"sharedassets0.assets:2017:choices[0].choiceText","source_sha256":"7604c7f45d58d0f060f3f938045e2cae2d72407fb7ba23c17420097fa3164097","translation":"Mau Kerja"}
+{"id":"sharedassets0.assets:2017:choices[1].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"Cuma Mampir"}
+{"id":"sharedassets0.assets:2017:choices[2].choiceText","source_sha256":"778c38fe766ddeae77480fa40aaa78bcfdfcbb5ab1fd877fc44cb3d762577500","translation":"Lihat Bridgette?"}
+{"id":"sharedassets0.assets:2017:choices[3].choiceText","source_sha256":"cffc5c0b4f42f3843cf536da43e8514e5a68e72603c6519f2ea5824f89a28bdf","translation":"Keberadaan Mel"}
+{"id":"sharedassets0.assets:2017:choices[4].choiceText","source_sha256":"49c678432d9b4425c5968428138d31d3017c1652aef19503571c4deb23c9b9ff","translation":"Emma di Mana?"}
+{"id":"sharedassets0.assets:2017:choices[5].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Beri Bunga"}
+{"id":"sharedassets0.assets:2017:choices[6].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Beri Kue Kering"}
+{"id":"sharedassets0.assets:2017:choices[7].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Beri Lilin"}
+{"id":"sharedassets0.assets:2474:dialogueText","source_sha256":"5a68a6e024b685c0eddb7c9110536466de813d89c72e4666f5f7425643eb1ad0","translation":" Cuma lewat, sekalian mau menyapa."}
+{"id":"sharedassets0.assets:2579:dialogueText","source_sha256":"25204b588c5bbcea3b7f2ea30724762e0f8f489cc732c5b4ddef423d39033d0b","translation":"Oh, oke deh. Bilang ya kalau perlu apa-apa.<page>\n<emotion=hungry>...maksudku, <i>apa pun.</i>"}

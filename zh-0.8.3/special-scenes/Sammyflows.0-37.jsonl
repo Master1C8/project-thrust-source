@@ -1,0 +1,43 @@
+{"id":"sharedassets0.assets:7827:dialogueText","source_sha256":"a1f87787250b52ea211c6b7a716ee582df0ead88ee93ff7f2bb8fde986f4907b","translation":"嘿，萨米，最近怎么样？"}
+{"id":"sharedassets0.assets:1614:dialogueText","source_sha256":"317f918f8238c3252b626c355601610f6d6e7d597f70cd626b1725b59b94ebf8","translation":"就是顺路来打个招呼。 "}
+{"id":"sharedassets0.assets:10987:dialogueText","source_sha256":"0ecc6cf1592a6ece23c50b6b9637b9f54b0008fd3a8e7cf1256b2c6d7b77b53f","translation":"行啊，什么事？"}
+{"id":"sharedassets0.assets:6367:choices[0].choiceText","source_sha256":"b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc","translation":"帮忙"}
+{"id":"sharedassets0.assets:6367:choices[1].choiceText","source_sha256":"768bbe974f79b87316d3e88734231b8d74c19814963e68f25d0fe1daab6e3a5d","translation":"不帮忙"}
+{"id":"sharedassets0.assets:6367:dialogueText","source_sha256":"bbcae2c9ea0f51746a2398135e589a34412a4b9c42df7ca19cad864d95667ab7","translation":"其实你要是有空，我手头的事还真需要人搭把手。"}
+{"id":"sharedassets0.assets:3935:dialogueText","source_sha256":"37a883ff7519d84e3c05241941d51f0dec78ab657b0de435600b5154dcae7a25","translation":"萨米给你看了设备订购计划、化学品库存和实施方案。<page>\n<advancetime>你们一起逐项处理，完事后，她轻轻松了口气。"}
+{"id":"sharedassets0.assets:3959:dialogueText","source_sha256":"1630be15076456df1550d8bbc5b60e31663a321a2204dc7f2bb1406e10f32a37","translation":"哎呀，谢啦，(you)。"}
+{"id":"sharedassets0.assets:2507:dialogueText","source_sha256":"93ec7bc648bf204bdefdccadd1f5d985ed3f861cea1057dcf7992a578044356b","translation":"其实我有点忙，下次行吗？"}
+{"id":"sharedassets0.assets:2199:dialogueText","source_sha256":"0a426f133ecedc27d2cc257185cb9041ff305f0c4cc9ceb39eace63aa5208bc3","translation":"哦，行啊。有空了告诉我。"}
+{"id":"sharedassets0.assets:10192:dialogueText","source_sha256":"e6a6ee633634f4fe1cbb010f1a118df7f937a4e3c81e4589d277c38ced3d791a","translation":"我想来干点活。"}
+{"id":"sharedassets0.assets:5205:choices[0].choiceText","source_sha256":"c54cbee211a25e1433eb71998057181fa2c44273dc20445a35263c86a0ca041d","translation":"好啊"}
+{"id":"sharedassets0.assets:5205:choices[1].choiceText","source_sha256":"0e9afc1abce58efdd6728ffd8078bc489d7ba2b6310164af1d956b27e97704db","translation":"不用"}
+{"id":"sharedassets0.assets:5205:dialogueText","source_sha256":"942f01543955e05486f69f104534d93a1057aa12c78a3f39a75a50d65f7a6545","translation":"哦，行。我左边就是基因重测序仪的操作终端。<page>\n要我教你怎么用吗？"}
+{"id":"sharedassets0.assets:10913:choices[0].choiceText","source_sha256":"ee5f630f5f5c6f374fb2a507cff8bc1e2daec581bc7be51f4f9f6193abfcd705","translation":"询问眼镜处方"}
+{"id":"sharedassets0.assets:10913:choices[1].choiceText","source_sha256":"792fbacfe787d67595dd4eb38ac308e14b3bbc810393db56f477a92e5ac8764b","translation":"宽慰她"}
+{"id":"sharedassets0.assets:10913:choices[2].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"责备她"}
+{"id":"sharedassets0.assets:10913:dialogueText","source_sha256":"74e1046287cdb98cbe7ed71a3f418b7ef1603cdd5237fd715a76b47c7ffcf757","translation":"呼！<page>\n谢你帮忙核对这些数字。我一盯着字看，眼睛就<vslow><i>特——别</i></vslow>累。<page>\n眼镜倒是有用，不过……"}
+{"id":"sharedassets0.assets:10298:dialogueText","source_sha256":"5a5ef91904439a98a90abdc353f3175dfa84c58ce88e3d49620c2bce27ef532b","translation":"你眼镜多少度？说不定该重新配一副了。 "}
+{"id":"sharedassets0.assets:2439:dialogueText","source_sha256":"9561b3885f1493a366e023ed0668a33a01ddf57cbafe870b67d9f836429de143","translation":"别担心。我的眼睛借你用。 "}
+{"id":"sharedassets0.assets:1581:dialogueText","source_sha256":"2b2ca371fedf6f5a81265cdf76a3688261363749fbeca7e2380a7895f8a8905a","translation":"你这都忙不过来？我还以为这是你的强项。"}
+{"id":"sharedassets0.assets:10528:dialogueText","source_sha256":"5b85b9f468b78a025b98da54e22c10242546bad1d43e65148aca2c141a37b7f1","translation":"哈，也是！再谢你一次！"}
+{"id":"sharedassets0.assets:9873:dialogueText","source_sha256":"eb2a1f85f36f8de245caa3890b54c488a0010210726f770c5f2365d3275bf5f7","translation":"她把这件事收了尾，接着去忙别的。"}
+{"id":"sharedassets0.assets:2737:dialogueText","source_sha256":"3c22315c014866b42417b5d5818264f702fced244629cb9df63035857d1a297a","translation":"哦！我怎么这么丢三落四的。"}
+{"id":"sharedassets0.assets:9016:dialogueText","source_sha256":"fb8a7c12491d320ce6c3553f74e1d9f9e0dde8d2fb266b53db973b0598dd9109","translation":"她从实验服里掏出一张卡片。"}
+{"id":"sharedassets0.assets:1894:dialogueText","source_sha256":"bd76f07ee3048aad98ccd28c1a5acf578bb680cb7785b72490e5b07efdf225a7","translation":"我其实最近开了新处方，可老忘了去店里配眼镜。"}
+{"id":"sharedassets0.assets:10760:dialogueText","source_sha256":"4ba47fe64c78d0adb4809ae7e105abd9d79fd458b41308d060194ebc5eb28e50","translation":"这<i>就是</i>我的强项。<page>\n……听着，谢谢你帮忙。剩下的我自己能搞定。"}
+{"id":"sharedassets0.assets:7415:dialogueText","source_sha256":"87aaa403cdc5b3852e2122b9de20fd067ab40e0a0deb17800e0ece4cd3c4ddd1","translation":"不用，我想我会用。谢了！"}
+{"id":"sharedassets0.assets:5848:dialogueText","source_sha256":"b5b77278de86f142263dc670d60cff6b239be94350d0aa9e22a6906a32384ac1","translation":"好，需要帮忙就跟我说！"}
+{"id":"sharedassets0.assets:4216:dialogueText","source_sha256":"7869a31579480c7fdc1448defb4ec355594e8223fcadeef40e947177f657a952","translation":"当然！<page>\n我们生成供测试用的新序列时，结果不一定完美。靠近端粒的两头往往有点乱。<page>\n基因重测序仪里有一串配错的碱基对。比如 T 配 G，或者 A 配 A。<page>\n你要找出错配，把它们纠正过来。当然是 T 配 A，G 配 C。<page>\n重测序仪也能帮上忙，让你一眼看出该怎么配。<page>\n不过得注意，你每换一次，重测序仪就会把链往前推进一格，而且只有换了才会推进。<page>\n要是操之过急，反而可能弄得更糟！<page>\n我们会装入一批备用基因以便替换，不过机器不太分得清哪个是哪个，所以刚上手时有时也得靠点运气。"}
+{"id":"sharedassets0.assets:9776:dialogueText","source_sha256":"636559407a204d1944b9d8ad0487d7c8795b5b3d9dc47ac3e87d2dc6d75192fe","translation":"好啊，能带我复习一下吗？"}
+{"id":"sharedassets0.assets:10969:dialogueText","source_sha256":"04579413ae31478a00638f92746830d056189f495b4e4a1635e6bed289337787","translation":"听起来好复杂。"}
+{"id":"sharedassets0.assets:9907:dialogueText","source_sha256":"19b9a736f5f2b774e5a5252e48b91ce287b3873ebcd2dc89ce3909d06eeace6f","translation":"听着是挺复杂，但摸到窍门就容易了。<page>\n我现在用起来没什么问题，不过最近事情太多，实在抽不出以前那么多时间来做这个。"}
+{"id":"sharedassets0.assets:5257:dialogueText","source_sha256":"4fcdcc918edf04c009390470f9bc9f35d293d4dfa5fb756f573d8eef30407b94","translation":"那我去忙了。"}
+{"id":"sharedassets0.assets:5622:dialogueText","source_sha256":"853d0afd9c941f2ab62cd22ac74c341b0a2463184d18904870b796628f313cfc","translation":"祝你好运！"}
+{"id":"sharedassets0.assets:3864:dialogueText","source_sha256":"cfa5ece71c8fbd27e086ce51e805e4e61014ba90e573af11c3ff047faa6a4cf9","translation":"我在找布里奇特，你见过她吗？"}
+{"id":"sharedassets0.assets:2216:dialogueText","source_sha256":"eae2415caa8a0c14f44c29757a5c7de4c4b8ad4c553ac4f09c5ad365fadfc004","translation":"咦，她不在办公室？<page>\n我倒是听她说想喝一杯…… <page>\n说不定出去喝酒了？"}
+{"id":"sharedassets0.assets:3709:dialogueText","source_sha256":"dda173d11580bb574789082f1233f446b43ffde0ef37eb9e656c6f52a9ad929b","translation":"知道了，谢谢！"}
+{"id":"sharedassets0.assets:4954:dialogueText","source_sha256":"5222a81fc601666ab617477c06051d387cfc85ed0665f7f898a7632c45214e34","translation":"哦，嗨，(you)。"}
+{"id":"sharedassets0.assets:4102:dialogueText","source_sha256":"2384cd9d2a19ab4a312e9c0dd8bedbf114a65f8e3a473934fdfb3df524170608","translation":"你用重测序仪真有天分！<page>\n改天得让我看看你是怎么操作的。"}
+{"id":"sharedassets0.assets:4387:dialogueText","source_sha256":"48b41c263e0f4772e6fc6b8d86ecb01394fa03fe903ec28b01028e7dd8f7449e","translation":"我看你用重测序仪时碰上了点麻烦。<page>\n想听听我的窍门，随时来问我。<page>\n还有啊……"}
+{"id":"sharedassets0.assets:9584:dialogueText","source_sha256":"9774bd1649fe0d940299881e7aece3af2087efcd1a402afc00ccd6a21c8ffad2","translation":"谢谢，行，咱们找个时间。"}
+{"id":"sharedassets0.assets:7232:dialogueText","source_sha256":"285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe","translation":"那么……"}

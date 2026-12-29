@@ -1,0 +1,18 @@
+{"id":"sharedassets0.assets:2481:dialogueText","source_sha256":"7cfcf97ae7578c7cc15b0c24b1a9ccefcf0f55e173da0fd97c8679ed43558f72","translation":"أجل، بريدجيت هي التي عرّفتني على المكان. "}
+{"id":"sharedassets0.assets:2613:dialogueText","source_sha256":"1034971115884e7f457a304009325b9b1995b6aeae99ba8984ccc72f71b88b59","translation":"<show=emma><show=cam><emotion=talking>أهلًا يا (you). سررت برؤيتك مجددًا.<page>\nومن هذه الشابة الجميلة؟"}
+{"id":"sharedassets0.assets:3096:dialogueText","source_sha256":"6a0cbf21275362401d1943ed12bf7ba73d29c91c784a8946e30d7fb44d82cb2b","translation":"مرحبًا، تشرّفت بلقائك!"}
+{"id":"sharedassets0.assets:3368:dialogueText","source_sha256":"c1eedf81d4c15e5ef17bc2e98b2f1cff6b8e219a218c8a3bf1a0800890c8b75e","translation":"إنها نجمة الشركة، إن صحّ التعبير. لا أظن أنني كنت لأتمكّن من العمل هناك لولا أنها تتألّق في عملها على الدوام. "}
+{"id":"sharedassets0.assets:3451:dialogueText","source_sha256":"109c7f1c5a0510a085fcd923289d585eaeaf0f7ebff45ad985f62810a4d2f5f4","translation":"تبدو أكثر انشراحًا الآن بعدما تبيّن لكما أن كلًّا منكما يراعي مشاعر الآخر في هذا الأمر."}
+{"id":"sharedassets0.assets:4138:dialogueText","source_sha256":"4dc5781d7f81f851fadf4e66027bcec7f763a9f02e7650535d4205d7b67a82eb","translation":"وأنا أيضًا!<page>\nفماذا تشربان؟"}
+{"id":"sharedassets0.assets:4491:dialogueText","source_sha256":"63a0f7ed9429de5b85e8cbc0f59e4522aa22f56e91072753da0f5f25dbb5810b","translation":"<position=center><show=Emma>واو، أستغرب أنني لم أسمع بهذا المكان من قبل."}
+{"id":"sharedassets0.assets:4930:dialogueText","source_sha256":"2d59b78d1e7324518e5d17a93a6c6f92812ca058df0692ddb40641fe258d423c","translation":"اتفقنا!"}
+{"id":"sharedassets0.assets:5296:dialogueText","source_sha256":"9c4ec18f201ee7d0bacd1c75c6c755a389895f85fbc59ed434fb31493fd92ea9","translation":"آه، إذن هنا تأتي لتثمل."}
+{"id":"sharedassets0.assets:6391:dialogueText","source_sha256":"9d387cb736cf4370130963960b6ea1a43232d0d187f217d5a2ee5db9052f3ce8","translation":"<emotion=smile>هه، كفّ عن هذا. لست مميّزة إلى هذا الحدّ."}
+{"id":"sharedassets0.assets:7816:dialogueText","source_sha256":"80abdd6ea332dd170b3ca0d1ec5ed939c0cb81d26d54ae4084ef5e88712efe83","translation":"<show=emma><music=crinolinedreams>تصلان إلى المطعم بعد قليل وتبحثان عمّن يخدمكما."}
+{"id":"sharedassets0.assets:9708:dialogueText","source_sha256":"35556d849b6ca4c070dd4ef8c68803d8faf322907e58ba8bc7a1da7db941a117","translation":"تستقلّان الحافلة وتتجاذبان أطراف الحديث، وتحاول ألّا تُظهر شكوكك أو تتطفّل في أسئلتك، خصوصًا بعد الحديث الأخير."}
+{"id":"sharedassets0.assets:9718:dialogueText","source_sha256":"9f7c4b92ee0e472af31acab5f7ebddd2ed539624dd9aa2bb089897a26a37460c","translation":"أهلًا يا كام، هذه إيما. تعمل مع بريدجيت ومعي في TGI."}
+{"id":"sharedassets0.assets:9718:choices[0].choiceText","source_sha256":"455ba7e3f8b8c8d28cf6f3d9ad8fff028e7a1a9664cf9514847cd366cc27ba02","translation":"أطْرِ عليها بإسهاب"}
+{"id":"sharedassets0.assets:9718:choices[1].choiceText","source_sha256":"0c53eb8a5e345b3887720aea157a18f599b2547548306410079355608954ce13","translation":"قدّمها ببساطة"}
+{"id":"sharedassets0.assets:10088:dialogueText","source_sha256":"6e269d4b21c343e4bfc4c4a09c1ba337ce2091b0d5103de1e7e3d17574990fe9","translation":"<music=studyandrelax><position=left>تصلان إلى الحانة، وهي هادئة نسبيًا في هذه الساعة."}
+{"id":"sharedassets0.assets:10133:dialogueText","source_sha256":"bfe8150a65c688e306af67c18fc2a3579e1e33b35c36a05eb127f3b515ee46cd","translation":"<hide=cam><hide=emma>تطلبان شيئًا تشربانه وتأخذان مكانكما."}
+{"id":"sharedassets0.assets:10160:dialogueText","source_sha256":"0e0f7b671570ec7e34ea08e15c75a24142f311604b22cf8ce1dfa5f242797c56","translation":"آه، مذهل، تشرّفت بكِ. أنا كام، أهلًا بكِ في حانتي.<page>\nفماذا تشربان؟"}

@@ -1,0 +1,110 @@
+{"id":"sharedassets0.assets:7288:dialogueText","source_sha256":"a8f2ee180601885d13bd0736efeeb0c48aedda6ef46e213ef768f4e9a9ed68c1","translation":"<show=dana>저기, (you) 씨, 잠깐만요. 큰 소식이 있어요."}
+{"id":"sharedassets0.assets:5076:dialogueText","source_sha256":"1b187befb1cd294ce2682531b715e927c373c3388fe4f36bd32b2f3186525c47","translation":"데이나, 무슨 일이에요?<page>\n연락해 둔 분한테서 답이 왔어요?"}
+{"id":"sharedassets0.assets:11011:dialogueText","source_sha256":"1c48e7875397a1468d97ae85883ea88e0843c76cea3529cbc90e6108131bea7f","translation":"뭐라고요? <i>정말요!?</i>"}
+{"id":"sharedassets0.assets:2692:dialogueText","source_sha256":"1543b730667e16835347bd4d826cdaea50e668467f172b0815308d945fa9c3fc","translation":"네. 연락이 왔어요.<page>\n우리 짐작이 맞았더라고요…<page>\n<music=none>이제 에마가 가장 유력한 용의자예요. <i>게다가</i> 체포할 증거도 충분해요."}
+{"id":"sharedassets0.assets:2692:choices[0].choiceText","source_sha256":"2b818fce8ac932f732690611703af68d25ea1f549ffd40a2fdbf32facdd08aa3","translation":"놀라기"}
+{"id":"sharedassets0.assets:2692:choices[1].choiceText","source_sha256":"ca99b7f1b14ee2c04f7aaefde89858fc947fa88de518c2e6d4b6132892175218","translation":"예상했다고 하기"}
+{"id":"sharedassets0.assets:10335:dialogueText","source_sha256":"cffd4bf5d06b58dd8eeb003cecf6dce7060b5be91ffca4029dd6564e3a660316","translation":"그럴 것 같았어요. 뭔가 수상하다고 <i>진작</i> 생각했어요."}
+{"id":"sharedassets0.assets:3531:dialogueText","source_sha256":"5f38196c67bb7433d681f5d91a69ab261165fc1f16fbf44fe431b4191b49f280","translation":"정말이에요.<page>\n고작 이 소식에 놀라신다니 제가 다 놀랍네요."}
+{"id":"sharedassets0.assets:7906:dialogueText","source_sha256":"a78d3ad9478d75cb162424fc73b7f0cba3c8abf9844ad25e1a57cc6fbd41dffc","translation":"같이 나가서 알게 된 사실이 제가 확보한 증거를 뒷받침하나 보네요. "}
+{"id":"sharedassets0.assets:2413:dialogueText","source_sha256":"b33e40a1256abbe217e773d683b6dc0f0a562d8c2ce5745e7058c9fee3f75924","translation":"심증만으로 할 수 있는 일에는 한계가 있죠…"}
+{"id":"sharedassets0.assets:4362:dialogueText","source_sha256":"64e1fab0106ccb11c80bd0179294c9fefb3022f46b124de9b062ec2c75b9eaf8","translation":"잘 모르겠어요…<page>\n제가, 그… 수인들이랑<page>\n<i>\"맺어지는 게\"</i> 몹시 못마땅한 눈치였어요.<page>\n그러면서 자기 아버지는 전쟁에서 연합국 편으로 싸우다 돌아가셨다고 했고요.<page>\n게다가 에마도 혈청을 연구하고 있으니… "}
+{"id":"sharedassets0.assets:9142:dialogueText","source_sha256":"c9f2564f5e8dedc3d7250627dda0545aa17ccb196a6822a4c57105bf35744421","translation":"앞뒤가 안 맞죠?<page>\n<music=groovegrove>에마가 <b>거짓말</b>했으니까요.<page>\n자세한 건 말할 수 없지만 당신을 속여 넘겼다는 건 틀림없어요."}
+{"id":"sharedassets0.assets:9142:choices[0].choiceText","source_sha256":"289aff12b04274cb04b8f7dbf486ba8b3528c6fd16b60b9a31d31ce23b339236","translation":"이유 묻기"}
+{"id":"sharedassets0.assets:9142:choices[1].choiceText","source_sha256":"31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8","translation":"계속하기"}
+{"id":"sharedassets0.assets:2523:dialogueText","source_sha256":"4b747e65660ce1a69381f85bf013485eb1ffa4c3a1b971efa43e00dab1b97e95","translation":"세상에…<page>\n그럼 다음엔 어떻게 해요?"}
+{"id":"sharedassets0.assets:7402:dialogueText","source_sha256":"fae1cd1b4494d53a73eb68ecbd81562ca5bbd1f77c3652bb3e1ae1a037cc86e3","translation":"왜 안 되는데요?"}
+{"id":"sharedassets0.assets:2392:dialogueText","source_sha256":"7753e60bab5cd83a6068545ea59f695a1d3a07be0a691d093afb796cfc59f181","translation":"시간이 없어요.<page>\n벌써 움직임이 있어요. 서둘러 처리하지 않으면…<page>\n일이 걷잡을 수 없게 될 수도 있어요.<page>\n그리고 제가 틀렸을 경우도 있잖아요. <i>틀리진 않았지만</i>, 만에 하나 그렇다면…<page>\n잘못된 정보를 퍼뜨리는 위험을 감수하고 싶진 않아요."}
+{"id":"sharedassets0.assets:2399:dialogueText","source_sha256":"0ee6aa170a02e5007988e3f22b243b6fbc1c5c2b44fe012991cbf2d79c1d632b","translation":"다음은 에마를 체포하는 거예요.<page>\n당신도 같이 가요."}
+{"id":"sharedassets0.assets:2399:choices[0].choiceText","source_sha256":"5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f","translation":"준비됐다고 하기"}
+{"id":"sharedassets0.assets:2399:choices[1].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"못 믿겠다는 반응 보이기"}
+{"id":"sharedassets0.assets:1883:dialogueText","source_sha256":"08aae84ec81b76ed3fa69c14ab3e2cb76fc1159a5f3013fa078e1718ac6a41b3","translation":"알겠어요. 제가 뭘 하면 돼요?"}
+{"id":"sharedassets0.assets:5507:dialogueText","source_sha256":"cc8d500798025ca4b241db12460bde0ac23d7b2465c3348ca3302b2569a9dfc6","translation":"<i>제가요!?</i><page>\n왜요?"}
+{"id":"sharedassets0.assets:8524:dialogueText","source_sha256":"29ddce9caa86d9e53161f7fbb73e09243136987c74a213ebb2c8be00d3e3845b","translation":"곁에서 지원해 줄 사람이 필요해요. 그리고… <i>다시</i> 말하지만 <b>만에 하나</b> 제가 틀렸다면…<page>\n이 일 때문에 오기를 근무지에서 빼내고 싶지 않아요. 오기 경력이 망가질 수 있거든요.<page>\n당신은 피해자라 사정을 좀 참작받을 수 있어요.<page>\n게다가 TGI에서 일하니까 직장에서 에마를 잡으러 갈 때 당신이 거기 있어도 이상할 게 없죠."}
+{"id":"sharedassets0.assets:10438:dialogueText","source_sha256":"af985de14cae3646eeed455270264d30edc9323b5dc1337b6686d8a3e1429f01","translation":"함께하겠다니 다행이네요."}
+{"id":"sharedassets0.assets:9709:dialogueText","source_sha256":"fe0d8aaf1d0c82fd866b279db4c396c77934a85aad28df4102e9f4ef3b1135a4","translation":"에마가 공격적으로 나오면 바로 대처할 수 있게 정신 바짝 차려요.<page>\n제압할 때 도움이 필요할 수도 있으니까요.<page>\n그래서…<page>\n갈 준비됐어요?"}
+{"id":"sharedassets0.assets:7280:dialogueText","source_sha256":"1367e211ad1ab2ec5ba98fa77cf6291edb46ea1eaeb7d18accd92c99ce68db52","translation":"이보다 더 준비되진 않을 것 같네요."}
+{"id":"sharedassets0.assets:1433:dialogueText","source_sha256":"483013d4ba562b5358cd8bedb49ea92e6516b085f8321e056ce02197fb5683e0","translation":"좋아요, 출발하죠."}
+{"id":"sharedassets0.assets:1418:dialogueText","source_sha256":"5fbbc22d04cb9c9193cb673e0bc6f5a716be626a42101ca8e5691c9814c4b6b7","translation":"<hide=dana>두 사람은 TGI 사무실로 향한다. "}
+{"id":"sharedassets0.assets:7585:dialogueText","source_sha256":"ef23c2e119a3486b2ea37e28134bcd31064cd9a2b0a7bf76dfcaff8b4aeb4b59","translation":"도착하니 여느 때처럼 오기가 있다."}
+{"id":"sharedassets0.assets:5770:dialogueText","source_sha256":"4ace707e04dde00358d171d91b482bb3f8f396f5acec939ac2869d2265ea57f5","translation":"<show=august>이봐, 친구. 어, 데이나도 왔네. 무슨 일이야?"}
+{"id":"sharedassets0.assets:3926:dialogueText","source_sha256":"38b8801b5a500c6e1a961299a3242373baa016c6b34c191b12175334b50bc837","translation":"미안해, 친구."}
+{"id":"sharedassets0.assets:10778:dialogueText","source_sha256":"19b58378b6ecf2bc5e5b3724ad73cc3a9b035c1d31c1c0786b4b50a9de711e06","translation":"<show=dana>시간 없어, 오기. 우리 바빠.<page>\n따라오지도 마. 지금 여기서 할 얘기 아니야."}
+{"id":"sharedassets0.assets:8298:dialogueText","source_sha256":"99cbeac90122684c35d28d1bb528cc34d5eb8751e1ca4482cf36df3bf87a373f","translation":"<position=left,0.5>어이쿠, 어, 그래. 둘 다 그냥 들어가."}
+{"id":"sharedassets0.assets:2171:dialogueText","source_sha256":"bea69db5f92cab6e031df825ad8af7f47cbbdc00fac527af0061637c6a245f1a","translation":"<hide=august><hide=dana>안으로 들어서자 멜이 두 사람을 맞이한다."}
+{"id":"sharedassets0.assets:4631:dialogueText","source_sha256":"c469b21b1c87e2f8c196550f757a2f550218ab297b59305bc72bf1b7874a9385","translation":"<show=dana><show=mel>TG에 오신 걸 환영… <i>어라</i>.<page>\n<ov=nervous>(you) 씨, 무슨 일이에요? 경찰을 데려왔어요?"}
+{"id":"sharedassets0.assets:4780:dialogueText","source_sha256":"e79bfe58bddd79f0fa069a2d892cf4448d31f410f0222e8546f8c54a8f408d95","translation":"안녕하세요. 에마 노이만 씨를 찾습니다. 오늘 출근했나요?"}
+{"id":"sharedassets0.assets:6557:dialogueText","source_sha256":"a722a2b5a3ca70ab7bacf593b56e3bf5dae3f0044b4ac3bc445732f573375c0e","translation":"<emotion=nervous>어어, 네, 네, 나왔어요.<page>\n실험실에 있을 거예요.<page>\n저기, (you) 씨, 이게 다 무슨 일이에요?"}
+{"id":"sharedassets0.assets:6557:choices[0].choiceText","source_sha256":"3b61e4e9365235501dca9ed55c630b3e3950ca45b6cdc908c8d2f37880c71c57","translation":"설명하기"}
+{"id":"sharedassets0.assets:6557:choices[1].choiceText","source_sha256":"ece384fb33f32ae5dad8cd11dd35a556184a7add56c9d678dae9715ed1c8b49d","translation":"시간이 없다고 말하기"}
+{"id":"sharedassets0.assets:4850:dialogueText","source_sha256":"02a53522f3165caef9a65ea3f1f2776776b69e252a39ad5a2f29c6523215d059","translation":"네, 어… 들어 봐요. 제가 총에 맞은 날 밤에 일어난 일에 에마가 연루됐을 수도 있어요."}
+{"id":"sharedassets0.assets:8645:dialogueText","source_sha256":"0ea0ce6d4cbd698d2a8d2b9f09599dc50f00fc9a214df6407d45f4283cb37d71","translation":"(you) 씨, 지금 그럴 시간이…<autoadvance>"}
+{"id":"sharedassets0.assets:5557:dialogueText","source_sha256":"1b5a951079f84cec4698907be9095b9718f7412aa8fad9b70ce67d932ef29c1b","translation":"말도 안 돼요!<page>\n에마가 방아쇠를…<autoadvance>"}
+{"id":"sharedassets0.assets:1969:dialogueText","source_sha256":"14bc338d59718685d7c95b30840a8a3399fd14311ff5a2584eb9a1afd2eead04","translation":"(you) 씨!<page>\n<i><b>가요.</b></i>"}
+{"id":"sharedassets0.assets:1372:dialogueText","source_sha256":"395dc3b3857f9fb9d6629021822036bd60530261bdb971b2d657b33e5c6c8175","translation":"미안해요, 멜.<page>\n시간이 없어요."}
+{"id":"sharedassets0.assets:10130:dialogueText","source_sha256":"52758f39cd260fbed3ed4100330410edb898fbef3b50343eaca1b7d9fac6e23a","translation":"<hide=mel><position=left,1>실험실로 향하니 새미가 평소처럼 서류를 보고 있다."}
+{"id":"sharedassets0.assets:9690:dialogueText","source_sha256":"d2dff7c547cab5fb5bdb9773ffdc7b0e0e133a6b4f2c2d8ae73b21aebb9f6a34","translation":"<show=sammy>안녕하세요, (you) 씨!<page>\n<ov=nervous>어? 리드 경관님?<page>\n무슨 일이에요??"}
+{"id":"sharedassets0.assets:6467:dialogueText","source_sha256":"49c678432d9b4425c5968428138d31d3017c1652aef19503571c4deb23c9b9ff","translation":"에마 어디 있어요?"}
+{"id":"sharedassets0.assets:9593:dialogueText","source_sha256":"cb0e5c46b767d7bb433fff84488cd153560155d8e207cd8441fbc63ddf038fc3","translation":"에마요? 시약 가지러 창고에 갔어요.<page>\n왜요? <fast>우, 우리 위험한가요?</fast><page>\n<vfast>또 누가 실험실을 공격하려고 해요??</vfast>"}
+{"id":"sharedassets0.assets:2824:dialogueText","source_sha256":"5d802ccf655ba4ea6bc1cfd62bf78759a0167402cfde828e55cc64e9b1368ac2","translation":"<ov=none><outfit=none><position=right><show=emma>바로 그때 에마가 용기를 손에 들고 창고에서 나온다. "}
+{"id":"sharedassets0.assets:2817:dialogueText","source_sha256":"e4beedf4fbbac1d129a0549f60fdae6fbfdb5ffae9901c97e433c56690c00378","translation":"아, 안녕하세요, 경관님.<page>\n(you) 씨 아파트를 지키고 계셔야 하는 거 아니에요?"}
+{"id":"sharedassets0.assets:7483:dialogueText","source_sha256":"8e98ad17b280bee26a4ef39ca76534971b1d2e3e767bf8263a7ac4018caccebc","translation":"에마 노이만 씨, 살인미수와 방해 공작 혐의로 체포합니다."}
+{"id":"sharedassets0.assets:2461:dialogueText","source_sha256":"85eda388034491e4192ccd927512d92edeb48d3a91367f8784473a44ae1582cb","translation":"에마, 들어 봐요. 얘기 좀 해야겠어요. 데이나가…<autoadvance>"}
+{"id":"sharedassets0.assets:2823:dialogueText","source_sha256":"786943a290d94df8c16a89fe39206d8edb55278be07831335d3b447e9bbb52f1","translation":"<ov=shocked><vfast>뭐라고요!?</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:9243:dialogueText","source_sha256":"4a8f67d421cdb34ff2222303fcd780fad5156180c970d7400bf859cb0572c339","translation":"<ov=shocked><vfast>네!?</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:4412:dialogueText","source_sha256":"5b5947dfafd87f7c850baa43ed1573021644bf45e8f518582336eb225340b4eb","translation":"콜 씨, 비켜 주시면 감사하겠습니다."}
+{"id":"sharedassets0.assets:3984:dialogueText","source_sha256":"d065bf36cb6888526d3f8e3cb206bca05124618906efa3b8923053bbd5a42670","translation":"하…<delay=0.5>하지만…<autoadvance>"}
+{"id":"sharedassets0.assets:4046:dialogueText","source_sha256":"2b833ee0d6ae089a6b57ed0f8035d1bedcfe348073664a99201419d11a6162a5","translation":"<b><i>물러서라</i></b>고 했습니다."}
+{"id":"sharedassets0.assets:1171:dialogueText","source_sha256":"4173f4fc62bdb7ba40487b13914fd97976f70c4fe7b34301dae292130469c1ac","translation":"<ov=nervous><position=offleft,2>새미는 입술을 떨며 말없이 물러난다."}
+{"id":"sharedassets0.assets:7851:dialogueText","source_sha256":"95e4622890f15954f99b731ecdd6b0d3028596a6b430acbd8e85ce446ec83fd7","translation":"진심이실 리가 <b>없잖아요</b>."}
+{"id":"sharedassets0.assets:8908:dialogueText","source_sha256":"7861e082e9696b90c3e6c1e7cda5cb9bad306551fec0e74946da09990b897343","translation":"…<page>\n<position=center,2>당신은 묵비권을 행사할 수 있습니다. 무슨 말이든…<autoadvance>"}
+{"id":"sharedassets0.assets:9051:dialogueText","source_sha256":"ae97c9b3f9c46e589a18708937b23d72b8776279ac29f725cd4de4117c45856f","translation":"<hide=sammy><ov=upset>이러시면 안 돼요!<page>\n씨발, 저한테 가까이 오지 마요!"}
+{"id":"sharedassets0.assets:9051:choices[0].choiceText","source_sha256":"dd647982dbab39406fadb1b86845b4273eaa971c9de179bbc9295340c32d6147","translation":"진정시키기"}
+{"id":"sharedassets0.assets:9051:choices[1].choiceText","source_sha256":"28e1896bdc60322e1e34b45e3813e1fde4897e1d060b80852b4002fff986d883","translation":"비웃기"}
+{"id":"sharedassets0.assets:9051:choices[2].choiceText","source_sha256":"f1108e07a9e434a8ea1b14fdfb1c92963e6f5e56adc066a0087cca2f55c5e715","translation":"데이나 돕기"}
+{"id":"sharedassets0.assets:2901:dialogueText","source_sha256":"af3f9e4addd9da59cb4e34ff0fe4dff30ce93abe9755e9469b01a02a276e4e75","translation":"에마… 제발요. 그냥 몇 가지 물어보는 걸 거예요…"}
+{"id":"sharedassets0.assets:5034:dialogueText","source_sha256":"49cab4cb4d60fb0bc74961c9b815d61ba35a623774dd7842cf2161aeb5ed4d80","translation":"결백하다고 설명하시면 되잖아요. "}
+{"id":"sharedassets0.assets:1157:dialogueText","source_sha256":"52620d4c57b6240249319e75da063ca903993159680af2c7339c625cb65df757","translation":"결백하다고 설명하면 되니까, 그냥…<autoadvance>"}
+{"id":"sharedassets0.assets:10607:dialogueText","source_sha256":"a4b97391601357e80c55d9fa167a244950dd2c8c3842936e93cd59c6bc3d36b4","translation":"<i><b>씨발 입 닥쳐!</b></i><page>\n너. <i><b>너 말이야.</b></i><page>\n이 <b>개새끼</b>, 네가 나를 노리는 거 <i>알고</i> 있었어. 망할<delay=0.25> <i>첫날</i><delay=0.25>부터."}
+{"id":"sharedassets0.assets:10719:dialogueText","source_sha256":"46913219367ded9d61588ad604b31466cca2e54599509a17c9a7b0f002126f49","translation":"그만하세요…<page>\n돌아서서 손을 등 뒤로 두십시오."}
+{"id":"sharedassets0.assets:6351:dialogueText","source_sha256":"6618faa96a38a2472cc7086e1934a56c4112aad8d671d35a34e96b4b5266df00","translation":"<ov=shocked>(You)… 왜요?<page>\n전… 우린… <page>\n당신을 믿었는데… "}
+{"id":"sharedassets0.assets:3281:dialogueText","source_sha256":"512c89b9fe76d8bc3052d0cf8e8b7682f06455bf5a364e2ed3efad9ba2c9a518","translation":"연기할 생각 마요."}
+{"id":"sharedassets0.assets:2895:dialogueText","source_sha256":"c4b97c40299dcd7b39ebbb37dfa50e5ce59d300ca5e0570ce1875811c4410fe8","translation":"옆으로 돌아서 겉눈질로 에마에게 달아나 봐야 길이 막혀 있다는 걸 알린다."}
+{"id":"sharedassets0.assets:6301:dialogueText","source_sha256":"431f50af5b2929c6ff626bac2980ecfa3ba3bf4919becf32773b82d0b13b1c4f","translation":"에마 씨, 리드 경관 지시에 따라 주세요."}
+{"id":"sharedassets0.assets:2275:dialogueText","source_sha256":"cfa234a1df981e101cef791ddbeebf052b44f93cb57b537f3b3278a64ef9b68e","translation":"<ov=shocked>하지만… 저는 안…<page>\n저 아무 잘못도 안 했어요. 저…<autoadvance>"}
+{"id":"sharedassets0.assets:1911:dialogueText","source_sha256":"750784e9555af26182de7db0f3a0f7b00cc5a79501c825295bd600649bad0857","translation":"데이나가 도와줘서 고맙다는 듯 당신 쪽으로 고개를 끄덕인다."}
+{"id":"sharedassets0.assets:5324:dialogueText","source_sha256":"dd4e7e1c6fa6c820d2b73c0bde116b309232f014d8845ddb6e56b3a5bb25d3b2","translation":"아니에요. 자, 잠깐만요, 저…<autoadvance>"}
+{"id":"sharedassets0.assets:2394:dialogueText","source_sha256":"6c2103c64a7025f289eff42a506ed4a63de548bf881c13c34ed84c4f8bdd69c3","translation":"<position=left>데이나, 잠깐!"}
+{"id":"sharedassets0.assets:979:dialogueText","source_sha256":"7c29f9b761fedc246f6a8fc5f34ba942fd93e90884c2b1a4320b8494dc1a4576","translation":"<show=august>어거스트가 실험실 안으로 뛰어온다."}
+{"id":"sharedassets0.assets:9854:dialogueText","source_sha256":"ecfcf5c60305d44b15eeeefad448dec4c268180b87f05c9a52cc070cadd9d179","translation":"오기, 네 근무지로 돌아가. 이 일 때문에 네가 곤란해지는 건 싫으니까…"}
+{"id":"sharedassets0.assets:6712:dialogueText","source_sha256":"ebec37c5234da7ffd4f0161ec743f96161d365e83a2714caa6589c953a2d47e7","translation":"미안한데, 데이나, 멈춰야겠어.<page>\n방금 연락받았거든."}
+{"id":"sharedassets0.assets:5766:dialogueText","source_sha256":"d52e748fc16855cb1b97da7d905ec30e9ca9096ef278f736c036068926dcce2c","translation":"연락? 무슨 연락?"}
+{"id":"sharedassets0.assets:1111:dialogueText","source_sha256":"937f327f6df2a1eb3ac27a312d3f4e7f69e02287920f429c3e44188c08480e2d","translation":"어… 미안해, 친구.<page>\n(you), 너를, 어, 체포해야겠어."}
+{"id":"sharedassets0.assets:10680:dialogueText","source_sha256":"f017cf17f3fdfc4da77d6c2b55fa77471e2be09615296c56f1644fcc53a136dc","translation":"<ov=shocked>오기, <i>씨발</i> 무슨 소리를 하는 거야?"}
+{"id":"sharedassets0.assets:2517:dialogueText","source_sha256":"217a8b95d73d4189335da05910b3c2c93e9d4f050eacb3a947a55272211e01ed","translation":"오기가 수갑을 들고 다가온다."}
+{"id":"sharedassets0.assets:4953:dialogueText","source_sha256":"ffdde794a4dd446de7d410fc07201e75908f1f70c95514f292e86a89586f35d7","translation":"잠깐, 뭐… 무슨 혐의인데?"}
+{"id":"sharedassets0.assets:9102:dialogueText","source_sha256":"952ff7b61ad09cde1896d013fb9d988b5dade4bd9f8c668fd55fa18abdab70e0","translation":"<position=center,1>방해 공작… "}
+{"id":"sharedassets0.assets:7227:dialogueText","source_sha256":"2d830dcd40a15eb74139c86972cd9215843ef78961407acbcd39d6e7df2eac6b","translation":"<ov=none><emotion=nervous><position=offleft,2>에마가 기회를 틈타 슬그머니 빠져나간다."}
+{"id":"sharedassets0.assets:10781:dialogueText","source_sha256":"af0221c4ecad35e279d2cffc3a632d17ecc7ab98cbfc421ca45e1b1f4e898553","translation":"<position=right,1>그래, <i>무슨</i> 혐의인데, 오기."}
+{"id":"sharedassets0.assets:2165:dialogueText","source_sha256":"948c5827b92b98607e1de34b80d6952df101db09aceef495ba585ca0075fe9e7","translation":"<hide=emma>그건 개소리야!"}
+{"id":"sharedassets0.assets:8335:dialogueText","source_sha256":"9674ab0a4ac1d797206ccd972709592e6afa2fe3c2cbbd20caf188f78ec1e080","translation":"<ov=none><emotion=talking>아, <i>젠장</i>. 이거 <i>좆같이</i> 돌아갈 줄 알았어.<page>\n(you) 씨, 그냥… 조금만 버텨요, 알겠죠?<page>\n<position=offleft,1>제가 어떻게 된 건지 알아볼 테니까 기다려요!"}
+{"id":"sharedassets0.assets:9648:dialogueText","source_sha256":"56c7917b49ee489b495f224e3fc517392b5698c60cf1b42ca55f4e268581d03a","translation":"데이나가 건물 밖으로 달려 나가며 무전으로 연락하는 소리가 들린다.<page>\n오기가 수갑을 들고 다가와 당신을 뒤로 돌려세운다."}
+{"id":"sharedassets0.assets:3481:dialogueText","source_sha256":"4d97c49dc29ca55d7383d76cc798a6a57d3c90e523a8694b1fb63a4b835f4a3d","translation":"<hide=august>분명 무슨 착오일 거야, 친구. 걱정 마. 데이나가 알아낼 거야."}
+{"id":"sharedassets0.assets:8917:dialogueText","source_sha256":"781e89490cc44167c6677c91d2a8a3c87511032e9161acb71df6a3458c2e545b","translation":"<hide=emma><hide=dana>수갑이 채워지고, 오기가 당신을 건물 밖으로 호송하기 시작한다."}
+{"id":"sharedassets0.assets:2667:dialogueText","source_sha256":"5a1116ac508152b586a34bceffda3f250e53430eb392f20ef64e3a137fee35b0","translation":"<show=mel><show=sammy><show=bridgette>로비로 나오니 멜과 새미가 소곤거리는 가운데 브리짓이 사무실에서 걸어 나온다."}
+{"id":"sharedassets0.assets:6818:dialogueText","source_sha256":"e8e8c1d7fb3eb4a845a9a5f7fd8d845214c8313b00b8b0bff230b33dbc182324","translation":"시, 실례합니다, 경관님. 대체 무슨 일이에요?"}
+{"id":"sharedassets0.assets:999:dialogueText","source_sha256":"4de5a306999dbfde4153ce23355038815714029c1ac4756f8d2938d436d30f88","translation":"괜찮아요, 브리짓. 이건… 그냥 착오가 있었던 거예요.<page>\n그렇지, 오기?"}
+{"id":"sharedassets0.assets:8702:dialogueText","source_sha256":"cf10b94f33b25d2121b39a0f353e8dc1db5081aba370925fe02cdca0f09101c7","translation":"<hide=bridgette><hide=sammy><hide=mel>밖으로 이끌려 나와 순찰차 뒷좌석에 탄다."}
+{"id":"sharedassets0.assets:2539:dialogueText","source_sha256":"4fb22d217bcc091b76b5e988c24f84c4c2874e8b6446404b71640696ee6f28fb","translation":"그, 그렇습니다… 몇 가지 확인만 하면 됩니다, 사장님."}
+{"id":"sharedassets0.assets:7107:dialogueText","source_sha256":"a4f6b171876aa80c1435017cc0844b5e228b9dc58d2cbf4712685b0674834d77","translation":"<music=none><settime=9>도심 경찰서로 이송된다. 인적 사항을 확인한 뒤 유치실에 갇힌다."}
+{"id":"sharedassets0.assets:2893:dialogueText","source_sha256":"d5deb08689efdb98996847078edefc3479366b1d6a83c46b0cc0c92841889a10","translation":"<show=august>자판기에서 간식 뭐라도 뽑아다 줄까, 친구?<page>\n원래 그러면 안 된다는 거 아는데, 이건 좀 너무하잖아. 그러니까 괜찮겠지 싶어."}
+{"id":"sharedassets0.assets:2893:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"그래"}
+{"id":"sharedassets0.assets:2893:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니"}
+{"id":"sharedassets0.assets:2893:choices[2].choiceText","source_sha256":"babe0265496b6e6cd62912fb31dc8b71e676a9f1e52e23422bb4df4b7322454a","translation":"됐거든"}
+{"id":"sharedassets0.assets:9350:dialogueText","source_sha256":"c263a78a2bfce0f920c347a2199972ea41bb7e39fc96a4c7636b612500f8ae30","translation":"아… 그래, 뭐, 그러든가."}
+{"id":"sharedassets0.assets:1119:dialogueText","source_sha256":"a282b8abfeb17946c02a506b09cf969d21a5b01947bffbe4e5180a37e4e1c090","translation":"좋았어. 알겠어, 조금만 기다려, 친구."}
+{"id":"sharedassets0.assets:1300:dialogueText","source_sha256":"cd602d35d6b3e4ced54f15c69f29670e379f1b24f84c21454142fbd7c1dc45d3","translation":"그래, 알겠어. 뭐가 달라지면 들를게."}
+{"id":"sharedassets0.assets:10157:dialogueText","source_sha256":"11ed8c6eb742a29c780605ac0f6f1e16670095eb429f98c98d0f16b31dba97d5","translation":"매정하네… 그래도 이해해.<page>\n너무 열내지 말고, 친구. 다 괜찮을 거야."}
+{"id":"sharedassets0.assets:5006:dialogueText","source_sha256":"3e7bb1bc714f519f1f2b22367e52082bfb91fa40c97b2bbc9abd4c9b349c5030","translation":"내가 지금 씨발 간식 생각이나 할 것 같아?"}
+{"id":"sharedassets0.assets:8158:dialogueText","source_sha256":"751372e2c79b62f07b79c71743fe4b1595543695e5491b541676f9a640030314","translation":"<hide=august>오기가 휘파람을 불며 복도를 따라 멀어진다."}
+{"id":"sharedassets0.assets:3577:dialogueText","source_sha256":"f5da0b15a202239ca4daf8476cd78a9356569cb866f69265ee8ca55b3a2423f6","translation":"뭐, 그냥 일이 풀릴 때까지 기다릴 수밖에 없겠네…"}

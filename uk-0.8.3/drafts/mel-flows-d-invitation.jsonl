@@ -1,0 +1,20 @@
+{"id": "sharedassets0.assets:10720:dialogueText", "source_sha256": "d995afdfbca2ec3f55af32c10846d3db60098d809dd25b86db214f35a69091fc", "translation": "<ov=hungry>Вона кидає на тебе лукавий погляд і показує в бік вбиралень."}
+{"id": "sharedassets0.assets:5469:dialogueText", "source_sha256": "9e2a8b2299a47a6e4f0a3fa7c4c0579fc5da888f69500026190d78f71caaf5e5", "translation": "<ov=hungry>...Хочеш трохи розважитися?"}
+{"id": "sharedassets0.assets:5469:choices[0].choiceText", "source_sha256": "da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63", "translation": "Погодитися"}
+{"id": "sharedassets0.assets:5469:choices[1].choiceText", "source_sha256": "da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63", "translation": "Погодитися"}
+{"id": "sharedassets0.assets:5469:choices[2].choiceText", "source_sha256": "2ac741e6203af759f29fdc95ae7a83ed1aa88fc199ee30fdf11e88e1446c7882", "translation": "Може, пізніше"}
+{"id": "sharedassets0.assets:5469:choices[3].choiceText", "source_sha256": "7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d", "translation": "Відмовитися (ввічливо)"}
+{"id": "sharedassets0.assets:5469:choices[4].choiceText", "source_sha256": "25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472", "translation": "Відмовитися (рішуче)"}
+{"id": "sharedassets0.assets:5469:choices[5].choiceText", "source_sha256": "289aff12b04274cb04b8f7dbf486ba8b3528c6fd16b60b9a31d31ce23b339236", "translation": "Перепитати"}
+{"id": "sharedassets0.assets:8497:dialogueText", "source_sha256": "b9ea6e167db8bc1a2302abac3dbc299a578b8d54c75b60ad0831db4de62eb17c", "translation": "От іще б пак, ходімо."}
+{"id": "sharedassets0.assets:7665:dialogueText", "source_sha256": "74b146e56ec912db7975ad3692b63b447c8419d53a7e317a1d1658c5fb48473a", "translation": "Е-е... може, іншим разом. Але дякую. "}
+{"id": "sharedassets0.assets:10381:dialogueText", "source_sha256": "fce46b6a174ce3b18cc88d2f2e1821aae9dcf3110631a073a750b7eabbc008df", "translation": "Та нема за що. Дай знати, коли захочеш «зняти напругу». "}
+{"id": "sharedassets0.assets:7569:dialogueText", "source_sha256": "c40a9a71942173dd65b08e47f2faeb2bc169e847b4d98b078cd05d11941fd35c", "translation": "...Мені ніяково про таке говорити. Бувай."}
+{"id": "sharedassets0.assets:3234:dialogueText", "source_sha256": "d6b200295bb5c45ddf7ba56cc9b398d83c904fb3febb7083e1a62f8d8921fdcd", "translation": "<emotion=nervous>О. Гаразд, е-е. Вибач. Ага, бувай. "}
+{"id": "sharedassets0.assets:3097:dialogueText", "source_sha256": "e9c295ca871e749e3aa0af6f20ad94b394ea5a165cefc2d8bf063313b3eda8d9", "translation": "Ого, це звідки в тебе такі думки?"}
+{"id": "sharedassets0.assets:9032:dialogueText", "source_sha256": "651e50e6c19b27cdd68b2e9327e3d3558ff462090752f9961cd08b17cbd15e18", "translation": "Ну, якщо чесно, я на тебе ще з першого дня оком накинула.<page>\n...і тут зазвичай доволі нудно.<page>\nЧому б не згаяти час і трохи не розважитися? Вважай, що це... «обід»?"}
+{"id": "sharedassets0.assets:9032:choices[0].choiceText", "source_sha256": "da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63", "translation": "Погодитися"}
+{"id": "sharedassets0.assets:9032:choices[1].choiceText", "source_sha256": "7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d", "translation": "Відмовитися (ввічливо)"}
+{"id": "sharedassets0.assets:9032:choices[2].choiceText", "source_sha256": "25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472", "translation": "Відмовитися (рішуче)"}
+{"id": "sharedassets0.assets:3799:dialogueText", "source_sha256": "8f18e9eb0522238c6beecd968469ac112460a48527c5f603f82f9b2edf575671", "translation": "Ти обмірковуєш, як це було б щодня розважатися з цією милою кролицею за «обідом», і не бачиш жодних мінусів.<page>\nТа й яйця вже ниють, тож будь-яка допомога не завадить."}
+{"id": "sharedassets0.assets:2702:dialogueText", "source_sha256": "b79492a7898ac68dcb58a1ebf187eb42d5a59fb1592bd25c9c770d727e2d8991", "translation": "І не посперечаєшся. Куди йдемо?"}

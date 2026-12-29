@@ -1,0 +1,24 @@
+{"id":"sharedassets0.assets:975:dialogueText","source_sha256":"749d38366c9cb4dc3001bc9a293c1fad724b1e2e8f2abf9bc1c6cd408fcc90d7","translation":"لااا، مستحيل!<page>\n<page>هذا مجهود أكبر مما تطيق الآن.<page>\nسنمشي بدل ذلك بالوتيرة البطيئة نفسها التي مشينا بها سابقًا.<page>\nسيكون هذا أصعب قليلًا مما فعلته من قبل، لأنك تقاوم حركة الجهاز إلى حدّ ما، لكن يُفترض أن تقدر عليه دون مشكلة.<page>\nوإذا شعرت بأنك لا تستطيع المواصلة، فزر الإيقاف أمامك مباشرةً على الجهاز. اضغطه جيدًا فحسب."}
+{"id":"sharedassets0.assets:1061:dialogueText","source_sha256":"47341136e71e004b217402e47f201443ab70a2bae8a142a049a3bcf78286c42e","translation":"مهلًا، كفّي عن ذلك!"}
+{"id":"sharedassets0.assets:3265:dialogueText","source_sha256":"2ff35b46d7a94b4574da9f7dce12b756d371726ff3d33e7d0a93e864286913c7","translation":"هاها، أجل، طبعًا أنا صاحبة القرار. <page>\nهيا بنا!"}
+{"id":"sharedassets0.assets:3415:dialogueText","source_sha256":"20929490180140c679238da5b5870dad42a0bcb7feac19f937187d7598f913ea","translation":"أرجوكِ، لا تفعلي ذلك."}
+{"id":"sharedassets0.assets:3973:choices[0].choiceText","source_sha256":"d2106b5113826faa9e5defaf80bd1a1eb22107db4e2248bdf1d32297ca0679e3","translation":"أمرّ فحسب"}
+{"id":"sharedassets0.assets:3973:choices[1].choiceText","source_sha256":"415276bb12df847157aa21cef9d1acd4c435eac9e8fe2ed7c53ad5ed3332bb28","translation":"المزيد من الكارديو"}
+{"id":"sharedassets0.assets:3973:choices[2].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:3973:choices[3].choiceText","source_sha256":"0a1d8143619af3e540b11850eb0bf75c6b4b34bad4e01a78a1384616d1600d4b","translation":"بشأن أورسالا"}
+{"id":"sharedassets0.assets:3973:choices[4].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"قدّم الزهور"}
+{"id":"sharedassets0.assets:3973:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"قدّم الشموع"}
+{"id":"sharedassets0.assets:3973:choices[6].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"قدّم البسكويت"}
+{"id":"sharedassets0.assets:4441:dialogueText","source_sha256":"d26dc78d1c71dbfeeafdd774e0499bf1f1ecd8f53342e35c46f4235fd3d73232","translation":"مهلًا، حسنًا يا رجل. آسفة!<page>\nلنبدأ التمرين إذن. "}
+{"id":"sharedassets0.assets:4550:dialogueText","source_sha256":"663428da43c555fa6e6710bd3b82151e22c55ffae3aa28a2124f36c2b03a2403","translation":"تدفع يدها عنك بقوة، فلا سبيل إلى إزاحتها بغير ذلك وهي أضخم منك. "}
+{"id":"sharedassets0.assets:4591:dialogueText","source_sha256":"0c63052537701eafaed5657a9c31751e2b98e507dfa25fedede0e25d29c1a3ae","translation":"آسفة يا بطل، لكنني <i>أعشق</i> شعر البشر.<page>\nملمسه رائع، وشعرك جميل جدًا!"}
+{"id":"sharedassets0.assets:4757:dialogueText","source_sha256":"ee277018b44e6fa0b6ba0585a5921c5aa5cf4aae9ff32d29b4c8832e604a3861","translation":"آه، حسنًا، أنت صاحبة القرار على ما أظن. "}
+{"id":"sharedassets0.assets:4865:dialogueText","source_sha256":"a83888fcaaf2ef5fd70bd257f962c009cfabf4425d8dcb7e9f17e4698d3d8c09","translation":"آه، شكرًا... على ما أظن. <page>\nأمم.. لنبدأ إذن."}
+{"id":"sharedassets0.assets:5236:dialogueText","source_sha256":"b6da38b02f77a13542314b1004a35bd09cb37476dcd44f6cb0157490a0984fa6","translation":"آه، حسنًا، هل تقصدين شيئًا مثل الهرولة الخفيفة؟"}
+{"id":"sharedassets0.assets:7738:dialogueText","source_sha256":"653aef2b8a8c573684925e4fed8b7f7fd2a10cd1bc5c506d6c49c282301a7c51","translation":"كنت أريد أن أتمرّن على الكارديو أكثر."}
+{"id":"sharedassets0.assets:7746:dialogueText","source_sha256":"1ec45cea61cf2a67211f252ff9a9ad8350aa35e5967d4deb3bdfced7bc617738","translation":"تتوجهان إلى أجهزة المشي وتضبط نيرينا الجهاز على وضع المشي العادي."}
+{"id":"sharedassets0.assets:8048:dialogueText","source_sha256":"7961e65d976ef3b155fe86bd71f2dee461fc2752a303cc0ff47f91b49d0548d8","translation":"آه، يا لك من فتى <i>مطيع </i>جدًااا~!<page>\nهيا بنا يا بطل."}
+{"id":"sharedassets0.assets:9251:dialogueText","source_sha256":"a8cc27370c951a2fada722172df942c546f943016f81330b4e4aba6dcaef218a","translation":"أجل. لنبدأ."}
+{"id":"sharedassets0.assets:9395:dialogueText","source_sha256":"f5057e1dec7cbb9eb5ab3afd22843d125b1a3774ad2e47bc4d9c35c2474de8d0","translation":"تتوجهان إلى أجهزة المشي وتضبط نيرينا الجهاز على وضع المشي البطيء."}
+{"id":"sharedassets0.assets:9627:dialogueText","source_sha256":"d46debe49ace4add5bd2641aa00007642a220a69d35e43acb72dcd891321ef45","translation":"لا يمكن يا بطل!<page>\nعليك أن ترتاح بعد التمرين. ستؤذي نفسك إن أجهدتها أكثر من اللازم.<page>\nعُد غدًا."}
+{"id":"sharedassets0.assets:10328:dialogueText","source_sha256":"1612884625286860320efd3adde50af8d4a77fd36814baef3a51ac6e174257e3","translation":"تكفّ عن ذلك وتضحك بخفة. "}

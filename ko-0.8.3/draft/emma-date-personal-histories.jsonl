@@ -1,0 +1,62 @@
+{"id":"sharedassets0.assets:8225:dialogueText","source_sha256":"ea5bcade45c369cee0ae9d696ae8f4fe444af2d592d12245128989e43c502ab6","translation":"\"마음을 열게 하라\", 이거죠?"}
+{"id":"sharedassets0.assets:4827:dialogueText","source_sha256":"23e02800a976f82e35476320164d7a934f3cf9caebd20f38e8c37a8a7c8debc2","translation":"<hide=dana>데이나가 아파트 안으로 들어가고, 당신과 에마만 남는다."}
+{"id":"sharedassets0.assets:10208:dialogueText","source_sha256":"586831800c70c8efcd4e02ba65228a11d0dc3d7d932a03d878b85da32fddddac","translation":"<music=smoothlovin><position=center><show=emma><emotion=talking>저기요.<page>\n무슨 벌레 얘기가 들린 것 같은데요?"}
+{"id":"sharedassets0.assets:10123:dialogueText","source_sha256":"ae63a4b9940b374ec231b3aa3dee4de78b257fd36ffe90624fda535c90c24268","translation":"아, 어, 네, 그게…"}
+{"id":"sharedassets0.assets:10123:choices[0].choiceText","source_sha256":"e982256a8757352e0ecad24f75858230ba09ccb73473480f6893561fe1cf1b01","translation":"거짓말하기"}
+{"id":"sharedassets0.assets:10123:choices[1].choiceText","source_sha256":"cc3a062a97bf2935e0e12e1aee3bed944a81e1f4e4ca21eaa03b07be38628686","translation":"사실대로 말하기"}
+{"id":"sharedassets0.assets:9637:dialogueText","source_sha256":"de6ab89e870d2869eaecdb630673a5bd57c290d5c12c91ab73020f5426145324","translation":"<hide=emma>두 사람은 계단을 내려가 메인가의 버스 정류장에 도착한다."}
+{"id":"sharedassets0.assets:7442:dialogueText","source_sha256":"3c5f49ea83677282e5f2162386e9cdf0fb3f1f44351a613dde9ab8c7b8cae06e","translation":"<show=emma><emotion=talking>그런데 (you) 씨는 어떻게 TGI에 오게 됐어요?"}
+{"id":"sharedassets0.assets:7442:choices[0].choiceText","source_sha256":"69420422cf58e62480aec40a88f44ea9f3e07b461daff65b0f70d9af231a5cf0","translation":"터놓고 말하기"}
+{"id":"sharedassets0.assets:7442:choices[1].choiceText","source_sha256":"c85362185bd99d0bfb37ace6205a43f657080a627790505b3d42bcaa9c53143a","translation":"얼버무리기"}
+{"id":"sharedassets0.assets:1877:dialogueText","source_sha256":"0b006d624fa7ef1f4bfe676e89bd2b34e59bbd75e9db5ec7a54565335e5d5712","translation":"아, 뭐, 그냥 이것저것 해 보고 시험도 몇 개 잘 봤더니 여기까지 왔어요."}
+{"id":"sharedassets0.assets:4960:dialogueText","source_sha256":"9f616b3a0e09731a903dd3fb4216bab57a796f142bf0ea2c5f7bdeb171b92957","translation":"아, 저는 고등학교 졸업하자마자 4+1 과정에 들어갔어요. 화학 반응, 특히 유기 화합물 쪽을 이해하는 데 재능이 있다고들 했거든요.<page>\n화학을 가르치던 바이스 선생님이 항상 응원해 주셨어요. 제가 졸업하기 직전에 돌아가셔서, 어떻게든 그분 뜻을 기려야겠다는 생각을 늘 했어요.<page>\n그래서 일단 뛰어들었죠."}
+{"id":"sharedassets0.assets:6187:dialogueText","source_sha256":"387e2e97085039753c3f54f6bff65b076b5ae87e5b7e0b7b07af2c410e821ce9","translation":"와, 그건… <page>\n대단하네요!<page>\n선생님이 지금의 모습을 못 보신 게 아쉽네요."}
+{"id":"sharedassets0.assets:5572:dialogueText","source_sha256":"92bc849046e071e4469ceb1cb60f8bcd6290dc47ae329d6f64266183796c57b1","translation":"음… 알겠어요."}
+{"id":"sharedassets0.assets:2726:dialogueText","source_sha256":"dff6d1959eacd5d40880646a1fc96d9f0cd494179793f0f3fbbf7328929bf330","translation":"에마 씨는요?"}
+{"id":"sharedassets0.assets:8044:dialogueText","source_sha256":"dff6d1959eacd5d40880646a1fc96d9f0cd494179793f0f3fbbf7328929bf330","translation":"에마 씨는요?"}
+{"id":"sharedassets0.assets:3441:dialogueText","source_sha256":"fd0403c563ced41303247284d4a07166101368d816b366c858b2e5d5054c93e8","translation":"어릴 때 이것저것 섞고 놀았어요. 처음에는 음식이었는데 나중에는 치약이랑 구강청결제 같은 것도 섞어 봤죠.<page>\n이상한 걸 잔뜩 섞어서 아빠한테 달려가 한번 써 보라고 했던 게 기억나요."}
+{"id":"sharedassets0.assets:3815:dialogueText","source_sha256":"3c20628aa307c545deb2b61283e3c84c3c0c6ac64d18610c2291f1b300f91067","translation":"저도 최대한 대충 둘러대도 돼요?"}
+{"id":"sharedassets0.assets:3815:choices[0].choiceText","source_sha256":"d51afbe2170ab0d54652b17b302f5f1bbd23e98c2c7f6cce8fd4b5c73f24bdbe","translation":"그래도 말해 달라고 부탁하기"}
+{"id":"sharedassets0.assets:3815:choices[1].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"물러서기"}
+{"id":"sharedassets0.assets:5849:dialogueText","source_sha256":"afccd2879f20651e7b9bfe9bfc40116f9fff795ed060ca3e3e0935925003d9b3","translation":"아… 그렇군요."}
+{"id":"sharedassets0.assets:7680:dialogueText","source_sha256":"e54fd7ec13382ef7508f68ed86ada86dadd493ca59f15586e6288970a64e6e6b","translation":"아, 그래야 공평하겠네요."}
+{"id":"sharedassets0.assets:5052:dialogueText","source_sha256":"8256bdfe399bc3c8d2daeec6008c7abae6b8aa954d54819e72d074d8e1aa7655","translation":"에이, 그러지 말고요. 제가 제 얘기를 잘 못해서 그랬어요. "}
+{"id":"sharedassets0.assets:9379:dialogueText","source_sha256":"c89287cfacee495c0ff289580f02e50feac2e276c1d6a1b6c34c4dae89f1932b","translation":"으, 알았어요. 좋아요."}
+{"id":"sharedassets0.assets:3398:dialogueText","source_sha256":"a1d9bfd5217720fe947b2779a85c11178d98506ae151c1dc867b964376ec9c59","translation":"아빠는 한 번도 싫다고 하지 않으셨어요.<page>\n<ov=none><emotion=smile>그러고는 후회하실 때가 참 많았죠.<page>\n저를 자기 꼬마 연금술사라고 부르셨어요."}
+{"id":"sharedassets0.assets:3936:dialogueText","source_sha256":"4995b3474dd9ea1ee029b82b76b6f48adac85bc534667e7aac6f5b08d6202443","translation":"<ov=nervous>에마가 슬쩍 시선을 피한다. 갑자기 부끄러워진 건지, 아니면… 속상한 건지 모르겠다."}
+{"id":"sharedassets0.assets:7489:dialogueText","source_sha256":"e77f97270c8c4a393bc62eb439a88838333b44b3042838678e42aee515858e45","translation":"지금은 따님을 무척 자랑스러워하시겠네요, 그렇죠?"}
+{"id":"sharedassets0.assets:3595:dialogueText","source_sha256":"1bb8582f8115588fb1bd3e94ba3d20668df7c970ad8381e89f756a19c07ff46a","translation":"<music=none>아빠는, 어… 이제 여기 안 계세요."}
+{"id":"sharedassets0.assets:3595:choices[0].choiceText","source_sha256":"07442bf5d90940f86ecf5cad3d736aba09f6ec33e09723620eba298e92519852","translation":"캐묻기"}
+{"id":"sharedassets0.assets:3595:choices[1].choiceText","source_sha256":"77096d0263e97483f083ffa3894f4620ba9b9110cfab30b0224f25707e7519ef","translation":"더 묻지 않기"}
+{"id":"sharedassets0.assets:10911:dialogueText","source_sha256":"0b9d108de6ca478f3d87c9ec84e8929e1167bc13fd949bbb80d3f91972120951","translation":"<ov=nervous>몸이 굳더니 다시 시선을 돌린다."}
+{"id":"sharedassets0.assets:6279:dialogueText","source_sha256":"a6fa2223c38ffa122b44a4a99290211c0ed43ab86df493017de8b9a2c460d8c1","translation":"무슨 일이 있었는데요?"}
+{"id":"sharedassets0.assets:10310:dialogueText","source_sha256":"6b9dfb149dca2ef7d49a8cf41190a6d691c60f483ae7f5fe5b78f4b1caa5f468","translation":"아… 죄송해요."}
+{"id":"sharedassets0.assets:9568:dialogueText","source_sha256":"4d2b9e5ce6eb4a94669f89abf7703ef086a08d2a0c5dace35709afb69e9b5a4f","translation":"<hide=emma>두 사람이 걸음을 옮기는 사이 대화가 잦아든다."}
+{"id":"sharedassets0.assets:10939:dialogueText","source_sha256":"b5cec7150883df7e17fabcf82d30f95fcddc94612a50c25f0360058ea277f2f7","translation":"전…<page>\n그 얘기 하고 싶지 않아요."}
+{"id":"sharedassets0.assets:9800:dialogueText","source_sha256":"5979c78dd7d9557f8a7bd58dd3c4297936040fb33b42b220ee0c9000d7105db5","translation":"아뇨, 괜찮아요. 아빠는… 어…<page>\n인간 옹호 전선과의 전쟁에서 돌아가셨어요."}
+{"id":"sharedassets0.assets:9800:choices[0].choiceText","source_sha256":"6df9a5cbb36ad256ffeba928335a46f514f199841d517973ae6d130ff398d256","translation":"자세히 캐묻기"}
+{"id":"sharedassets0.assets:9800:choices[1].choiceText","source_sha256":"8f309550c642315a86902b44f4a7c28267185480c093598820d48819840f61e5","translation":"더 캐묻지 않기"}
+{"id":"sharedassets0.assets:9323:dialogueText","source_sha256":"7d3fc5ca620107f787ce3251ae1b01e348d8e40ed62222c6b75f863a64d507fa","translation":"어느 쪽에서 싸우셨어요?"}
+{"id":"sharedassets0.assets:7942:dialogueText","source_sha256":"29d9dce205baf0ab577b7cf5ca418b7f76fa26c6c3d187a6429ace09872062d4","translation":"저런… 괜찮아요. 자세히 말 안 하셔도 돼요.<page>\n저도, 어… 그 전쟁 때문에 잃은 사람이 있어요."}
+{"id":"sharedassets0.assets:1124:dialogueText","source_sha256":"2770196fafb0f4179695089c8a209032c164d4b4f38c5e9be98da93ad43da14f","translation":"누군지 물어봐도 돼요?"}
+{"id":"sharedassets0.assets:4997:dialogueText","source_sha256":"fdede1dd41c5de2a3f2632a6b1277840503ebee60d03587ee98f1a8f20e74f48","translation":"연… 연합국이요… 음. 더는 이야기하고 싶지 않네요."}
+{"id":"sharedassets0.assets:8434:dialogueText","source_sha256":"6344923965664e2639d83e224350805d0b8e3804f7bae2892295e3307d6926e8","translation":"친구였어요… 아주 가까운 친구요.<page>\n타냐라고, 그, 타냐는…<page>\n저희 둘은 사귀는 사이 비슷했어요.<page>\n그런데 타냐는 인간이 아니었고… "}
+{"id":"sharedassets0.assets:1432:dialogueText","source_sha256":"43beda8f584ac50bb988a3abc8469e36bfca7f0067866248af83256023b76e59","translation":"타냐가 살던 아파트에서 울려 나오던 비명이 떠오른다. 불길 속에서 소리 지르던 게 타냐였는지 다른 여자였는지 알 수 없었다.<page>\n기억을 떨쳐 내고 에마 앞에서 애써 태연한 표정을 짓는다. 하지만 말끝을 흐리자 에마가 걱정하는 눈치다."}
+{"id":"sharedassets0.assets:7465:dialogueText","source_sha256":"d6ac4ffedc0478f36c382021a43b2903b4696b6ef1619a239887d256f06848fe","translation":"아빠는 연합국 편에서 싸우셨어요.<page>\n당신 같은 사람들을 위해서요.<page>\n\"사랑은 있는 그대로 두어라.\"<page>\n헤… "}
+{"id":"sharedassets0.assets:9735:dialogueText","source_sha256":"5ebe35b9cb3efc8453f266ce8ebda1eff9f908fbf52953c080d493fd35c43a93","translation":"잠깐… 그건…<autoadvance>"}
+{"id":"sharedassets0.assets:4477:dialogueText","source_sha256":"dcfad40129aedb584110a2e4e3928b00c4f3420a25651cc72b4b4320f54f1c17","translation":"에마가 그 자리에 멈춘다. 따라서 멈추다가 하마터면 넘어질 뻔한다. "}
+{"id":"sharedassets0.assets:7426:dialogueText","source_sha256":"ff0869536d99381956078c951cd18bdc9bab95c1a8690c95624ec99d9aed3451","translation":"사랑이 우릴 어디까지 데려왔나 보세요, 응?<page>\n다들 그냥… 자기 종족끼리만 지냈다면 더 나았을 거라는 생각이 가끔 들어요."}
+{"id":"sharedassets0.assets:3300:dialogueText","source_sha256":"71e565aaba7e28432cf46fca6145687467e198449b62d1b3d108bbe73e997759","translation":"저도 알아요, 네, 저는… <page>\n미안해요. 그냥…<page>\n아빠가 너무 보고 싶어요.<page>\n인간 옹호 전선이 패한 건 기쁘지만… <page>\n지금 우리가 겪는 문제, 우리가 이 일을 하게 된 이유, 다른 인간들의 반감…<page>\n…그리고 우리가 잃은 사람들까지요.<page>\n전부 피할 수 있었을 텐데요."}
+{"id":"sharedassets0.assets:3300:choices[0].choiceText","source_sha256":"6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795","translation":"이해를 표하기"}
+{"id":"sharedassets0.assets:3300:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"나무라기"}
+{"id":"sharedassets0.assets:3144:dialogueText","source_sha256":"e69143176385d64ef341639fd347af82f89b9db0b7725a182ec5026a152d2214","translation":"네…<page>\n하지만… 발전하고 서로를 받아들이기 위해 우리가 치르는 대가이기도 해요.<page>\n타냐라면 제가 지금 어떤 사람이 됐는지 보고 기뻐했을 거예요… <page>\n제가 학교에 간 이유야 따로 있지만, TGI에서 일하는 이유는… 타냐를 위해서예요.<page>\n좀 감상적으로 들린다면 미안하지만…<page>\n아버님도 지금 에마 씨가 하는 일을 보면 <i>분명</i> 자랑스러워하실 거예요.<page>\n그리고 저는 그런 게 정말 중요하다고 생각해요. 그 과정에서 생기는 어려움을 피하는 것보다요."}
+{"id":"sharedassets0.assets:4301:dialogueText","source_sha256":"90788f5719e519fbdfdeaab3e6fc096edb19f94c116260b23c668eb7c315bd96","translation":"그런 식으로 생각하다 보면 한 종족 전체가 그 자리에 갇히는 거예요. <page>\n발전도, 사고도… 포용도 더뎌지고요.<page>\n퇴행적이에요. 감정적이고요. <page>\n중요한 건 미래예요."}
+{"id":"sharedassets0.assets:2683:dialogueText","source_sha256":"0950fb4d87d8c7e0733ae3ff54026824e64ff4e38a41b0fe38b9328da2f3cf13","translation":"그래요… "}
+{"id":"sharedassets0.assets:3006:dialogueText","source_sha256":"88a45ab0a6b6bb222ad907e2fa8626a371cea43a5763bf684d3e21d9d4fdd9fb","translation":"<ov=none><emotion=shocked>전…"}
+{"id":"sharedassets0.assets:4878:dialogueText","source_sha256":"c761b69e31e0e1af8adca8b319392688e63ab656d73a1e5cd96b51c9febe64da","translation":"당신의 말에 뜻밖이라는 듯, 무슨 대답을 할지 고민한다."}
+{"id":"sharedassets0.assets:3833:dialogueText","source_sha256":"fbf0e4f31b8ba6af7f702c5340dda0d1539060aebc3f87e80f6476c16ff4b851","translation":"<emotion=nervous>맞는 말이에요. <page>\n제가 방금 너무 부정적이었다면 미안해요."}
+{"id":"sharedassets0.assets:3054:dialogueText","source_sha256":"d6729bbe75dcf2ead7e1b0f227136414c5625f2bab85346f7f3be979da0af808","translation":"괜찮아요. 누구나 상처는 있잖아요.<page>\n그런데 오늘은 그런 이야기를 더 안 꺼내는 게 좋겠어요."}
+{"id":"sharedassets0.assets:4930:dialogueText","source_sha256":"2d59b78d1e7324518e5d17a93a6c6f92812ca058df0692ddb40641fe258d423c","translation":"동의해요!"}
+{"id":"sharedassets0.assets:3451:dialogueText","source_sha256":"109c7f1c5a0510a085fcd923289d585eaeaf0f7ebff45ad985f62810a4d2f5f4","translation":"그 주제에 관해서는 서로 배려하기로 하니 에마가 한결 밝아 보인다."}
+{"id":"sharedassets0.assets:9708:dialogueText","source_sha256":"35556d849b6ca4c070dd4ef8c68803d8faf322907e58ba8bc7a1da7db941a117","translation":"버스에 올라 가벼운 이야기를 나눈다. 특히 방금 대화가 있었으니 의심하거나 이것저것 캐묻는 말은 최대한 삼간다."}
+{"id":"sharedassets0.assets:7816:dialogueText","source_sha256":"80abdd6ea332dd170b3ca0d1ec5ed939c0cb81d26d54ae4084ef5e88712efe83","translation":"<show=emma><music=crinolinedreams>얼마 지나지 않아 식당에 도착해 종업원을 찾는다."}

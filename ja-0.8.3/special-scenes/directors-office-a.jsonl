@@ -1,0 +1,52 @@
+{"id":"sharedassets0.assets:8350:dialogueText","source_sha256":"e05f6bb57663a00a812c694347c45b85d6014d4a139af982d8e27c6b57ec4eb6","translation":"<music=none><sfx=paperslam><vfast><b><i>ドンッ！</i></b></vfast><page>\n<show=bridgette>いきなり、どでかい胸に顔から突っ込んだ。"}
+{"id":"sharedassets0.assets:4209:dialogueText","source_sha256":"14414c55e29c0fef662f93f1265845d97eecd29cad7a1349e9ceeaeb76e94f62","translation":"ぶつかって二人とも跳ね返り、そのはずみでブリジットが抱えていた書類が一斉に床へ散らばる。<page>\n<music=ValseGymnopedie>ブリジットはすぐに体勢を立て直し、書類に手を伸ばす。\n"}
+{"id":"sharedassets0.assets:4209:choices[0].choiceText","source_sha256":"e2508497ce5a53269e27c4b7a952461fc1f3198717499dacacbe2a53a0a1905b","translation":"先に手を貸す"}
+{"id":"sharedassets0.assets:4209:choices[1].choiceText","source_sha256":"c6245eef1a3391cbce44529749acc601e264b26804cc270167145990f5e1b7cc","translation":"先に謝る"}
+{"id":"sharedassets0.assets:4866:dialogueText","source_sha256":"42c6fcb8651b75a3d3b12d685eee9e24f4bedc2a188e989981ea6a5f2a727a2d","translation":"<i>うっ！</i>"}
+{"id":"sharedassets0.assets:8721:dialogueText","source_sha256":"b16983b3118add4dd49929f0c028fbfb087895e54d17da689c940f621e3855e1","translation":"<i>痛っ！</i>"}
+{"id":"sharedassets0.assets:8259:dialogueText","source_sha256":"442e345d470e2cf5910b93d458402d7c094a8e080008ae33c9aee35a434e1cb3","translation":"うわ、ごめん！"}
+{"id":"sharedassets0.assets:5422:dialogueText","source_sha256":"2ee8cda7e56f6b5f02c31e151e568152a33f9c074333d4a8b1fe5cffcd0313ff","translation":"しゃがみ込んで、床一面に散らばった書類を一緒に拾いはじめる。"}
+{"id":"sharedassets0.assets:7848:dialogueText","source_sha256":"cfcb81e058bad20816b9ed3b2e5c271f9de10cfcba6eee8addcc4c963aebb78d","translation":"ええ、ごめんなさい。もっと前を見て歩くべきだったわ。<page>\n(you)は大丈夫？"}
+{"id":"sharedassets0.assets:7848:choices[0].choiceText","source_sha256":"9242b7c1c2264ac9ea066e03d151b71fb6e2053e666d95e5c81edaf6dd432461","translation":"大丈夫と答える"}
+{"id":"sharedassets0.assets:7848:choices[1].choiceText","source_sha256":"a65e13a22dcee9ade6084472e168194a00123109fae7faf6238c25c8237ad193","translation":"大げさに騒ぐ"}
+{"id":"sharedassets0.assets:7848:choices[2].choiceText","source_sha256":"f47a0abd734fa16686394cb576f86055531f968a9c4ab144d53fe362bd260af7","translation":"痛がるふりをする"}
+{"id":"sharedassets0.assets:2564:dialogueText","source_sha256":"f9152142debb81a289337d5a8e1a536b1f24169aa6ad2e0228d0274af1061175","translation":"うう……大丈夫よ、(you)。拾うのを手伝って……"}
+{"id":"sharedassets0.assets:3779:dialogueText","source_sha256":"c7e055a695603f2b666bfcbba6246749e004349e5303065a42025e99e0a4ea67","translation":"大丈夫？"}
+{"id":"sharedassets0.assets:8472:dialogueText","source_sha256":"719a707ed44d60452d400d0e7428aaf071ebdb0efba402efb7845f3b8769be5b","translation":"俺は平気。気にしないで。"}
+{"id":"sharedassets0.assets:4146:dialogueText","source_sha256":"8397b0f029994e3d2715c2302e66598d5fa3cdd3857ecbbed5541dafa3b75e9b","translation":"とんでもない。完全に頭を潰されたよ。もう助からないかも。 "}
+{"id":"sharedassets0.assets:7533:dialogueText","source_sha256":"bc961c4569ac8d3e7eede60bbfe1b1d26333b340561dd5a11286068a5403b2ae","translation":"ああ、頭痛がしそうだ……"}
+{"id":"sharedassets0.assets:8924:dialogueText","source_sha256":"49a8393201285945c6c5ecd62f1f1528591b858d4415ca991a1fda469507d178","translation":"あっ、しまった！　本当にごめんなさい。"}
+{"id":"sharedassets0.assets:1329:dialogueText","source_sha256":"ac2f0030c3fcfbba52bbf93e9b898ff5248f96ec7ac77b84b3f6c8a8be3b94d6","translation":"もう、(you)ったら！　まともにぶつかっちゃって、本当に悪かったと思ってるのに！"}
+{"id":"sharedassets0.assets:7456:dialogueText","source_sha256":"a160d86d120a0fe3b5ff809a2efcffcb4103a404abf62778c650252b0268c662","translation":"それならよかった。"}
+{"id":"sharedassets0.assets:9864:dialogueText","source_sha256":"129f8a6ef68f5d87ebeaeea4a1e077bffc55bf059518aadc08abc40c96d1b259","translation":"それで、この書類の山は？"}
+{"id":"sharedassets0.assets:3859:dialogueText","source_sha256":"f6962936b65d15c7ea119f676064b74d0562c46ae947a1d6850cf530b1c8cf79","translation":"歩きながら読むのはやめなさいってことね。"}
+{"id":"sharedassets0.assets:3859:choices[0].choiceText","source_sha256":"73b4e516aa5c67cf92f6a86f276c3cb63a2f86dafb7146c0e0644fc5672f6ba9","translation":"書類について聞く"}
+{"id":"sharedassets0.assets:3859:choices[1].choiceText","source_sha256":"9ea49a41f500f3c3c1d8095df62e416c259b97a5c03b1b9e28467da2d3bae4fa","translation":"最後まで拾うのを手伝う"}
+{"id":"sharedassets0.assets:3796:dialogueText","source_sha256":"02dde238d25faa291cda9f516f88c631292f497ab05331923ab313bce6250996","translation":"彼女は思わず笑みをこぼす。くすくす笑うたびに胸が大きく揺れる。 "}
+{"id":"sharedassets0.assets:10485:dialogueText","source_sha256":"9a1b9cacc72ed3344dda5a9782c602a5164a5bec1f48fe25205e9c08cdb67690","translation":"大丈夫だよ、アスピリンを飲めば治る程度だから。"}
+{"id":"sharedassets0.assets:9591:dialogueText","source_sha256":"e67f1de42d22e1a2488868f651dae07e2f1e86d0f892095c82731bd99e3e773a","translation":"しばらくして、ようやく全部拾い終える。"}
+{"id":"sharedassets0.assets:7391:dialogueText","source_sha256":"62cce5bc6160ecfa92dee278ed6f5bb9a50cc5b6380b8c8280414485b382f654","translation":"そうね、いろいろあるわ……税務書類、資金の承認書、研究日程表……<page>\nいつもの事務書類よ。さすがに量が多いと手に負えなくてね。\n"}
+{"id":"sharedassets0.assets:2136:dialogueText","source_sha256":"0c9c8f47ef04ea0dcf1048e466c81e76dc34ca8dff1d89ba07e50f7f834e9d49","translation":"いいえ……二人とも慣れていない仕事が多いの。ほとんど事務作業よ。<page>\nメルなら覚えられるけど、教える時間がないし、今のまま受付を任せておけばよくやってくれるわ。<page>\nそれに、できればサミーにはこういう裏方の仕事を見せたくもないの。<page>\nあなたとサミー、エマの研究は最近とても順調でしょう。<page>\n事務手続きであなたたちの足を引っ張るのだけは避けたいわ。 "}
+{"id":"sharedassets0.assets:2997:dialogueText","source_sha256":"1646925d0d66529586a7a059668d509c42cc3164e7e0d996a1f63219dee7d924","translation":"ふう！<page>\n手伝ってくれてありがとう、(you)。今度から書類を山ほど抱えて急ぐときは気をつけるわ。"}
+{"id":"sharedassets0.assets:2997:choices[0].choiceText","source_sha256":"42f56fa90fd50aed5882b6ad42f2928cb93c19bc5c755dd222712778aef1037e","translation":"冗談を言う"}
+{"id":"sharedassets0.assets:2997:choices[1].choiceText","source_sha256":"a28ffdd7cf5f07f158e487acbd659173b1146582219536272193be641e7d1376","translation":"安心させる"}
+{"id":"sharedassets0.assets:2997:choices[2].choiceText","source_sha256":"22f8e267c4166d17cc45f649b72d698c70959e4113cfa4ac8dad51cc6adbb242","translation":"苦言を呈する"}
+{"id":"sharedassets0.assets:8905:dialogueText","source_sha256":"0dbcab959a1c17c33a54f60d02e40c0b3ddd1f1e05ba822c5b7f75adbb54ed53","translation":"メルとかサミーとか、ほかに手伝ってくれる人はいないの？<page>\n俺だって、やってみれば何かできるかも。"}
+{"id":"sharedassets0.assets:2386:dialogueText","source_sha256":"0aa4d4fb2d2d2917ea85c2cf3b95faef88e366bcf567555757d85bf523a63d6e","translation":"なるほどね。でも、手が必要になったらいつでも声かけて。"}
+{"id":"sharedassets0.assets:10154:dialogueText","source_sha256":"dc6b0c35e6027d0e2db85a5bd7ce2664da24ba6f3a2f06c062120ce01f3ddfa4","translation":"ありがとう、(you)。そう言ってもらえると心強いわ。 "}
+{"id":"sharedassets0.assets:2164:dialogueText","source_sha256":"22b3beb3c579ab6cbf488fe0d79b2b06fbdbd5b43df2be46accf9e078645578d","translation":"君とばったり会えるなら、ぶつかってでも会いたいね。"}
+{"id":"sharedassets0.assets:9159:dialogueText","source_sha256":"876339880ae36f4849baaa5226e87f31491f3792de885a780788e2e7896069d1","translation":"みんなそうしてくれると助かると思うよ。指揮を執ってるのは君なんだ。頼りにしてるから。 "}
+{"id":"sharedassets0.assets:4774:dialogueText","source_sha256":"cffc13475c7a49a6ad23e44c336efdf7171346a77dd51b015e227f45d4b071fa","translation":"どういたしまして。何かあったら言ってね。"}
+{"id":"sharedassets0.assets:7210:dialogueText","source_sha256":"5219a8f9b1425fc3d0845947647b21d41a4e96dc2130ab91218115aeb754b994","translation":"そうするわ、(you)。"}
+{"id":"sharedassets0.assets:1301:dialogueText","source_sha256":"4b472d18e25fe93538c58b3290531463a96f37132deff833484ec02bca04d0b3","translation":"彼女は晴れやかな笑顔を見せる。さっきまでの張りつめた様子が嘘みたいだ。 "}
+{"id":"sharedassets0.assets:7774:dialogueText","source_sha256":"130639b405dec477846db87a0bd4f292ad6035e01094ff1d6645b57308501e19","translation":"<hide=bridgette>ブリジットは所長室に戻り、短い立ち話のあと、ロビーには一人だけが残る。"}
+{"id":"sharedassets0.assets:1336:dialogueText","source_sha256":"e09b89719c4da01e553394f5a4b98c30e653b551dd24bf8f526502cf9339e198","translation":"彼女は少し目を伏せ、うなずく。<page>\nふと目つきが変わり、その決意のこもったまなざしに不意を突かれる。"}
+{"id":"sharedassets0.assets:7014:dialogueText","source_sha256":"1d641bac5ee5deac4787d91f580149e0ef62bb60e8f1e197ef586d8b31776cfd","translation":"彼女がくすっと笑うと、胸がまた少し揺れ、つい目が釘づけになる。<page>\n幸い、気づかれる前に彼女の目へと視線を戻せた。"}
+{"id":"sharedassets0.assets:3158:dialogueText","source_sha256":"e243c85637a5b4837e27b7bf34a436054d48e6decbc9fc62aa71292a91da415b","translation":"私もよ。でも次はもう少し穏やかに会いましょう？"}
+{"id":"sharedassets0.assets:8733:dialogueText","source_sha256":"4db30f4a0f40d350ea3c28d4d8ef3e0612d74296e8655255eb6481e441f3bb69","translation":"そうしよう！"}
+{"id":"sharedassets0.assets:2573:dialogueText","source_sha256":"5a8d5301278bc6acfd652c1514138f74baad6f7028e03312b8833179b2a4beaf","translation":"<ov=worry><show=bridgette>こんにちは、(you)。ええと……ちょうどよかったわ。"}
+{"id":"sharedassets0.assets:8238:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"ん？"}
+{"id":"sharedassets0.assets:8700:dialogueText","source_sha256":"e8524271965a1b06bfb86fda41c66a24e674b1e88620ffc61cfa950c0ad46ddb","translation":"<position=right,1,bridgette,sine><position=offleft,melony><show=melony><position=left,melony,1,sine>ブリジットが脇に寄ると、向かいの隅の椅子から、雪のように白い鱗と、大きな……<i>翼</i>を持つ女性が立ち上がる。<page>\n所長室に入ったとき、視界の端にも入らなかったのが不思議なくらいだ。"}
+{"id":"sharedassets0.assets:7620:dialogueText","source_sha256":"15b80ef8abb36fbd770b9e1c5e685a8194c192c796b91b8860e038ff9935df66","translation":"(you)、こちらは私の大切な友人、メロニーよ。"}
+{"id":"sharedassets0.assets:1724:dialogueText","source_sha256":"6c7938b6bce33fda931a91b34efd5194613d7668b64be5935517685e016f0e4c","translation":"こんにちは。お会いできてうれしいです。"}
+{"id":"sharedassets0.assets:9421:dialogueText","source_sha256":"d7eefc4e7d0051d623eda2c8781ce07eb1022ca17f9f3d2b590e8a6e6f227389","translation":"ああ、こちらこそ。<page>\nお邪魔してすみません。出直しますね。"}

@@ -1,0 +1,41 @@
+{"id": "sharedassets0.assets:3410:dialogueText", "source_sha256": "8636e5362d1f302fa3b94b152aadd33685ac8788ff3a78fe6a0f57a02c49dc8c", "translation": "ドアをノックすると、向こうで誰かがつまずく音がする。少しして、ドア越しに声がした。"}
+{"id": "sharedassets0.assets:4233:dialogueText", "source_sha256": "038622cb95dd7c255b444fba08e241b7f22ff470dc57b0aef27c1597ade85141", "translation": "……は、はい？"}
+{"id": "sharedassets0.assets:2769:dialogueText", "source_sha256": "c4dfa0a344c03f5675e9f8c2223ca25eef397d0215a2dfb78a988da226fd9671", "translation": "よ、ベティ。(you)だ。"}
+{"id": "sharedassets0.assets:5284:dialogueText", "source_sha256": "50e9cf9cd071781d797cc5c3f34f2c78b4561bbfb98bf32452f8e777d740bee7", "translation": "あっ！　やば……くそっ、ちょっと待って！"}
+{"id": "sharedassets0.assets:3254:dialogueText", "source_sha256": "490208a215f23f9193dd6ee72f1bdcae8b485be272429f241d9e2003ad65ba2a", "translation": "ガタガタ、ごそごそと音がして、勢いよくドアが開く。ベティは飛び出すなり、背後のドアをバタンと閉めた。"}
+{"id": "sharedassets0.assets:1691:dialogueText", "source_sha256": "16c97a9dff15c356edbcbbb158c44f4d5a51027e4d1b73787a601871ca1d6efb", "translation": "<outfit=casual><show=betty>や、やあ、(you)……どうしたの？"}
+{"id": "sharedassets0.assets:1691:choices[0].choiceText", "source_sha256": "b0df27d22219d858544772b3f33916c0ed8d54fcfde2689ff7bac96cccf96ff9", "translation": "ちょっと寄っただけ"}
+{"id": "sharedassets0.assets:1691:choices[1].choiceText", "source_sha256": "a49491a03be074a74781c310c52fda31093a179fef51612f31a5363cab4839c4", "translation": "ベティのこと"}
+{"id": "sharedassets0.assets:1691:choices[2].choiceText", "source_sha256": "961481a822997c7739d1508d615ec30b9c341a6a21b8a1b523975f021ed8b187", "translation": "リリーのこと"}
+{"id": "sharedassets0.assets:1691:choices[3].choiceText", "source_sha256": "bc26fd4004fdab9ca4fc6a56c88119cd9a58f881170c5fb3d1d7511bc616669d", "translation": "「練習」"}
+{"id": "sharedassets0.assets:7871:dialogueText", "source_sha256": "fa8551e1cdcc4469aa19f93f6f598c3558611927c89fbf25681ef2463ccecb34", "translation": "元気にしてるかなと思ってさ。"}
+{"id": "sharedassets0.assets:10699:dialogueText", "source_sha256": "f4cace24caba50b23a84528ec83e0aed612831c99c8d23459d01c5e2df8d525a", "translation": "なあ、どうしてそんなにリリーが好きなんだ？"}
+{"id": "sharedassets0.assets:1727:dialogueText", "source_sha256": "9aa81df70ce1247fec9673386df42f9fcae148afea486e26b783866961a62b12", "translation": "あ、えっと……元気。"}
+{"id": "sharedassets0.assets:9099:dialogueText", "source_sha256": "37d150218186fecde2ced1a8f4245cda0fc66fb0939ec6a0e7fc1d3bc1ac18a1", "translation": "その……えっと、は、入ってく？"}
+{"id": "sharedassets0.assets:1974:dialogueText", "source_sha256": "1f12ce0a8ec2506647d5464ee90316ab37cadbc2e8f7b9f002642a9d740b89af", "translation": "じゃあ……またね？"}
+{"id": "sharedassets0.assets:3817:dialogueText", "source_sha256": "725d296c98fa4e125618442aac0948c98b8aa7e79ebbb3cc4bc546b53757ef42", "translation": "ああ、またな。"}
+{"id": "sharedassets0.assets:5583:dialogueText", "source_sha256": "a1e8feff6e45de9462a0ad9b1b5b1eed09ea78352786a22035f0994bb3da6302", "translation": "<hide=betty>ベティはため息をつき、そそくさと部屋に戻った。"}
+{"id": "sharedassets0.assets:6842:dialogueText", "source_sha256": "81f65bee219d28f4eb6d9e310552b773d63c350598a386b2f37cb1f6b85ff493", "translation": "何のために……？"}
+{"id": "sharedassets0.assets:7886:dialogueText", "source_sha256": "bc8e620221cc158e574db71eb6c9ad3e196879dd1b8feb6966bbee6b01e01af1", "translation": "その……また<i>練習する？</i>"}
+{"id": "sharedassets0.assets:7886:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "する"}
+{"id": "sharedassets0.assets:7886:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "しない"}
+{"id": "sharedassets0.assets:1286:dialogueText", "source_sha256": "335a2f2fa8a1d9ad1e0b5fc02ee47dac8df76128ef4aa30e200f7d49f8ecc9d3", "translation": "ああ……いいよ。"}
+{"id": "sharedassets0.assets:3287:dialogueText", "source_sha256": "4f2531d3e79fa1ea1cd4d35a20f1bdee470649ae16c15966849d5e0758ca67b6", "translation": "あー、また今度にしよう。 "}
+{"id": "sharedassets0.assets:4528:dialogueText", "source_sha256": "33e42e4cf8dd3b25694143e99c47eeb50401572919fdc785e313dd9c1a892086", "translation": "ん？　だって、すごいじゃん。<page>\n強くて、きれいで、センスもいいし。"}
+{"id": "sharedassets0.assets:1069:dialogueText", "source_sha256": "b06ef7d3521398b1566c03c1ecb60ebe4f2b029bc8fa959036a9297753dd0399", "translation": "それだけか？"}
+{"id": "sharedassets0.assets:8090:dialogueText", "source_sha256": "26c889223cebcdae376a11a04d05faf446c8379d13b09d87ecff90be2048d094", "translation": "は？　あんたバカなの？"}
+{"id": "sharedassets0.assets:9456:dialogueText", "source_sha256": "70a5edf8cb3fa718b0ae852ca4a48de1c9be5acede032228aead43c564635fae", "translation": "いや、俺もそう思うけどさ。なんていうか……<page>\nうまく言えないけど、ちょっと神格化しすぎじゃないか？<page>\nお前が思ってるよりずっと複雑なやつだよ……たぶん。"}
+{"id": "sharedassets0.assets:1229:dialogueText", "source_sha256": "141925102b4ada929eda5e1fd5345a73e3ef8734f8b3d95e5645fd4aabc48f3f", "translation": "で、<i>あんた</i>にリリーの何が分かんのよ？"}
+{"id": "sharedassets0.assets:1229:choices[0].choiceText", "source_sha256": "96d751ba93ab4b55295c72075df9ee0fd7942c30ae885a3f821e91d801b7c74b", "translation": "リリーの仕事"}
+{"id": "sharedassets0.assets:1229:choices[1].choiceText", "source_sha256": "52fed03a21f5e0298a098775cc32bf6cc378342c9b3011ebdf6b796c83093adf", "translation": "大して知らない"}
+{"id": "sharedassets0.assets:1312:dialogueText", "source_sha256": "d46e5426adaf02eeb517300a3d12cf7e55877cb55c8c5b25d11c1a34e2018520", "translation": "たとえば、モデルの仕事をしてる。"}
+{"id": "sharedassets0.assets:4720:dialogueText", "source_sha256": "1a4819ad470c015a87b0a44ea234362cfdf8d6f85e4c03e864d460a56a26c090", "translation": "えーと……その……"}
+{"id": "sharedassets0.assets:2604:dialogueText", "source_sha256": "78a82b96dceccd189ad3d153e64043d6497f8e45aee8d340a46a363bf4c691b7", "translation": "やっぱり何も知らないじゃん。<page>\nあたしの女王さまを悪く言うな。<i>分かった？</i>"}
+{"id": "sharedassets0.assets:4922:dialogueText", "source_sha256": "c2344c3e5f6935a177a5b789fbfbe20c7968f6096e32a03660d31442a783faf2", "translation": "<hide=betty>ベティは部屋に戻ると、目の前でドアをバタンと閉めた。"}
+{"id": "sharedassets0.assets:10235:dialogueText", "source_sha256": "f69e512244a99a6286069ac1c308bd0d25eb712fdf8be400b64ed1aaa315b1a2", "translation": "<i>当たり前じゃん！</i>　見ればモデルだって分かるでしょ！"}
+{"id": "sharedassets0.assets:6915:dialogueText", "source_sha256": "a79943e8eb8928d2eb3a64649fda52555a4e7054b1e191a1fdc2aa01aaffaf49", "translation": "<i>成人向けの</i>モデルだよ。"}
+{"id": "sharedassets0.assets:3019:dialogueText", "source_sha256": "17a0d1278ab053167fef951721f026844054e2f41c10479abf5a975c834444f9", "translation": "あ……<i>ああ……</i><page>\nそ、そりゃそうだよね。きれいだし、つ、強いし、それに……<page>\nうそ……<i>マジで？</i>"}
+{"id": "sharedassets0.assets:4821:dialogueText", "source_sha256": "8a34033fd7899b15016b490e8dd625a37db4c61377dc440716f0e59271841bf9", "translation": "ああ、マジだ。本人がやりたい仕事をすればいいだろ？"}
+{"id": "sharedassets0.assets:4909:dialogueText", "source_sha256": "9b3904a255c85bf374cf0a562ed8392437d7473de22990fc967bc28436c725ae", "translation": "そりゃそう！　<i>当たり前</i>だけどさ…… <page>\nあ、あたしにはとても……"}
+{"id": "sharedassets0.assets:8328:dialogueText", "source_sha256": "a51ffcbb6177de156385fe5cc56c3a2f3106cedefd83f2a4ce3d8a3d8a24a1c4", "translation": "お前には？"}
+{"id": "sharedassets0.assets:4956:dialogueText", "source_sha256": "aaadc5dcb1c1acceadd08310830aaaf7a8465b33d94a15dd06660a7249d91682", "translation": "いや、つまり……<page>\nあたし、リリーみたいになりたくて……<page>\nあたしにだってできると思う。う、うん。"}

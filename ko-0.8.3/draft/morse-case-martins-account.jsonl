@@ -1,0 +1,64 @@
+{"id":"sharedassets0.assets:7049:dialogueText","source_sha256":"c766a9e0600d02a8f47d1b41b31971f6d314ebaf53d7ee6e38230670d8abf7f6","translation":"문을 두드리고 누가 나오기를 기다린다."}
+{"id":"sharedassets0.assets:4481:dialogueText","source_sha256":"00ad076562f8edf9bdfa7bff32180544cc00750f38dcf68074a4b1bd9c8652a8","translation":"<show=martin>나이 지긋하고 화가 난 듯한 남자가 문을 연다. 눈으로 찌를 듯 당신을 노려본다."}
+{"id":"sharedassets0.assets:2482:dialogueText","source_sha256":"ed928ce1d7d73f09e5f2514ee713bd7ec72411471894f37c7cfdda902d620f18","translation":"뭐야?! 누구세요!?"}
+{"id":"sharedassets0.assets:10059:dialogueText","source_sha256":"989748db515c666de6235773e6e83a7669f59a1a012ae87119dbe9202c6c29b1","translation":"어, 안녕하세요. 성함이…"}
+{"id":"sharedassets0.assets:10615:dialogueText","source_sha256":"5466144f3483c0b3ca08eadac911c3292122e97cd8c531539075e0fdd9757efc","translation":"사건 내용을 확인하려고 휴대폰의 메모를 살핀다."}
+{"id":"sharedassets0.assets:9744:dialogueText","source_sha256":"9a56272eb23f4ce74c8373d622eb655b9b59cd84960687c289bb493742755254","translation":"마틴 모스 씨 맞으시죠?"}
+{"id":"sharedassets0.assets:2310:dialogueText","source_sha256":"2d730384f783e1ef5c37ef3696135c1415bc7b529b190bf77e37f8ea900ac703","translation":"맞는데… 어!<page>\n천시, 너냐? 몇 년 동안 어디 있었어?"}
+{"id":"sharedassets0.assets:5041:dialogueText","source_sha256":"47039c8f14814a7608f55e8c9aced41115ed696676f9bc194c575fa3b13ca019","translation":"어… 죄송합니다, 선생님. 다른 분으로 착각하신 것 같은데요…"}
+{"id":"sharedassets0.assets:10547:dialogueText","source_sha256":"cffd4ef9e4a6b6e1f213eec34ff0e9ffee1a6a759bc95380f66def02a8faa6ee","translation":"분명히 말했지만, 첩자 나부랭이들이랑은 얘기 안 할 거요!"}
+{"id":"sharedassets0.assets:9496:dialogueText","source_sha256":"6e054d3724645a343f6b1d3e9c8aa7d27474224db18746d0f6309c5cfc081564","translation":"아… 정부에서 일하는 사람은 아닙니다, 선생님. 저는… <i>제3자</i>입니다."}
+{"id":"sharedassets0.assets:10205:dialogueText","source_sha256":"49284f131ad376b62f82ecc4b5c0d82876bdf5c957872b995cbdeccd79aa46c8","translation":"흠…"}
+{"id":"sharedassets0.assets:7684:dialogueText","source_sha256":"7161b3a5a3fabe7ea32d20eccecf084351c77e693c7ec68c9afe40ff0c01e2a1","translation":"그 말을 잠시 머릿속으로 굴려 보더니 긴장을 조금 푼다."}
+{"id":"sharedassets0.assets:3440:dialogueText","source_sha256":"26a888f097be3c7ac16e893d5390486a26dc0ec761cbe0be5500a7d9c198a058","translation":"뭐요? 흐음…"}
+{"id":"sharedassets0.assets:10918:dialogueText","source_sha256":"96bd69a95e547b8efc3abb3fb09fab91cce3769283d6dd7d1b02f9e433e53435","translation":"당신이 말을 이어 가는 동안, 안경을 조금 고쳐 쓰고 제대로 보려 한다."}
+{"id":"sharedassets0.assets:8025:dialogueText","source_sha256":"6d542f20c7abf3ce11aa35cacb35bcd73e029c98d032660c7883fc72adcc3a40","translation":"저는 (you)입니다. 헬러 경관의 사건 수사를 돕고 있는데, 좀 여쭤볼 게…<autoadvance>"}
+{"id":"sharedassets0.assets:3965:dialogueText","source_sha256":"3e17dbf90bd4ae6beacf2beb43dbec4bed66870bf0c2feebdda2a40eae3d5be4","translation":"뭘 원하시오?"}
+{"id":"sharedassets0.assets:9927:dialogueText","source_sha256":"01df5c5c6d19c7ac9c2cbeaf4d66a4fce38da5a94ff22bfb5155fd493896f499","translation":"사건에 대해 여쭤보고 진상을 좀 알아보려고 합니다."}
+{"id":"sharedassets0.assets:6461:dialogueText","source_sha256":"1e11f98bc5783b09ecc761d46b4a7223d8b893e7801fd3b0f2e01c7c645aa06e","translation":"흠… 그래요, 좋아요. 물어보시오."}
+{"id":"sharedassets0.assets:4242:choices[0].choiceText","source_sha256":"af02f5f8b875883597b3889194cd856f80df7dc7cce2554b619e60372a1e4833","translation":"사건 경위 묻기"}
+{"id":"sharedassets0.assets:4242:choices[1].choiceText","source_sha256":"f0d7b9350378b57f6cde7e868c8dbb7afca4c3e3d3bf34df33f61465eb18a751","translation":"동기 묻기"}
+{"id":"sharedassets0.assets:4242:choices[2].choiceText","source_sha256":"bdb5acb26515762e854a56fcff3868ee913636570b88872fc25148c8e6e4fccf","translation":"찢어진 가방에 관해 묻기"}
+{"id":"sharedassets0.assets:4242:choices[3].choiceText","source_sha256":"e0e4f0abc22ac6054501f5925e619c4eb5718badcbfe2c719b792d6f2c56666f","translation":"손자국에 관해 묻기"}
+{"id":"sharedassets0.assets:4242:choices[4].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"그만 묻기"}
+{"id":"sharedassets0.assets:10872:dialogueText","source_sha256":"20b3dc4255a7a393f23bc2c6f4f37700dc82c6255a96b8ad5df663ec16f67515","translation":"선생님이 보시기에 정확히 무슨 일이 있었나요?"}
+{"id":"sharedassets0.assets:9560:dialogueText","source_sha256":"1ba90e2a61129a8175fd71ccc1123fb4a634fee1325b95e8727f557579c0760c","translation":"대니얼스 씨가 그런 짓을 했다고 의심하시는 이유가 뭔가요?"}
+{"id":"sharedassets0.assets:10600:dialogueText","source_sha256":"f93285dfd17adf96ed67bbd6e84c4fb904cb476e21ce556e1dc53001dd7c5dfa","translation":"고소 작업대에 있던 공구 가방이 찢어져 있더군요. 공구가 빠질 만큼 구멍이 났던데요."}
+{"id":"sharedassets0.assets:8621:dialogueText","source_sha256":"d58f37492485c4f14c34c911866ba4625a9349273cb75ba18757475ab498405b","translation":"사실 지금은 이게 다입니다."}
+{"id":"sharedassets0.assets:9793:dialogueText","source_sha256":"c7c968abaffe161b45272df9650f527711a5c35ce9e94043900f942e9db87f32","translation":"뭐든 다 있었지!<page>\n그 대니얼스 개자식이 작업대에 올라가 한참 동안 시끄럽게 굴었다고요!<page>\n그 작자에다, 고물 트럭, 찢어진 공구 가방, 낡은 타이어까지. 그 빌어먹을 게 다 무너져 가니 시끄러울 만도 하지.<page>\n하늘이 무너지는 것처럼 시끄러웠다고!<page>\n집사람이 조용히 해 달라고 하러 나갔는데 그다음엔 비명이 들렸소!"}
+{"id":"sharedassets0.assets:9084:dialogueText","source_sha256":"b97b2f782a1631e6b939bd74d3e3dd3e88e34ca946831c5ad9a98a7921c7e3b0","translation":"부인께서 비명을 지르셨나요?"}
+{"id":"sharedassets0.assets:1215:dialogueText","source_sha256":"5bf3ee00ad06f36e22645aeb7565bff0c682de0cfce40c18742a299a76bf8a3d","translation":"잠시 질색하는 표정을 짓더니 말을 잇는다."}
+{"id":"sharedassets0.assets:7262:dialogueText","source_sha256":"561fb57fde0111871d714f620c1881f9be6d242938d9b509ec7f17429f4246af","translation":"아니, 대니얼스 그 자식이 이미 죽였다니까!<page>\n자기가 한 짓이 아닌 척하려고 고래고래 소리를 지르더라고!<page>\n그 난리가 뭔가 하고 뛰어나가 보니… 내 사랑스러운 샌드라가 피 웅덩이에 쓰러져 있었소!\n"}
+{"id":"sharedassets0.assets:10039:dialogueText","source_sha256":"8e25c4ee576f51993b9d175d197303df0072a0ebdf7bb46515cd46d976cd6f26","translation":"정말… 끔찍한 일이군요, 선생님… 다만 제가 듣기로 부인은 살아 계신데요."}
+{"id":"sharedassets0.assets:6769:dialogueText","source_sha256":"1f7f81a0a2afc5f3ebddee4b9c119fbfa4f7fd01549d7421c208fc9ace5460e8","translation":"하!<page>\n식물인간도 살아 있다고 친다면 그렇겠죠!<page>\n지금 내 입장에선 뭐가 다르단 말이오??"}
+{"id":"sharedassets0.assets:7778:dialogueText","source_sha256":"6f2b11dff1eb353f5f844acd95e407a44f1e74c283b5ded4c36d5c51cd791c17","translation":"아… 다르지 않다고 느끼시겠군요…"}
+{"id":"sharedassets0.assets:7911:dialogueText","source_sha256":"c20dcc5a3830e540659898d4ad1514e132fce2cd2345c3085c02c40e4158cd05","translation":"<i>의심?</i>"}
+{"id":"sharedassets0.assets:8235:dialogueText","source_sha256":"f672f4f4b51cb9f59ab3a5d2cbad1d1e18fce028676e492026824e36d4676479","translation":"그 단어를 뱉으며 얼굴이 일그러진다. 입 안에 쓴물이라도 고인 표정이다."}
+{"id":"sharedassets0.assets:4533:dialogueText","source_sha256":"f85161331adc2b3c2504ee8c6cdba5a2351edf8ef4fdb4c300e56e26afba8d76","translation":"그놈이 했다는 걸 <i>안다니까</i>. 왜냐하면 그놈은 분명…"}
+{"id":"sharedassets0.assets:8167:dialogueText","source_sha256":"b13e78352f9ffc9250bbd7eed5751c12538d0c8d672aa6676f11dd18f3f9d702","translation":"마틴이 입술을 깨문다."}
+{"id":"sharedassets0.assets:1053:dialogueText","source_sha256":"2d0ec53e38aa277967c3302252c18ab046ed3b18698d3b9296f633d909ba9a14","translation":"<i>나한테</i> 화가 나 있었으니까.<page>\n내가 일찍이 밖에 나가서 시끄럽다고 소리 질렀소. 서로 말다툼이 붙었지.<page>\n험한 말이 좀 오갔고 나는 화가 나서 자리를 떠났소."}
+{"id":"sharedassets0.assets:4111:dialogueText","source_sha256":"67ad06b0bae88dcb00b7fd785431d3342aacce299614233c391c5f5b2d9a7559","translation":"협박하는 말까지 나왔습니까?"}
+{"id":"sharedassets0.assets:10046:dialogueText","source_sha256":"b018ac54ca6776c937edbbbc83f80c32bfe51c51cbb915654c8582b2b14309bb","translation":"아니요… 하지만 내 목을 비틀고 싶어 한다는 건 <i>느껴졌소</i>."}
+{"id":"sharedassets0.assets:2938:dialogueText","source_sha256":"138f9bd340554284d68b3c2184ae1842301c9b88cccbccf52f4ae286bbd233a4","translation":"흠… 그건 근거가 좀 약하군요. 선생님 말씀을 무시하려는 건 아니지만, 왜 부인을 공격했을까요?"}
+{"id":"sharedassets0.assets:3288:dialogueText","source_sha256":"90ad09f371627900d21ea9e36e4c45be21c6cd1a3bc3522208d8731592c76af4","translation":"작업대가 아주 높았고 시간도 늦었으니 우리 집사람이 잘 안 보였겠지. 거기에… 내가 나와 있다고 생각한 거요!"}
+{"id":"sharedassets0.assets:5745:dialogueText","source_sha256":"097e87cc202d57ffe9e31e99472505b306071e15278fd9466a2ecb432a7733b4","translation":"모스는 목이 메는지 말을 꺼내기가 힘들어 보인다.<page>\n그 일을 겪고 정말 마음이 상한 것 같다."}
+{"id":"sharedassets0.assets:3063:dialogueText","source_sha256":"f3a106c6a5dcd0332f966d436a2ec024701ec937b0db1aa3206eb105d0a037a8","translation":"그렇군요… 네, 이제 다른 걸 여쭤볼게요…"}
+{"id":"sharedassets0.assets:6257:dialogueText","source_sha256":"e75fa2be8e1604a9fb2c19c35ee17404410a5e927d4ec850524715387c427656","translation":"태도가 살짝 달라진다."}
+{"id":"sharedassets0.assets:1260:dialogueText","source_sha256":"c1a6d4c1e54347b0c98cf0ee42dd41b1d73927d6cbeb7f113d9d73613ad7af12","translation":"그 일은 어떻게 생각하세요?"}
+{"id":"sharedassets0.assets:5867:dialogueText","source_sha256":"54d7bca50bec521d9dcfbea3d42d23086bd679df25e06e730bc80b2060ad2a5c","translation":"무슨 사고 같은 거였다고? 하!<page>\n아니, 일부러 한 거요. 그런 일이 일어날 리가… 절대로 없으니까. 집사람을 겨냥했다니까요!"}
+{"id":"sharedassets0.assets:7786:dialogueText","source_sha256":"ca9cbbefeb4bd2f86bb01590df87443af37d344a5b708c786ee05948d1f3f811","translation":"그럴 가능성이 <i>조금도</i> 없다고 보세요?"}
+{"id":"sharedassets0.assets:7789:dialogueText","source_sha256":"74bef7a02b83176d36dff75f42f6ac5c29abd2cea56c982439cd831d8b1ddf48","translation":"가정을 따지자고 당신과 얘기하는 게 아니오, 젊은이.<page>\n나는 무슨 일이 있었는지 알아.<page>\n그놈의 다른 장비도 그렇게 후줄근한데, 설령 \"사고\"였다 해도 가방이 그 지경이 되도록 내버려 둔 건 중대한 과실이지!"}
+{"id":"sharedassets0.assets:8268:dialogueText","source_sha256":"7be93eeb4c353ce68d87a43d98fb9bd570b81f9287b7fbe8dbda5aa71fd1315e","translation":"그렇군요… 네… 다른 얘기를 해 봅시다…"}
+{"id":"sharedassets0.assets:5016:dialogueText","source_sha256":"f8b467bef001e27962752c4e3f1a068557e591ef0318549a314ae223aa6fdd66","translation":"고소 작업대에서 손자국이 몇 개 발견됐습니다. 누구 자국일 것 같습니까?"}
+{"id":"sharedassets0.assets:5694:dialogueText","source_sha256":"010fe0246a816a8a157303866b4f1ca299385b58c99f6041b817e7724fea78c5","translation":"당연히 대니얼스 거겠죠!<page>\n이건 왜 얘기하는 거요?"}
+{"id":"sharedassets0.assets:3980:dialogueText","source_sha256":"6f9002028f0872d4574d72371f1f89c9d771ecac10ca517597450b1424a1fc1e","translation":"그 차에 손댄 적은 전혀 없습니까?"}
+{"id":"sharedassets0.assets:8501:dialogueText","source_sha256":"4b27421d787b236c2322564ef2fc0d5941fa5d8603d4689d1540e82b876d6acd","translation":"흠… 있소, 그래요. 처음 밖에 나갔을 때요.<page>\n그놈이 작업대에 있으니 주의를 끌려고 차를 쳐야 했소. 그 난리통에 내 목소리를 못 들었거든!"}
+{"id":"sharedassets0.assets:7216:dialogueText","source_sha256":"8af72250fba729dedcd4e85216d1f2bb02578f829d4a3834b00e550f02c6cc48","translation":"알겠습니다. 몇 가지가 설명되는군요… 감사합니다.<page>\n다른 얘기로 넘어가죠…"}
+{"id":"sharedassets0.assets:6746:dialogueText","source_sha256":"532345a952215f7619e9ed0bec5e37467df71386d76d79cc9e4e86602d02082c","translation":"오, <i>그래요?</i> <i>쯧</i>…"}
+{"id":"sharedassets0.assets:8502:dialogueText","source_sha256":"1e7ac9ac1cb441a97e45682a3ba55ce2d99f1728ac79228fe70daf92d49dab41","translation":"다른 질문이 생기면 연락드리겠습니다."}
+{"id":"sharedassets0.assets:10558:dialogueText","source_sha256":"0d2444a9b6b39f24c096cfcd0415246b172fe06375322260d67d05ecb92b11b0","translation":"으<i>흠</i>."}
+{"id":"sharedassets0.assets:9753:dialogueText","source_sha256":"43ece55bc422a0fa4a80e29791dbe7b92188a11a35a0fd02250a4edbfcd702e9","translation":"<hide=martin>마틴이 집 안으로 들어가고, 문이 당신이 바랐던 것보다 조금 세게 닫힌다."}
+{"id":"sharedassets0.assets:5824:dialogueText","source_sha256":"4da41456b045dd0f05da88ea7d2d2ab59cdd4264aedf1277be9ada4d93cba6bc","translation":"<i>또</i> 뭡니까??"}
+{"id":"sharedassets0.assets:6633:dialogueText","source_sha256":"49cb20c7b30a5f3d66d399e52caca95617e5272a3537d94e7a53bf0808599684","translation":"<show=martin>마틴이 낯익은 찌푸린 얼굴로 문을 열어 준다."}
+{"id":"sharedassets0.assets:9991:dialogueText","source_sha256":"6395ee6c33ff092cb703c7db38adf33b724d86e571c315fdda113651cdbb1beb","translation":"몇 가지 더 여쭤볼 게 있어서요."}
+{"id":"sharedassets0.assets:3596:dialogueText","source_sha256":"47bf322d96f10f701195119210171dbfb960ce02186633b54225e2501b1c131d","translation":"아, <i>당신</i>이군… 뭡니까?"}

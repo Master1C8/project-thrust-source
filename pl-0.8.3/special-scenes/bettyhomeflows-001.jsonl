@@ -1,0 +1,49 @@
+{"id":"sharedassets0.assets:3410:dialogueText","source_sha256":"8636e5362d1f302fa3b94b152aadd33685ac8788ff3a78fe6a0f57a02c49dc8c","translation":"Pukasz do drzwi i słyszysz, jak ktoś się potyka. Po chwili zza drzwi dobiega głos."}
+{"id":"sharedassets0.assets:4233:dialogueText","source_sha256":"038622cb95dd7c255b444fba08e241b7f22ff470dc57b0aef27c1597ade85141","translation":"...H-halo?"}
+{"id":"sharedassets0.assets:2769:dialogueText","source_sha256":"c4dfa0a344c03f5675e9f8c2223ca25eef397d0215a2dfb78a988da226fd9671","translation":"Hej, Betty, to (you)."}
+{"id":"sharedassets0.assets:5284:dialogueText","source_sha256":"50e9cf9cd071781d797cc5c3f34f2c78b4561bbfb98bf32452f8e777d740bee7","translation":"Och! Cho- eee... kurwa, sekundę!"}
+{"id":"sharedassets0.assets:3254:dialogueText","source_sha256":"490208a215f23f9193dd6ee72f1bdcae8b485be272429f241d9e2003ad65ba2a","translation":"Słyszysz łomot i szelest, a potem drzwi otwierają się gwałtownie. Betty wychodzi i zatrzaskuje je za sobą."}
+{"id":"sharedassets0.assets:1691:dialogueText","source_sha256":"16c97a9dff15c356edbcbbb158c44f4d5a51027e4d1b73787a601871ca1d6efb","translation":"<outfit=casual><show=betty>H-hej, (you)... co jest?"}
+{"id":"sharedassets0.assets:1691:choices[0].choiceText","source_sha256":"b0df27d22219d858544772b3f33916c0ed8d54fcfde2689ff7bac96cccf96ff9","translation":"Tylko wpadłem"}
+{"id":"sharedassets0.assets:1691:choices[1].choiceText","source_sha256":"a49491a03be074a74781c310c52fda31093a179fef51612f31a5363cab4839c4","translation":"Zapytaj o Betty"}
+{"id":"sharedassets0.assets:1691:choices[2].choiceText","source_sha256":"961481a822997c7739d1508d615ec30b9c341a6a21b8a1b523975f021ed8b187","translation":"Zapytaj o Lilly"}
+{"id":"sharedassets0.assets:1691:choices[3].choiceText","source_sha256":"bc26fd4004fdab9ca4fc6a56c88119cd9a58f881170c5fb3d1d7511bc616669d","translation":"„Ćwiczenia”"}
+{"id":"sharedassets0.assets:7871:dialogueText","source_sha256":"fa8551e1cdcc4469aa19f93f6f598c3558611927c89fbf25681ef2463ccecb34","translation":"Chciałem tylko zobaczyć, co u ciebie."}
+{"id":"sharedassets0.assets:10699:dialogueText","source_sha256":"f4cace24caba50b23a84528ec83e0aed612831c99c8d23459d01c5e2df8d525a","translation":"Hej, o co chodzi z tą Lilly?"}
+{"id":"sharedassets0.assets:1727:dialogueText","source_sha256":"9aa81df70ce1247fec9673386df42f9fcae148afea486e26b783866961a62b12","translation":"Och, eee... dobrze..."}
+{"id":"sharedassets0.assets:9099:dialogueText","source_sha256":"37d150218186fecde2ced1a8f4245cda0fc66fb0939ec6a0e7fc1d3bc1ac18a1","translation":"Chcesz... eee... w-wejść?"}
+{"id":"sharedassets0.assets:1974:dialogueText","source_sha256":"1f12ce0a8ec2506647d5464ee90316ab37cadbc2e8f7b9f002642a9d740b89af","translation":"No, to... do zobaczenia?"}
+{"id":"sharedassets0.assets:3817:dialogueText","source_sha256":"725d296c98fa4e125618442aac0948c98b8aa7e79ebbb3cc4bc546b53757ef42","translation":"Tak, na razie."}
+{"id":"sharedassets0.assets:5583:dialogueText","source_sha256":"a1e8feff6e45de9462a0ad9b1b5b1eed09ea78352786a22035f0994bb3da6302","translation":"<hide=betty>Wzdycha i szybko wraca do środka."}
+{"id":"sharedassets0.assets:6842:dialogueText","source_sha256":"81f65bee219d28f4eb6d9e310552b773d63c350598a386b2f37cb1f6b85ff493","translation":"Żeby...?"}
+{"id":"sharedassets0.assets:7886:dialogueText","source_sha256":"bc8e620221cc158e574db71eb6c9ad3e196879dd1b8feb6966bbee6b01e01af1","translation":"Żeby... eee, jeszcze trochę <i>poćwiczyć?</i>"}
+{"id":"sharedassets0.assets:7886:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Tak"}
+{"id":"sharedassets0.assets:7886:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nie"}
+{"id":"sharedassets0.assets:1286:dialogueText","source_sha256":"335a2f2fa8a1d9ad1e0b5fc02ee47dac8df76128ef4aa30e200f7d49f8ecc9d3","translation":"Eee... tak."}
+{"id":"sharedassets0.assets:3287:dialogueText","source_sha256":"4f2531d3e79fa1ea1cd4d35a20f1bdee470649ae16c15966849d5e0758ca67b6","translation":"Ach, może innym razem. "}
+{"id":"sharedassets0.assets:4528:dialogueText","source_sha256":"33e42e4cf8dd3b25694143e99c47eeb50401572919fdc785e313dd9c1a892086","translation":"Hm? Och, wiesz, jest niesamowita.<page>\nJest silna, piękna i ma styl."}
+{"id":"sharedassets0.assets:1069:dialogueText","source_sha256":"b06ef7d3521398b1566c03c1ecb60ebe4f2b029bc8fa959036a9297753dd0399","translation":"To wszystko?"}
+{"id":"sharedassets0.assets:8090:dialogueText","source_sha256":"26c889223cebcdae376a11a04d05faf446c8379d13b09d87ecff90be2048d094","translation":"Co? Głupi jesteś?"}
+{"id":"sharedassets0.assets:9456:dialogueText","source_sha256":"70a5edf8cb3fa718b0ae852ca4a48de1c9be5acede032228aead43c564635fae","translation":"W sensie, tak, zgadzam się, ale jakoś tak...<page>\nNie wiem... wygląda, jakbyś stawiała ją na piedestale.<page>\nJest dużo bardziej skomplikowana, niż myślisz... chyba."}
+{"id":"sharedassets0.assets:1229:dialogueText","source_sha256":"141925102b4ada929eda5e1fd5345a73e3ef8734f8b3d95e5645fd4aabc48f3f","translation":"A co <i>ty</i>, do cholery, możesz o niej wiedzieć?"}
+{"id":"sharedassets0.assets:1229:choices[0].choiceText","source_sha256":"96d751ba93ab4b55295c72075df9ee0fd7942c30ae885a3f821e91d801b7c74b","translation":"Powiedz o jej pracy"}
+{"id":"sharedassets0.assets:1229:choices[1].choiceText","source_sha256":"52fed03a21f5e0298a098775cc32bf6cc378342c9b3011ebdf6b796c83093adf","translation":"Niewiele"}
+{"id":"sharedassets0.assets:1312:dialogueText","source_sha256":"d46e5426adaf02eeb517300a3d12cf7e55877cb55c8c5b25d11c1a34e2018520","translation":"No, przede wszystkim pracuje jako modelka."}
+{"id":"sharedassets0.assets:4720:dialogueText","source_sha256":"1a4819ad470c015a87b0a44ea234362cfdf8d6f85e4c03e864d460a56a26c090","translation":"Eee... no cóż..."}
+{"id":"sharedassets0.assets:2604:dialogueText","source_sha256":"78a82b96dceccd189ad3d153e64043d6497f8e45aee8d340a46a363bf4c691b7","translation":"No tak, kurwa, myślałam.<page>\nNie gadaj bzdur o mojej królowej, <i>jasne?</i>"}
+{"id":"sharedassets0.assets:4922:dialogueText","source_sha256":"c2344c3e5f6935a177a5b789fbfbe20c7968f6096e32a03660d31442a783faf2","translation":"<hide=betty>Wraca do środka, zatrzaskując ci drzwi przed nosem."}
+{"id":"sharedassets0.assets:10235:dialogueText","source_sha256":"f69e512244a99a6286069ac1c308bd0d25eb712fdf8be400b64ed1aaa315b1a2","translation":"<i>Przecież!</i> Jasne, że jest modelką!"}
+{"id":"sharedassets0.assets:6915:dialogueText","source_sha256":"a79943e8eb8928d2eb3a64649fda52555a4e7054b1e191a1fdc2aa01aaffaf49","translation":"Modelką w materiałach <i>dla dorosłych</i>."}
+{"id":"sharedassets0.assets:3019:dialogueText","source_sha256":"17a0d1278ab053167fef951721f026844054e2f41c10479abf5a975c834444f9","translation":"A... <i>Och...</i><page>\nN-no, oczywiście, jest piękna i p-potężna, i...<page>\nCholera... <i>naprawdę?</i>"}
+{"id":"sharedassets0.assets:4821:dialogueText","source_sha256":"8a34033fd7899b15016b490e8dd625a37db4c61377dc440716f0e59271841bf9","translation":"Tak, naprawdę. Może robić, co chce, prawda?"}
+{"id":"sharedassets0.assets:4909:dialogueText","source_sha256":"9b3904a255c85bf374cf0a562ed8392437d7473de22990fc967bc28436c725ae","translation":"Jasne! <i>Oczywiście!</i> Tylko że... <page>\nJ-ja... ja bym nigdy..."}
+{"id":"sharedassets0.assets:8328:dialogueText","source_sha256":"a51ffcbb6177de156385fe5cc56c3a2f3106cedefd83f2a4ce3d8a3d8a24a1c4","translation":"Ty?"}
+{"id":"sharedassets0.assets:4956:dialogueText","source_sha256":"aaadc5dcb1c1acceadd08310830aaaf7a8465b33d94a15dd06660a7249d91682","translation":"Eee, to znaczy...<page>\nChcę być taka jak ona, więc...<page>\nChyba też mogłabym spróbować... t-tak."}
+{"id":"sharedassets0.assets:2527:dialogueText","source_sha256":"859232b4f58b92b6b69c8bf3152c7d6c4d4cdfe919e569e4cb3728021800603c","translation":"W sensie... nie musisz. Możesz ją podziwiać i jednocześnie zostać sobą."}
+{"id":"sharedassets0.assets:4663:dialogueText","source_sha256":"2065806aab520cfe47f6293dc24eb47494f40b6dfeb5db47edb8a83e57a6f9ee","translation":"Wiem, tylko... trochę chcę osiągnąć to, co ona, bo... no...<page>\n<i>Ugh</i>, nie chcę o tym gadać... po prostu... daj mi spokój, dobra??"}
+{"id":"sharedassets0.assets:3888:dialogueText","source_sha256":"05839c30d9afb9b1999c937e5df51b2a2d80bef970cf3992dea7867808b7f011","translation":"Co u ciebie? Chyba trochę cię ruszyła rozmowa o Lilly."}
+{"id":"sharedassets0.assets:3971:dialogueText","source_sha256":"f843f9dd20ef77406dccae47e4d2e3adc8f78811866f4c41157b25d5a2b44496","translation":"Nic szczególnego. Ciekawi mnie, co u ciebie."}
+{"id":"sharedassets0.assets:4028:dialogueText","source_sha256":"5dfc9e08ff3856c12f208579c0b4b4dc7f22b5b916192aa735329592137dd12e","translation":"<i>Co?</i>"}
+{"id":"sharedassets0.assets:9058:dialogueText","source_sha256":"02f916214f92783165aa0c5ebb4cb5a84b94151483ce854ca102833dd5b110c6","translation":"Chcę się dowiedzieć czegoś o... tobie?"}
+{"id":"sharedassets0.assets:10890:dialogueText","source_sha256":"baae727122cf537900409f9bf004700e0d4b094524eb9340e37a920fe7b2cd8c","translation":"<hide=betty>Jej oddech przyspiesza. Powoli otwiera drzwi, wsuwa się do środka i je zamyka."}
+{"id":"sharedassets0.assets:10527:dialogueText","source_sha256":"d075881dfe2bdeef656e04db807e26b1422362accf1163d972dbbe8a15d4c02d","translation":"<i>...co jest, kurwa?</i>"}

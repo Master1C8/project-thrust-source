@@ -1,0 +1,53 @@
+{"id":"sharedassets0.assets:3157:dialogueText","source_sha256":"68dda99d75c895ad233acb7df2865d5eba7a9f94ae60817cf5794c3739929d38","translation":"<position=center><ov=none><outfit=none><show=bridgette><emotion=standing>老板好。"}
+{"id":"sharedassets0.assets:7380:choices[0].choiceText","source_sha256":"4a1cd3c744efdca95b4c9c32bbbbb5007e76d880acf43bc42b1d41b0057dcc35","translation":"过来打个招呼"}
+{"id":"sharedassets0.assets:7380:choices[1].choiceText","source_sha256":"cee21f07742d9ee3bd114cf26597ad49f930da732d123fc7b987eb1f0c4ee162","translation":"问问工作"}
+{"id":"sharedassets0.assets:7380:choices[2].choiceText","source_sha256":"4b18fa3ed2f2b3d2034f64ca52ed6b4b28034129e9f0ade1968c0a045b95cb57","translation":"说说那顿饭"}
+{"id":"sharedassets0.assets:7380:choices[3].choiceText","source_sha256":"0292d3af0e0ab628edfe8315867b0b621da94f93d248f9565acd6301f467ce3f","translation":"一起待会儿"}
+{"id":"sharedassets0.assets:7380:choices[4].choiceText","source_sha256":"7f9599064c1eb95137c1bbf1e13821945f7348205afed1e86df9e04276ce4290","translation":"布里奇特的去向"}
+{"id":"sharedassets0.assets:7380:choices[5].choiceText","source_sha256":"3a9f938a9fb4dd90d3f8c6431bc0600befd5857b6d4130a806ff08f9bed16a13","translation":"艾玛在哪儿"}
+{"id":"sharedassets0.assets:7380:choices[6].choiceText","source_sha256":"f73f1665eb940dc0dca15ac5f9302b987e7dea07685254a74099c97539b4d4ff","translation":"说说喝一杯的事"}
+{"id":"sharedassets0.assets:7380:choices[7].choiceText","source_sha256":"1d56d489552a54a6a44c2e6c9439a0560413d7e7b39e136d83295007ca040c7f","translation":"参与计划"}
+{"id":"sharedassets0.assets:7380:choices[8].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"送鲜花"}
+{"id":"sharedassets0.assets:7380:choices[9].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"送曲奇"}
+{"id":"sharedassets0.assets:7380:choices[10].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"送蜡烛"}
+{"id":"sharedassets0.assets:7380:dialogueText","source_sha256":"4d35ea21b30d114140bb2b6bbefc7d60c9d1f7be18e78b05201c79ecfc5f84f1","translation":"有什么事吗？"}
+{"id":"sharedassets0.assets:9097:dialogueText","source_sha256":"42988363db3cc4bb7ef7727454a2402113302eb700a68a5b0ab75abf8b6d9639","translation":"我想干点活儿。<page>\n有什么我能做的？"}
+{"id":"sharedassets0.assets:10852:dialogueText","source_sha256":"f3fbfd21946aa4afb3e62b162321602e7f66ffd16e27cc265d3ac27cd1c2895a","translation":"就想过来打个招呼，看看你今天过得怎么样。"}
+{"id":"sharedassets0.assets:9285:dialogueText","source_sha256":"caa9c1f278a24fc1084425b0e600b189c27de10f59f147ff6ce67ec563b85553","translation":"你真有心。我今天过得很好，谢谢关心！<page>\n我得继续看这些报告了，你有事就跟我说。"}
+{"id":"sharedassets0.assets:6383:dialogueText","source_sha256":"95f778a96a7a16bb0bede13df7946dfaae69b2e599b79d1415174ae6c1439057","translation":"她朝你温暖地一笑，又低头看起手里的平板。"}
+{"id":"sharedassets0.assets:4457:choices[0].choiceText","source_sha256":"a2f546fc39327acd892fd271689218c63f2d431c6e614c4fb4f81a89ec999810","translation":"艾玛那边呢"}
+{"id":"sharedassets0.assets:4457:choices[1].choiceText","source_sha256":"524699476a0153bd7ea7ffaddd9afba192c5364835118f067dcacaf60e4acf78","translation":"这就去"}
+{"id":"sharedassets0.assets:4457:dialogueText","source_sha256":"7b345d227e9b1e3a98419d2a4674c25058248ffed48a32fa4f26bf4174dc842c","translation":"去找萨曼莎问问基因重测序仪吧，她应该能给你讲讲怎么用。"}
+{"id":"sharedassets0.assets:6496:dialogueText","source_sha256":"a5230580824323b107fa792d94e8098f6415a3b040c87256af68e5adec256eb6","translation":"艾玛那边呢？她需要人帮忙吗？"}
+{"id":"sharedassets0.assets:6533:dialogueText","source_sha256":"fe8ac6efa3048687ee2675cf9fc0a13b88e14ea28b5d886582b2ffd7791e6847","translation":"明白了，谢谢！"}
+{"id":"sharedassets0.assets:7882:dialogueText","source_sha256":"4e866256299eee14e455409201b4ae066a33d7e2f29a48a5fe1d1c95f3b14984","translation":"<emotion=worry>这个嘛…… <page>\n你当然可以去问，不过出了那件事以后，她比以前更一门心思扑在研究上了……<page>\n<emotion=talking>但也说不准，她也许会很感激你搭把手。记住，她有点喜欢独来独往。"}
+{"id":"sharedassets0.assets:6150:dialogueText","source_sha256":"8798a82d288c2bd1a095668dc0ce79bb95ad30f3f72d46517dec2b6f4ddc3e8e","translation":"明白。接近目标时我会小心行事。"}
+{"id":"sharedassets0.assets:9065:dialogueText","source_sha256":"1160749a1cbe61542d4fc02f417d7f66b475a29d1149c6f4beb7b9e988c52dbc","translation":"<emotiion=talking>嗨，(you)！<page>"}
+{"id":"sharedassets0.assets:8079:dialogueText","source_sha256":"df6b196dc53e97a365202ab4be901eb0ef9c40a08d57c83d42dd2a32a40939d9","translation":"听说你一直在用基因重测序仪。<page>\n看来进展挺不错的啊！"}
+{"id":"sharedassets0.assets:4141:dialogueText","source_sha256":"c50849d006aeadfd8ffd415ae8a5695c9e134df20c3d779edead6e14dc1f5f01","translation":"听说你一直在用基因重测序仪。<page>\n碰上难题也别急，可以找萨米指点指点。"}
+{"id":"sharedassets0.assets:8431:dialogueText","source_sha256":"51d3c47ac1881fa8270002f3c64385af40225ca703bc328b544b9957d68f9caa","translation":"嘿，谢谢！"}
+{"id":"sharedassets0.assets:4236:dialogueText","source_sha256":"b4dae7ca83dc8ac12c172e0489b1636065feb6b9ee3d23054b45a64454fff58a","translation":"嘿，是啊，还真有点棘手……"}
+{"id":"sharedassets0.assets:6679:dialogueText","source_sha256":"fee508665192e6a8a41dc0995e8a10243cf84beee3508c1e75f540191df31638","translation":"听说你做了不少活儿啊！ "}
+{"id":"sharedassets0.assets:6696:dialogueText","source_sha256":"e3b0d231a3752917a9c7c1ca072a896572c76a40992ce48296383a312c678e61","translation":"嘿，是啊，能有点进展，感觉挺好的。"}
+{"id":"sharedassets0.assets:1113:dialogueText","source_sha256":"e19ba157195a3d4abf719d617aa73fcb12d6cdc2c8c54426c09dc98c64284d5d","translation":"确实！<page>\n你可能没意识到，你每做一次，我们离研制出新血清就更近一步。<page>\n你真的帮了大忙，何况以你现在的情况，本来也用不着做这些。"}
+{"id":"sharedassets0.assets:3425:dialogueText","source_sha256":"46cdcfc1a54c8a8ffbe9e1507367aabbe04e8200b040a87e6d994a163a694745","translation":"能帮上忙我就很高兴了。"}
+{"id":"sharedassets0.assets:3084:choices[0].choiceText","source_sha256":"89713b9c9c1b8f659c9f49db25e4a47886dd673fee248c3f650391f09a759cef","translation":"接受"}
+{"id":"sharedassets0.assets:3084:choices[1].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"谢绝"}
+{"id":"sharedassets0.assets:3084:dialogueText","source_sha256":"cd8eb44a94fec1439752a12cb97c990b6caade0542ba93adf106b34c26954cf3","translation":"我也很高兴，而且我觉得你该得点奖励。<page>\n你干得这么好，我带你去吃顿好的，我请客。"}
+{"id":"sharedassets0.assets:6595:dialogueText","source_sha256":"a525d3831093fa26cfdbb649394b0fb594c95d2e518af2aee9f76d65afa9d558","translation":"呃，谢谢你的好意，不过还是算了。 "}
+{"id":"sharedassets0.assets:9695:dialogueText","source_sha256":"d689e09135c753e4d23997e63568bfd8c0758f798bfab731af674adb50b8f61a","translation":"哎呀，来嘛。这是你应得的！<page>\n要是现在时间不合适，我理解。我们可以改天再去。"}
+{"id":"sharedassets0.assets:1640:dialogueText","source_sha256":"cac6aa40e431e8f3683c4db120b3dd574c453943021555ced35101e252768d91","translation":"哇，谢谢！好啊，我现在正想吃点东西。 "}
+{"id":"sharedassets0.assets:7464:dialogueText","source_sha256":"a7e960c7b5676ab4bab0f7a1f2dfb7527dd6fe68ff9ad1b353d54b02759cdbc8","translation":"好极了，等我马上把手头的事收个尾，我们就出发。"}
+{"id":"sharedassets0.assets:7023:dialogueText","source_sha256":"3f25f1a73990c20802040c3b059d4e42f5d2dbd8dd1f3e17688a07ac9a9ce91d","translation":"应该的！<page>\n你什么时候忙完了就过来，我们一起去吃饭。"}
+{"id":"sharedassets0.assets:9683:dialogueText","source_sha256":"9b963bdbf32e533db82cf2d4147579b6867150bf704d9c15281e8142d809ddba","translation":"嗯，改天吧。还是要谢谢你！"}
+{"id":"sharedassets0.assets:9533:dialogueText","source_sha256":"0db71e82e36e9a6705975a015ba5404ef50ae6d78ff7feba9bceec2503d89ca9","translation":"你上次说要请我吃饭，我总算腾出时间来了。 "}
+{"id":"sharedassets0.assets:10430:dialogueText","source_sha256":"37c11fd632c5b17421f121ff5dbb0d3ce727714f8d8591cdc0ce03b08b8e940d","translation":"哦，太好了！我今天还没吃东西，已经有点饿了。<page>\n让我把这边的事收个尾，我们就走。"}
+{"id":"sharedassets0.assets:1901:dialogueText","source_sha256":"1da81cce23b66a04aab3623880505207aa5aa4d6031004afe0ac3263afde8ac0","translation":"我这位基因编辑明星今天过得怎么样啊？"}
+{"id":"sharedassets0.assets:7752:dialogueText","source_sha256":"08e108e4e2fe5251e8ab65a0410324b455677590108c7236d75d7c3ae5a711d0","translation":"挺好的，多亏有同事们的大力支持。 "}
+{"id":"sharedassets0.assets:1483:dialogueText","source_sha256":"05c4a2b9e56d469033ed85506299f639db3fc96917d14d889e817dcca6da6dc9","translation":"她听出了你的意思，微微一笑。"}
+{"id":"sharedassets0.assets:10185:dialogueText","source_sha256":"9a8fd3b571e0a04d18f661615505bf2cdb5bf2a618f75346fc8e0f9b65b3a18f","translation":"唉，不太好。<page>\n追加经费没批下来，报税资料有错……<page>\n……<i>而且</i>该交给主管的趋势报告也拖了。"}
+{"id":"sharedassets0.assets:3908:dialogueText","source_sha256":"b72a76167aebd8ff59845a6a131b3702238d603145bbd2ceaae79c9f79299f8d","translation":"你怎么样？ "}
+{"id":"sharedassets0.assets:7382:dialogueText","source_sha256":"738c89d48583ac0a7162b380ce30b4c5186b878335cd9c066751aef3eab10c2b","translation":"<ov=worry>她的笑容淡了下去，身子也往椅子里一塌。她长叹了一声，想着该怎么往下说。 "}
+{"id":"sharedassets0.assets:10456:dialogueText","source_sha256":"b67de8828dfae1eca308ab0b3ac4416651e2b776fa9615caed5e6996608baf37","translation":"<i>哎哟</i>……听着就够呛。<page>\n我能帮上什么忙吗？"}
+{"id":"sharedassets0.assets:8704:dialogueText","source_sha256":"f2023557ec9855c9d96302dd090e0172a683135d01e8f284076a59fd4d7c93ec","translation":"没什么能帮的……<page>\n说真的，我恨不得马上出去喝一杯，好把这些事先抛到脑后……"}
+{"id":"sharedassets0.assets:9029:dialogueText","source_sha256":"d57a79e02907e0ccbcb43676869ef619755bc6e453f977665f6ba4f98424809d","translation":"她随手指了指桌上的文件和自己平板上打开的文档。"}

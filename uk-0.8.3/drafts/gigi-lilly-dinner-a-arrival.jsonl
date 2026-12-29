@@ -1,0 +1,13 @@
+{"id": "sharedassets0.assets:9043:dialogueText", "source_sha256": "b75eb328e26a018a71b51316cb15f7544f46e9a39427bd8f6b21cc68721da9a2", "translation": "<position=left><music=smoothlovin>У квартирі смачно пахне їжею, а в повітрі ледь вловимий запах бузку.<page>\n"}
+{"id": "sharedassets0.assets:2100:dialogueText", "source_sha256": "620e368ddb08eb83c272afbf3be32d03ac74543a54fda38f94a5f9d2f364aca9", "translation": "<position=right>Через бузок важко розібрати, що саме так смачно пахне, та ти й так скоро дізнаєшся.<page>\n"}
+{"id": "sharedassets0.assets:9549:dialogueText", "source_sha256": "4be489a5c191f1722668fe5bc156be110479779c2345f3853f6328b422f642d7", "translation": "<show=lilly><show=gigi>Мати й донька вже тут, а стіл накрито на трьох."}
+{"id": "sharedassets0.assets:5039:dialogueText", "source_sha256": "261668425856c2157f2f3fea5679503eae8237eaffc31faa4ec6b5aed66dc02c", "translation": "Вітаю, (you)!"}
+{"id": "sharedassets0.assets:1380:dialogueText", "source_sha256": "e3c67871f335c950e00f23b0ba8f421b7f76967f8897cfccd0b89dcd46452ef6", "translation": "<emotion=standing>..."}
+{"id": "sharedassets0.assets:8229:dialogueText", "source_sha256": "b840d157028be764c1a66e3c88209c46c9d2fb9628a92ae32b74d804fd5eb865", "translation": "Ліллі щось гортає в телефоні. Звідси не розгледіти, що саме, та ти й не намагаєшся підглядати."}
+{"id": "sharedassets0.assets:6480:dialogueText", "source_sha256": "cc92a755d1d496322dd6d8638ed67e19ee9be33465a094273f2c6daf77173dc5", "translation": "Ліллі, привітайся з гостем як слід!"}
+{"id": "sharedassets0.assets:2916:dialogueText", "source_sha256": "ba2b5437befb2b6d99b3068a34ac6faa36d93fe10722dc8b136c4469bcba07cd", "translation": "Ой, е-е, привіт?"}
+{"id": "sharedassets0.assets:3867:dialogueText", "source_sha256": "b0f6a035d967156765337599328ba5bf8a7bd01eec9b50128826cf7dd3c196fb", "translation": "Джіджі це дратує, та вона стримується й знову звертає увагу на тебе."}
+{"id": "sharedassets0.assets:8339:dialogueText", "source_sha256": "f037db99ce5cbd4a57ef0e9346d6857c8aefff41f72239b92f5b45e47f79219c", "translation": "Сподіваюся, ти не проти. Я тут приготувала дещо трохи суперечливе.<page>\n<ov=shocked, lily>Печеню зі <i>справжньої</i> качки."}
+{"id": "sharedassets0.assets:8339:choices[0].choiceText", "source_sha256": "37657fda24480dadac7668eb44b5eac5fcca73ee36ecc55dc64c802c18bf4416", "translation": "Спокійно"}
+{"id": "sharedassets0.assets:8339:choices[1].choiceText", "source_sha256": "8d68845f7d507807c7b1651ee6ca5c748cdb909d1ccf3e9a0b87da859ddd648f", "translation": "З неспокоєм"}
+{"id": "sharedassets0.assets:8339:choices[2].choiceText", "source_sha256": "3fd57fb1efa3b52aba62fd0413801c260d9e311f8507555848fc500044f64dd8", "translation": "З обуренням"}

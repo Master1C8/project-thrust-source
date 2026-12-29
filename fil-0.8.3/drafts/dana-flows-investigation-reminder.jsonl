@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:10390:dialogueText","source_sha256":"507d407d89c2d93e3e0e260e4f1477339c0155ce9233c7b965b178ad84576ca0","translation":"<show=dana>Kumusta ang imbestigasyon?"}
+{"id":"sharedassets0.assets:10390:choices[0].choiceText","source_sha256":"3e05e9f7aaa047cefd91a8b0deca34cb70a4ad9e5984af3a4d25a0c155422152","translation":"Humingi ng Gabay"}
+{"id":"sharedassets0.assets:10390:choices[1].choiceText","source_sha256":"c939327ca16dcf97ca32521d8b834bf1de16573d21deda3bb2a337cf403787a6","translation":"Maayos"}
+{"id":"sharedassets0.assets:9979:dialogueText","source_sha256":"67fe9ad2f0ae015748782bb915a3d69de513fc8f211eea2272a8c07d69dec8d5","translation":"Kailangan ko ng kaunting tulong. Ano nga ulit ang dapat kong gawin?"}
+{"id":"sharedassets0.assets:5084:dialogueText","source_sha256":"8af38762423ee23ddfa6060f6d4daaafd47314f21740d17837bcb265ebcc4925","translation":"Kumuha ka ng mga salaysay mula sa mga katrabaho mo. <page>\nMay nakuha na akong ilang detalye sa kanila, pero gusto kong malaman kung nagbago ang kuwento nila.<page>\nKapag nakausap mo na silang lahat, dalhin mo sa akin ang mga salaysay."}
+{"id":"sharedassets0.assets:2416:dialogueText","source_sha256":"346ec2d792f11d5ecf5ff57946443a382c993ddfcce1ff74b77cd124bf1d03c9","translation":"Maliwanag?"}
+{"id":"sharedassets0.assets:4210:dialogueText","source_sha256":"69c0bd5adac736f3961a3ff054ac4326486daa67404ac412f0d955edc39e4197","translation":"Siguro."}
+{"id":"sharedassets0.assets:3812:dialogueText","source_sha256":"86aebe0c27440b908564c716a03e4d5ba5d61cafb0527afddf2f62c2e03699d5","translation":"Maayos naman. Sasabihin ko sa iyo kung may makita ako."}
+{"id":"sharedassets0.assets:4625:dialogueText","source_sha256":"118a1a61efb7083371973134dcecc3d62c24c87d0c582bace7ef16f1d6882865","translation":"Mabuti. Kung mas maaga nating malulutas ’to, mas maaga rin akong puwedeng tumigil sa pagmumulto sa apartment mo."}
+{"id":"sharedassets0.assets:4625:choices[0].choiceText","source_sha256":"9b8d774d20a21cf3d8d5350d5a8f75ca55c29fa059cfaee5d566d1e225aee0c9","translation":"Ayos Lang sa Akin"}
+{"id":"sharedassets0.assets:4625:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Sumang-ayon"}
+{"id":"sharedassets0.assets:8943:dialogueText","source_sha256":"57b2ed2f875ea8ebf90517d1f5462f073440b6b21d420492647d14c3f82a0816","translation":"Hmm, ewan ko lang. Parang gusto ko rin na nandito ka."}
+{"id":"sharedassets0.assets:2742:dialogueText","source_sha256":"93447761874c65affa7f710a138a7e782dda65db3143aa05a3dfa49855d4a782","translation":"Huwag mo nga akong ligawan, kriminal."}
+{"id":"sharedassets0.assets:2369:dialogueText","source_sha256":"042a559db71b17f4c2516ac80c093a3bee97cac0ffcb9155314872c9ceef0456","translation":"Bahagya siyang ngumiti at kumindat sa iyo."}
+{"id":"sharedassets0.assets:9465:dialogueText","source_sha256":"2fdb811c6b494abd7eb5a8401cfbe1187fc2754d71e0cdac01d9563c02720aed","translation":"Oo nga. Itutuloy ko na."}
+{"id":"sharedassets0.assets:10704:dialogueText","source_sha256":"7cc57c5c3563b705e91638b8518ca9904fcd42cc7f1c1b9e43ba3f461e166750","translation":"Sige, gawin mo 'yan."}
+{"id":"sharedassets0.assets:8859:dialogueText","source_sha256":"d852f75de44cfb9147af2e66ec02841fa8ac1566b9765e460e7f122c7e1f8efa","translation":"Isang tipid na tango lang ang isinagot niya."}
+{"id":"sharedassets0.assets:4346:dialogueText","source_sha256":"7adb7ccac65d28cb9578f455ad91d22c8dcead8cb821ff8780c30f4ded735929","translation":"May iba ka pa bang kailangan?"}
+{"id":"sharedassets0.assets:4346:choices[0].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Wala"}
+{"id":"sharedassets0.assets:4346:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Tungkol sa Puwesto Mo"}
+{"id":"sharedassets0.assets:3506:dialogueText","source_sha256":"1a2285b4ee2c621da15ed7973bafaf0b5b8a42beebab4de8937004d528b855ed","translation":"Wala na, iyon lang."}
+{"id":"sharedassets0.assets:2768:dialogueText","source_sha256":"dfdb5f04aa092104c0aeda4108dd15a0b2a0c53a8edf236c690bb6e26155e989","translation":"Sige, sana may mahanap ka."}

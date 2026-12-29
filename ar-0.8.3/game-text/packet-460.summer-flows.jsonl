@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:1244:dialogueText","source_sha256":"c046b1d280da13b8621cb2ea962cf807d0e1fb2ee39d2ca3290054bda6c0a81e","translation":"هاه، بودّي لكنني لا أريد أن أوسّخ ملابس العمل...<page>\nربما في وقت آخر."}
+{"id":"sharedassets0.assets:2069:dialogueText","source_sha256":"60a5add3135ffef71bc4c6a4c6b006567655ee5bce6303cb47cc3ad4e98083ca","translation":"هل تريدين أن تلمسي بشفتيكِ شيئًا أمتع قليلًا؟"}
+{"id":"sharedassets0.assets:2589:dialogueText","source_sha256":"65212c1e6eb1319b403df73e60fcae95e32ae5c57523293b9cbc310a9268baeb","translation":"لديّ بعض الوقت لأمضيه. لنتحدّث."}
+{"id":"sharedassets0.assets:2721:dialogueText","source_sha256":"84d3e709c05d2be265003f88d275dd7f66a50d6895266c11235c80232c089274","translation":"آه، أهلًا... سامر، صحّ؟<page>\nماذا تفعلين هنا في الخارج؟"}
+{"id":"sharedassets0.assets:2909:dialogueText","source_sha256":"8e82452640971a94e928c848b4eb7e11dfe039e75eca4ebd90e247ab219968e4","translation":"اسمعي، ما رأيكِ أن نخرج معًا يومًا ما، أنا وأنتِ وحدنا؟"}
+{"id":"sharedassets0.assets:3346:dialogueText","source_sha256":"b703c322bf9bda956583a86d9daab4b7ae142b40d1b23f5b9895d30e3a39f36c","translation":"هاه، حسنًا، المرّة القادمة."}
+{"id":"sharedassets0.assets:4650:dialogueText","source_sha256":"ea0069cfb45efa290f29f41124f7df7784355d037fda99e75d1054e82f3f32bc","translation":"أستمتع باستراحتي ما دامت الفرصة سانحة.<page>\nتريد أن تقعد معي؟"}
+{"id":"sharedassets0.assets:4650:choices[0].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"انصرف"}
+{"id":"sharedassets0.assets:4650:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"تحدّث"}
+{"id":"sharedassets0.assets:4718:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>أهلًا، (you). <page>\nما الأخبار؟"}
+{"id":"sharedassets0.assets:4718:choices[0].choiceText","source_sha256":"bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42","translation":"جئتُ لأسلّم فقط"}
+{"id":"sharedassets0.assets:4718:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"تحدّث"}
+{"id":"sharedassets0.assets:4718:choices[2].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"أهدِ زهورًا"}
+{"id":"sharedassets0.assets:4718:choices[3].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"أهدِ بسكويتًا"}
+{"id":"sharedassets0.assets:4718:choices[4].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"أهدِ شموعًا"}
+{"id":"sharedassets0.assets:4718:choices[5].choiceText","source_sha256":"49002043d291182536e9a1ad0f78fb129af140c5f6c13b7ae2f9f0d14effb473","translation":"أهدِ مشبك شعر"}
+{"id":"sharedassets0.assets:4718:choices[6].choiceText","source_sha256":"ee2e561111b39268d824b6d3bc76623a80ab700915aef91562d120ad14052c0f","translation":"عيناها"}
+{"id":"sharedassets0.assets:4718:choices[7].choiceText","source_sha256":"ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de","translation":"مشبك الشعر"}
+{"id":"sharedassets0.assets:5153:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>أهلًا، (you). <page>\nما الأخبار؟"}
+{"id":"sharedassets0.assets:5665:dialogueText","source_sha256":"66ff6b1f8855491ca26d23bf7a2c33b1a7eaf5a01467213e0f5f60d9df025f80","translation":"آه، جميل يا صاح.<page>\nشكرًا على الزيارة."}
+{"id":"sharedassets0.assets:5876:dialogueText","source_sha256":"f4c29706e835831c8639a6fb320c9cce90acf1292783eb11fcb92337ea54f13f","translation":"إذًا، ماذا تحبّين أن تفعلي، يعني... حين لا تكونين في عملك في مطعم إيطالي؟"}
+{"id":"sharedassets0.assets:6822:dialogueText","source_sha256":"49418ca8caea45e1c873c5fd26613a3b6c212e22dc04c4cd735bc3be9d92120d","translation":"تشير إلى السيجارة في يدها."}
+{"id":"sharedassets0.assets:7589:dialogueText","source_sha256":"cdd753179aeec82e02e433af6dd555d68b45a1b967ed6d5077c47dedffd45906","translation":"رائع. إذًا، ما الذي يشغلك؟"}
+{"id":"sharedassets0.assets:7589:choices[0].choiceText","source_sha256":"67bd8f7c3fcb96d427465b4f9f6477ec543c63e643054e1e9d4f9fda3091fbb9","translation":"اسألها عن نفسها"}
+{"id":"sharedassets0.assets:7589:choices[1].choiceText","source_sha256":"fb16fe4709f32c9e0e4736cb271d7e7ebd9ce4aa37482f29bb1370fdf7021b50","translation":"اعرض عليها ممارسة الجنس"}
+{"id":"sharedassets0.assets:7589:choices[2].choiceText","source_sha256":"1898ed4c7b42722fdc5e146431c3030bc9d6eea8180a86f4e4fac4960ff866af","translation":"ادعها إلى موعد"}
+{"id":"sharedassets0.assets:7877:dialogueText","source_sha256":"ba691d089fbfd38f85c67c5067e3db0828c9a8fbed372bd19c7c915c38ae0ac3","translation":"كنت مارًّا من هنا فقلت ألقي التحيّة."}
+{"id":"sharedassets0.assets:8889:dialogueText","source_sha256":"2b0cfdbe6d6d0959f6ef4f328ac30bee71467950ab49450d63a5e4560e2b652e","translation":"آه، يا صاح... لا.<page>\nأنت مثير وكلّ شيء، لكنني لست عاهرة."}

@@ -1,0 +1,12 @@
+{"id": "sharedassets0.assets:9293:dialogueText", "source_sha256": "f73adb19b6844cf522e95dbe34259afe6f5a64406cdd789c844013ede8d843aa", "translation": "Та я б і не подумав."}
+{"id": "sharedassets0.assets:8506:dialogueText", "source_sha256": "fd3b2df1beaa5db05763560936bebd3e4b30481c3afaeea58deb2c9dc54bef55", "translation": "Вона ледь усміхається, заходить до квартири й зачиняє за собою двері."}
+{"id": "sharedassets0.assets:6942:dialogueText", "source_sha256": "bf217010a31c40143036014662ae84204f434eeb458282c0c9701094da1e5d86", "translation": "Ой, е-е, привіт.<page>\nТи Ліллі, так?"}
+{"id": "sharedassets0.assets:9676:dialogueText", "source_sha256": "086045cadf692868fb196813f76b53868db3066d9d7a6f00bc04c5b29b8daa51", "translation": "...а ти хто?"}
+{"id": "sharedassets0.assets:7404:dialogueText", "source_sha256": "86853dd7649dc1fc086801980475856e88255e307dc382700288343a47ae4ebd", "translation": "(You), твій сусід?"}
+{"id": "sharedassets0.assets:9319:dialogueText", "source_sha256": "309d79f544dafb004d9258ecb6fe594c018e5cea6b61151c3aa683bf428f8e77", "translation": "А.<page>\nТобі, типу, щось треба?"}
+{"id": "sharedassets0.assets:9319:choices[0].choiceText", "source_sha256": "ce786ad1e3f5dbed710a6bf4f6d65f09f1eedf2cce13ed8b6ede06bbb49a15ee", "translation": "Просто привітатися"}
+{"id": "sharedassets0.assets:9319:choices[1].choiceText", "source_sha256": "3963c921166af8118df5fbd04487520ca0ea205f3d344671a9c43c2ba3da2288", "translation": "Спитати, чи Джіджі вдома"}
+{"id": "sharedassets0.assets:9319:choices[2].choiceText", "source_sha256": "f127e0c0b45a4c42e1cfc5812cf889b75080d9e6c5add86e0a43b8cea37b9c67", "translation": "Розпитати про Ліллі"}
+{"id": "sharedassets0.assets:10099:dialogueText", "source_sha256": "ae63a983a7ddd0195f1a74900c024f5bf45e3e162d2ba89d862950e49ec5ab3b", "translation": "А, я просто зайшов привітатися."}
+{"id": "sharedassets0.assets:1474:dialogueText", "source_sha256": "7c5e1113ce404765c9c15c2b16efb6bf5141b0bf4794df6efe8ecf3877ddef6a", "translation": "Гаразд... ну.<page>\nТоді бувай."}
+{"id": "sharedassets0.assets:6838:dialogueText", "source_sha256": "63244ec284dc45f13fe7728327928d29767bbe9a79e8d392210f457997fab966", "translation": "<hide=lilly>Вона зачиняє двері, перш ніж ти встигаєш ще щось сказати."}

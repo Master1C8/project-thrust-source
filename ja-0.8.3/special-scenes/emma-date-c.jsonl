@@ -1,0 +1,63 @@
+{"id":"sharedassets0.assets:10088:dialogueText","source_sha256":"6e269d4b21c343e4bfc4c4a09c1ba337ce2091b0d5103de1e7e3d17574990fe9","translation":"<music=studyandrelax><position=left>酒場に着いた。今はわりと静かだ。"}
+{"id":"sharedassets0.assets:2613:dialogueText","source_sha256":"1034971115884e7f457a304009325b9b1995b6aeae99ba8984ccc72f71b88b59","translation":"<show=emma><show=cam><emotion=talking>おう、(you)。また来てくれたか。<page>\nそれで、そちらの素敵なお嬢さんは？"}
+{"id":"sharedassets0.assets:6391:dialogueText","source_sha256":"9d387cb736cf4370130963960b6ea1a43232d0d187f217d5a2ee5db9052f3ce8","translation":"<emotion=smile>ふふ、やめてよ。そんな大したものじゃないわ。"}
+{"id":"sharedassets0.assets:9718:dialogueText","source_sha256":"9f7c4b92ee0e472af31acab5f7ebddd2ed539624dd9aa2bb089897a26a37460c","translation":"やあ、キャム。エマだよ。TGIでブリジットや僕と一緒に働いてるんだ。"}
+{"id":"sharedassets0.assets:9718:choices[0].choiceText","source_sha256":"455ba7e3f8b8c8d28cf6f3d9ad8fff028e7a1a9664cf9514847cd366cc27ba02","translation":"大いに持ち上げる"}
+{"id":"sharedassets0.assets:9718:choices[1].choiceText","source_sha256":"0c53eb8a5e345b3887720aea157a18f599b2547548306410079355608954ce13","translation":"そのまま紹介する"}
+{"id":"sharedassets0.assets:3368:dialogueText","source_sha256":"c1eedf81d4c15e5ef17bc2e98b2f1cff6b8e219a218c8a3bf1a0800890c8b75e","translation":"いわばうちのエースだよ。エマがいつもバリバリやってくれてなきゃ、僕だってあそこで働けないと思う。 "}
+{"id":"sharedassets0.assets:3096:dialogueText","source_sha256":"6a0cbf21275362401d1943ed12bf7ba73d29c91c784a8946e30d7fb44d82cb2b","translation":"こんにちは、はじめまして！"}
+{"id":"sharedassets0.assets:10160:dialogueText","source_sha256":"0e0f7b671570ec7e34ea08e15c75a24142f311604b22cf8ce1dfa5f242797c56","translation":"おお、こちらこそ会えてうれしいよ。キャムだ。うちの店へようこそ。<page>\nさて、二人とも何を飲む？"}
+{"id":"sharedassets0.assets:4138:dialogueText","source_sha256":"4dc5781d7f81f851fadf4e66027bcec7f763a9f02e7650535d4205d7b67a82eb","translation":"こちらこそ！<page>\nさて、二人とも何を飲む？"}
+{"id":"sharedassets0.assets:2481:dialogueText","source_sha256":"7cfcf97ae7578c7cc15b0c24b1a9ccefcf0f55e173da0fd97c8679ed43558f72","translation":"うん、ブリジットに教えてもらった。 "}
+{"id":"sharedassets0.assets:10133:dialogueText","source_sha256":"bfe8150a65c688e306af67c18fc2a3579e1e33b35c36a05eb127f3b515ee46cd","translation":"<hide=cam><hide=emma>二人で飲み物を頼み、席に落ち着く。"}
+{"id":"sharedassets0.assets:4491:dialogueText","source_sha256":"63a0f7ed9429de5b85e8cbc0f59e4522aa22f56e91072753da0f5f25dbb5810b","translation":"<position=center><show=Emma>へえ、こんな店があるなんて知らなかった。"}
+{"id":"sharedassets0.assets:5296:dialogueText","source_sha256":"9c4ec18f201ee7d0bacd1c75c6c755a389895f85fbc59ed434fb31493fd92ea9","translation":"ああ、ここでベロベロになるまで飲んでるんだ。"}
+{"id":"sharedassets0.assets:7331:dialogueText","source_sha256":"87608246e8a5e545cc57479653698ef64ae941d1408d40cd99e202d54e04572a","translation":"知ってたの？"}
+{"id":"sharedassets0.assets:9487:dialogueText","source_sha256":"3f5467c6b2d64c7825ea4e56e57b9a2215334e98e690d678a59634686c21e20b","translation":"ベロベロって？ そんなに飲む人じゃないでしょ？"}
+{"id":"sharedassets0.assets:1921:dialogueText","source_sha256":"86a81530be171ed1c4e3d537ce6ca8af8833802bc794c21c099680e46a50c65b","translation":"いやいや、<i>間違いない</i>って。<page>\n前の日と同じ服で出勤してくることがあるの。髪がちょっとぼさぼさで、香水をきつくつけてて。<page>\nそれでも酒臭さは全然隠せてないけどね。<page>\nまあ、分かるよ……ストレスの多い仕事だしね。<page>\n褒められたことじゃないけど……気持ちは分かる。<page>\nあなたは？"}
+{"id":"sharedassets0.assets:10188:dialogueText","source_sha256":"7aa268f2f01964a6d62ed3aea1fa83e524439a3e5a2018447d393a8cff8c1088","translation":"それで……<page>\n<ov=none><emotion=talking>どうして誘いに乗ってくれたの？"}
+{"id":"sharedassets0.assets:10188:choices[0].choiceText","source_sha256":"cc3a062a97bf2935e0e12e1aee3bed944a81e1f4e4ca21eaa03b07be38628686","translation":"本当のことを言う"}
+{"id":"sharedassets0.assets:10188:choices[1].choiceText","source_sha256":"e982256a8757352e0ecad24f75858230ba09ccb73473480f6893561fe1cf1b01","translation":"嘘をつく"}
+{"id":"sharedassets0.assets:10188:choices[2].choiceText","source_sha256":"5001cf12b7d73713fbb420f2dbcccc26aaa180555f91d4d5ec0e616a0b854e11","translation":"本音と嘘を織り交ぜる"}
+{"id":"sharedassets0.assets:10853:dialogueText","source_sha256":"b915207ab7c45d065f70d0979ad9c0d51e814512d44be5692905e79733559705","translation":"君を疑ってるんだ。<page>\n腑に落ちないことが多くてね。警戒心が強すぎるし、何か隠してるみたいだ。<page>\nだから……真相を知りたい。"}
+{"id":"sharedassets0.assets:7866:dialogueText","source_sha256":"98326112b813d4d82159c70e80b1b92b7c2f19a765160bd7421110aac43ed58e","translation":"君のことを<i>全然</i>知らないし、知っておかないといけないから。<page>\nできるだけいろいろ知りたいんだ。"}
+{"id":"sharedassets0.assets:7865:dialogueText","source_sha256":"886df16de397b3caf95dced527ef35d37c872e52282646f7f0c2bb1d00f299bb","translation":"謝ってくれたあと……なんていうか、君の見方がちょっと変わったんだ。<page>\n偉そうに振る舞ってたのは、実は僕のことがちょっと好きだからじゃないかって。"}
+{"id":"sharedassets0.assets:8469:dialogueText","source_sha256":"5cf2aa3c263f6f10838d1c0604c61230c297e201798743091df62adac114bd09","translation":"それは……ちょっと違う。<page>\n理由もないのに、あんな嫌な女だったことを反省しただけ。<page>\n私の立場を取られると思ったけど、遺伝子再配列装置だってろくに扱えないじゃない。 "}
+{"id":"sharedassets0.assets:8416:dialogueText","source_sha256":"5358e554f8acb9d4da39d00bf36f0c70365516086c60abc141c18295400d7c2c","translation":"彼女はグラスに口をつけ、向こうからかすかにほほ笑む。"}
+{"id":"sharedassets0.assets:4468:dialogueText","source_sha256":"8be80c1a0c861d3a5039aa23fa00f44910ad89700cdd020d410aa08d1759b247","translation":"も、もしかして僕をけなして気を引こうとしてる？"}
+{"id":"sharedassets0.assets:1839:dialogueText","source_sha256":"ef3b5d8f7b031872551aa8fdb92ba5a796644ec2bc6dbc2a93ad7637c9dc8ef2","translation":"ねえ、僕が撃たれ<i>たかった</i>と思う？<page>\n血清を打たれたいと思ってたとでも？"}
+{"id":"sharedassets0.assets:9634:dialogueText","source_sha256":"b23e85bf99a4600027dd41b01293a8f290955a99c43e2a3883253c5b850f3c97","translation":"彼女は笑って、もう少しで飲み物を吹き出しそうになる。"}
+{"id":"sharedassets0.assets:8128:dialogueText","source_sha256":"bb5dd8c44ab0bc5f55b06b057fd63e5e4e28ccb81f95a375ce84cc3106e99dc0","translation":"でも本当、あなたって間が悪すぎるのよ。<page>\n私が血清の合成に成功したその日に、いきなりあなたが来たでしょ？<page>\nそれであんなことが起きて、被験者はあなた一人。ここ数年の私の研究は実質パーよ。"}
+{"id":"sharedassets0.assets:3195:dialogueText","source_sha256":"b2d2a53ce459fedeef0612736ed16f633a0b7cf30bdc4f569297b2da74dd938f","translation":"彼女はグラス越しににらんでくる。"}
+{"id":"sharedassets0.assets:7153:dialogueText","source_sha256":"423d2a2b0286b439107d032619ce42644cb6e6686fe46a1894907b8adab0d7ef","translation":"まるで仕組まれてたみたい。"}
+{"id":"sharedassets0.assets:7153:choices[0].choiceText","source_sha256":"796a97644a1e6b2f6093712e7379adbb31847d8952d46f0072a154ca70090e91","translation":"反論する"}
+{"id":"sharedassets0.assets:7153:choices[1].choiceText","source_sha256":"19d7920051ec15ef6d2a24d29079e9eeaa6dec3cd68d412c9fe31200b85841ee","translation":"彼女の言い分を問いただす"}
+{"id":"sharedassets0.assets:4603:dialogueText","source_sha256":"bf75913eca4878c24f49a2ce9a9a8f3b9fba9983a1c679dd555f3a345fb1a6f1","translation":"うーん、確かに。でもあなたにも同じことが言えるんじゃない？"}
+{"id":"sharedassets0.assets:8404:dialogueText","source_sha256":"f854d1236ea6acfb163794feca3e76615739a52deff8e1fcdaf31b28d607dd7c","translation":"彼女はグラスで口元を隠したまま、頬を赤らめる。"}
+{"id":"sharedassets0.assets:2711:dialogueText","source_sha256":"9fe12be82d18b4fd832aeaae9a3ca7e61ab485e54ed048560b00b673c68d4341","translation":"あはは、そんなに分かりやすかった？"}
+{"id":"sharedassets0.assets:7901:dialogueText","source_sha256":"c80354c2074526f07c2c7ae6422fca7e11471a2419af14d35b458d0270316c4d","translation":"あのね、ブリジットが僕を呼んだのは、君を怒らせたくなかったからだよ。<page>\nもう少し人に優しくしてたら、そもそも僕は関わらずに済んだかもね。"}
+{"id":"sharedassets0.assets:7313:dialogueText","source_sha256":"c829e19e498da4325187704e769b02f8c0b4bdc75c622db929c45359dd3c36ef","translation":"お国の後ろ盾で好きな相手とヤれるんなら、安い代償でしょ。 "}
+{"id":"sharedassets0.assets:7313:choices[0].choiceText","source_sha256":"76683a41d32b44c38e189ccd8732f86fe77980adf16061c5a04d5f7ea144e5fe","translation":"腹を立てる"}
+{"id":"sharedassets0.assets:7313:choices[1].choiceText","source_sha256":"c8c55c11eaaed68d5a7e528a4e7fd4c7171088f3dacc8953427dd4c0439f1240","translation":"逆に聞き返す"}
+{"id":"sharedassets0.assets:3169:dialogueText","source_sha256":"a988720bb66ec1baa2ac00e40bee24b03f905b0a1189449813d69acbb05a2ffe","translation":"僕の付き合える相手が増えたのが、気に入らないみたいだね。<page>\nまさか、僕の相手になる人がうらやましいんじゃないだろうね？"}
+{"id":"sharedassets0.assets:10895:dialogueText","source_sha256":"4b39793cc46c9191b4f23d6063579bae37e9f09a28eae0695fa7fb97dbcffd34","translation":"僕はこんなこと望んでなかったんだって。<page>\nどう言えば分かるんだよ？"}
+{"id":"sharedassets0.assets:5249:dialogueText","source_sha256":"37ebf1ddb50cfe800ddcc06df96764431bc8be3b59a6117a307677110ed3e405","translation":"彼女はうんざりしたように目を回し、顔をそむける。"}
+{"id":"sharedassets0.assets:6655:dialogueText","source_sha256":"5f5d6059b3df4e12e1c2d3fc136e9421e31347de4ff55425043c59c60b04e8a3","translation":"やっぱり単純な男なのね。<page>\nまあいいわ。"}
+{"id":"sharedassets0.assets:3225:dialogueText","source_sha256":"aafdd60ad2585e0ad864f7141503b8e69ef3cb42975fb2cb18d8a3bdb7b3b08f","translation":"<emotion=shocked>彼女は一瞬、あっけに取られた顔であなたを見つめるだけだった。"}
+{"id":"sharedassets0.assets:2804:dialogueText","source_sha256":"a44cdfe8beed9390e61f6442f696f2e52032186bcd00ee826ee20b0a42fb498e","translation":"<ov=nervous>あなた……<page>\n私はただ……"}
+{"id":"sharedassets0.assets:9762:dialogueText","source_sha256":"40cf3566594a5c0b8cc31519a1b8983734f85db1e91b389c8a020f8cdc0ea2de","translation":"彼女はあなたから目をそらしたままグラスを空ける。気まずい空気が漂う。"}
+{"id":"sharedassets0.assets:9625:dialogueText","source_sha256":"02fafdd1a16ba2c963a52ace0e8b92b62ae81576c987914e3255868ec457199c","translation":"このあと……うちに来ない？"}
+{"id":"sharedassets0.assets:9094:dialogueText","source_sha256":"a897f5ded9fc963fa583cb0cae67f8a0b58ccd55818a60f4c60abb4275e18822","translation":"デイナはできるだけ情報を集めろと言っていた。これもその手がかりになるかもしれない。"}
+{"id":"sharedassets0.assets:9094:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"承諾する"}
+{"id":"sharedassets0.assets:9094:choices[1].choiceText","source_sha256":"23f719aab4642e136d32852c2e7c1b81ff255682558ff510325f384e1872d0c0","translation":"理由を聞く"}
+{"id":"sharedassets0.assets:9094:choices[2].choiceText","source_sha256":"92a545c4ffb44b9608fe749d61a33bc65656401c08463590549c183945d550b9","translation":"断る"}
+{"id":"sharedassets0.assets:8814:dialogueText","source_sha256":"30a70705df15e2831570e974e6199de70a88220e78e3b06f4ea9cf212887c2b0","translation":"待って……どうして急に？"}
+{"id":"sharedassets0.assets:9949:dialogueText","source_sha256":"1a78465c31f9de76d988819923dc7d284c5ceb293c2a8ce75896492a4a3050b0","translation":"えっと……うん、いいよ。"}
+{"id":"sharedassets0.assets:9072:dialogueText","source_sha256":"9d965accbe03394e499e861b31c50086ae554963c3f271c4a178cbf5f68c5747","translation":"それは……やめといたほうがいいと思う。"}
+{"id":"sharedassets0.assets:2368:dialogueText","source_sha256":"39136e11c020c2fc5fd785bf35b942ea11f12f69eb6c6c8fd0a239009314be45","translation":"僕が何？"}
+{"id":"sharedassets0.assets:5495:dialogueText","source_sha256":"95723f4e1183894dd7a161c4a470ece3c029b4fe5bd937b8495050a964e9cb63","translation":"彼女はあなたのグラスを指す。入っているのはただの炭酸飲料で、酒ではない。"}
+{"id":"sharedassets0.assets:9025:dialogueText","source_sha256":"4d345df1ed19ad134c1850c029ff1a3ba3775bc363bf02b6535ba97e1584cf08","translation":"あ、えっと、強い酒はちょっと飲めないんだ。 <page>\n血清の……副作用でさ。"}
+{"id":"sharedassets0.assets:10498:dialogueText","source_sha256":"60f57d8925e0b97a1a94e10fda542d99577735d594ad0f15a4ab8d862a38489d","translation":"彼女は本当かどうか見極めるように、しばらくあなたの顔を見て、やがて本当だと納得する。<page>\nなぜか、気を落とした様子だ。"}
+{"id":"sharedassets0.assets:10408:dialogueText","source_sha256":"48cf447a868b990245c3794c2b0bc3451b07f30aa1155aab07f01fb4f563d0e9","translation":"<ov=nervous>それは……気の毒に。ごめん。"}
+{"id":"sharedassets0.assets:3922:dialogueText","source_sha256":"c682f8be909bfd15844812332bdd405047579bc8cbb705565403d4e41440c60d","translation":"いいよ。もともとそんなに飲むほうじゃなかったし。"}
+{"id":"sharedassets0.assets:8466:dialogueText","source_sha256":"368e78d53e13214056681436cb1e8d5504734be73fe598c6a24923af842041ab","translation":"どう見ても、彼女は話題を変えたがっている。"}

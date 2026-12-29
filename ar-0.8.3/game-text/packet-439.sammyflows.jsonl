@@ -1,0 +1,21 @@
+{"id":"sharedassets0.assets:1367:dialogueText","source_sha256":"4d0cf65427918a7a5d91076c189f0a3ffcf263cbfc51be66842b6bed578263ed","translation":"لا، كان الأمر مدبّرًا، ومن كلامك يبدو أنكِ لم تفعلي شيئًا عن قصد.<page>\nلا تقسي على نفسك هكذا. "}
+{"id":"sharedassets0.assets:2317:dialogueText","source_sha256":"89a10a8e59c2d08ececf0d05e6400d33954cac4bb1987821a92dde67db470d2d","translation":"آه... ربما من الأفضل أن نعود إلى البيت.<page>\nأنا راغب طبعًا، لكن... ليس هنا ولا الليلة. "}
+{"id":"sharedassets0.assets:2811:dialogueText","source_sha256":"28980fe514f71ad411cd0b82869eedf89facd8274d58d273d3911aacde6521ea","translation":"لا... ليس كذلك.<page>\nلو كنت منتبهة لما حدث لك شيء من هذا.<page>\nإنه خطئي."}
+{"id":"sharedassets0.assets:2811:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"وافقها"}
+{"id":"sharedassets0.assets:2811:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"خالفها"}
+{"id":"sharedassets0.assets:3004:dialogueText","source_sha256":"ce4b245d5d788ff31b8ab1edb9463b250f6487128bb622ad214118d7f283bb60","translation":"آه!<page>\nحسنًا، لا بأس!"}
+{"id":"sharedassets0.assets:4182:dialogueText","source_sha256":"474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a","translation":"آه..."}
+{"id":"sharedassets0.assets:4771:dialogueText","source_sha256":"8a937d83f0f585244010b2d1862267cb11f2215da8f33ff0d464c14537d164f2","translation":"اسمعي، كنت أتساءل... <page>\nماذا تتذكّرين عن الليلة التي أُطلق عليّ فيها النار؟ ماذا كنت تفعلين؟"}
+{"id":"sharedassets0.assets:5263:dialogueText","source_sha256":"93ed20452bc4bd16c319ca9fbb4cb0b1cd9c6012829f453340da8ea57cd2a9cb","translation":"آه... هممم.<page>\n<ov=nervous>حسنًا، أنا... <page>\nأنا من تركت العينات في الخارج... دون قصد.<page>\n"}
+{"id":"sharedassets0.assets:5516:dialogueText","source_sha256":"1a7eab8e3c485b6f83547898c9d4349241336dc5d58c638116149276a2ff0ed7","translation":"كنت أسرح كثيرًا... أفكّر في... أمم.<page>\n<i>... شخص أنا معجبة به.</i>"}
+{"id":"sharedassets0.assets:6781:dialogueText","source_sha256":"97e7fa5a8ba27bf43ceb07a324f23babb8152a01d772793b2a8ca32e8cd98341","translation":"آه، أخيرًا!<page>\nشكرًا جزيلًا على كلّ مساعدتك.<page>\nإذًا...<page>\nبما أننا انتهينا من هذا... هل تريد أن...<page>\nنتسلّى معًا قليلًا؟\n"}
+{"id":"sharedassets0.assets:6781:choices[0].choiceText","source_sha256":"c54cbee211a25e1433eb71998057181fa2c44273dc20445a35263c86a0ca041d","translation":"طبعًا"}
+{"id":"sharedassets0.assets:6781:choices[1].choiceText","source_sha256":"0e9afc1abce58efdd6728ffd8078bc489d7ba2b6310164af1d956b27e97704db","translation":"لا"}
+{"id":"sharedassets0.assets:6873:dialogueText","source_sha256":"5168604b0247f5c84d1f5fb973be1302c97364f33e98430823311b66b82ca8a3","translation":"أ-أجل... كان لديّ كثير من العمل الإضافي يومها.<page>\nوكنت... كنت شاردة بعض الشيء. "}
+{"id":"sharedassets0.assets:7268:dialogueText","source_sha256":"c9c8f3880ab0eeb81f4f863548246ce174079fe9cbd5758e51c171d07fbc308d","translation":"يحمرّ وجهها بشدّة."}
+{"id":"sharedassets0.assets:7417:dialogueText","source_sha256":"9b1503a32c927a60539e191a279d772e3c01fecf35eabbf400c9b5f0e3178e9d","translation":"أجل... في الحقيقة أرغب في ذلك."}
+{"id":"sharedassets0.assets:7430:dialogueText","source_sha256":"50722815a46683b0b0933712f396f7c402dcbb956a3b052a4524aa46d0486ac6","translation":"ربما... لكن لا تقسي على نفسك إلى هذا الحدّ. إنه خطأ بسيط."}
+{"id":"sharedassets0.assets:8698:dialogueText","source_sha256":"8756f6d680b4c06e46043d44d23be60232f25247f2970db65ab1fa9e5fcdc8a0","translation":"شاردة...؟"}
+{"id":"sharedassets0.assets:9636:dialogueText","source_sha256":"78de93934363c188d52c141795869f6f3d9cccb7342d9778834caf4b4c09a529","translation":"أجل... <page>\nلكنني اتّصلت ببريدجيت فور أن تذكّرت.<page>\nتسكن أقرب منّي بكثير إلى مكان العمل، فقلت أتّصل بها."}
+{"id":"sharedassets0.assets:10162:dialogueText","source_sha256":"d4e9106681fdcc3473a0a87b94eca7f1572e8ab56152ea4f33b76610ad014857","translation":"دون قصد؟"}
+{"id":"sharedassets0.assets:10201:dialogueText","source_sha256":"2434796429a42bd8a222db38d92ca700639065c250c0786af4d1f0f769e1c9fd","translation":"هذا تصرّف معقول."}

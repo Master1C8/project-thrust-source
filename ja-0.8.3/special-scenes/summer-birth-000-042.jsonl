@@ -1,0 +1,42 @@
+{"id": "sharedassets0.assets:3223:dialogueText", "source_sha256": "d9424eecb38ee3c26d6b168da04340974c32699ed508de2b3d4b9408660b1b2a", "translation": "<sfx=phonevibe>携帯の着信で目が覚める。セールスの電話じゃなければいいと思いながら、あなたは通話に出る。"}
+{"id": "sharedassets0.assets:4309:dialogueText", "source_sha256": "225e652c5017018f47dee61da6bbf93df236ac0382309ffcd16f876d80324c0e", "translation": "んん……もしもし？"}
+{"id": "sharedassets0.assets:10668:dialogueText", "source_sha256": "643dd2a7ad37ad6c4a0b2ff9df483d0f01b81773d6935d21ac863a6f577edb04", "translation": "やっほ、(you)！<page>\nあたしさ……なんか陣痛きたっぽいんだけど？"}
+{"id": "sharedassets0.assets:5329:dialogueText", "source_sha256": "93951b359a06280e790d431af52993e232c68c7c9cd02a407e41f17c867bdef8", "translation": "<music=breakdown><b><i>何だって！？</i></b>"}
+{"id": "sharedassets0.assets:7760:dialogueText", "source_sha256": "7790619e57cc9dfac5ee2bfa608e7f47b35b0ccf0a033e45ea83cdc8071d3514", "translation": "平気、平気。薬もらったから今<i>ぶっ飛んでる</i>し。<page>\nでさ、今病院にいるから――<autoadvance>"}
+{"id": "sharedassets0.assets:10227:dialogueText", "source_sha256": "afc1660de94c17e77b82f4405109dd7f0660ca3d451b8fa02e57a2ce8b416400", "translation": "すぐ行く！<page>\nデイナ！"}
+{"id": "sharedassets0.assets:9085:dialogueText", "source_sha256": "9a008edfe5ed9a90ae8739cb4ca217f51c020dbe9f15fb461b52c204d77c3a8f", "translation": "あなたは通話を切って服を着ながら、大声で呼ぶ。<page>\n<show=dana>デイナが銃を抜いて部屋に飛び込んでくる。"}
+{"id": "sharedassets0.assets:2790:dialogueText", "source_sha256": "b5ff93046a07c5f77848bccda219a3515b59fc4d4be340c5bfa402047eb93359", "translation": "敵はどこ！？"}
+{"id": "sharedassets0.assets:10330:dialogueText", "source_sha256": "0ad7480f0372a9510e57d917e7f6351c53f550e9ee120ea318f93770213c8dd4", "translation": "ったく、いきなり銃を出すなよ！　俺は平気だ。病院まで乗せてってほしい。<page>\nサマーに陣痛が来たんだ！"}
+{"id": "sharedassets0.assets:2904:dialogueText", "source_sha256": "7699102558738887f81ca9d4906e30e92ac91cd45cc582d44d92c33c858568ff", "translation": "<hide=dana>彼女は銃をホルスターに戻し、あなたの襟をつかむと、部屋からパトカーまで引っぱっていく。<page>\nサイレンを鳴らし、飛ぶような速さで病院へ向かう。"}
+{"id": "sharedassets0.assets:1904:dialogueText", "source_sha256": "bb6c1d79a949b554e330b1c9c786d363d0f2157cb4e9185c7f616209afa18dfa", "translation": "あなたは転がり出るように車を降り、階段を駆け上がってニュー・ペンドルトン総合病院に飛び込む。"}
+{"id": "sharedassets0.assets:2144:dialogueText", "source_sha256": "0550e3cf61aaa1c4bf84904149706baf2dc3539e265dcc3e08d8f24869b294e2", "translation": "<music=none,5><show=mercedes>廊下に出ると、サマーの病室のドアのそばにメルセデスがいる。<page>\n息が切れてなかなか言葉が出ず、彼女が先に口を開く。"}
+{"id": "sharedassets0.assets:5260:dialogueText", "source_sha256": "7d1568dd4b3f1d8ec8731972ec8cbf5307c51ab14fc9c3c21ea2996458926e66", "translation": "オラ、(you)！　遅かったわね！"}
+{"id": "sharedassets0.assets:10816:dialogueText", "source_sha256": "a2e6e92d1daa3edaa086b1eb1acf130e3b5146354189273b30b1434ee273c508", "translation": "くそっ！　えっ……もう！？"}
+{"id": "sharedassets0.assets:5314:dialogueText", "source_sha256": "a509aeef2d9b00f43dde939379d6080eda0e4c24977c07d1af3251bca3e41948", "translation": "シ、アキアクさん、すごく順調だったわ。二人に会っていいわよ。"}
+{"id": "sharedassets0.assets:6231:dialogueText", "source_sha256": "abaad983aa643b54113fbc8a7f0a2c3e4ba28b6ee2100d392c13b72c3db77c3c", "translation": "*<i>はぁっ*</i>……ありがとう。"}
+{"id": "sharedassets0.assets:1088:dialogueText", "source_sha256": "54525d2864c1f4ef558c73c23d00b8a2e5529d2a77aa180ac26e8519b7b1af7d", "translation": "あなたは息を整え、ドアを押してサマーの病室に入る。"}
+{"id": "sharedassets0.assets:987:dialogueText", "source_sha256": "1af7b9a27cc6bd39be2cee2614797fb2b3b660846d2699a917c455d343c46c5e", "translation": "<music=sincerely>サマーは早くも眠ってしまったあなたたちの子を、愛おしげに見つめている。<page>\n彼女はあなたに気づくと、声をひそめて話しかける。"}
+{"id": "sharedassets0.assets:7802:dialogueText", "source_sha256": "ebc8afca3b4961d8bd0c81db54e27249aebbb8c787c9724f9c639f72849d0c5b", "translation": "やあ……ほら、見て見て！<page>\nパパだよ！<page>\nね、めっちゃかっこいいでしょ！<page>\nごめんね、あたしよりお寝坊さんみたい。あはっ！"}
+{"id": "sharedassets0.assets:6313:dialogueText", "source_sha256": "1d05f2a8f329a54cae575ccc7c43c8125ddf6ea92bd4deadcafb854dab911e30", "translation": "あなたはそばに寄ってサマーに深くキスをし、二人をそっと抱き寄せる。"}
+{"id": "sharedassets0.assets:7319:dialogueText", "source_sha256": "2efed98f21aa6ea2439edc820ab491719f2a1083cab088510fc2f23d7a2352d0", "translation": "すごい……し、信じられないよ。<page>\n二人とも、本当にきれいだ。"}
+{"id": "sharedassets0.assets:9358:dialogueText", "source_sha256": "05d69da547b00c897ed143160a3d175bde4b5e6de70a5066a07ce2fcaf7cc3d6", "translation": "泣かせるようなこと言わないでよ。こっちはもうギリギリなんだから……<page>\n変な感じ……あんたに会うまでは、子供が欲しいなんて思ったこともなかったのに、今じゃ……<page>\nノルマでもあるみたいに頑張って、おかげでまともに歩けないんだけど。"}
+{"id": "sharedassets0.assets:7472:dialogueText", "source_sha256": "7d1a4601d388a0a58468b0dc5d4a58f9751861a9ac9bd6f0c38450530b66a4b4", "translation": "はは、ごめん！"}
+{"id": "sharedassets0.assets:8726:dialogueText", "source_sha256": "4eb1806df4ec8e907808a91cc61db6a154d3fc46f22cf04c29bf510d840d66da", "translation": "んー、でもありがとね。めちゃくちゃうれしい贈り物だよ……<i>あんたはいつもそうだけど。</i>"}
+{"id": "sharedassets0.assets:7499:dialogueText", "source_sha256": "bcf79df3d5806cf744c0ec8ef28ccb0cbef56016edd9b860fd088cab8e7a822b", "translation": "次はもうちょい早く来てよね。<i>ヤバい</i>薬くれたんだから！"}
+{"id": "sharedassets0.assets:10588:dialogueText", "source_sha256": "7ea63040225887b8d9db53690e1c3cbf3744c2eeaa420da1b1c6d21237e61e7a", "translation": "ははっ、父親にはくれないと思うぞ。"}
+{"id": "sharedassets0.assets:8456:dialogueText", "source_sha256": "9288783098779c8989bc4f6fdae0001c008f73750d9f4ba746d41031a528e583", "translation": "<i>ひっどい！</i>"}
+{"id": "sharedassets0.assets:6355:dialogueText", "source_sha256": "9af85960ad7945ede6d0c56b6d603a62533b3c2481214c9460c2cd57c16f7420", "translation": "それに俺、呪われてるのかも。何かあるたび、病院に間に合わないんだ。"}
+{"id": "sharedassets0.assets:3693:dialogueText", "source_sha256": "723326d8214b9ebfbbe9cd795190c4c2384fe47312d88d85472f270598b6c985", "translation": "まあ、別にいいよ。<page>\n今、ここにいてくれてうれしいし。"}
+{"id": "sharedassets0.assets:10148:dialogueText", "source_sha256": "d4c0e94a8434993e4722a903597317e37ab59b989d23581c4df642139ce12904", "translation": "彼女は大きなあくびをして、赤ん坊をお腹の上に移す。"}
+{"id": "sharedassets0.assets:9576:dialogueText", "source_sha256": "b281a1f509fb36b734f03e5d3398e719a881a2283fc25a45210b2db6d7bfc084", "translation": "はー、もうヘトヘト……ひと眠りする。<page>\nあんたも仕事でも何でも、戻んなよ。"}
+{"id": "sharedassets0.assets:10111:dialogueText", "source_sha256": "2924a9c5e60e1743420dd25f14912f3772b422cbb6d347689a8e5e5459f2e453", "translation": "はは、分かった。メルセデスに伝えとくよ。"}
+{"id": "sharedassets0.assets:1771:dialogueText", "source_sha256": "b851c7b1c63d681d24688e07a3522f21892c42d88592b87f2478025c86d2b090", "translation": "もう一度深くキスを交わす。唇を離す頃には、彼女はもう目を閉じて眠りに落ちかけている。"}
+{"id": "sharedassets0.assets:2600:dialogueText", "source_sha256": "19e6118730fb2b45a6510f70425c18c8520ccc693b7b1ed3bf0a5d01d0316c91", "translation": "んん……オーギー、絶対おおはしゃぎだ……"}
+{"id": "sharedassets0.assets:4739:dialogueText", "source_sha256": "a10830ae4010f2581cf59883549d9b11e52f1f71c51cb5aa1a9442092802bd00", "translation": "<music=none,5>廊下に出ると、メルセデスが待っている。"}
+{"id": "sharedassets0.assets:9647:dialogueText", "source_sha256": "b97133280e7aebc965b2f80e2f022b49d5b08189098be0cd9c1a1ea3fc460abd", "translation": "ビエン？"}
+{"id": "sharedassets0.assets:4833:dialogueText", "source_sha256": "7cfb9d67048dbabfb2697b32f4691cc7ae095b56e7df2da5257edf0705011965", "translation": "<i>ムイ。</i><page>\nしばらく赤ちゃんと休むってさ。"}
+{"id": "sharedassets0.assets:6173:dialogueText", "source_sha256": "3d02f9d692c7f28e7791d4c81bef9fa8895c617ae6828294e6c20ef7726b0870", "translation": "よかった。それでね……デイナさんが来て、帰りはバスでって言ってたけど？"}
+{"id": "sharedassets0.assets:4002:dialogueText", "source_sha256": "61a59bb395e82e9d2d53c898bfdd62085429109e22540432df911f0380c31abd", "translation": "うん、だろうな……<page>\nありがとう、メルセデス。"}
+{"id": "sharedassets0.assets:5614:dialogueText", "source_sha256": "c9f691da81b46a510161cc11dcafa7bff0d33c79cacf83a50f28777ec7b34cc7", "translation": "どういたしまして、ミホ。"}
+{"id": "sharedassets0.assets:1255:dialogueText", "source_sha256": "03f4866be7e9e7e803c5d4482ea319675b847cb8a3aa3f028b4170b4463cce37", "translation": "<hide=mercedes>彼女と抱き合って別れ、階段を下りて病院を出る。外には明るい一日が広がっている。"}
+{"id": "sharedassets0.assets:1465:dialogueText", "source_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46", "translation": "……"}

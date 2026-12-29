@@ -1,0 +1,25 @@
+{"id":"sharedassets0.assets:964:dialogueText","source_sha256":"6d51e40e54dfbeb64fa90dae0229c614380d38287253d2a69d62e73a96ecf5ae","translation":"تتنحنح مرّة أخرى وترتعش قليلًا، إذ لا تزال تحت وقع لقائكما."}
+{"id":"sharedassets0.assets:1038:dialogueText","source_sha256":"a6e74f32b8d1e84ffcac315459e742fef6e4449ca26225da6a6f59095d701fe8","translation":"<ov=hungry>بشرط أن أتذوّق من هذا الجنون من حين إلى آخر."}
+{"id":"sharedassets0.assets:1038:choices[0].choiceText","source_sha256":"89aa95b1030404cbb918825d1c0c20d34e7cc2e124bb9c46e965c28224d7eef9","translation":"جارِها في جرأتها"}
+{"id":"sharedassets0.assets:1038:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"وافق"}
+{"id":"sharedassets0.assets:1038:choices[2].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"ارفض"}
+{"id":"sharedassets0.assets:1068:dialogueText","source_sha256":"f36901146341854ba4feed647049a598b24006d3a793a00246370ac79f5d71d2","translation":"<ov=hungry><show=mel>يا سلام، يا سلام...<page>\nانتهيت من المديرة، هم؟ "}
+{"id":"sharedassets0.assets:3890:dialogueText","source_sha256":"e478fb958e8823a6e29a8302300fc810ded484f8509eb21eac6cae3911db0674","translation":"آه... لا."}
+{"id":"sharedassets0.assets:4150:dialogueText","source_sha256":"30af223c7910ab1122554bd73eca11e0c2abff444ef91fd677591bbaf8602ede","translation":"<ov=nervous>تتصلّب فجأة عند سماع اقتراحك وتهزّ رأسها."}
+{"id":"sharedassets0.assets:4469:dialogueText","source_sha256":"90392c30c99ee2647a9f1da6d68d0e95104cade5a429fbb8c03a3558f8ed28a9","translation":"<ov=none><emotion=talking>يا صاح، لا أدري إن كنتما قد نسيتما إغلاق الباب أو ما شابه، لكن أنين بريدجيت وهي تبلغ النشوة كان يُسمع من هنا."}
+{"id":"sharedassets0.assets:4469:choices[0].choiceText","source_sha256":"dd651bb724780f377e1863866dc0087d73cb89120661037c2abd12c3ae54f312","translation":"تظاهر بالجهل"}
+{"id":"sharedassets0.assets:4469:choices[1].choiceText","source_sha256":"7fe076c26a77e80c3ba287a707dd5fcb0668bd4ecc232a8379dd45975443f57c","translation":"اعترف"}
+{"id":"sharedassets0.assets:5348:dialogueText","source_sha256":"d61eafb9f82d4e022d94f78924cb7d83586c1125615cd704bf2a4f70b03007c5","translation":"لا أمانع إطلاقًا. سأمرّ بكِ، آه، لاحقًا، اتّفقنا؟"}
+{"id":"sharedassets0.assets:5359:dialogueText","source_sha256":"7f7c58d1a43c21227a2855d07646106743c1d1af66d207cf65b9ec095d8d35af","translation":"كـ... كان ذلك، آه...<page>\n<i>كانت حمامة.</i>"}
+{"id":"sharedassets0.assets:6244:dialogueText","source_sha256":"4434ffef277b8b3544f04266f5967bd5f909ac5ef09b53e8348abdd0e574d68c","translation":"ماذا؟<page>\nمـ-ماذا تقصدين؟"}
+{"id":"sharedassets0.assets:6864:dialogueText","source_sha256":"9a0a15ad4e4ed3b05a80fc2e40f26d982978d9b0bb6f2d0e26bf037950aa5ffa","translation":"أظنّني سأعالج بعض، آه... المعاملات الورقيّة ريثما...<page>\n<i>أستعيد عافيتي...</i><page>\nأتمنّى ألّا تمانع."}
+{"id":"sharedassets0.assets:7604:dialogueText","source_sha256":"25fc81a8bd1970a9ebb11088351217231e519f3921b46619e44ddd4609749ef8","translation":"<i>حقًّا؟</i><page>\nأتريدين أن أجعلكِ تحملين؟"}
+{"id":"sharedassets0.assets:7754:dialogueText","source_sha256":"30cbdfb75e351967fabc6dbdc8d99b5d236042b46b4b1f5fd1b685fd33cccda7","translation":"هممم، حسنًا، اتّفقنا."}
+{"id":"sharedassets0.assets:7900:dialogueText","source_sha256":"8a67b50ce1ee43fa8bcd09a5d46781624e8947a1098998ded1b9e6938fe140dc","translation":"<page>\nبعد ذلك تعودان إلى مكتبها، وكلّ منكما يتّكئ على الآخر بسعادة."}
+{"id":"sharedassets0.assets:8607:dialogueText","source_sha256":"57af1d5ae7fd60fabba22f3965596841339a8d99bb2f9f532f2f6dea81e68084","translation":"اطمئنّ... لن أخبر أحدًا."}
+{"id":"sharedassets0.assets:8742:dialogueText","source_sha256":"b2862bebe5e0fd2b3a329212663590e3f22de0c012c65d7929c2720d0d65187d","translation":"حسنًا... <i>تبًّا.</i>"}
+{"id":"sharedassets0.assets:8821:dialogueText","source_sha256":"77f928e883f0e9ede53d9875c6a2f25476b4d29b4d88b3e1faac5370ec7cf547","translation":"<i>أفّ-</i> هاها!<page>\nمحاولة لا بأس بها يا أهبل."}
+{"id":"sharedassets0.assets:9047:dialogueText","source_sha256":"5445f746a8d54a727952f70d10f0bf5d4579c1f657635ee8616c202055b2c88b","translation":"تومئ بسعادة وتمنحك قبلة رقيقة أخيرة، ثم تعود إلى مكتبها وتحاول التركيز على العمل."}
+{"id":"sharedassets0.assets:10070:dialogueText","source_sha256":"c6d6783d730aaa1b753982a9fe89860083c4edc59d4f2b8d7a3ebf9cf1173965","translation":"<music=none><hide=bridgette>تخرج إلى الردهة فترى ميل تنظر إليك بمكر."}
+{"id":"sharedassets0.assets:10340:dialogueText","source_sha256":"4f5298c4510095b7812143f206038d128fea92d511369ca1eb2a29f76b95a941","translation":"<ov=hungry,mel>تمدّ يدها وتضغط بين فخذيك، وتتحسّس خصيتيك اللتين لا تزالان حسّاستين."}
+{"id":"sharedassets0.assets:10944:dialogueText","source_sha256":"db1bfa5f0e8e81c93c3dce358fc196590a5ef32257b6359c2fbac6d13b32a566","translation":"تتلفّت بحيرة في محاولة واهية لإخفاء مشاعرك."}

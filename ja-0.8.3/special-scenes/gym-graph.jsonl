@@ -1,0 +1,19 @@
+{"id": "sharedassets0.assets:1431:dialogueText", "source_sha256": "b27e18fa777fdcc4f11fff65bdc5eb5cb3b2152bd3d0d76ba064a1bad34c502d", "translation": "ジムに入って辺りを見回していると、誰かにぶつかられ、もう少しでバランスを崩すところだった。"}
+{"id": "sharedassets0.assets:9276:dialogueText", "source_sha256": "f020d33fd26bc9bb78bc60185fe8e52bb995dbe2d8191c3ced61532a63c7fc36", "translation": "<position=center><show=ursala><i>おっと！</i><page>\nごめんね！<page>\nネリーナの新しい教え子でしょ？"}
+{"id": "sharedassets0.assets:9894:dialogueText", "source_sha256": "dddc151876799018820f4c1d35191ecaf784557ae6391cf36364f367c6433bac", "translation": "痛っ。ええと、そうです。(you)です。はじめまして……かな？"}
+{"id": "sharedassets0.assets:5331:dialogueText", "source_sha256": "f000877f4e8b180e5dc57a167e83c0aa66fb22ed450a28a79674104456e62f86", "translation": "こちらこそ。アーサラよ。<i>まともな</i>トレーナーが必要になったら、いつでも声かけて。"}
+{"id": "sharedassets0.assets:2156:dialogueText", "source_sha256": "5b6d071e63b229449d11ffeb781b588d965c381c92a94bfb698f3a7035bd54ca", "translation": "ちょっと、アーサラ、<i>また</i>あたしの客を横取りする気！？"}
+{"id": "sharedassets0.assets:1761:dialogueText", "source_sha256": "959a6566eae6cd182a1970c42c3b92893764206343e409e652d7779103b77fc5", "translation": "<position=left,Ursala,1><position=offright,nerina><show=nerina><position=right,nerina,1>ネリーナはずかずかと割って入り、あやうくアーサラをなぎ倒しそうになる。"}
+{"id": "sharedassets0.assets:1112:dialogueText", "source_sha256": "623477e3cb379fcda170a778921601a2b9a35cfdf501a9299b83c8c54c284379", "translation": "どうしてそう思うの？<page>\n愛想よく挨拶してるだけよ。<page>\nあんたももう少し愛想がよければ、今頃は子どもの一人もいたんじゃない？"}
+{"id": "sharedassets0.assets:1112:choices[0].choiceText", "source_sha256": "e19fa32349a4609b3a4a687ce23d2dff3bd8ca95f5fdde131e7f8f45b12d9ad2", "translation": "口を挟む"}
+{"id": "sharedassets0.assets:1112:choices[1].choiceText", "source_sha256": "2bb2cf1466cca82328a82f65988fdaa2a53357d973560cc1b9a33571b32e97f9", "translation": "黙っている"}
+{"id": "sharedassets0.assets:9431:dialogueText", "source_sha256": "151bec5c4848a7cf85754f6ed1aa7cc56f30ee1582f9bbd49581873e4219e144", "translation": "おい、なんだよそれ。<page>\nネリーナと何があったかは知らないけど、いくらなんでも言い過ぎだろ。"}
+{"id": "sharedassets0.assets:3711:dialogueText", "source_sha256": "6f24fef90023102b0dc8827431b7637fb5dbc4aa77f3e94bc1ef26fe702aabe1", "translation": "<i>あんたこそ</i>、その股を閉じときな。<page>\n男<i>５</i>人と子どもを<i>６</i>人も作るような奴に、あたしはなりたくないね。"}
+{"id": "sharedassets0.assets:4885:dialogueText", "source_sha256": "cde49fa757c992f62846b8f3aef053701fd93eba04c437a2da8a94ae26e9c7df", "translation": "う……羨ましいだけでしょ！<page>\n(you)、気が変わったらあたしのとこに来て。このホホジロのクソ女より、いいトレーニングをさせてあげる。"}
+{"id": "sharedassets0.assets:4279:dialogueText", "source_sha256": "8a0db67fbdcb51c12c78e9e9b000fac8376f3fbc0792c98df870c3d2ec12c255", "translation": "<position=offleft,ursala,0.5>アーサラは怒って立ち去り、プレートをバーベルにセットして、鬱憤を晴らすように……おいおい、250ポンドを押し上げてるぞ。"}
+{"id": "sharedassets0.assets:10544:dialogueText", "source_sha256": "588af7cabb74fbbc187d527eedb38e0b0c21863fbded1d8e19680ece9bd7b294", "translation": "<position=center,nerina,1.5>はあ、悪かったね、(you)。<page>\nこの前の子を産んでから休んでたけど、またここに取り憑きに戻ってきたみたいだね。"}
+{"id": "sharedassets0.assets:2696:dialogueText", "source_sha256": "16b65c9da650bcd2605fe3b448e54dbbc3e1d664a0a15006e090e4f4c45b0a08", "translation": "謝らなくていいよ。あんな言葉、気にするな。君はすごいんだから。"}
+{"id": "sharedassets0.assets:6879:dialogueText", "source_sha256": "03de05a5ca20d16f52df6e562e45ede78d4c6bf14f357363a22c50c562be6be8", "translation": "ははっ！　ありがとね。トレーニングしたくなったら声かけて。"}
+{"id": "sharedassets0.assets:3600:dialogueText", "source_sha256": "afca25be74330b1369718fce3051aa1befeaea4927328ec4f370676f8dff5603", "translation": "分かった。"}
+{"id": "sharedassets0.assets:4313:dialogueText", "source_sha256": "d74f5706095ef53b55b87ce20194b4514ed06f04fd8d089f6ca8a57f6a92a998", "translation": "いいんだよ、(you)。あいつ、口が悪いだけだから。"}
+{"id": "sharedassets0.assets:10811:dialogueText", "source_sha256": "28bb9f37b8c2e4e8c9cf13c8cd3bf4fccef072d88b21b71caff9954746fe9f14", "translation": "へえ？　また重量挙げで叩きのめしてやろうか？<page>\nもうちょっと練習したら？　図体がでかけりゃ一番になれるってもんじゃないよ！"}

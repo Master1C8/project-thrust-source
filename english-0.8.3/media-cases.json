@@ -1,0 +1,72 @@
+{
+  "build": "Private 0.8.3",
+  "mediaIndexSha256": "8503b3d21320cc6afc07089627cd12a100e052da386b802ea338ac8ea466f0c7",
+  "ocrObservationsSha256": "7e43f1ec75bb9cf6df77b2611de98762651c7612b0bc672382ca19e01453ea21",
+  "scope": "OCR-based source leads. Appearance and reachability remain open for the Windows review.",
+  "cases": [
+    {
+      "id": "surf-input-instructions",
+      "objects": [{ "asset": "sharedassets3.assets", "path_id": 7, "name": "surfinstruct" }],
+      "observed": ["TO JUMP", "RIGHT", "CLICK", "OR", "DOUBLE", "TAP"],
+      "dependency": "Surfing instructions and control actions",
+      "preserve": "Both indicated input methods and their relation to jumping",
+      "sourceStatus": "needs-review"
+    },
+    {
+      "id": "treadmill-stop-label",
+      "objects": [{ "asset": "sharedassets2.assets", "path_id": 7, "name": "treadmillbg" }],
+      "observed": ["STOP"],
+      "dependency": "Cardio interface including level2:95:m_text",
+      "preserve": "The distinction between the depicted stop control and the rendered prompt",
+      "sourceStatus": "needs-review"
+    },
+    {
+      "id": "map-position-label",
+      "objects": [{ "asset": "resources.assets", "path_id": 273, "name": "MapLocator" }],
+      "observed": ["YOU ARE", "HERE"],
+      "dependency": "Sprite resources.assets:833 uses this texture; display consumer remains open",
+      "preserve": "The map marker's indication of the current position",
+      "sourceStatus": "needs-review"
+    },
+    {
+      "id": "calendar-variants",
+      "objects": [
+        { "asset": "sharedassets0.assets", "path_id": 183, "name": "CalendarNight" },
+        { "asset": "sharedassets0.assets", "path_id": 355, "name": "Calendar" }
+      ],
+      "observed": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+      "dependency": "Day and night variants of the same calendar",
+      "preserve": "The date grid, markings and equivalent month-to-grid placement in both variants",
+      "sourceStatus": "needs-review"
+    },
+    {
+      "id": "background-signage",
+      "objects": [
+        { "asset": "globalgamemanagers.assets", "path_id": 3, "name": "logofullscreen" },
+        { "asset": "resources.assets", "path_id": 56, "name": "dana_rescue_2" },
+        { "asset": "resources.assets", "path_id": 78, "name": "dana_rescue_5" },
+        { "asset": "resources.assets", "path_id": 215, "name": "dana_rescue_3" },
+        { "asset": "resources.assets", "path_id": 268, "name": "MysteryFrame" },
+        { "asset": "resources.assets", "path_id": 322, "name": "Restaurant" },
+        { "asset": "resources.assets", "path_id": 424, "name": "dana_rescue_8" },
+        { "asset": "resources.assets", "path_id": 451, "name": "cinema_sunset" },
+        { "asset": "sharedassets0.assets", "path_id": 37, "name": "cinema_night" },
+        { "asset": "sharedassets0.assets", "path_id": 55, "name": "AugustTalking" },
+        { "asset": "sharedassets0.assets", "path_id": 60, "name": "Theater_int" },
+        { "asset": "sharedassets0.assets", "path_id": 61, "name": "beach" },
+        { "asset": "sharedassets0.assets", "path_id": 76, "name": "cinema_ext" },
+        { "asset": "sharedassets0.assets", "path_id": 97, "name": "cinema_sunset" },
+        { "asset": "sharedassets0.assets", "path_id": 121, "name": "RestaurantB" },
+        { "asset": "sharedassets0.assets", "path_id": 184, "name": "GigiApartment" },
+        { "asset": "sharedassets0.assets", "path_id": 198, "name": "courthousenight" },
+        { "asset": "sharedassets0.assets", "path_id": 226, "name": "hospitalextsunset" },
+        { "asset": "sharedassets0.assets", "path_id": 232, "name": "AugustStanding" },
+        { "asset": "sharedassets0.assets", "path_id": 289, "name": "hospitalextnight" }
+      ],
+      "observed": ["PINEBROOK GAMES", "POLICE", "RISTORANTE", "CINEMA", "POPCORN", "DRINKS", "COMBOS", "NEW PENDLETON COURTHOUSE", "New Pendleton General"],
+      "dependency": "Background variants, brands, uniforms and place names",
+      "preserve": "Scene identity, intentionally foreign signage and repeated variants pending a display decision",
+      "sourceStatus": "needs-review"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+param(
+    [Parameter(Mandatory = $true)][string]$BaseDirectory,
+    [Parameter(Mandatory = $true)][string]$RuntimeCode,
+    [Parameter(Mandatory = $true)][string]$StatusFile,
+    [string]$GamePath,
+    [switch]$Launch
+)
+
+$ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'
+$PackageId = 'VNRevival.ProjectThrust.083d'
+$GameExe = 'Project T.H.R.U.S.T._Private_0.8.3d.exe'
+$GameData = 'Project T.H.R.U.S.T._Private_0.8.3d_Data'
+$GameHash = '0c8e88ffc2644386a721bd42d3e2f7c96fa867b653508ded0c55fa88b447b25c'
+$Utf8 = New-Object System.Text.UTF8Encoding($false)
+
+function Write-Status([string]$Kind, [string]$Message) {
+    [IO.File]::WriteAllText($StatusFile, "$Kind" + [char]10 + $Message, $Utf8)
+}
+
+function Get-Sha256([string]$Path) {
+    if (Test-Path -LiteralPath $Path -PathType Leaf) {
+        return (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash.ToLowerInvariant()
+    }
+    if (Test-Path -LiteralPath $Path) { throw "Expected a file: $Path" }
+    return ''
+}
+
+function Get-SafePath([string]$Root, [string]$Relative) {
+    $parts = $Relative.Replace('/', '\').Split('\')
+    $path = [IO.Path]::GetFullPath($Root)
+    foreach ($part in $parts) {
+        if (!$part -or $part -eq '.' -or $part -eq '..' -or $part.EndsWith('.') -or
+            $part.EndsWith(' ') -or $part.IndexOfAny([IO.Path]::GetInvalidFileNameChars()) -ge 0) {
+            throw "Unsafe path in the localization package: $Relative"
+        }
+        if (Test-Path -LiteralPath $path) {
+            if ((Get-Item -LiteralPath $path -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) {
+                throw "A localization path is a link: $path"
+            }
+        }
+        $path = Join-Path $path $part
+    }
+    if ((Test-Path -LiteralPath $path) -and
+        ((Get-Item -LiteralPath $path -Force).Attributes -band [IO.FileAttributes]::ReparsePoint)) {
+        throw "A localization path is a link: $path"
+    }
+    return $path
+}
+
+function Find-GameInstallation {
+    $bases = if ($GamePath) { @($GamePath) } else { @($BaseDirectory, (Split-Path -Parent $BaseDirectory)) }
+    foreach ($folder in $bases) {
+        $root = [IO.Path]::GetFullPath($folder)
+        foreach ($candidate in @($root, (Join-Path $root 'Project Thrust Private PC'))) {
+            $exe = Get-SafePath $candidate $GameExe
+            $data = Get-SafePath $candidate $GameData
+            if ((Test-Path -LiteralPath $exe -PathType Leaf) -and (Test-Path -LiteralPath $data -PathType Container)) {
+                if ((Get-Sha256 $exe) -ne $GameHash) { throw 'This game executable is not Windows Private 0.8.3d.' }
+                return [pscustomobject]@{ GameRoot = $candidate; DataRoot = $data; Executable = $exe }
+            }
+        }
+    }
+    throw 'Use Game folder to select the folder with the extracted Private 0.8.3d game.'
+}
+
+function Assert-GameClosed {
+    if (Get-Process -ErrorAction SilentlyContinue |
+        Where-Object { $_.ProcessName -like 'Project T.H.R.U.S.T.*' }) {
+        throw 'T.H.R.U.S.T. is running. Close the game before installing or launching.'
+    }
+}
+
+function Get-InstallationStateRoot([string]$GameRoot, [string]$LocalData) {
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try { $hash = $sha.ComputeHash($Utf8.GetBytes($GameRoot.ToLowerInvariant().TrimEnd('\'))) }
+    finally { $sha.Dispose() }
+    $installationId = -join ($hash[0..7] | ForEach-Object { $_.ToString('x2') })
+    return Get-SafePath $LocalData ("VN Revival\Project THRUST\083d\" + $installationId)
+}
+
+function Read-Json([string]$Path) {
+    return [IO.File]::ReadAllText($Path) | ConvertFrom-Json
+}
+
+# Replace from the destination volume so the policy also works across drive letters.
+function Set-FileAtomic([string]$Source, [string]$Destination) {
+    $parent = Split-Path -Parent $Destination
+    [void][IO.Directory]::CreateDirectory($parent)
+    $temporary = Join-Path $parent ('.vnr-' + [guid]::NewGuid().ToString('N') + '.tmp')
+    try {
+        [IO.File]::Copy($Source, $temporary)
+        if ([IO.File]::Exists($Destination)) {
+            [IO.File]::Replace($temporary, $Destination, [NullString]::Value)
+        } else {
+            [IO.File]::Move($temporary, $Destination)
+        }
+    } finally { [IO.File]::Delete($temporary) }
+}
+
+function Write-JsonAtomic($Value, [string]$Path) {
+    $temporary = Join-Path (Split-Path -Parent $Path) ('.vnr-' + [guid]::NewGuid().ToString('N') + '.json')
+    try {
+        [IO.File]::WriteAllText($temporary, ($Value | ConvertTo-Json -Depth 12), $Utf8)
+        Set-FileAtomic $temporary $Path
+    } finally { [IO.File]::Delete($temporary) }
+}
+
+function Read-Receipt([string]$Path) {
+    if (!(Test-Path -LiteralPath $Path -PathType Leaf)) { return $null }
+    $receipt = Read-Json $Path
+    if ($receipt.packageID -ne $PackageId -or $receipt.schemaVersion -ne 1) {
+        throw 'The previous localization receipt could not be verified.'
+    }
+    return $receipt
+}
+
+function Get-ProfileSelection([string]$Path, [string]$SelectedPack) {
+    $encoded = ConvertTo-Json -InputObject $SelectedPack -Compress
+    if (!(Test-Path -LiteralPath $Path -PathType Leaf)) {
+        return '{ "lastLanguagePack": ' + $encoded + ' }'
+    }
+    $json = [IO.File]::ReadAllText($Path)
+    $object = $json | ConvertFrom-Json
+    if ($null -eq $object -or !$json.TrimStart().StartsWith('{') -or !$json.TrimEnd().EndsWith('}')) {
+        throw 'The game settings are not a JSON object.'
+    }
+    $existing = @($object.PSObject.Properties | Where-Object { $_.Name -ieq 'lastLanguagePack' })
+    if ($existing.Count -eq 1 -and [string]$existing[0].Value -ceq $SelectedPack) { return $null }
+    # The game uses this top-level key. Preserve all unrelated settings as written.
+    $tokens = [regex]::Matches($json, '"(?:[^"\\]|\\.)*"|[{}\[\]:,]|null')
+    $depth = 0
+    $field = -1
+    for ($i = 0; $i -lt $tokens.Count; $i++) {
+        $token = $tokens[$i].Value
+        if ($token -eq '{' -or $token -eq '[') { $depth++; continue }
+        if ($token -eq '}' -or $token -eq ']') { $depth--; continue }
+        if ($depth -eq 1 -and $token -ieq '"lastLanguagePack"' -and
+            $i + 2 -lt $tokens.Count -and $tokens[$i + 1].Value -eq ':') {
+            if ($field -ne -1) { throw 'The game settings contain duplicate language keys.' }
+            $field = $i + 2
+        }
+    }
+    if ($field -ge 0) {
+        $value = $tokens[$field]
+        $gap = $json.Substring($tokens[$field-1].Index + 1, $value.Index - $tokens[$field-1].Index - 1)
+        if ($gap.Trim() -or (!$value.Value.StartsWith('"') -and $value.Value -ne 'null')) {
+            throw 'The game language setting is not a string.'
+        }
+        return $json.Remove($value.Index, $value.Length).Insert($value.Index, $encoded)
+    }
+    if ($existing.Count -gt 0) { throw 'The existing game language key could not be located.' }
+    $close = $json.LastIndexOf('}')
+    $separator = if ($object.PSObject.Properties.Name.Count) { ',' } else { '' }
+    return $json.Insert($close, $separator + '"lastLanguagePack": ' + $encoded)
+}
+
+function Get-Target($Item, $Roots) {
+    if (!$Roots.ContainsKey([string]$Item.root)) { throw 'Invalid transaction destination.' }
+    if ($Item.root -eq 'profile' -and $Item.path -ne 'persistent.json') { throw 'Invalid settings destination.' }
+    if ($Item.root -eq 'state' -and $Item.path -ne 'receipt.json') { throw 'Invalid receipt destination.' }
+    return Get-SafePath $Roots[$Item.root] ([string]$Item.path)
+}
+
+function Recover-Transaction([string]$Transaction, $Roots) {
+    if (!(Test-Path -LiteralPath $Transaction)) { return }
+    $journal = Get-SafePath $Transaction 'state.json'
+    if (Test-Path -LiteralPath $journal -PathType Leaf) {
+        $state = Read-Json $journal
+        if ($state.packageID -ne $PackageId -or $state.schemaVersion -ne 1) {
+            throw 'The interrupted installation record could not be verified.'
+        }
+        if (!$state.committed) {
+            foreach ($file in @($state.files)) {
+                $target = Get-Target $file $Roots
+                $hash = Get-Sha256 $target
+                if ($hash -eq [string]$file.before) { continue }
+                if ($hash -ne [string]$file.after) { throw "A file changed during recovery: $($file.path)" }
+                if ($file.before) {
+                    $backup = Get-SafePath $Transaction ("rollback\" + $file.root + "\" + $file.path)
+                    if ((Get-Sha256 $backup) -ne $file.before) { throw "The rollback copy is damaged: $($file.path)" }
+                    Set-FileAtomic $backup $target
+                } else { [IO.File]::Delete($target) }
+                if ((Get-Sha256 $target) -ne [string]$file.before) { throw "Rollback verification failed: $($file.path)" }
+            }
+        }
+    }
+    Remove-Item -LiteralPath $Transaction -Recurse -Force
+}
+
+function Stage-File($Item, [string]$Payload, [string]$Target, [string]$Stage, [string]$Before) {
+    [void][IO.Directory]::CreateDirectory((Split-Path -Parent $Stage))
+    if ($Item.deltas) {
+        $delta = @($Item.deltas | Where-Object { $_.sourceSHA256 -eq $Before })
+        if ($delta.Count -ne 1) { throw "No delta exists for this game file: $($Item.path)" }
+        $deltaPath = Get-SafePath $Payload $delta[0].path
+        $tool = Get-SafePath $Payload 'Tools\xdelta3.exe'
+        & $tool -D -d -s $Target $deltaPath $Stage | Out-Null
+        if ($LASTEXITCODE -ne 0) { throw "The localized file could not be reconstructed: $($Item.path)" }
+    } else {
+        [IO.File]::Copy((Get-SafePath $Payload $Item.payloadPath), $Stage)
+    }
+    if ((Get-Sha256 $Stage) -ne $Item.payloadSHA256) { throw "Staged checksum mismatch: $($Item.path)" }
+}
+
+$mutex = New-Object Threading.Mutex($false, 'Local\VNRevival.ProjectThrust.083d')
+$locked = $false
+try {
+    try { $locked = $mutex.WaitOne(0) } catch [Threading.AbandonedMutexException] { $locked = $true }
+    if (!$locked) { throw 'Another T.H.R.U.S.T. installer is working. Try again when it finishes.' }
+    Write-Status 'WORKING' 'Finding the game and validating the payload...'
+    $config = Read-Json (Get-SafePath $BaseDirectory 'Resources\PackageConfig.json')
+    $payload = Get-SafePath $BaseDirectory 'Resources\LocalizationPayload'
+    if ($config.packageID -ne $PackageId -or $config.schemaVersion -ne 1 -or !$config.payloadReady) {
+        throw 'The localization package configuration is invalid.'
+    }
+    $languages = @($config.languages)
+    $selected = @($languages | Where-Object { $_.runtimeCode -ceq $RuntimeCode })
+    if ($languages.Count -ne 30 -or @($languages | Group-Object runtimeCode | Where-Object Count -ne 1).Count -or
+        $selected.Count -ne 1) { throw 'The complete localization package or the selected language is missing.' }
+    $sharedFiles = @($config.files)
+    $files = @($sharedFiles) + @($languages | ForEach-Object { $_.file })
+    if ($sharedFiles.Count -ne 5 -or @($files | Group-Object root,path | Where-Object Count -ne 1).Count) {
+        throw 'The localization package file list is incomplete or contains duplicates.'
+    }
+    $installation = Find-GameInstallation
+    Assert-GameClosed
+    $localData = [Environment]::GetFolderPath([Environment+SpecialFolder]::LocalApplicationData)
+    if (!$localData) { throw 'Local application data was not found.' }
+    $profile = Get-SafePath (Split-Path -Parent $localData) 'LocalLow\Pinebrook Games\Project THRUST'
+    $stateRoot = Get-InstallationStateRoot $installation.GameRoot $localData
+    $roots = @{ game=$installation.DataRoot; language=(Get-SafePath $profile 'Languages'); profile=$profile; state=$stateRoot }
+    [void][IO.Directory]::CreateDirectory($stateRoot)
+    $receiptPath = Get-SafePath $stateRoot 'receipt.json'
+    $transaction = Get-SafePath $stateRoot 'transaction'
+    Recover-Transaction $transaction $roots
+    $previous = Read-Receipt $receiptPath
+    if ($Launch -and ($null -eq $previous -or $previous.activeLanguage -cne $RuntimeCode)) {
+        throw 'Install the selected language before launching.'
+    }
+
+    foreach ($artifact in @($config.artifacts)) {
+        if ((Get-Sha256 (Get-SafePath $payload $artifact.path)) -ne $artifact.sha256) {
+            throw "A payload checksum does not match: $($artifact.path)"
+        }
+    }
+    $work = @()
+    $installed = @()
+    foreach ($item in $files) {
+        if ($item.root -notin @('game','language') -or $item.payloadSHA256 -notmatch '^[0-9a-f]{64}$') {
+            throw 'Invalid payload destination or hash.'
+        }
+        $target = Get-Target $item $roots
+        $before = Get-Sha256 $target
+        if ($before -ne $item.payloadSHA256) {
+            if ($Launch) { throw "Install the selected language again. An installed file changed: $($item.path)" }
+            $allowed = @([string]$item.originalSHA256) + @($item.deltas | ForEach-Object { $_.sourceSHA256 })
+            $prior = @($previous.files | Where-Object { $_.root -eq $item.root -and $_.path -eq $item.path })
+            if ($prior.Count -eq 1) { $allowed += $prior[0].installedSHA256 }
+            if ($before -notin $allowed) { throw "A game file is unsupported or belongs to another mod: $($item.path)" }
+            $work += [pscustomobject]@{ root=$item.root; path=$item.path; before=$before; after=$item.payloadSHA256; item=$item }
+        }
+        $installed += [pscustomobject]@{ root=$item.root; path=$item.path; installedSHA256=$item.payloadSHA256 }
+    }
+
+    $pack = Get-Target $selected[0].file $roots
+    $settingsPath = Get-SafePath $profile 'persistent.json'
+    $settings = Get-ProfileSelection $settingsPath $pack
+    if ($work.Count -or $null -ne $settings -or !$previous -or $previous.activeLanguage -cne $RuntimeCode) {
+        [void][IO.Directory]::CreateDirectory($transaction)
+        try {
+            Write-Status 'WORKING' 'Staging game files and saving the chosen language...'
+            $stageRoot = Join-Path $transaction 'stage'
+            [void][IO.Directory]::CreateDirectory($stageRoot)
+            foreach ($entry in $work) {
+                $target = Get-Target $entry $roots
+                $stage = Get-SafePath $stageRoot ($entry.root + '\' + $entry.path)
+                Stage-File $entry.item $payload $target $stage $entry.before
+                if ($entry.root -eq 'game' -and $entry.before -and $entry.before -eq $entry.item.originalSHA256) {
+                    $original = Get-SafePath $stateRoot ('original-backup\' + $entry.path)
+                    if (!(Test-Path -LiteralPath $original)) { Set-FileAtomic $target $original }
+                    if ((Get-Sha256 $original) -ne $entry.before) { throw "The original backup is damaged: $($entry.path)" }
+                }
+            }
+            if ($null -ne $settings) {
+                $stagedProfile = Get-SafePath $stageRoot 'profile\persistent.json'
+                [void][IO.Directory]::CreateDirectory((Split-Path -Parent $stagedProfile))
+                [IO.File]::WriteAllText($stagedProfile, $settings, $Utf8)
+                if ((Read-Json $stagedProfile).lastLanguagePack -cne $pack) { throw 'Could not stage the selected language.' }
+                $work += [pscustomobject]@{ root='profile'; path='persistent.json'; before=(Get-Sha256 $settingsPath); after=(Get-Sha256 $stagedProfile) }
+            }
+            $stagedReceipt = Get-SafePath $stageRoot 'state\receipt.json'
+            [void][IO.Directory]::CreateDirectory((Split-Path -Parent $stagedReceipt))
+            Write-JsonAtomic ([pscustomobject]@{schemaVersion=1; packageID=$PackageId;
+                activeLanguage=$RuntimeCode; files=$installed}) $stagedReceipt
+            $work += [pscustomobject]@{ root='state'; path='receipt.json'; before=(Get-Sha256 $receiptPath); after=(Get-Sha256 $stagedReceipt) }
+
+            foreach ($entry in $work) {
+                $target = Get-Target $entry $roots
+                if ((Get-Sha256 $target) -ne [string]$entry.before) { throw "A required file changed while staging: $($entry.path)" }
+                if ($entry.before) {
+                    $backup = Get-SafePath $transaction ('rollback\' + $entry.root + '\' + $entry.path)
+                    Set-FileAtomic $target $backup
+                    if ((Get-Sha256 $backup) -ne $entry.before) { throw "Could not verify the rollback copy: $($entry.path)" }
+                }
+            }
+            $journal = Join-Path $transaction 'state.json'
+            $state = [pscustomobject]@{schemaVersion=1; packageID=$PackageId; committed=$false;
+                files=@($work | Select-Object root,path,before,after)}
+            Write-JsonAtomic $state $journal
+            Assert-GameClosed
+            foreach ($entry in $work) {
+                $target = Get-Target $entry $roots
+                if ((Get-Sha256 $target) -ne [string]$entry.before) { throw "A required file changed during installation: $($entry.path)" }
+                Set-FileAtomic (Get-SafePath $stageRoot ($entry.root + '\' + $entry.path)) $target
+                if ((Get-Sha256 $target) -ne $entry.after) { throw "Could not verify the installed file: $($entry.path)" }
+            }
+            $state.committed = $true
+            Write-JsonAtomic $state $journal
+        } finally { Recover-Transaction $transaction $roots }
+    }
+
+    if ($Launch) {
+        Assert-GameClosed
+        if ((Read-Json $settingsPath).lastLanguagePack -cne $pack) { throw 'The game language setting changed. Try launching again.' }
+        Start-Process -FilePath $installation.Executable -WorkingDirectory $installation.GameRoot
+    }
+    Write-Status 'SUCCESS' $installation.GameRoot
+    exit 0
+} catch {
+    try { Write-Status 'ERROR' $_.Exception.Message } catch { }
+    exit 1
+} finally {
+    if ($locked) { $mutex.ReleaseMutex() }
+    $mutex.Dispose()
+}

@@ -1,0 +1,26 @@
+{"id":"sharedassets0.assets:2514:dialogueText","source_sha256":"613c942e95cea20ff64658a3e8be329d65e38ae53d43448555a9a662f9c341d5","translation":"<show=carla,center>打扰一下，小姐，你还好吗？ "}
+{"id":"sharedassets0.assets:9498:dialogueText","source_sha256":"13218d0a847ae0a03d16fd9f66bd9a191364850cf790509257cecb9eb29e0a33","translation":"<override=none><emotion=standing>嗯？<page>\n<emotion=talking>有事吗？ "}
+{"id":"sharedassets0.assets:9090:dialogueText","source_sha256":"36612315b43c228e994525856271ba670163d73a44e213f38d8c8393b43651fd","translation":"我只是看你好像心情不太好。"}
+{"id":"sharedassets0.assets:10366:choices[0].choiceText","source_sha256":"2b818fce8ac932f732690611703af68d25ea1f549ffd40a2fdbf32facdd08aa3","translation":"表示惊讶"}
+{"id":"sharedassets0.assets:10366:choices[1].choiceText","source_sha256":"1c331772e395a1c2835059eb1c1affbb9d30894e04ca138c91ed6dc63e01bbdb","translation":"表示佩服"}
+{"id":"sharedassets0.assets:10366:choices[2].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"表示怀疑"}
+{"id":"sharedassets0.assets:10366:dialogueText","source_sha256":"f7753a5db94b86ba14af0d07d351b428085335c7e3a09af9e140f8f13db72977","translation":"哦，没事。就是累坏了。原来同时读两个学位，压力比我想的还大一点。 "}
+{"id":"sharedassets0.assets:10091:dialogueText","source_sha256":"3e62de7af4b4af016e1c132dcb867871b941af278281469013f83c52feae319f","translation":"对啊。我那所大学倒是两门课都开，问题是非要我们穿这种蠢兮兮的制服。<page>\n不过等参加工作，我就是个抢手货了。再熬几个月就成。<page>\n之后课表就没那么满了。"}
+{"id":"sharedassets0.assets:10305:dialogueText","source_sha256":"7062c02adea47194ce56a01b3ba92b4c70bfc1829aba99435574dad2646607c6","translation":"切，行吧。信不信随你。我也不能指望街上随便碰见个人就懂我有多拼。<page>\n你呢，西装革履的先生？我猜猜，你是那种一整天窝在格子间里给人卖命的社畜？"}
+{"id":"sharedassets0.assets:5020:dialogueText","source_sha256":"ae97baeef955f0304d4bbde051a3aed3546cf4be7b99c03132ffe86c2ba57a0b","translation":"哈，算是吧。不过说真的，我对以后有一堆打算。想四十多岁就退休，入行就得跑在前面。 <page>\n再说，两门专业有些课是重合的，所以还应付得来。"}
+{"id":"sharedassets0.assets:5302:dialogueText","source_sha256":"382092e63be20ba5717c434ef6d5e8cd7d1313d4fd6878ae18172c488f224d53","translation":"<sfx=busstop>哦，我的车来了……我走之前，问一下，你叫什么？"}
+{"id":"sharedassets0.assets:7080:dialogueText","source_sha256":"8632e04c96073069e23ae04e399ca93213ec20da176c25fb641d862a43786544","translation":"真不错，祝你一切顺利！"}
+{"id":"sharedassets0.assets:8053:dialogueText","source_sha256":"cad2c3e9fd8ba6486b7aaa8d864d5a75b1351de9ceb5df789292b444608ca9a8","translation":"谢了，我也这么希望。"}
+{"id":"sharedassets0.assets:8845:dialogueText","source_sha256":"80e6014a8f15949a8a423be66ee09818330f90f5da1eb400899452136de19038","translation":"什么？喂，我才不是社……我今天要去一家很有名的实验室上班，总得穿得稍微像样一点。"}
+{"id":"sharedassets0.assets:3039:dialogueText","source_sha256":"7ef830892112dad287d69bb76cab5db2613b694cd4f456a3fbdf7ee78fedc797","translation":"是吗？哪儿？ "}
+{"id":"sharedassets0.assets:1813:dialogueText","source_sha256":"789e7184fc0112976b74024285e178ab2630b79c4b1995423ad0a5e9b22f7389","translation":"创世研究所。"}
+{"id":"sharedassets0.assets:9434:dialogueText","source_sha256":"34fc3eee3a6086d1c5f767c0b664166bf8d08ccf1c50c48f9c27294e86c08a6a","translation":"嗯……看来你也没我想的那么蠢。"}
+{"id":"sharedassets0.assets:10900:dialogueText","source_sha256":"e68201184871fef7594e8bfc5cad0a0d2ae427cf3d2d9e0181467ec95ffee344","translation":"<call=ShowNameInput>……"}
+{"id":"sharedassets0.assets:2380:dialogueText","source_sha256":"f0ecdf09b56db41cdc1503dd608bad483b3eaedc12e922e7c1fca84827873fe0","translation":"<advancetime=1>又走了大约十分钟，你到了。楼里楼外都挺干净，看着也新，落成至今大概才十来年。<page>第一天上班难免有点紧张，不过这里的景色让你心里踏实了些。<page>你吸了口气，稳住心神，走进大楼。"}
+{"id":"sharedassets0.assets:10501:dialogueText","source_sha256":"4ae1e011c157682c73f6121468ed9fa33104b12d9b225c11e6dfd34a38d6c7ca","translation":"<music=none>里头挺凉快，却不冷。空气里一股淡淡的肉桂香，让你又放松了几分。<page>你四下张望，一开始没看见人，直到听见前台后面传来窸窸窣窣的声响……"}
+{"id":"sharedassets0.assets:10792:dialogueText","source_sha256":"b59970d68e4dcf06aaffc0e7d7bb4c083d9de5279e381e2eb2d4acd7b264f58d","translation":"<call=HideCarla>说完，年轻女子上了公交车。没一会儿，你也继续往单位走去。"}
+{"id":"sharedassets0.assets:8119:dialogueText","source_sha256":"a6196587f0068bd3b2bc53d78d77db109b492e48b84d11a463b7750a0f0e384e","translation":"嗯，我叫卡拉。<page>\n谢了，(you)，正好聊几句让我清醒清醒。"}
+{"id":"sharedassets0.assets:10864:dialogueText","source_sha256":"28bb24a830750d2c827486f8976bc31e34d396c4f6619421f1750513e57f48a7","translation":"等等，还能这么读？不是双专业，而是拿两个<i>完整的</i>学位？"}
+{"id":"sharedassets0.assets:6632:dialogueText","source_sha256":"d1e9c9bf8f7583a7b80489d1ef63ff7bb95e56e1c624152cd3813bda9ce00664","translation":"……扯淡。你看起来才刚高中毕业。"}
+{"id":"sharedassets0.assets:7839:dialogueText","source_sha256":"1fcc9455b7871b6d8e2082530b5fd8535be92108e3b6b88f6788644606b6639f","translation":"靠，你是什么神童吗？看着都还没到能喝酒的年纪。"}
+{"id":"sharedassets0.assets:9464:dialogueText","source_sha256":"85e985a35ba3cd31e7441cdfb3dcd4e2b0e99623998107b8bfa51ed9fb8638c5","translation":"听见你新单位的名字，她眉毛一扬。"}

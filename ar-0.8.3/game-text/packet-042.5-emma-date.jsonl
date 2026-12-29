@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:1117:dialogueText","source_sha256":"ed2df1edab0c2f079ae31f7a03c44efb254cefac7e5febdca03a552d24c9222a","translation":"آسف، تريدينني أن أخرج معها؟ لماذا؟"}
+{"id":"sharedassets0.assets:1257:dialogueText","source_sha256":"8d842f9be9d300f9ece4fb5c4665b3cfad4c645ff9d6abfe363d66f587658526","translation":"آه، أجل، طبعًا.<page>\nعذرًا يا إيما، لحظة واحدة."}
+{"id":"sharedassets0.assets:1877:dialogueText","source_sha256":"0b006d624fa7ef1f4bfe676e89bd2b34e59bbd75e9db5ec7a54565335e5d5712","translation":"آه، كما تعرفين، كنت أجرّب حظي هنا وهناك. تفوّقت في بعض الامتحانات، وها أنا ذا."}
+{"id":"sharedassets0.assets:2760:dialogueText","source_sha256":"7605475794321ea064990eef67b1dff4c378331cb6605f511b585f0238a27478","translation":"آه، طبعًا، لا بأس."}
+{"id":"sharedassets0.assets:3000:dialogueText","source_sha256":"c22d36c6be3774b21a3a11b2067941fa1dee7e96b4e3e6112b8cd1ea25ed4e53","translation":"<hide=emma><position=center>اسمع..."}
+{"id":"sharedassets0.assets:3032:dialogueText","source_sha256":"3e24ee85f847bfeefe37302b7822b0aacfea099d5849dadbaeba541550c2928c","translation":"<i>ماذا؟؟</i>"}
+{"id":"sharedassets0.assets:3904:dialogueText","source_sha256":"118ecc0d6328674c1fc3985e042762eb1a6d4e6fdfbe40e7e0ac4ba1dce7dc1b","translation":"<music=groovegrove>اخرج معها."}
+{"id":"sharedassets0.assets:3961:dialogueText","source_sha256":"d457639d9fbdff5d56adaec0a6ed91981d74b455746b1b38c33d0e120e76acdb","translation":"جاءني ردّ من جهة اتصالي في قسم الشرطة.<page>\nهو مجرّد حدس حتى الآن، لكن... <page>\nهي أكثر من يثير الشبهات بين زملائك في العمل.<page>\nاقضِ بعض الوقت معها واجمع ما تستطيع من معلومات، وحاول أن تجعلها تتحدّث بصراحة."}
+{"id":"sharedassets0.assets:4104:dialogueText","source_sha256":"074a3d062d3ef906616594c55a6f929bb9cd7e136ee4962eed96ba77b7146e65","translation":"يخفت صوت دانا إلى همسة وهي تقترب منك."}
+{"id":"sharedassets0.assets:4633:dialogueText","source_sha256":"786083778922ad120671bf348293b3f1c60dca90961e88c459fee687cd1fb36d","translation":"عذرًا على المقاطعة يا (you)، هل يمكنني التحدّث معك لحظة؟"}
+{"id":"sharedassets0.assets:4827:dialogueText","source_sha256":"23e02800a976f82e35476320164d7a934f3cf9caebd20f38e8c37a8a7c8debc2","translation":"<hide=dana>تدخل دانا شقّتك وتتركك مع إيما."}
+{"id":"sharedassets0.assets:4960:dialogueText","source_sha256":"9f616b3a0e09731a903dd3fb4216bab57a796f142bf0ea2c5f7bdeb171b92957","translation":"آه، حسنًا، التحقت ببرنامج 4+1 فور تخرّجي في الثانوية. كانوا يقولون إن لديّ موهبة في فهم التفاعلات، خصوصًا في المركّبات العضوية.<page>\nكان أستاذ الكيمياء، السيد فايس، يشجّعني دائمًا. توفّي قبل تخرّجي بقليل، وظللت أشعر بأن عليّ تكريم ذكراه.<page>\nفانغمست في المجال بكل جوارحي."}
+{"id":"sharedassets0.assets:7442:dialogueText","source_sha256":"3c5f49ea83677282e5f2162386e9cdf0fb3f1f44351a613dde9ab8c7b8cae06e","translation":"<show=emma><emotion=talking>إذن يا (you)، ما الذي أتى بك إلى TGI؟"}
+{"id":"sharedassets0.assets:7442:choices[0].choiceText","source_sha256":"69420422cf58e62480aec40a88f44ea9f3e07b461daff65b0f70d9af231a5cf0","translation":"تحدّث بصراحة"}
+{"id":"sharedassets0.assets:7442:choices[1].choiceText","source_sha256":"c85362185bd99d0bfb37ace6205a43f657080a627790505b3d42bcaa9c53143a","translation":"كُن غامضًا"}
+{"id":"sharedassets0.assets:8225:dialogueText","source_sha256":"ea5bcade45c369cee0ae9d696ae8f4fe444af2d592d12245128989e43c502ab6","translation":"«تتحدّث بصراحة»، هاه؟"}
+{"id":"sharedassets0.assets:9637:dialogueText","source_sha256":"de6ab89e870d2869eaecdb630673a5bd57c290d5c12c91ab73020f5426145324","translation":"<hide=emma>تنزلان الدرج نحو الشارع الرئيسي حتى تصلان إلى موقف الحافلة."}
+{"id":"sharedassets0.assets:10062:dialogueText","source_sha256":"aad39d9ac428ab56f8927d217456c25e5ab47ec05cc85b61ab02b99654801ffc","translation":"اخفض صوتك!"}
+{"id":"sharedassets0.assets:10123:dialogueText","source_sha256":"ae63a4b9940b374ec231b3aa3dee4de78b257fd36ffe90624fda535c90c24268","translation":"آه، أمم، أجل... في الواقع..."}
+{"id":"sharedassets0.assets:10123:choices[0].choiceText","source_sha256":"e982256a8757352e0ecad24f75858230ba09ccb73473480f6893561fe1cf1b01","translation":"اكذب"}
+{"id":"sharedassets0.assets:10123:choices[1].choiceText","source_sha256":"cc3a062a97bf2935e0e12e1aee3bed944a81e1f4e4ca21eaa03b07be38628686","translation":"قل الحقيقة"}
+{"id":"sharedassets0.assets:10208:dialogueText","source_sha256":"586831800c70c8efcd4e02ba65228a11d0dc3d7d932a03d878b85da32fddddac","translation":"<music=smoothlovin><position=center><show=emma><emotion=talking>أهلًا.<page>\nهل سمعت شيئًا عن حشرات؟"}

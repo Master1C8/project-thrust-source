@@ -1,0 +1,20 @@
+{"id": "sharedassets0.assets:993:dialogueText", "source_sha256": "9d87f1c5c9e51f7719d1b88b96b439c6a1f4e6ebdcbd8df68c932a5d2fd28ed5", "translation": "Доброго ранку, Карло."}
+{"id": "sharedassets0.assets:9729:dialogueText", "source_sha256": "6d66c43d14d6628c893efd53d88ca16fb8c0ba743fb9c586099ccb839f1f011f", "translation": "О, привіт, (you). Що нового?"}
+{"id": "sharedassets0.assets:9729:choices[0].choiceText", "source_sha256": "460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c", "translation": "Поговорити"}
+{"id": "sharedassets0.assets:9729:choices[1].choiceText", "source_sha256": "bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42", "translation": "Просто привітатися"}
+{"id": "sharedassets0.assets:1454:dialogueText", "source_sha256": "34dfea0ae849ed06f93a5b5a357959048a55c5179ae7f3d0daf7870fb13a493a", "translation": "Подумав, що можу скласти тобі компанію, поки чекаєш на автобус."}
+{"id": "sharedassets0.assets:7343:dialogueText", "source_sha256": "efd5fcd8569d1365f1b90e15d41dedf6bb7f402ec8084eee5d69c9fd3248f5dc", "translation": "Дякую, а то вже нудно стояти."}
+{"id": "sharedassets0.assets:9779:dialogueText", "source_sha256": "b2843ca7c94c3c060d7104c6d56babe666764a83e335faf7eaaa00e8ea39702d", "translation": "<advancetime>Ви розмовляєте й розповідаєте одне одному, що нового, аж поки приїжджає її автобус."}
+{"id": "sharedassets0.assets:8292:dialogueText", "source_sha256": "c77f65fdb2c07d7b7d9cfb6bb9f338527e090486d0a2ef75e7e9f85052735530", "translation": "<sfx=busstop>Ну от і мій автобус.<page>\nГарного дня. "}
+{"id": "sharedassets0.assets:3542:dialogueText", "source_sha256": "fbd17e73062082d41dfeae172d7798cc5470b4858ff4ed254108a4e8e05a45ed", "translation": "І тобі!"}
+{"id": "sharedassets0.assets:9573:dialogueText", "source_sha256": "085b9172c4f53609fc0903513bae59e231743584eefea06c9aa765f9432b543e", "translation": "<hide=Carla>Карла сідає в автобус і махає тобі з вікна, коли він рушає. "}
+{"id": "sharedassets0.assets:5712:dialogueText", "source_sha256": "efd5fcd8569d1365f1b90e15d41dedf6bb7f402ec8084eee5d69c9fd3248f5dc", "translation": "Дякую, а то вже нудно стояти."}
+{"id": "sharedassets0.assets:5712:choices[0].choiceText", "source_sha256": "50f90734aeb5a4ff625ee1f34d83f441eeb1e52bab122eecf90c98628b5121d4", "translation": "Спитати про коледж"}
+{"id": "sharedassets0.assets:5712:choices[1].choiceText", "source_sha256": "adff6a7784266ba59aa2d9151d630c01b9b3d3ae4727f7a4f3f72d71f7a496f7", "translation": "Спитати про плани"}
+{"id": "sharedassets0.assets:5712:choices[2].choiceText", "source_sha256": "8ef18ef4b15fd1eb5284487753023be5592a518207da4d88cba9a1b34fd68d3f", "translation": "Спитати про захоплення"}
+{"id": "sharedassets0.assets:5712:choices[3].choiceText", "source_sha256": "004aed3266619b057444e09bf12ecfefecab7413b67c09eab23432721c25f66d", "translation": "Спитати про її життя"}
+{"id": "sharedassets0.assets:5712:choices[4].choiceText", "source_sha256": "fda4312ad35f2f28bc8a8919b808b4c7282d792a09b2728a1b8175bc390baa0f", "translation": "Допомогти з навчанням"}
+{"id": "sharedassets0.assets:5712:choices[5].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "Подарувати квіти"}
+{"id": "sharedassets0.assets:5712:choices[6].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "Подарувати свічки"}
+{"id": "sharedassets0.assets:5712:choices[7].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "Подарувати печиво"}
+{"id": "sharedassets0.assets:1868:dialogueText", "source_sha256": "4a45c54cebf6d655aac55f4c722cda6739d31fd606c3699bd8acdddac5608a88", "translation": "Просто хотів привітатися."}

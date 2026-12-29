@@ -1,0 +1,31 @@
+{"id": "sharedassets0.assets:1104:dialogueText", "source_sha256": "44d934054755da2e7703117a1601b9c7fbb90c9a9ed372d2480013d15ca0bed8", "translation": "<posiiton=center,izzy,0><show=izzy>カウンターにいる大柄な女性に近づく。たどり着く前に、向こうが俺に気づいた。"}
+{"id": "sharedassets0.assets:8538:dialogueText", "source_sha256": "6dc096935a1e1d0ace573421d789b6481a7504d2d4ddde892f427a9b1bfab42c", "translation": "<position=offright,cam,0><emotion=talking>うわ、誰だよヒュームを入れたの。<page>\nおいキャム、侵入者だ！　ほうき持ってこい！"}
+{"id": "sharedassets0.assets:9325:dialogueText", "source_sha256": "d45d96e369e36d60cda82939c8f3e8b244faab86d44947af275c30d414abf668", "translation": "<position=left,izzy,1><show=cam><position=right,1,cam>騒ぎを聞きつけて、キャムがやって来た。"}
+{"id": "sharedassets0.assets:8776:dialogueText", "source_sha256": "1c0bfc22665bab919e88d12f4f80bab3e40c2be8f7109bcd0cefd9708af7c50b", "translation": "イジー、落ち着けよ。こいつは友達の友達だ。"}
+{"id": "sharedassets0.assets:5117:dialogueText", "source_sha256": "647978ae98645a1b4fa683103ddd4b0d0b87c829d498f6ab5ecfcc88ad47a52d", "translation": "へっ、最近は誰でも入れるんだな……"}
+{"id": "sharedassets0.assets:7506:dialogueText", "source_sha256": "c0ed12481082b5aa9197c348c99ad61da0035c727611742703fe4cc7b6d5eb9d", "translation": "彼女は酒に戻り、もうこちらには目もくれない。"}
+{"id": "sharedassets0.assets:3383:dialogueText", "source_sha256": "2e5fc2c0fa85a7b83cbc8fc7438cab94e9d3f419037d6d7526d11c8fc0c46d5e", "translation": "おい、(you)、ちょっといいか。"}
+{"id": "sharedassets0.assets:5705:dialogueText", "source_sha256": "6df2e10330712c446ea0baad8d6011e76f8f55d5444bdc52d5408e73c73a94b9", "translation": "<position=offleft,izzy,1><position=center,cam,1>キャムは俺をイジーから引き離し、音楽に埋もれないぎりぎりまで声を落とした。"}
+{"id": "sharedassets0.assets:6749:dialogueText", "source_sha256": "657679175f9ec8218eb78669d4b9045cf7cab8f826ac2197677f9e7b2d30e6a4", "translation": "何なんだよ、あれ？"}
+{"id": "sharedassets0.assets:8433:dialogueText", "source_sha256": "370978a452e6a2af091b88e0dea7774ff80fce991772cdbebf2ce1ee00296fe1", "translation": "いや、先に言っとくべきだったんだが、うちの客には、その……"}
+{"id": "sharedassets0.assets:6289:dialogueText", "source_sha256": "aec3229fb932b377748820e4dd937ce9cb892b7c7006d1fd0e6db806ae1aab2a", "translation": "差別主義者が多いって？"}
+{"id": "sharedassets0.assets:6337:dialogueText", "source_sha256": "6a1603ad7ec26d49503810d0b222e336dfb19a9ec94fe41909784369151666e6", "translation": "いや……獣人が多いって言おうとしたんだ。<page>\nここの席は普通より大きめでな。特にカウンターはそうだ。<page>\nヒュームはこういう雰囲気が苦手なのか、あまり来ない。<page>\n俺はもっと来てくれたらいいと思ってるんだが、実際はそうでもない。<page>\nその結果、客層が偏ってるんだ。"}
+{"id": "sharedassets0.assets:6337:choices[0].choiceText", "source_sha256": "92763eece076cfc1034a7f512a00d6bc8c32d5c25931c8b791483e71dfff6849", "translation": "はっきり言う"}
+{"id": "sharedassets0.assets:6337:choices[1].choiceText", "source_sha256": "6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795", "translation": "理解を示す"}
+{"id": "sharedassets0.assets:3326:dialogueText", "source_sha256": "7c1a1006a8523b55a98d19d902dc308f4d41f3cc30082b2012372a8be2427047", "translation": "ああ、差別主義者だろ。"}
+{"id": "sharedassets0.assets:1030:dialogueText", "source_sha256": "84b77178182c585626e987323f1c76dee5c7eafe8e4e7857903ead2e017699c8", "translation": "キャムは眉間をつまみ、小さくうなずく。"}
+{"id": "sharedassets0.assets:9340:dialogueText", "source_sha256": "34c87ffd7ab5455ab4c7b24dc0beb5434e9826560059cccb49fc270fc223b255", "translation": "言いたいことは分かるが、そういう店じゃない。本当だ。<page>\nイジーは特に口が悪くて、それを面白いと思ってるだけだよ。"}
+{"id": "sharedassets0.assets:8204:dialogueText", "source_sha256": "4baa4f8a18ea70f81ff87fbf0969ae4b67c20d077dc3ffab9a0854868e5e8568", "translation": "じゃあ、俺をほうきで掃き出せってのも冗談か？"}
+{"id": "sharedassets0.assets:7728:dialogueText", "source_sha256": "726e5e01860a7cd3798043577eb378c2cade9743269c8539929737b4dd64e77d", "translation": "そうだ。<page>\n<i>信じてくれ。</i> 知り合ったばかりなのは分かってる。でも心配はいらない。あいつが嫌なやつなだけさ。"}
+{"id": "sharedassets0.assets:2330:dialogueText", "source_sha256": "e16386aebd27ccc94b4fc45d860a5328bf95cedcd1632c46fdcf253d3677f64a", "translation": "分かったよ……でも、あんな言い方をする必要あるか？ "}
+{"id": "sharedassets0.assets:8181:dialogueText", "source_sha256": "6a71759e7415964c7b71cf916c0261209623b45d9bb8b75a2e45dbc77b58d4b5", "translation": "ない。ウケると思って言ってるだけだ。"}
+{"id": "sharedassets0.assets:6731:dialogueText", "source_sha256": "0b4cac77ccc88c4e50a612c652869c98a95332f632780e9ca013e9cd13c10f11", "translation": "そう思っておくよ……"}
+{"id": "sharedassets0.assets:6343:dialogueText", "source_sha256": "b3cc7a852a36eee91e5f1a33a602853d804d4593ef12d555aee88ba6e3957590", "translation": "ありがとな。また何か言われたら、俺に教えてくれ。"}
+{"id": "sharedassets0.assets:2437:dialogueText", "source_sha256": "fddd1dacb35cf9366df36fa97a2a9da539ef364a26f8958b322555ae7b60442d", "translation": "ありがとな、キャム。"}
+{"id": "sharedassets0.assets:9407:dialogueText", "source_sha256": "9b298260cbd362180d3dcb3fc49a3222f826125f6bc5b49483128da460b88e4a", "translation": "<hide=cam>キャムはほかの客に酒を出しに戻った。"}
+{"id": "sharedassets0.assets:9212:dialogueText", "source_sha256": "ef9f0cdfdde63cda6df4a2ab9fa9825920c2eb0eb3d7a6d2b668ed1a1747a434", "translation": "ん？<page>\nおう、<i>チビ</i>じゃん。"}
+{"id": "sharedassets0.assets:5512:dialogueText", "source_sha256": "187b6f87a7250785addd5e4a25d8c4c7c3b484555adcc661f17b2990dbf653a5", "translation": "おや、あたしのお気に入りの頑張り屋じゃん！　またたっぷり出せるようにためてきた？"}
+{"id": "sharedassets0.assets:7304:dialogueText", "source_sha256": "bab19eec4a4de163e92c4d466ecec189f4b88476c79183cc0d7d93b8846327cf", "translation": "おや、また来たな……何だよ、チビチン。また楽しむ寸前でビビって逃げるのか？"}
+{"id": "sharedassets0.assets:9901:dialogueText", "source_sha256": "ac000edfc54017de1a760d306d443fb89636bc8f36374e15896a3139f1013698", "translation": "(you)だ。"}
+{"id": "sharedassets0.assets:1603:choices[0].choiceText", "source_sha256": "0c09637497b98f100571abc00649a3a921aba34015a95b916c3e4211154324ef", "translation": "謝罪を求める"}
+{"id": "sharedassets0.assets:1603:choices[1].choiceText", "source_sha256": "67bd8f7c3fcb96d427465b4f9f6477ec543c63e643054e1e9d4f9fda3091fbb9", "translation": "彼女のことを聞く"}

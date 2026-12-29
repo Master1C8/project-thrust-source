@@ -1,0 +1,10 @@
+{"id":"resources.assets:3341:dialogueText","source_sha256":"e79773fbd80689dc3382426ee218c3582f0208d69039b3837cb36f9f64e52d1b","translation":"Bagus, (you)!<page>\nGimana rasanya?"}
+{"id":"resources.assets:3329:dialogueText","source_sha256":"05d12fba910e9800b1313855a0e8791ec3165116cc7fe5c5b0cb58ab0d4db737","translation":"Enak! Hah... wah. Udah lama aku nggak joging kayak gitu."}
+{"id":"resources.assets:2668:dialogueText","source_sha256":"01cff342bc944ead6b658e604a3a91663ff633238a65318f56883a531a72ea50","translation":"Hmm, dan kayaknya kamu juga udah bisa rutin joging!<page>\nAku tahu anak baikku pasti bisa!"}
+{"id":"resources.assets:2624:dialogueText","source_sha256":"fa3befb660552495f2c1684db37726b6a201b8741fd010a14e13f5ba173442a6","translation":"Dia memelukmu erat sampai kepalamu tepat di antara payudaranya yang besar."}
+{"id":"resources.assets:2491:dialogueText","source_sha256":"5a461efd86c07cfdda51fd78520ec19fbc337c4769fa5ec507dcd68a71e3824e","translation":"Hmm... mungkin udah waktunya ke sauna lagi...<page>\nMau seru-seruan lagi?"}
+{"id":"resources.assets:2491:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Setuju"}
+{"id":"resources.assets:2491:choices[1].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"Tolak"}
+{"id":"resources.assets:2487:dialogueText","source_sha256":"d771e577d927b349fbf10f08d3842f04e37a5e4c3bc3d2431ede3ea1200f6ffd","translation":"Ah, kamu sebaiknya ke sauna biar badan rileks habis latihan. "}
+{"id":"resources.assets:2487:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"resources.assets:2487:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}

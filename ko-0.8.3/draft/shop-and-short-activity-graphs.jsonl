@@ -1,0 +1,81 @@
+{"id":"sharedassets0.assets:3049:dialogueText","source_sha256":"30a57241183164dbc4bfc5dfa3bc55cfbcfd2274143e45e98c7ced901224c23a","translation":"내일까지 잘까요? (하루 넘기기)"}
+{"id":"sharedassets0.assets:3049:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"예"}
+{"id":"sharedassets0.assets:3049:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:2464:dialogueText","source_sha256":"1a15f119cc337c9d49812813430f8353a625a2bea626a58b458bbcf6ed77de21","translation":"이제 한숨 자자…"}
+{"id":"sharedassets0.assets:3651:dialogueText","source_sha256":"4f0a7142c7191382f55080caab37d4b8924e4f207f8ad06317eb4e3b8160a177","translation":"개운하게 눈을 뜬다. 새 하루를 시작할 준비가 됐다."}
+{"id":"sharedassets0.assets:10008:dialogueText","source_sha256":"b5ccaead552cb91814151f16be239c4aacbe5ac30bb8acb0db4cbfa7e173820a","translation":"양초는 이미 있어. 더 사기 전에 선물할 사람부터 찾아야겠다."}
+{"id":"sharedassets0.assets:3005:dialogueText","source_sha256":"e2552dce414c6e476af89b7ffc13bd34883972986511c93631c606f0887f3309","translation":"이걸 살 돈이 부족하다."}
+{"id":"sharedassets0.assets:3646:dialogueText","source_sha256":"e8ef2460b9b08eb73c7e3e01f8551e72710a3e7c353fd74a46c2cc25d654bcdd","translation":"대부분의 종족이 안심하고 즐길 수 있는 재료와 향으로 만든 양초다. 가격은 $15다."}
+{"id":"sharedassets0.assets:9237:dialogueText","source_sha256":"595356b9ca05daac6f98938f341f8f1cc2390b07c2eb14fdad92be9ca3617cc6","translation":"구매할까요?"}
+{"id":"sharedassets0.assets:9237:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"예"}
+{"id":"sharedassets0.assets:9237:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:1307:dialogueText","source_sha256":"ba2adcd7c5d7ba3451fe9025c305b4a04532d9b7bbc50e06e727d5f9e47e27c1","translation":"양초를 사자 리노어가 상자에 담아 준다."}
+{"id":"sharedassets0.assets:7862:dialogueText","source_sha256":"3111024445d4bdcd3c80da23b9991b9d15ed501be54d61481ce256109fab5e70","translation":"쿠키는 이미 있어. 더 사기 전에 선물할 사람부터 찾아야겠다."}
+{"id":"sharedassets0.assets:2092:dialogueText","source_sha256":"83c0b7f02139503d2d7f609d65bd21fca220bbb556b6849e27482f80aacad40a","translation":"대부분의 종족이 안심하고 맛있게 먹을 수 있는 재료로 만든 쿠키다. 가격은 $15다."}
+{"id":"sharedassets0.assets:8936:dialogueText","source_sha256":"e2552dce414c6e476af89b7ffc13bd34883972986511c93631c606f0887f3309","translation":"이걸 살 돈이 부족하다."}
+{"id":"sharedassets0.assets:3171:dialogueText","source_sha256":"595356b9ca05daac6f98938f341f8f1cc2390b07c2eb14fdad92be9ca3617cc6","translation":"구매할까요?"}
+{"id":"sharedassets0.assets:3171:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"예"}
+{"id":"sharedassets0.assets:3171:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:1580:dialogueText","source_sha256":"7046e50ab6b5ad7c4f6fc592d3a7900aafd1f50e74d2a00e02806fff0c786001","translation":"쿠키를 사자 리노어가 봉투에 담아 준다."}
+{"id":"sharedassets0.assets:3267:dialogueText","source_sha256":"739fc43705abf6c05cd189f63f73cc81040c58d452587ff2f3e29e28769150f5","translation":"여러 가지 향이 나는 꽃다발. 거의 모든 종족이 집에 안심하고 둘 수 있도록 특별히 품종을 개량한 꽃들이다. 가격은 $20다."}
+{"id":"sharedassets0.assets:7971:dialogueText","source_sha256":"a52ca59712f59bb3a92d237343acf03cd69f37b82c45bfccddc37b2c2a19960d","translation":"구매할까요? "}
+{"id":"sharedassets0.assets:7971:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"예"}
+{"id":"sharedassets0.assets:7971:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:8005:dialogueText","source_sha256":"d4c3fd50bff7c4c741352013f6ba6049f86ce5211d6af028dfcc147cb30b8b36","translation":"이걸 살 돈이 부족하다."}
+{"id":"sharedassets0.assets:9356:dialogueText","source_sha256":"2f6e806d69968bc329729bf9090061c6a39221c5a5956284db72cf06028a6a44","translation":"리노어가 꽃을 한 다발로 묶어 준다. "}
+{"id":"sharedassets0.assets:7072:dialogueText","source_sha256":"bb888c5a507319d704c8adfdecad87f2966cfed0717047f056e52b69207e5c11","translation":"꽃은 이미 있어. 더 사기 전에 선물할 사람부터 찾아야겠다."}
+{"id":"sharedassets0.assets:9425:dialogueText","source_sha256":"395ce51d8be1226d5794d05c8d2a940618a93dfb3640a7ac6a9a9b25e99a1bf8","translation":"흐음… 다음에 사야겠다."}
+{"id":"sharedassets0.assets:1335:dialogueText","source_sha256":"fe73d8814d2455010bfe600576721fae70cb60e95e271496eff91bb4f9f45da5","translation":"빛을 받으면 선명한 보랏빛이 반짝이는 하나뿐인 머리핀.<page>\n특별한 사람에게 더없이 좋은 선물이 될 것 같다."}
+{"id":"sharedassets0.assets:7643:dialogueText","source_sha256":"6158a47b2a8008e1f7ca90e6ad9c93fb201c9c86787cbc5dd67c69058ed18d49","translation":"가격은 $30입니다. 구매할까요?"}
+{"id":"sharedassets0.assets:7643:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"예"}
+{"id":"sharedassets0.assets:7643:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:1252:dialogueText","source_sha256":"dbc9eb69758bd8b2ea8307313abe4f9afb657b66d924e410a1a32bf4ac7a8c39","translation":"가격은 $30다. 지금 가진 돈으로는 조금 무리다."}
+{"id":"sharedassets0.assets:2273:dialogueText","source_sha256":"21f7b74578d711e11a4c96c902bf4fd35d00ebd9b1cdd6d36e9ee911fde5d1a1","translation":"리노어가 특별한 포장지를 꺼내 머리핀을 조심스레 싸 담아 준다."}
+{"id":"sharedassets0.assets:9623:dialogueText","source_sha256":"4f0b7f1a33df69a993597898d4ccfff2520995b5e22d1d63edcde3bc01d1e8d7","translation":"아, 핼러윈. 좋은 날이지!<page>\n사탕, 분장, 오싹한 장난!<page>\n뭘 더 바랄 수 있을까…?"}
+{"id":"sharedassets0.assets:6316:dialogueText","source_sha256":"2372460b58b8a81a96766b6804560053159a8e8c567fd5698bd2fd191ce76c07","translation":"달력을 들여다보자 오한이 스치며 예전에 꾼 나쁜 꿈이 떠오른다…<page>\n왠지 그 느낌에 집중해 보고 싶어진다. 집중하자 그 악몽이 기억난다.<page>\n오늘 밤 그 일을 다시 겪어 볼까?"}
+{"id":"sharedassets0.assets:6316:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"예"}
+{"id":"sharedassets0.assets:6316:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:1670:dialogueText","source_sha256":"ea2c94202d3aa9e220b4b2fa1bed83673e0b044cdba81e389bf7795a9f79feb2","translation":"그 감각에 집중하자 뭐가 딸깍거린다. 옷장 문이다.<page>\n괜한 짓을 한 건지도…"}
+{"id":"sharedassets0.assets:2772:dialogueText","source_sha256":"fd7f544283b4b6d3e0ace64ce8d06b6e7c8dd5b81b1caefccf50fce2bca8af93","translation":"하지 않기로 한다."}
+{"id":"sharedassets0.assets:2695:dialogueText","source_sha256":"eb92f762d33fca564e5104b4ebdf70b57e0ee25cda5da447c9746e083ed5dab3","translation":"문이 잠겨 있는 것 같다. 내일 다시 와야겠다."}
+{"id":"sharedassets0.assets:5473:dialogueText","source_sha256":"1f8c553720e42695034ad0afec23f26b6add1145fcfea8e1de084c6541ce6851","translation":"신분증을 긁자 경고음이 울린다.<page>\n\"테라사이의 발정 완화 부스는 하루 한 번만 이용할 수 있습니다. 내일 다시 방문해 주세요.\""}
+{"id":"sharedassets0.assets:4444:dialogueText","source_sha256":"103058ecabe026043e25c2fbc8260a4dc1c701c0c69d2c4154828b3fe59939e3","translation":"신분증을 긁자 초록불이 켜지고 문이 열린다.<page>\n들어갈까?"}
+{"id":"sharedassets0.assets:4444:choices[0].choiceText","source_sha256":"c71fdb9a3badbf0a9f33bb2b7598391a034178dea9d7b583ddb028671ca349cc","translation":"들어가기"}
+{"id":"sharedassets0.assets:4444:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"나가기"}
+{"id":"sharedassets0.assets:5873:dialogueText","source_sha256":"07849a366793d907109dcf42595240e16d4152f3a72b03ca4050cc9965856ecf","translation":"내일 다시 와야겠다."}
+{"id":"sharedassets0.assets:7307:dialogueText","source_sha256":"bd3604b5c2ced36f652a0748eda3563b752f0ce5123dab36ba1ec533d6160d25","translation":"다음에 와야겠다…"}
+{"id":"sharedassets0.assets:10221:dialogueText","source_sha256":"5d257d41f06daadd75e06757598f49d3f2fef2c9224ed436e21190fc2bc3d94d","translation":"안으로 들어가자 뒤에서 문이 잠긴다. 짧은 알림음과 함께 개인 건강 관련 제품을 구매하라는 광고가 나온다."}
+{"id":"sharedassets0.assets:5517:dialogueText","source_sha256":"7c388bce8f2ead9bbec1c6b94572a5db658b89a6a73726fc8dce1b4668c738b4","translation":"여… 여보세요?"}
+{"id":"sharedassets0.assets:8956:dialogueText","source_sha256":"1bed0179c9165c46b689e731df9c081b4cd37e7e417d74c467882ef1b0fbc217","translation":"<music=none>대답을 듣고자 귀를 기울인다. 잡음 말고는 아무 반응이 없다가 무슨 소리가 들린다.<page>\n<music=staticmotion,3>무언가 끌리는 소리다. 먼지 쌓인 콘크리트 바닥 위로 누가 시체라도 끌고 가는 듯하다.<page>\n휴대폰을 귀에 바싹 대고 음량을 높이니, 요란한 백색소음에 파묻혀 잘 들리지도 않는 킥킥거리는 소리가 들린다."}
+{"id":"sharedassets0.assets:6718:dialogueText","source_sha256":"f12eef8f90dd0a78c2acf2a06a76cb677d5f178c24356abc7eb52037a3d48cd5","translation":"뭐라고요? <i>여보세요??</i>"}
+{"id":"sharedassets0.assets:9951:dialogueText","source_sha256":"8626480e53d817857a8b9acf1439d2aa6840ab97afafc3891e232060e4821a49","translation":"뭐야… <i>씨발</i>?"}
+{"id":"sharedassets0.assets:7909:dialogueText","source_sha256":"890e5fffd4fbd88490cd58713034ac3ecfa6afc4d0013c1655f963259bba59bf","translation":"전화기 너머로 아무 소리도 들리지 않더니 통화가 종료된다.<page>\n[이 콘텐츠는 정식판에서 이용할 수 있습니다.]"}
+{"id":"sharedassets0.assets:5510:dialogueText","source_sha256":"6e8b672ae8522718a97dafcb06fedc1cb9531ed4afec9be64d080f5ee9b59bdf","translation":"<show=oscar>아, 어, 안녕하세요, 대니얼스 씨."}
+{"id":"sharedassets0.assets:4765:dialogueText","source_sha256":"208fad382028c826eabf4a70301bf2305f60b468c01a98b2549168d38c3174b9","translation":"<emotion=smile>하하! 아이고, 그냥 오스카라고 불러요.<page>\n<emotion=talking>뭐 도와드릴까요?"}
+{"id":"sharedassets0.assets:6572:dialogueText","source_sha256":"e43be4a2f1bc4c8c1b4481273970270a3a56e9bb479961af5c87af5ae3957671","translation":"아, 별일 아니에요. 그냥 인사하고 싶었어요."}
+{"id":"sharedassets0.assets:9630:dialogueText","source_sha256":"7f49d26b50c1fa9b67b11189b1b639a4548309ba934ce3de76336ebffa4c1685","translation":"아, 그래요. 고맙습니다.<page>\n이봐요, 자주 들러요. \"Mi Casa Es Su Casa\"라는 말도 있잖아요. 내 집처럼 편하게 생각하라고요!"}
+{"id":"sharedassets0.assets:8970:dialogueText","source_sha256":"dda173d11580bb574789082f1233f446b43ffde0ef37eb9e656c6f52a9ad929b","translation":"알겠어요, 고마워요!"}
+{"id":"sharedassets0.assets:8885:dialogueText","source_sha256":"2a9b09e13895b650b5cc005f4ff23b1d81817ef9e64a8a93b530539a763a3ebe","translation":"사우나에 들어가 잠시 쉬시겠습니까?"}
+{"id":"sharedassets0.assets:8885:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"예"}
+{"id":"sharedassets0.assets:8885:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:4196:dialogueText","source_sha256":"0191b37df2aef3d9cdbf7fe4ef008f0158a294bf3a94a16033f3dcd418f4d48f","translation":"<music=none,3>사우나에 들어가 옷을 벗고 수건을 챙긴다. 뒤쪽으로 가서 자리에 앉는다."}
+{"id":"sharedassets0.assets:5200:dialogueText","source_sha256":"6ea0d210bdf06ce73faff9f0ad4d1f60012a97852d068e674aa2c82094f2fdea","translation":"<advancetime>긴장이 사르르 풀리는 것을 느끼며 쉰다. 잠시 뒤 밖으로 나와 샤워를 하고, 더없이 개운한 기분으로 떠난다."}
+{"id":"resources.assets:3295:dialogueText","source_sha256":"a93344b1fd31ce7549bba8f17de9842bdb3bc386bafcfecdea80098048c8d963","translation":"<b><i>풍덩!</i></b><page>\n보드에서 떨어진다. 몸은 다치지 않았지만 자존심에는 확실히 상처가 났다.<page>\n아무래도 해안으로 돌아가는 게 좋겠다. "}
+{"id":"resources.assets:3137:dialogueText","source_sha256":"012c0eac7decd2f40850d5f137c45323040f14ebbb7292ac4009a11b2baeb8c8","translation":"<b><i>풍덩!</i></b><page>\n보드에서 떨어지자 서머가 해안으로 돌아오라고 손짓하는 게 보인다."}
+{"id":"resources.assets:3152:dialogueText","source_sha256":"b876fe06ef2e17721a545e13dd22be63d26c9f99b1f7edcfb24df03e2ad7a1f7","translation":"해안으로 돌아와 일단 보드를 원래 자리에 놓는다."}
+{"id":"resources.assets:2577:dialogueText","source_sha256":"895b32e61102337b80bf1460c37d2764d9aee68c66d394ab636a706a04026f62","translation":"와, 친구, 완전 풍덩 했네!<page>\n괜찮아?"}
+{"id":"resources.assets:2563:dialogueText","source_sha256":"f2865ec0d76ea5536e1d6e07a06d0adefc9b151a6199091d89659635e7d4d317","translation":"헤, 응, 괜찮아.<page>\n근데 오늘은 여기까지만 해야겠다."}
+{"id":"resources.assets:2659:dialogueText","source_sha256":"25f0ea7cf28c8b484d4a42486bf3b5c38496ef592dd5bec4982140df379b8747","translation":"그래, 친구. 좀 쉬었다가 다음에 또 파도 타자!"}
+{"id":"sharedassets0.assets:2219:dialogueText","source_sha256":"68ba22d0839f380560228fe3d21f08e94eb4e21a36923c1a0c3881aa27304ad8","translation":"보드를 집어 들고 서머를 만나러 간다.<page>\n조금 헤엄쳐 나가서 함께 파도를 타기 시작한다."}
+{"id":"sharedassets0.assets:8275:dialogueText","source_sha256":"ae20ff488c36a5bb33fed061fc017c3d06d9ebdcf28beeeddced5bf0aa2a1404","translation":"그러기에는 시간이 조금 늦었다. 서핑은 내일 할까?"}
+{"id":"sharedassets0.assets:3649:dialogueText","source_sha256":"f29c1fdea6f8c716577ba0d2a72873abedf626315900e8a579abb79deb6df034","translation":"오늘 서핑을 할 예정은 없었다.<page>\n보드를 하나 집어 들고 재미로 타 볼까?"}
+{"id":"sharedassets0.assets:3649:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"예"}
+{"id":"sharedassets0.assets:3649:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:1792:dialogueText","source_sha256":"db19fc835d1d075d7726b3f35c19b2fcae89131cc62f9d32c16246ec61686283","translation":"제대로 회복할 때까지는 보드를 피하는 게 좋겠다…<page>\n네리나라면 회복을 도와줄 수 있겠지."}
+{"id":"sharedassets0.assets:8799:dialogueText","source_sha256":"3a241a0eb338c66427d971267516d6adc0d5a2e0066e57432289c11b67408bce","translation":"공구를 다루기 전에 장갑부터 끼는 게 좋겠다."}
+{"id":"sharedassets0.assets:1393:dialogueText","source_sha256":"ee7733258eb28c1a7a0407b69887f9b1d55ceffdd41060ebfb3f8737d8ecda66","translation":"흐음, 이러면 되겠어!"}
+{"id":"sharedassets0.assets:7690:dialogueText","source_sha256":"2ab614627f878bb6f9b44ce6e1ccf8aa5c37e79d48bbdcabf32bf88838e9976b","translation":"다시 잠그려면 먼저 나사산에 테이프를 감아야 한다."}
+{"id":"sharedassets0.assets:6728:dialogueText","source_sha256":"a088fbef7ce324b02914cd10bb4ee47e731cc1f661b876e769825b01a8fd4c17","translation":"수도꼭지의 나사산이 그대로 드러나 있다. 전에 쓴 밀봉재가 닳아서 물이 새게 된 모양이다."}
+{"id":"sharedassets0.assets:1265:dialogueText","source_sha256":"dea884717b46d32299972ead28910ba98917803bd470cd1a9bf47483b4b97ce3","translation":"렌치를 내려놓는다."}
+{"id":"sharedassets0.assets:5695:dialogueText","source_sha256":"3233ddde46c9ed6dfb3174b82dfa83cfb4ba503ff0656f0f722efa256cd4492f","translation":"렌치를 집어 수도꼭지를 단단히 물린다. 말렛으로 렌치 손잡이를 살살 두드리자 꽉 물렸던 수도꼭지가 조금씩 풀리더니 마침내 돌아가며 열린다."}
+{"id":"sharedassets0.assets:5406:dialogueText","source_sha256":"739599ab23049e5acf7369b268202f99364e6e3cf5e46361a8320ee3a2ce10ac","translation":"렌치를 집는다."}

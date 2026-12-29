@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:1279:dialogueText","source_sha256":"3d574368ae1fd3e8426cd99bd4ceb3c39f5b083d72244e74ad334bc922aa3b77","translation":"تنسلّ امرأة رشيقة <i>عارية</i> من الماء وتصعد على الصخور أمامك."}
+{"id":"sharedassets0.assets:1294:dialogueText","source_sha256":"44707e8f8cd0b90d8a7378674026a916327e783bd2c552bb5b27b777190ee06a","translation":"<i>أهلًااا!</i><page>\nكيف حالك؟"}
+{"id":"sharedassets0.assets:1322:dialogueText","source_sha256":"f76a703d4b26e79e4e04020a003873d1788136608ee03ec5d5bf9fcbfc525bed","translation":"حسنًا، أنا أعيش هنا عند الرأس الساحلي، فالأمر أشبه بأنك... اقتحمت غرفة نومي...<page>\n...أو غرفة ملابسي على أي حال.<page>\nلا تعرف الكثير من نساء السمك، أليس كذلك؟"}
+{"id":"sharedassets0.assets:1558:dialogueText","source_sha256":"3794366690f2a4454c9df9fe01e6124f52bd9ab24f35b11f5ee64f9bff70bdea","translation":"(you)، آه، وأنا أيضًا!"}
+{"id":"sharedassets0.assets:1989:dialogueText","source_sha256":"0911722a4c765ac8febf5ee7b42a60f9714c27ba0b43ba3c56b3815b1f1418c9","translation":"تضحك بخفة وهي تتفحصك من رأسك إلى قدميك، ثم تمدّ يدًا ذات أصابع مكفّفة لتصافحك.<page>\nتأخذ يدها وتصافحها حتى لا تبدو فظًا، وتلاحظ في أثناء ذلك أن ثدييها مكشوفان أمامك."}
+{"id":"sharedassets0.assets:2504:dialogueText","source_sha256":"4b20785a809f36a8b70f962e32df012932da349ba372a257c8ec50490d12fb2d","translation":"هل عندك وجبة لذيذة أخرى لي؟"}
+{"id":"sharedassets0.assets:2819:dialogueText","source_sha256":"d451d2a79e0a1f87270b313ca7d9e589359cb3d2aa906594529dcbc0535fd0f3","translation":"أهلًا بك!"}
+{"id":"sharedassets0.assets:2819:choices[0].choiceText","source_sha256":"ea41abe045db190f060c2b69d66e8bd65483d296aa53e9991ba230574ccba3d3","translation":"استفسر بحيرة"}
+{"id":"sharedassets0.assets:2819:choices[1].choiceText","source_sha256":"5ddbb89a3343587241056ff5899ead47a7b452974307b2e23c5ec730d507700c","translation":"ارتبك بشدة"}
+{"id":"sharedassets0.assets:2819:choices[2].choiceText","source_sha256":"93018be273e653440fa8b52406d97722004db459c78561d2bdee488741393868","translation":"غازلها"}
+{"id":"sharedassets0.assets:4263:dialogueText","source_sha256":"2e167a1c0129f7ac7bb01bcfb5b2383716c298af8f332305437d0e659f0b9240","translation":"سعدت بلقائك، أنا فاليري."}
+{"id":"sharedassets0.assets:5083:dialogueText","source_sha256":"bc34953f5cc6daf5273e20fda2aec615231fda1dc0bc2658f997ec692b67307e","translation":"هممم، حسنًا، أعرف <i>واحدة</i>.<page>\nلكنها لا تتجول عارية...<page>\nآه، على أي حال، <i>أهلًا.</i>"}
+{"id":"sharedassets0.assets:6955:dialogueText","source_sha256":"dcd69592ca3fc38252bf29b79695b41d95d9bb1d7e26b0e328f266bf8a887056","translation":"<i>ما هذا بحق الجحيم!؟</i><page>\nلماذا بحق الجحيم... <b>من</b> بحـ-<page>\n....هاه؟؟"}
+{"id":"sharedassets0.assets:7012:dialogueText","source_sha256":"5bc1c7c0816bf3b62378758ec69bd5c6efd1010d89872bd2728dc60b4fbdc0a5","translation":"تنسلّ فاليري من الماء وتصعد على الصخرة أمامك."}
+{"id":"sharedassets0.assets:7734:dialogueText","source_sha256":"bca8250e9df676682955dd9eaeb53d9b304cb2d8e3a72958a3265213f25c5caf","translation":"بعد بضع دقائق من الاسترخاء والاستمتاع بالمنظر، تسمع خضخضة في الماء."}
+{"id":"sharedassets0.assets:9053:dialogueText","source_sha256":"b529239429e338cc73e164050d1f937564a33c83f1039e79d5a693b3ecd2b4cf","translation":"أهلًا <i>بكِ أنتِ.</i>"}
+{"id":"sharedassets0.assets:9469:dialogueText","source_sha256":"f2563734615555595b432538bae93a374ca81539b7f97d50c7133df408c0398c","translation":"حين يبلغ المدّ المستوى المناسب، تتمكن من التسلل بين الصخور إلى رأس ساحلي خفي عند طرف الشاطئ."}
+{"id":"sharedassets0.assets:9855:dialogueText","source_sha256":"abdc344b453a249410f4eb87c48f8ab6e3f091881b99d4a271c749735189f100","translation":"وما الذي جاء بك إلى رأسي الساحلي؟"}
+{"id":"sharedassets0.assets:9855:choices[0].choiceText","source_sha256":"39c32394761c042bafddebed718e62ebeaa15c090f7ab5ec3f30038a04f8fc5f","translation":"أستكشف المكان"}
+{"id":"sharedassets0.assets:9855:choices[1].choiceText","source_sha256":"8e05e1aafe93c9138a616f797eb7ea0fe38dff56dcfc76ad8470a8d86614d6a5","translation":"أبحث عن المتعة"}
+{"id":"sharedassets0.assets:10260:dialogueText","source_sha256":"aab17de353b813ac152a6e9bd9adee6738fc427a92f902c2d50c0bf8a9ca06b7","translation":"آه... مرحبًا؟<page>\nهل لي أن أسأل لماذا أنت عارية؟"}
+{"id":"sharedassets0.assets:10736:dialogueText","source_sha256":"2c932bf74d2865da2962a8f193016dfa8a398f78d9730522a2151518d428ae06","translation":"يبدو أن المكان لك وحدك."}

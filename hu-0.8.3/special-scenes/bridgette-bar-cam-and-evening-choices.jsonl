@@ -1,0 +1,36 @@
+{"id":"sharedassets0.assets:3875:dialogueText","source_sha256":"4ec2c747c9e16b75b9465bbe1269cc4cd870a4ee83bf4eddda971a361b825f00","translation":"Honnan ismered ezt a helyet?"}
+{"id":"sharedassets0.assets:2149:dialogueText","source_sha256":"ab3a8aec08adf00da7be9f3a08dc9a8a5624beee48bb91beb4b6e84af11f7c2d","translation":"Remélem, megütöm a mércét."}
+{"id":"sharedassets0.assets:10672:dialogueText","source_sha256":"a36dfb45872e94d98b21191f63b5ab09ed1d557833055d17583516c5f6b567e0","translation":"Bridgette felkuncog, és szélesen rád mosolyog."}
+{"id":"sharedassets0.assets:7705:dialogueText","source_sha256":"6e4a4ff508e25b16ef222c4f16ac6efbb4824a4e6a8d7563f667e79c46d06f8d","translation":"Nyugi, veled <i>aztán tényleg</i> jó együtt lenni!"}
+{"id":"sharedassets0.assets:7332:dialogueText","source_sha256":"b96b41b238ca487796412a010da4ad8a2b868863769ab014efc84950c3679f74","translation":"Együtt nevettek, aztán tovább beszélgettek, miközben a bár felé tartotok."}
+{"id":"sharedassets0.assets:8370:dialogueText","source_sha256":"9d72a3ba999a9abdd1daee4a7c3f3fa94fbe096e1203d2c7d6ae7d8e77cad4f4","translation":"<music=studyandrelax>A bárban nyugodt a hangulat, és a neonfények ellenére félhomály van.<page>\n"}
+{"id":"sharedassets0.assets:5332:dialogueText","source_sha256":"92cb060beaaaed81e1ec3fd087a5d06fb65f37f99723f2622d753a9ee2148c95","translation":"<position=center><show=bridgette>Megjöttünk. Üljünk a pulthoz."}
+{"id":"sharedassets0.assets:4856:dialogueText","source_sha256":"154f3c0f947d58c8321fc894bae2709d59f338ad6dc09200f994f77a57341398","translation":"<position=left,bridgette,1><position=right,cam><show=cam>Egy csapos jön elő hátulról, és rámosolyog Bridgette-re."}
+{"id":"sharedassets0.assets:6536:dialogueText","source_sha256":"5f89eba18c8237551e3ed44d350dec4f1b65366e099b68071c33875249122fea","translation":"<emotion=talking>Szia, Bridge, új pasi?"}
+{"id":"sharedassets0.assets:4262:dialogueText","source_sha256":"09cca4d8533d0b465b14d5fb9425ab0c13c9f5215aba5869548e77d44ded6e37","translation":"<emotion=worry><i>Ha</i>, eh… <i>jó vicc</i>, Cam.<page>\nŐ az alkalmazot… öö… a <i>munkatársam</i>, (you). "}
+{"id":"sharedassets0.assets:1421:dialogueText","source_sha256":"293a6775151d10858cc8cdd1e08419d1cdd705cd2f6635fe985d11dfba957c9a","translation":"Örülök, hogy megismerhetlek."}
+{"id":"sharedassets0.assets:10820:dialogueText","source_sha256":"cb45f1c791b7cd3d4079c5fc1eb98527a8a42b51513d2f69263f7b4ef92a4b72","translation":"…Bocsi."}
+{"id":"sharedassets0.assets:6151:dialogueText","source_sha256":"78aa52a721a70ced4b944246d3f85bcddbe9277c975bb190f53b530066bc1cc0","translation":"Hé, semmi gond, haver."}
+{"id":"sharedassets0.assets:1029:dialogueText","source_sha256":"5af35db6f8fe39ad7419a02803f002172cf4eb9530b21188e2c81497136783d2","translation":"Nos…"}
+{"id":"sharedassets0.assets:9111:dialogueText","source_sha256":"5f84e154faef77070d16d7d358d7e5b0441fb6dc96a5d53c1748a03b5878745b","translation":"Szintén. Na, mit isztok?"}
+{"id":"sharedassets0.assets:4589:choices[0].choiceText","source_sha256":"23a27e1f697f781c06b865012ce1a9e612313f220f9fdc7caad4597cc6375717","translation":"Flörtölj"}
+{"id":"sharedassets0.assets:4589:choices[1].choiceText","source_sha256":"10fbc0adc03f9aba7524bdb0cc04b5e6d9afb984c8a2c752dbeef44225d70e06","translation":"Maradj meg a munkatársi hangnál"}
+{"id":"sharedassets0.assets:4589:dialogueText","source_sha256":"bea22ee4994e4d743a00639ef04e49c94396abe6fd09a368ae00558c74d330aa","translation":"Rendeltek és elhelyezkedtek.<page>\n<advancetime>Iszogattok és beszélgettek.<page>\n<advancetime>Ahogy telik az este, feltűnik, hogy Bridgette gyakran rád pillant."}
+{"id":"sharedassets0.assets:10803:dialogueText","source_sha256":"76f999ec58586a8c68817e474f14e1188e5d3dbb6eedfbe896fb7dc8dc6de95f","translation":"<hide=bridgette><hide=cam>Kezdem azt hinni, hogy <i>én</i> jobban érdekellek, mint az italok."}
+{"id":"sharedassets0.assets:4007:dialogueText","source_sha256":"164bd6581b8ebe227a93cacfc447a719836906616721b5a7247f2b48c1b40ebd","translation":"<hide=bridgette><hide=cam>Úgy tűnik, jóval lazább lettél."}
+{"id":"sharedassets0.assets:9898:dialogueText","source_sha256":"34016fa167fd23a46b75cfda50b600430d2b4a49d292614018e9b2e77357efe7","translation":"…<page>\nEnnyire látszik?"}
+{"id":"sharedassets0.assets:4812:dialogueText","source_sha256":"d79fbc0b4f4fd59116b0cd7d56f14be2b2d8fc71f4ac359885f5fb342ad93384","translation":"Kicsit igen.<page>\nDe ez nem baj."}
+{"id":"sharedassets0.assets:3283:dialogueText","source_sha256":"54d7ea6601b167f86ca59fda263723002be2cd2f8d1d92fa76de177327df96cf","translation":"Jó tudni…<page>\nBevallom, egészen mostanáig csak az alkalmazottamat láttam benned.<page>\nAmi kicsit furcsa, mert akkor kezdett megváltozni, amikor rengeteg munkát vállaltál értünk."}
+{"id":"sharedassets0.assets:4527:choices[0].choiceText","source_sha256":"147fb813a2515718ef6121c61c9636d6ffbcb055bcdb45dbb483af667aa94c8b","translation":"Helyeseld"}
+{"id":"sharedassets0.assets:4527:choices[1].choiceText","source_sha256":"bead1be3fa973b5005fb88838bd033f21160dbc6a13d004bd3f500de517a99a9","translation":"Adj hangot az aggodalmadnak"}
+{"id":"sharedassets0.assets:4527:dialogueText","source_sha256":"251e6c6a1002e5e60ff5bc007a1995e6cf8e3949f4f23c2fed984f38452a05d9","translation":"Jól van. Rám fért.<page>\nSokat segít, ha pár órán át csak úgy elvagyok és kikapcsolok."}
+{"id":"sharedassets0.assets:8343:dialogueText","source_sha256":"e18665a45e3de7f5509ee62e70af63c968a01b1d76ddfab169960e15621a2490","translation":"Szerintem az alkoholt is pont ezért találták fel."}
+{"id":"sharedassets0.assets:2919:dialogueText","source_sha256":"403ee6569eb956b13bc7588fe170f79c91b34e4ef7b9e7cf9eff2812f66d8509","translation":"Szóval rendszeresen csinálod ezt? Ez árthat neked."}
+{"id":"sharedassets0.assets:2160:dialogueText","source_sha256":"72131b6eb4c2512829971cda772fbccf1b5766e0e2c005dce5ea5ce5df48e077","translation":"Haha, ámen."}
+{"id":"sharedassets0.assets:4335:dialogueText","source_sha256":"86086a4dc7b29f97ecb0574c42d5915fbc41bb3c14a466da02c52426523d1508","translation":"Felemeli a poharát, és koccintotok."}
+{"id":"sharedassets0.assets:9400:dialogueText","source_sha256":"48200148fbc0d7d58951416e9a462d8c90b5748d0abedd062260187f5abe9b8c","translation":"Kezdesz úgy beszélni, mint Emma."}
+{"id":"sharedassets0.assets:5114:dialogueText","source_sha256":"d60b2cd810b8717ff9714f2ef4b9c3ec7854ecfd04e69b2aa2a9a70621a344d0","translation":"Mint ő? Tényleg?"}
+{"id":"sharedassets0.assets:6203:choices[0].choiceText","source_sha256":"f559b17390c8ec5954ed66a176570d14646e888290ee739bf15d41ead2cfa8df","translation":"Javasold, hogy rúgja ki"}
+{"id":"sharedassets0.assets:6203:choices[1].choiceText","source_sha256":"69b8ef4d394287bde194adb0cde73314d40dd4225c569fb8bcdeb01b5501bbf3","translation":"Adj igazat Emmának"}
+{"id":"sharedassets0.assets:6203:dialogueText","source_sha256":"7ff5c01b7f45c3f570353e88a060e8f5d75262a674304ba2c62b2705fcc642bc","translation":"Igen, tényleg. Amikor épp nem zárkózik el mindenkitől, akkor azért nyaggat másokat, hogy mit csinálnak rosszul.<page>\nEz azért felbasz egy kicsit."}
+{"id":"sharedassets0.assets:10543:dialogueText","source_sha256":"9ab340ab0b74ae43d1bfdd0021dc988797c371c3e30a3d9fbf47a8e53051c716","translation":"Akkor miért nem rúgod ki?"}

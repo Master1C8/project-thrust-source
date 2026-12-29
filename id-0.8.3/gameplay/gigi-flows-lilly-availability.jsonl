@@ -1,0 +1,8 @@
+{"id":"sharedassets0.assets:9653:dialogueText","source_sha256":"ef0a7c7808a5fe06cbc8c1fbe50ec75a06881336a0ffc576fc759eea091cc710","translation":"Maaf, Sayang, dia lagi keluar.<page>\nEntah lagi kuliah atau belanja. Aku sudah nggak ingat yang mana."}
+{"id":"sharedassets0.assets:8291:dialogueText","source_sha256":"6805b3363a99009bb5a66c37f46b5ec542a32439fc9faf8293954ec47dbe5042","translation":"Ada lagi yang bisa kubantu, Sayang?"}
+{"id":"sharedassets0.assets:8291:choices[0].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"sharedassets0.assets:8291:choices[1].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"sharedassets0.assets:9316:dialogueText","source_sha256":"412ff67fee5ead8251224da5b0dd9c2b4c44ed50911650d87570795c5c0e27f8","translation":"Nggak untuk sekarang. Makasih, ya."}
+{"id":"sharedassets0.assets:1148:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"Oh?"}
+{"id":"sharedassets0.assets:2009:dialogueText","source_sha256":"8299a691427636988798d9041dab7262634b8af38a7599afe5d8b418419cd53d","translation":"Oh, ada kok!<page>\nTunggu sebentar, Sayang. Kupanggil dulu."}
+{"id":"sharedassets0.assets:9903:dialogueText","source_sha256":"decffdad4975cf3adad93cd4f25ef9f6e24b3536210b1e16059f5dbe67957073","translation":"<hide=gigi>Gigi masuk ke apartemennya untuk mencari Lilly.<page>\n<show=lilly><emotion=annoyed,lilly>Lilly muncul di pintu. Kelihatannya dia kesal karena diganggu."}

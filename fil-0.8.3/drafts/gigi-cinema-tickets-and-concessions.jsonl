@@ -1,0 +1,33 @@
+{"id":"sharedassets0.assets:8603:dialogueText","source_sha256":"0644ef73200d71d16ee4b487dd936cf847d43c91faeeef00a7a789d5953556af","translation":"Magkakilala kayong dalawa?"}
+{"id":"sharedassets0.assets:7520:dialogueText","source_sha256":"1c8010ef8de6688db999ae011741057d3f1c7ad9af8f664ee24f478c28981231","translation":"(You)... sa pasilyo rin natin siya nakatira, ilang pinto lang ang layo!"}
+{"id":"sharedassets0.assets:5514:dialogueText","source_sha256":"5f505f7bb35686dbf009e0632473daa300417154fb30b1f2d16e97cb7ab3e77c","translation":"Talaga? Uh... parang hindi ko pa siya nakikita."}
+{"id":"sharedassets0.assets:3678:dialogueText","source_sha256":"8bcb1c53737667913c23ed8c3b6eaa64faab7107cc572e633a66e96191b5aa78","translation":"Ayos lang, Ms. Folger, madalang akong lumabas.<page>\nNakikita lang kita kasi sinisigurado mong mapansin ka ng lahat sa palapag natin."}
+{"id":"sharedassets0.assets:5319:dialogueText","source_sha256":"d18422109f226886d663316cc4ae83c2df7629504e8b9ae084206ad8f004eb90","translation":"Uy, gusto ko lang namang maging mabuting kapitbahay..."}
+{"id":"sharedassets0.assets:6717:dialogueText","source_sha256":"a11e5cf504a2e8ed57e779c25a4dd9180256986a4b836eba0030fd8f504c9bef","translation":"Ayos lang, pangit lang talaga ang araw ko. Pasensiya na kung ang taray ko."}
+{"id":"sharedassets0.assets:1426:dialogueText","source_sha256":"361cc68a7541e7804729b942888259c70798e73965d78bd54fffd0bb05de767c","translation":"Ay, pasensiya na, dear. Sana gumanda pa ang araw mo."}
+{"id":"sharedassets0.assets:6897:dialogueText","source_sha256":"a649e67b40a101bbbfa12507f9131c0167b9e7b99a8a7e8701111e4c1cc883e6","translation":"Uh-huh..."}
+{"id":"sharedassets0.assets:3952:dialogueText","source_sha256":"43a56d45166a2c9772602e8c4c1fb0ecd5a2245ff484a8fb068fb6ed3ac3c407","translation":"Ay, <i>talaga?</i>"}
+{"id":"sharedassets0.assets:2412:dialogueText","source_sha256":"5087bb6673382e6d1991ce01ca7af09c1c330dd0a8ee0b48384ef292e3dcfdeb","translation":"Siya nga pala, (you), papasok na muna ako para mag-CR. Puwede mo rin ba ’kong bilhan ng makakain?"}
+{"id":"sharedassets0.assets:1214:dialogueText","source_sha256":"a17fe8e04deed53ee50622c950971e57a33afee800c52100b1dbcad2e3d0f133","translation":"Sige, anong gusto mo?"}
+{"id":"sharedassets0.assets:8366:dialogueText","source_sha256":"26d518df5821ca8a0de27588d79affcb669084811c7a11391f294ff16f5bda6f","translation":"Hmm... siguro matamis, pero ’wag ’yong masyadong malagkit."}
+{"id":"sharedassets0.assets:2728:dialogueText","source_sha256":"ce679925513ca0073000dccb5304df6664c14aa1486977577c137780661dce71","translation":"Dinilaan niya ang mga ngipin niya habang nag-iisip. Sa galaw ng dila niya at sa kakaisip mong may malagkit sa bibig niya, saglit kang hindi makapag-isip ng iba."}
+{"id":"sharedassets0.assets:4664:dialogueText","source_sha256":"73198152a89a033e60c675eb1c301bdac6a9415794aee98e3e887b301f7c8032","translation":"Ah- o-oo, sige, ayos lang. "}
+{"id":"sharedassets0.assets:968:dialogueText","source_sha256":"0c9098258b24c73c90253054e6ec6951db6264db03a3858d161d886e99a5e017","translation":"Sige, magkita tayo sa loob!"}
+{"id":"sharedassets0.assets:9778:dialogueText","source_sha256":"24ec1175f7160db6b04461f6d6f41723170777a22180fd60de9647f0c36bb456","translation":"<hide=gigi>Hinalikan ka niya sa pisngi at pumasok sa loob."}
+{"id":"sharedassets0.assets:7335:dialogueText","source_sha256":"5547859572dc704f6f9072595bae4671e380dca2e715f4840faed428b79a9e45","translation":"<position=center,betty,1><i>Hay naku.</i>"}
+{"id":"sharedassets0.assets:10410:dialogueText","source_sha256":"4786d82549c9037ba3177d0d24992f0b8e1d8a769d9e128308d45affd1608716","translation":"...Ayos ka lang?"}
+{"id":"sharedassets0.assets:6552:dialogueText","source_sha256":"e6cb2d9e7619627b0c91db0a5e06b4f49730447881c10e617537e65e22f78004","translation":"Ay, ako? Ayos na ayos.<page>\nManonood ka ng sine, ’di ba?"}
+{"id":"sharedassets0.assets:2966:dialogueText","source_sha256":"76d2318a065ba6a0dea0de440a6167f0053afad97e7b2cdcb8f9b420a2e754b4","translation":"Mmm, sige...<page>\nMay gusto ka bang kainin?"}
+{"id":"sharedassets0.assets:2966:choices[0].choiceText","source_sha256":"adef320c40d0c9efbeb1f8cc2fd0e0bdc2b16be6ef583c50bdd81010d0b700a4","translation":"Mga Gummy"}
+{"id":"sharedassets0.assets:2966:choices[1].choiceText","source_sha256":"c1313a7f31dc4bdfefc01c13a2a17514914b37bd9dccbc673d34b85d0b705d11","translation":"Mga Tuldok na Tsokolate"}
+{"id":"sharedassets0.assets:2966:choices[2].choiceText","source_sha256":"951e689364c979cc3aa17e6b0022ce6e4d0e3200d1c22dd68492c172241e0623","translation":"Popcorn"}
+{"id":"sharedassets0.assets:9105:dialogueText","source_sha256":"fae6ff6acd1f24456c922befab7448366543d529b4117a6ac563e06089e5afb3","translation":"Hmmm, sige, pabili ng mga gummy. Matamis ’yon!"}
+{"id":"sharedassets0.assets:1635:dialogueText","source_sha256":"feb23374df61488dd39cc2204588e8e06e17a2fe183742a3af7e74b15032bb4d","translation":"Gusto naman ng lahat ang tsokolate... ’di ba?"}
+{"id":"sharedassets0.assets:4125:dialogueText","source_sha256":"e631dbbc9d305f57c31366faf4301adc1a1da45c976886c1f18e0ff73114e795","translation":"Hm... matamis ba ang popcorn? ’Yon na nga."}
+{"id":"sharedassets0.assets:4145:dialogueText","source_sha256":"482bcf05193021c383ce6b9d057f2f428b6a28d9994e12a6500818a70bc3ddbf","translation":"Iniabot ni Betty ang mga tiket at ang binili mong makakain. Bahagya siyang ngumiti at kumaway."}
+{"id":"sharedassets0.assets:4727:dialogueText","source_sha256":"2a0b4496cbce806c048f35ac697ba52d2b37ca67723909d28e648daac2461ed2","translation":"Mag-enjoy sa panonood..."}
+{"id":"sharedassets0.assets:8703:dialogueText","source_sha256":"a09b100bd7f486994dd6b3078ba8659b14a65ea92b34e65659a6d8f3d4f00018","translation":"Oo naman, salamat!"}
+{"id":"sharedassets0.assets:10705:dialogueText","source_sha256":"f50cdb01bf042d183fd11c1ea000b7a1198ba2966330df87a7c8dd4f9a058bdc","translation":"<hide=betty>Lumapit ka kasabay ng paglabas ni Gigi sa banyo."}
+{"id":"sharedassets0.assets:1725:dialogueText","source_sha256":"ab0b3063dc7c2b6b555782610bdc5507900c61081142ea3459887b839b6b388b","translation":"<position=center,gigi><show=gigi>Uy, sugar, ano’ng panonoorin natin?"}
+{"id":"sharedassets0.assets:2182:dialogueText","source_sha256":"9a4932724c57fc8786faf44c4f9abeedb9cd9952683efe577d5039b9ae105172","translation":"Hmmm, sorpresa!"}
+{"id":"sharedassets0.assets:1618:dialogueText","source_sha256":"59cb7a2c324a73794e9bd5ecd1f5f2aba653ad2e04811612fa8efab97fcfb86e","translation":"Ay, gano’n pala! O, sige.<page>\nBinilhan mo ba ’ko ng makakain?"}

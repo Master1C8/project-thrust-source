@@ -1,0 +1,41 @@
+{"id":"sharedassets0.assets:9469:dialogueText","source_sha256":"f2563734615555595b432538bae93a374ca81539b7f97d50c7133df408c0398c","translation":"Przy odpowiednim poziomie wody udaje ci się prześlizgnąć między skałami do ukrytego przylądka na skraju plaży."}
+{"id":"sharedassets0.assets:7734:dialogueText","source_sha256":"bca8250e9df676682955dd9eaeb53d9b304cb2d8e3a72958a3265213f25c5caf","translation":"Odpoczywasz i podziwiasz widoki przez kilka minut, kiedy słyszysz plusk."}
+{"id":"sharedassets0.assets:10736:dialogueText","source_sha256":"2c932bf74d2865da2962a8f193016dfa8a398f78d9730522a2151518d428ae06","translation":"Wygląda na to, że masz całe miejsce dla siebie."}
+{"id":"sharedassets0.assets:1279:dialogueText","source_sha256":"3d574368ae1fd3e8426cd99bd4ceb3c39f5b083d72244e74ad334bc922aa3b77","translation":"Zgrabna, <i>naga</i> kobieta wynurza się z wody i wślizguje na skały przed tobą."}
+{"id":"sharedassets0.assets:7012:dialogueText","source_sha256":"5bc1c7c0816bf3b62378758ec69bd5c6efd1010d89872bd2728dc60b4fbdc0a5","translation":"Valerie wynurza się z wody i wślizguje na skałę przed tobą."}
+{"id":"sharedassets0.assets:2819:dialogueText","source_sha256":"d451d2a79e0a1f87270b313ca7d9e589359cb3d2aa906594529dcbc0535fd0f3","translation":"Hej!"}
+{"id":"sharedassets0.assets:2819:choices[0].choiceText","source_sha256":"ea41abe045db190f060c2b69d66e8bd65483d296aa53e9991ba230574ccba3d3","translation":"Okaż zmieszanie"}
+{"id":"sharedassets0.assets:2819:choices[1].choiceText","source_sha256":"5ddbb89a3343587241056ff5899ead47a7b452974307b2e23c5ec730d507700c","translation":"Spanikuj"}
+{"id":"sharedassets0.assets:2819:choices[2].choiceText","source_sha256":"93018be273e653440fa8b52406d97722004db459c78561d2bdee488741393868","translation":"Zagadaj do niej"}
+{"id":"sharedassets0.assets:10260:dialogueText","source_sha256":"aab17de353b813ac152a6e9bd9adee6738fc427a92f902c2d50c0bf8a9ca06b7","translation":"Eee... cześć?<page>\nMogę spytać, czemu jesteś naga?"}
+{"id":"sharedassets0.assets:6955:dialogueText","source_sha256":"dcd69592ca3fc38252bf29b79695b41d95d9bb1d7e26b0e328f266bf8a887056","translation":"<i>Co jest, kurwa!?</i><page>\nCzemu, kurwa... <b>kto</b> do chol—<page>\n.... co??"}
+{"id":"sharedassets0.assets:9053:dialogueText","source_sha256":"b529239429e338cc73e164050d1f937564a33c83f1039e79d5a693b3ecd2b4cf","translation":"<i>Tobie</i> też cześć."}
+{"id":"sharedassets0.assets:1989:dialogueText","source_sha256":"0911722a4c765ac8febf5ee7b42a60f9714c27ba0b43ba3c56b3815b1f1418c9","translation":"Chichocze, mierzy cię wzrokiem od stóp do głów i wyciąga do uścisku dłoń z błonami między palcami.<page>\nNie chcąc wyjść na nieuprzejmego, ściskasz ją. Przy okazji widzisz przed sobą jej odsłonięte piersi."}
+{"id":"sharedassets0.assets:1322:dialogueText","source_sha256":"f76a703d4b26e79e4e04020a003873d1788136608ee03ec5d5bf9fcbfc525bed","translation":"No, mieszkam tutaj, na przylądku. To tak, jakbyś się wpakował do mojej sypialni...<page>\n... czy raczej garderoby.<page>\nNie znasz za wielu rybich dziewczyn, co?"}
+{"id":"sharedassets0.assets:5083:dialogueText","source_sha256":"bc34953f5cc6daf5273e20fda2aec615231fda1dc0bc2658f997ec692b67307e","translation":"Hmm, znam <i>jedną</i>.<page>\nAle ona nie chodzi nago...<page>\nEee, w każdym razie <i>cześć.</i>"}
+{"id":"sharedassets0.assets:4263:dialogueText","source_sha256":"2e167a1c0129f7ac7bb01bcfb5b2383716c298af8f332305437d0e659f0b9240","translation":"Miło cię poznać, jestem Valerie."}
+{"id":"sharedassets0.assets:1558:dialogueText","source_sha256":"3794366690f2a4454c9df9fe01e6124f52bd9ab24f35b11f5ee64f9bff70bdea","translation":"(you), eee, wzajemnie!"}
+{"id":"sharedassets0.assets:9855:dialogueText","source_sha256":"abdc344b453a249410f4eb87c48f8ab6e3f091881b99d4a271c749735189f100","translation":"Co cię sprowadza na mój przylądek?"}
+{"id":"sharedassets0.assets:9855:choices[0].choiceText","source_sha256":"39c32394761c042bafddebed718e62ebeaa15c090f7ab5ec3f30038a04f8fc5f","translation":"Zwiedzam"}
+{"id":"sharedassets0.assets:9855:choices[1].choiceText","source_sha256":"8e05e1aafe93c9138a616f797eb7ea0fe38dff56dcfc76ad8470a8d86614d6a5","translation":"Szukam zabawy"}
+{"id":"sharedassets0.assets:1294:dialogueText","source_sha256":"44707e8f8cd0b90d8a7378674026a916327e783bd2c552bb5b27b777190ee06a","translation":"<i>Heeej!</i><page>\nCo tam?"}
+{"id":"sharedassets0.assets:2504:dialogueText","source_sha256":"4b20785a809f36a8b70f962e32df012932da349ba372a257c8ec50490d12fb2d","translation":"Masz dla mnie kolejny smakołyk?"}
+{"id":"sharedassets0.assets:10477:dialogueText","source_sha256":"81824bac578b80767611bca80742cf5234ff09a5d0612295e303b46f9476726a","translation":"Przemyślałeś moją propozycję?"}
+{"id":"sharedassets0.assets:7999:choices[0].choiceText","source_sha256":"17bd1e46c4e0741c6087d2529cb944885182b8e1647d8dd0144c5cada1f9f2fa","translation":"Wpadłem w odwiedziny"}
+{"id":"sharedassets0.assets:7999:choices[1].choiceText","source_sha256":"e88b054e8e7e32176d1066ed3df61bfb1395727f976ffbc70bf9135a4279f3ed","translation":"Daj się wyssać do cna"}
+{"id":"sharedassets0.assets:8996:dialogueText","source_sha256":"b9d59ceebc2e91fc4b68a48ed9c5e643d2189d712632f27904cba5f8525109de","translation":"Właśnie zauważyłem, że o tej porze da się tu dojść.<page>\nPiękne widoki."}
+{"id":"sharedassets0.assets:3218:dialogueText","source_sha256":"cf1266f67efcdd7bde3354ba64e48a30569ef5478f546a1c6c1707e6336f3dec","translation":"Słyszałem, że w okolicy bywają śliczne panie, które lubią się zabawić.<page>\nWygląda na to, że dobrze słyszałem."}
+{"id":"sharedassets0.assets:1900:dialogueText","source_sha256":"9542cc50a6e7f65c4785e3cf45010b0efff670135ba9cbd05042732319344969","translation":"Wskazujesz zachód słońca i spokojne fale, ale ona najwyraźniej bierze te słowa do siebie."}
+{"id":"sharedassets0.assets:2611:dialogueText","source_sha256":"44e8c1523c9508aca69605d2243dbc13eb49d517aee56900999f0c8d818e64fd","translation":"Valerie lekko się rumieni, chichocze i przesuwa dłonią wzdłuż boku."}
+{"id":"sharedassets0.assets:2822:dialogueText","source_sha256":"f6405904f4a370a5c08c03dc9c0ff3fcda4762db7fe8a681815e92e93520e9da","translation":"Cóż...<page>\nNie spodziewałam się dziś wizyty tak przystojnego mężczyzny.<page>\nCo powiesz na odrobinę zabawy?"}
+{"id":"sharedassets0.assets:2822:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Tak"}
+{"id":"sharedassets0.assets:2822:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nie"}
+{"id":"sharedassets0.assets:2822:choices[2].choiceText","source_sha256":"71aaea0dce185f2f8d901628ab4d7f72028f3fce82b3b1115c6e80a4fb2505ff","translation":"Jakiej zabawy?"}
+{"id":"sharedassets0.assets:2993:dialogueText","source_sha256":"064e6de3bd3a73dfb9e8b5fd0b1c562bbe5fb52f3e959226aac8645e766261a1","translation":"Eee... jasne, tak!"}
+{"id":"sharedassets0.assets:4273:dialogueText","source_sha256":"af1b82efd5049de05207b81b2eea595b311e7deb9e3abedaebeacb3986f00ac9","translation":"Ach... eee, przepraszam, ale...<page>\nMuszę załatwić coś ważnego."}
+{"id":"sharedassets0.assets:1293:dialogueText","source_sha256":"0a7279fc865b5f9c0149bf5ccb47f6ffd4432ee4a52b25dd937d5c8eb0a2eb35","translation":"Jaką, eee... zabawę masz na myśli?"}
+{"id":"sharedassets0.assets:2879:dialogueText","source_sha256":"ebd91ae5a02fa9e7702136fd94971411fdc5574ca7616e2224a97de4b2763ce1","translation":"Cóż, trochę zgłodniałam..."}
+{"id":"sharedassets0.assets:6677:dialogueText","source_sha256":"a107f18d48a9ecceb8074cf3834b8f847353b67e61a9c24447eb9ca993a28381","translation":"Sięga w twoim kierunku i zmysłowo przesuwa dłonią w górę uda."}
+{"id":"sharedassets0.assets:1578:dialogueText","source_sha256":"f66f876f23ae7944db1f9197e7d6d12d145ed492574aafa0e8b4b11cca87846c","translation":"Może poczęstowałbyś mnie czymś małym?"}
+{"id":"sharedassets0.assets:10589:dialogueText","source_sha256":"1fcd2924039666a76f85afdc4c432e3eaaf7475158085dd869aa2dcbf2148758","translation":"Ach... jesteś wyjątkowo przyjazna, zważywszy, że ledwie się poznaliśmy."}
+{"id":"sharedassets0.assets:7657:dialogueText","source_sha256":"cd087e5fdc47bae3e6334fb315768cb209e0cc0184f2a6ccac92225829e5c79b","translation":"Oblizuje językiem wydatne wargi i zsuwa wzrok na twoje krocze."}

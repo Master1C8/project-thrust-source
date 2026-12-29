@@ -1,0 +1,8 @@
+{"id":"sharedassets0.assets:7763:dialogueText","source_sha256":"3583692e42e9fc2246967daa20ed3c02343e0f228b1ffbc5d3b264e142ef3a84","translation":"Mindegy…"}
+{"id":"sharedassets0.assets:8935:dialogueText","source_sha256":"1c8d251739116e0a021c52fddbb8ce8d9d23812356ec2de3b1fe4b2a8e44892b","translation":"…Erről nem akarok veled beszélni.<page>\nSzép napot."}
+{"id":"sharedassets0.assets:10616:dialogueText","source_sha256":"84e332583d04f67620ba75bcb6ba5c5642ba7f44dbfce438e3d24ddc3716884e","translation":"<hide=francine>Elfordul tőled."}
+{"id":"sharedassets0.assets:3382:dialogueText","source_sha256":"774556a1392096389803097a975ffcaa7dda48ebbd3ae4b8183bf3787e56cc03","translation":"Visszaadod az írótáblát, mire megforgatja a szemét."}
+{"id":"sharedassets0.assets:7195:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"A fülkéről"}
+{"id":"sharedassets0.assets:7195:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"Francine-ról"}
+{"id":"sharedassets0.assets:7195:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Mégsem"}
+{"id":"sharedassets0.assets:7195:dialogueText","source_sha256":"76c9486182d546633de70023001a175e2e07a70d18ef700207be23e437d43b8f","translation":"<ov=none><emotion=talking>Ó… szia, (you).<page>\nMiben segíthetek?"}

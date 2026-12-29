@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:1451:dialogueText","source_sha256":"f9ec2a722254e95cf17ce4d070b1501ad633c3f6e3dcd4fd44d7d5839818dea3","translation":"طبعًا، يمكنني مساعدتك."}
+{"id":"sharedassets0.assets:1769:dialogueText","source_sha256":"5cc0386ca65b52ab88ef6d4b31d7334dcc07cf0862b908acdae6f79358e93f6d","translation":"من، آه... من حسن الحظ أنك هنا يا وسيم...<page>\nهل تصدّق أن عندي مشكلة أخرى مع هذه الأنابيب اللعينة؟<page>\nهل تمانع في <i>\"مساعدتي\"</i> مرّة أخرى؟ "}
+{"id":"sharedassets0.assets:1847:dialogueText","source_sha256":"37ec887f158791742fb93017ec6f22d615d1b38cf2bcc0956cd92def11094f2e","translation":"همم، في الحقيقة أظن أن عليّ إنجاز بضعة أمور أولًا."}
+{"id":"sharedassets0.assets:1980:dialogueText","source_sha256":"ce10b4f228ac142548a445eca4cd3e096cbbb73130781f0fd93f69cbfecd2c68","translation":"آه، لا بأس.<page>\nأظن أنها تحاول فعل ما فيه مصلحتك فحسب."}
+{"id":"sharedassets0.assets:2709:dialogueText","source_sha256":"940c6802eecf8a860d53b1137ad33562d7ab95c61880b76a91767bdf9aeb4278","translation":"تفضّل بالدخول يا وسيم!"}
+{"id":"sharedassets0.assets:2867:dialogueText","source_sha256":"faafaf490dfe3c71d8119cc82ecf54c4d7d5afe4e814c0dfc9abca4c44d959ad","translation":"حسنًا إذًا يا حبيبي.<page>\nوبخلاف ذلك..."}
+{"id":"sharedassets0.assets:2871:dialogueText","source_sha256":"6c3d13c644f5131a732398b6cdb26f7651266e12c9f1a6b468f12df178f89aab","translation":"آه، حسنًا.<page>\nإذًا..."}
+{"id":"sharedassets0.assets:3530:dialogueText","source_sha256":"fe998337e4decfc1c2baf29400d55448fb7cdade8800b9a21af318a627c3501f","translation":"تلاحظ أنها تتأمّلك من رأسك إلى قدميك وفي عينيها لهفة."}
+{"id":"sharedassets0.assets:3530:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:3530:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:3710:dialogueText","source_sha256":"415eea7a48100ec9a8399d8fc808de48df5cc9ec8b3415476f821dc95e61650b","translation":"تبدو عليها خيبة أمل خفيفة، لكنها تتفهّم الأمر."}
+{"id":"sharedassets0.assets:4001:dialogueText","source_sha256":"65e2ad49da3c000400f4f34de918eca20db0ac1e204596b8e81550cf5ee8cc03","translation":"أجل، طبعًا، لنُصلحه!"}
+{"id":"sharedassets0.assets:4132:dialogueText","source_sha256":"92f9f1699bc9bf85757eac1da60bc6d53f2c6a03b7faa3e76358ad11c8bbdc27","translation":"رائع!<page>\nالمشكلة في الغرفة الأخرى. ادخل وأمهلني لحظة لأرتّبها."}
+{"id":"sharedassets0.assets:4167:dialogueText","source_sha256":"6715b2a6c19a70b85769770e9644a78d945053eab5674cf2c7e37b8bde6b6569","translation":"آه، في الحقيقة جئت لأمر آخر. "}
+{"id":"sharedassets0.assets:6608:dialogueText","source_sha256":"95dcbf980df83db46f8355e9ce88270ed1bd68c562f8c2fdaa86b7f6e4a29a9f","translation":"يا للأسف! حسنًا إذًا يا وسيم.<page>\nوفي هذه الأثناء..."}
+{"id":"sharedassets0.assets:6797:dialogueText","source_sha256":"95a796e19d586f13ae9c41aff1abb4fa9f2e0a253aad14ba84a7dec37014e234","translation":"بالطبع!"}
+{"id":"sharedassets0.assets:7067:dialogueText","source_sha256":"be86b8f686ca3de3606115b2190400195df646d351c65b24914bf27150cfbe0e","translation":"أفهم ذلك، لكن عمري <i>اثنتان وعشرون</i> سنة، وليس اثنتي عشرة.<page>\nلجنّ جنونها على الأرجح لو عرفت بما أعمل لأكسب رزقي.\n"}
+{"id":"sharedassets0.assets:7384:dialogueText","source_sha256":"51a6da5513563180381f77a822bef9ed32eefdbb0096b27144bfcde9b4c1ea2a","translation":"حسنًا إذًا. مرّ عليّ إن احتجت إلى أيّ شيء."}
+{"id":"sharedassets0.assets:8051:dialogueText","source_sha256":"aafb91221ea7ca73776657416eb5fc81bdae2a54075ad8723143112b7f37d2a4","translation":"بخير؟<page>\n... اسمع، إن كنت تحاول الاعتذار عن العشاء فلا داعي لذلك.<page>\n<emotion=annoyed>أمي تحبّ أن تفرض آراءها عليّ."}
+{"id":"sharedassets0.assets:8460:dialogueText","source_sha256":"796c6548ea90dc355b67829354ca38825a0fe79df15fbdab5425cb0d98ff43f3","translation":"أظن أن لديّ وقتًا لأساعدك في مشكلة الصنبور. هل لديك وقت الآن لأصلحه؟"}
+{"id":"sharedassets0.assets:9128:dialogueText","source_sha256":"9cb3787b9cc92c21463394dcec4139d01dd24078dab29a77e4409b8483af38cb","translation":"<hide=gigi>تهرول إلى داخل شقّتها وتترك لك الباب مفتوحًا. "}
+{"id":"sharedassets0.assets:9316:dialogueText","source_sha256":"412ff67fee5ead8251224da5b0dd9c2b4c44ed50911650d87570795c5c0e27f8","translation":"لا، ليس الآن على أي حال. شكرًا لك."}

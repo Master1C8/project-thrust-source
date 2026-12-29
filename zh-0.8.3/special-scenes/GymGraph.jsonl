@@ -1,0 +1,19 @@
+{"id":"sharedassets0.assets:1431:dialogueText","source_sha256":"b27e18fa777fdcc4f11fff65bdc5eb5cb3b2152bd3d0d76ba064a1bad34c502d","translation":"你走进健身馆，刚四下看了看，就被人撞得差点没站稳。"}
+{"id":"sharedassets0.assets:9276:dialogueText","source_sha256":"f020d33fd26bc9bb78bc60185fe8e52bb995dbe2d8191c3ced61532a63c7fc36","translation":"<position=center><show=ursala><i>哎呀！</i><page>\n不好意思啊！<page>\n你就是内丽娜刚收的学员吧？"}
+{"id":"sharedassets0.assets:9894:dialogueText","source_sha256":"dddc151876799018820f4c1d35191ecaf784557ae6391cf36364f367c6433bac","translation":"哎哟，呃，对，是我。我叫 (you)，很高兴认识你？"}
+{"id":"sharedassets0.assets:5331:dialogueText","source_sha256":"f000877f4e8b180e5dc57a167e83c0aa66fb22ed450a28a79674104456e62f86","translation":"我也是。我叫厄萨拉。想找个<i>真正懂行</i>的教练，跟我说一声就行。"}
+{"id":"sharedassets0.assets:2156:dialogueText","source_sha256":"5b6d071e63b229449d11ffeb781b588d965c381c92a94bfb698f3a7035bd54ca","translation":"靠，厄萨拉，你是不是<i>又来</i>挖我的学员了？！"}
+{"id":"sharedassets0.assets:1761:dialogueText","source_sha256":"959a6566eae6cd182a1970c42c3b92893764206343e409e652d7779103b77fc5","translation":"<position=left,Ursala,1><position=offright,nerina><show=nerina><position=right,nerina,1>内丽娜大步冲到你们中间，差点把厄萨拉撞翻。"}
+{"id":"sharedassets0.assets:1112:choices[0].choiceText","source_sha256":"e19fa32349a4609b3a4a687ce23d2dff3bd8ca95f5fdde131e7f8f45b12d9ad2","translation":"出声制止"}
+{"id":"sharedassets0.assets:1112:choices[1].choiceText","source_sha256":"2bb2cf1466cca82328a82f65988fdaa2a53357d973560cc1b9a33571b32e97f9","translation":"保持沉默"}
+{"id":"sharedassets0.assets:1112:dialogueText","source_sha256":"623477e3cb379fcda170a778921601a2b9a35cfdf501a9299b83c8c54c284379","translation":"怎么会这么想？<page>\n我只是打个招呼。<page>\n你要是也能友好一点，说不定早就有孩子了。"}
+{"id":"sharedassets0.assets:9431:dialogueText","source_sha256":"151bec5c4848a7cf85754f6ed1aa7cc56f30ee1582f9bbd49581873e4219e144","translation":"喂，你他妈什么意思？<page>\n我不知道你跟内丽娜有什么过节，但你这话太过分了。"}
+{"id":"sharedassets0.assets:3711:dialogueText","source_sha256":"6f24fef90023102b0dc8827431b7637fb5dbc4aa77f3e94bc1ef26fe702aabe1","translation":"<i>你</i>他妈倒是把腿夹紧点啊。<page>\n我可不想跟你一样，和<i>五个</i>男人生了<i>六个</i>孩子。"}
+{"id":"sharedassets0.assets:4885:dialogueText","source_sha256":"cde49fa757c992f62846b8f3aef053701fd93eba04c437a2da8a94ae26e9c7df","translation":"你……你就是嫉妒！<page>\n(you)，哪天你想明白了就来找我，我可比这个大白婊会教多了。"}
+{"id":"sharedassets0.assets:4279:dialogueText","source_sha256":"8a0db67fbdcb51c12c78e9e9b000fac8376f3fbc0792c98df870c3d2ec12c255","translation":"<position=offleft,ursala,0.5>厄萨拉气冲冲地走了，往杠铃上加了些配重，拿……卧槽，她推了整整二百五十磅来泄愤。"}
+{"id":"sharedassets0.assets:10544:dialogueText","source_sha256":"588af7cabb74fbbc187d527eedb38e0b0c21863fbded1d8e19680ece9bd7b294","translation":"<position=center,nerina,1.5>唉，对不住啊，(you)。<page>\n她生完最近那个孩子就没来上班，看样子现在又回来折腾人了。"}
+{"id":"sharedassets0.assets:2696:dialogueText","source_sha256":"16b65c9da650bcd2605fe3b448e54dbbc3e1d664a0a15006e090e4f4c45b0a08","translation":"嗨，不用道歉，也别把她的话往心里去。你特别棒。"}
+{"id":"sharedassets0.assets:6879:dialogueText","source_sha256":"03de05a5ca20d16f52df6e562e45ede78d4c6bf14f357363a22c50c562be6be8","translation":"哈！谢了，哥们。想练的话就跟我说。"}
+{"id":"sharedassets0.assets:3600:dialogueText","source_sha256":"afca25be74330b1369718fce3051aa1befeaea4927328ec4f370676f8dff5603","translation":"行。"}
+{"id":"sharedassets0.assets:4313:dialogueText","source_sha256":"d74f5706095ef53b55b87ce20194b4514ed06f04fd8d089f6ca8a57f6a92a998","translation":"没事，(you)，她就是满嘴喷粪。"}
+{"id":"sharedassets0.assets:10811:dialogueText","source_sha256":"28bb9f37b8c2e4e8c9cf13c8cd3bf4fccef072d88b21b71caff9954746fe9f14","translation":"哦？要我再在举重比赛里把你打趴一次？<page>\n你还是多练练吧，长那么大个儿可不代表你比别人强！"}

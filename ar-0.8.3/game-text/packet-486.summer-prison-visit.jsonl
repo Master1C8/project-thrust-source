@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:2659:dialogueText","source_sha256":"39aa13809dfab167cad53a7a0a1bdbcdabf9ae547c0b4c376f07cf0a245e3ad3","translation":"تشيح بنظرها لحظة وتضع يدها على ذقنها لتفكّر في الأمر، ثم تسترخي فجأة."}
+{"id":"sharedassets0.assets:2785:dialogueText","source_sha256":"f17c9a06dbd36bad094edd0acdecfaafd95dbfb286fe9cc395e0a1686f269753","translation":"حقاً؟ يبدو لي، على حدّ تجربتي معهما، أنهما لا يميلان إلى استخدامها."}
+{"id":"sharedassets0.assets:3239:dialogueText","source_sha256":"7042a7009aa9fce6119704083101bafa4daf94808ee83cb251232ea2b07aa02d","translation":"<i>آه</i>...<page>\nحسناً، لا أستطيع أن أعدكِ بألّا أنجب منها... فلديّ \"قدرات خاصة\" أيضاً."}
+{"id":"sharedassets0.assets:3396:dialogueText","source_sha256":"e25820cc5418c78930adf2b395939710b3df1db1fe990bcaa3d15ce6183172bc","translation":"تابع..."}
+{"id":"sharedassets0.assets:3495:dialogueText","source_sha256":"2303211d1c1b9292ebfd58eb63a9810966efb0db9178041faf408972de9d8d47","translation":"تتّسع عيناها للحظة إذ تدرك المقصود، ثم ترشقك بنظرة حادّة."}
+{"id":"sharedassets0.assets:4205:dialogueText","source_sha256":"9c03c6089b3ed5a6bfff340b60826a957b808a15452255efad5d9bb4702bdb47","translation":"آه..."}
+{"id":"sharedassets0.assets:4354:dialogueText","source_sha256":"29ddfaa0ddf9a625253f0d2968607f79206e948da42e8c8d7a57e31c18537843","translation":"حسناً... هل سبق أن سمعتِ بـTGI أو بمشروع T.H.R.U.S.T.؟"}
+{"id":"sharedassets0.assets:6223:dialogueText","source_sha256":"a2cad6461f6c5c002b821ba30b0d1f017c31b0b7f999be5b5b2c00f09a50aca5","translation":"سمعت بالمشروع. برنامج للتهجين من أجل..."}
+{"id":"sharedassets0.assets:6238:dialogueText","source_sha256":"55b143efd2ec5b6ec7aaf43af6a59213b1abb23205a718c74ff768b3599a26f8","translation":"ترمقك بنظرة حادّة وتبقى صامتة.<page>\nتوشك أن تواصل الكلام حين تحسّ بطرف ذيلها العضليّ يلتفّ حول ساقك ويقبض عليها بإحكام."}
+{"id":"sharedassets0.assets:6635:dialogueText","source_sha256":"67f9b749f5c9fb79d38708f8e8e87bc4de4fe91e12881d8ffdf873cab15616c4","translation":"<music=none><i>ستتوقّف عن لقاء ابنتي.</i><page>\n<i>ستخبرها أنك لم تعد راغباً في مواعدتها.</i><page>\n<i>أتفهم؟</i>"}
+{"id":"sharedassets0.assets:6635:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:6635:choices[1].choiceText","source_sha256":"1b630425929f6a69c1cba09f5a3d7097a78b5cfd7459a11753ccd7cf3d3f583b","translation":"اسألها ماذا تفعل"}
+{"id":"sharedassets0.assets:6635:choices[2].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:7568:dialogueText","source_sha256":"18ba35b3a81b36935003cdb692df9c1ec8d43bb7da2823062bc256e9b21f9561","translation":"طبق الأصل عن الأم... همم؟<page>\nحسناً، لا يهمّ."}
+{"id":"sharedassets0.assets:7948:dialogueText","source_sha256":"17a2ec71ea416a8c04c1a3c7616e03d4b69c987f3180fa48126466bfe1ab523b","translation":"هو مثليّ."}
+{"id":"sharedassets0.assets:8202:dialogueText","source_sha256":"2486cfca7822187764e3f1de5138311f9d976ee380ff2edc56e6ed42c8bc21d1","translation":"...هل أنتِ بخير؟ لا أدري ما الذي تحسبين أنه يجري، لكن..."}
+{"id":"sharedassets0.assets:8604:dialogueText","source_sha256":"88f4ea4a77b34baefed6563dcae918018394c5aa0da9db5128c58c851f3d0103","translation":"تقولين إنكِ تراقبين من تواعدهم ابنتكِ عن كثب، ومع ذلك يبدو أنكِ تجهلين أهمّ تفصيل."}
+{"id":"sharedassets0.assets:8844:dialogueText","source_sha256":"5fa9665f7f9d2145a6cf5f2decdd5c6cacd895d642751510056ad98bbb223ad6","translation":"المصطلح هو \"خاضع للتجربة\" على ما أظن. هذا العلم حديث جداً...<page>\nلكنهم تأكدوا من ذلك... فالطفل يكون في الأساس نسخة طبق الأصل عن أمه.<page>\nإذاً يمكنني الإنجاب من أيّ امرأة تقريباً...<page>\n<i>بما في ذلك سامر</i>، إذا كان هذا ما تريده <i>هي</i>."}
+{"id":"sharedassets0.assets:9834:dialogueText","source_sha256":"82762c5c200be41b4808480a7885b60df127aa161ec0d648ec42a02e352418ba","translation":"هاه؟ لكنني ظننت أنكِ لا تريدينها أن تُنجب-<autoadvance>"}
+{"id":"sharedassets0.assets:10024:dialogueText","source_sha256":"0bb81a830d190046f3e1ccb40fdec006e3f3b4f3c01b933cf3003cd1679b3ed0","translation":"مستحيل! <i>أنت</i> قادر على التكاثر بين الأنواع؟"}
+{"id":"sharedassets0.assets:10104:dialogueText","source_sha256":"1473553521aaf03189a0e8187c8a2610ae9c08535b1f882af954094d7f8cc2d8","translation":"المسألة أوسع من ذلك، ولا أرى داعياً للخوض في التفاصيل..."}
+{"id":"sharedassets0.assets:10278:dialogueText","source_sha256":"c7b698ae7b97b7c295842274323ca57ebaa61a9b90fc864e4ff62050cc285ff5","translation":"هاه! أحقاً؟"}
+{"id":"sharedassets0.assets:10593:dialogueText","source_sha256":"38ec81d26c4beaa09e5815e7ce64d900edbfe8d0232be59161b66dd902730aca","translation":"آه... أفهم أنكِ لا تريدينها أن تنجب، لكن."}

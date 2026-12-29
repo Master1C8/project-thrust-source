@@ -1,0 +1,18 @@
+{"id":"sharedassets0.assets:1238:dialogueText","source_sha256":"3c418889218a9098a6be2079213758054db4f9ad43697bf8ce998ed1aaeccc6c","translation":"Hová menjünk?"}
+{"id":"sharedassets0.assets:1238:choices[0].choiceText","source_sha256":"5d34bf62178146a5d3b06e230018a25e72fd6983425d19d5d0b66e1a95eef279","translation":"Cooper-fok (Könnyű)"}
+{"id":"sharedassets0.assets:1238:choices[1].choiceText","source_sha256":"b7ab818c316c1857c9fe86bf42e5092e472abc13b29cdf5dff7d4be4da337022","translation":"Fiesta-part (Normál)"}
+{"id":"sharedassets0.assets:1238:choices[2].choiceText","source_sha256":"6302b7730794825a7b372bf4250ecc74f3be8cd01a538a8e83c26e5f6dfd013a","translation":"Szívtörés-öböl (Nehéz)"}
+{"id":"sharedassets0.assets:9804:dialogueText","source_sha256":"e096ed5b85620c9769b1c3f182ed98c4b616bfea61ac5aefd96a14b2c2481145","translation":"Mit szeretnétek megnézni?"}
+{"id":"sharedassets0.assets:9804:choices[0].choiceText","source_sha256":"afbbe181fbc06bf6f5bf6a03d0a68aa130951cdbe8133e42fc522806626301c9","translation":"Liminus (Horror)"}
+{"id":"sharedassets0.assets:9804:choices[1].choiceText","source_sha256":"10e04fd56fee1091ba8d56d2ef5d6995c429115f76618bbda1be021bac6aa24a","translation":"Lángoló szívek (Romantikus)"}
+{"id":"sharedassets0.assets:9804:choices[2].choiceText","source_sha256":"e527d55b55c4e98a6d6f1088f1d9bcc3ff4aa1b5867318afdfc8c607dd483d65","translation":"A tűzőgép! (Vígjáték)"}
+{"id":"sharedassets0.assets:3545:dialogueText","source_sha256":"7738bfd81a3ba26f6f73cafa8cc1b8998cd3a817b18edb104156758a4f09eb31","translation":"Nézzünk valami rémisztőt. Két jegyet kérek a Liminusra."}
+{"id":"sharedassets0.assets:4565:dialogueText","source_sha256":"91547dcb6de43e7b1629a8c0ae7787496fd50b302dd888346634740045888b63","translation":"Hmm, talán valami romantikusat… két jegyet a Lángoló szívekre."}
+{"id":"sharedassets0.assets:4328:dialogueText","source_sha256":"f47ad1335e86c30de4cd602bc06537a77cd8bb143a500bd6e1f9c1e63669fefc","translation":"A tűzőgép…? Az a stand-upos Bob Neider műsora, ugye? Arra kérek két jegyet."}
+{"id":"sharedassets0.assets:2810:dialogueText","source_sha256":"ef5bab6aaff224474416371031f97c7fd6cdca65cbe10c65be085d75f1876d15","translation":"Ó, szuper!<page>\nNos, én egy öö…"}
+{"id":"sharedassets0.assets:2810:choices[0].choiceText","source_sha256":"6a05c2847b9a5bf7e39415b0827cdbc7314a0cfa2add6b521cb1261eab3312cf","translation":"Shirley Temple"}
+{"id":"sharedassets0.assets:2810:choices[1].choiceText","source_sha256":"9077c0eac77fa2e64f5d86f46e82a5637712880784f11e5223dca9c1ab31e3ea","translation":"Skót whisky jéggel"}
+{"id":"sharedassets0.assets:2810:choices[2].choiceText","source_sha256":"5c58e90e151a654fd00c55a536480603c20502571d44cef53a4a4ff76fbb67de","translation":"White Russian"}
+{"id":"sharedassets0.assets:7895:dialogueText","source_sha256":"36b7d3df2effc432f7f8e9dcfa026364c0498942ed5ebcf87f762628026973da","translation":"Shirley Temple-t kérek!"}
+{"id":"sharedassets0.assets:8322:dialogueText","source_sha256":"01373640b91b49ec246f4b93f5f1e84dd54f2fe62a61639f4c3475a00e7b999a","translation":"Skót whiskyt kérek jéggel!"}
+{"id":"sharedassets0.assets:9298:dialogueText","source_sha256":"167be7ca77c82e8aee0715e4f91423dec02dd3e49113b7c44c95f62aad833767","translation":"White Russiant kérek!"}

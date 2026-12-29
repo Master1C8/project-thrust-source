@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>Thrust.ScriptLayout</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Unity.TextMeshPro"><HintPath>$(UnityManaged)/Unity.TextMeshPro.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(UnityManaged)/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.UI"><HintPath>$(UnityManaged)/UnityEngine.UI.dll</HintPath><Private>false</Private></Reference>
+    <EmbeddedResource Include="$(ShapeMap)" LogicalName="shape-map.bin"/>
+    <Compile Include="../Runtime/UnicodeBreaks.cs" Link="UnicodeBreaks.cs"/>
+  </ItemGroup>
+</Project>

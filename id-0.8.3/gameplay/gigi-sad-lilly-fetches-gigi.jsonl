@@ -1,0 +1,11 @@
+{"id":"sharedassets0.assets:3681:dialogueText","source_sha256":"e53c7ab0a34e58193cd1badb279ad5e3435dd51adca7b6a18ddca48a8a6e9748","translation":"Jadi, kamu cuma memutar mata dan pasang tampang sebal tiap dia ada, terus dia nggak kunjung membaik? Wah, mengejutkan."}
+{"id":"sharedassets0.assets:1208:dialogueText","source_sha256":"3329cb8bfd092ff8f2d89936605a3e84571f84b995ec42bc754d09124ead25e3","translation":"Ah, diem lu, sialan. Aku nggak jago ngadepin masalah pribadi orang lain. "}
+{"id":"sharedassets0.assets:8120:dialogueText","source_sha256":"9451f8028781f97d54b82f308d41ff9da326409f249e502ba233adc6b50bb75c","translation":"Tenang, biar aku yang urus. Aku boleh ngobrol sama dia?"}
+{"id":"sharedassets0.assets:3379:dialogueText","source_sha256":"e71bcb28917e402dda22b51e7c2acc89078b79fa9b107014160c722a83cc9669","translation":"<ov=none><emotion=talking>Iya, bentar."}
+{"id":"sharedassets0.assets:10200:dialogueText","source_sha256":"af9675eedf74eb63d326a89aed3ac47306b473cea837d6eff354df02c8d52935","translation":"<hide=lilly>Lilly masuk, meninggalkanmu menunggu di depan pintu.<page>\nKamu yakin mendengar Lilly menyemangatinya, kebalikan dari cara mereka berinteraksi selama ini."}
+{"id":"sharedassets0.assets:9933:dialogueText","source_sha256":"d1f7a4756ae8ba7148b166b5dad4540a823e83d0a7997e2ca21db595a698cc4a","translation":"<ov=sad,gigi><show=gigi>Tak lama kemudian, Gigi datang ke pintu dengan wajah kusut."}
+{"id":"sharedassets0.assets:4467:dialogueText","source_sha256":"e7db37f3b50f2c3b4232c1bda32b77fbc51be97d20fdb0f8bab3580b2274357f","translation":"Hei, Gigi, gimana kabarmu?"}
+{"id":"sharedassets0.assets:6752:dialogueText","source_sha256":"aa57fa16fe7fea20500f5d0764150f5096922643014acc3a71212b4dc7930b32","translation":"Hei, Sayang. Oh, aku baik-baik aja.<page>\nCuma agak capek, kok."}
+{"id":"sharedassets0.assets:6752:choices[0].choiceText","source_sha256":"03877405d80cac3abe21e16150544a7538d7127d5cb66338ec874b44df0bd95b","translation":"Tanya Kabarnya"}
+{"id":"sharedassets0.assets:6752:choices[1].choiceText","source_sha256":"323258cae4585d2b415e47be388360c9bbed73ef7e555c0f7c9deaa9179576fc","translation":"Ajak Jalan"}
+{"id":"sharedassets0.assets:6752:choices[2].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Pergi"}

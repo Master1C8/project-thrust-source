@@ -1,0 +1,13 @@
+{"id":"sharedassets0.assets:9646:dialogueText","source_sha256":"60066aa90991ecf883872d29d25d6368a1d272a753855e9ff374dbfc310b938a","translation":"Kamu mau... nginep?"}
+{"id":"sharedassets0.assets:9646:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"sharedassets0.assets:9646:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"sharedassets0.assets:1363:dialogueText","source_sha256":"b5b500cc8bc653a62d3028f6b93d2dee28debfd5052d36700c3be894b0469d65","translation":"Eee... iya, iya, aku mau."}
+{"id":"sharedassets0.assets:7915:dialogueText","source_sha256":"186894e6c5e5a26ec25dcb798488735249ea50c9ec69bf39d781fdc9d447a166","translation":"Sip, kita bersih-bersih dulu, yuk."}
+{"id":"sharedassets0.assets:1450:dialogueText","source_sha256":"893dee233b4d59882ff881e57b9be376d2c2e8aa4850acf93872f16ab34072ca","translation":"<advancetime>Kalian tertawa lagi, lalu mandi bersama."}
+{"id":"sharedassets0.assets:10171:dialogueText","source_sha256":"e032df5e713fcc9e5450802c1d856b2f8155309e4a998a7cb3470bcdc1a379e5","translation":"<call=NextDaySkipEvents>Keesokan paginya kamu bangun bersama Carla dan bersiap untuk pergi."}
+{"id":"sharedassets0.assets:3791:dialogueText","source_sha256":"1f687c33843fd993db9ff6aac42faf702947822999a7652d3d741cfca9d6314c","translation":"Kedengarannya enak, tapi aku harus pergi."}
+{"id":"sharedassets0.assets:9746:dialogueText","source_sha256":"d3e470b8ecd5f395404bb8b45948857b6325d14788de4fdf9d9f33b55b9ba6af","translation":"Hmm... oke, tapi kita bersih-bersih dulu, yuk."}
+{"id":"sharedassets0.assets:4071:dialogueText","source_sha256":"baa5fb963fdafe1360b1d050872347e57d251092fb3fb4d34550e90cc8f9199a","translation":"<advancetime>Kamu mandi bersamanya. Kalian iseng saling meraba, lalu kamu bersiap untuk pergi."}
+{"id":"sharedassets0.assets:1107:dialogueText","source_sha256":"e927c347f6c443307bae1f7dc7c51a1a72689dfe6b13f0683bf4c0b1a24bd62d","translation":"<show=carla>Makasih udah mampir... aku senang banget tadi."}
+{"id":"sharedassets0.assets:2423:dialogueText","source_sha256":"a613b2a7db2dc396e2b1d0b3b6463a44697d89e6dbc060c5e6916603e3b2cb0a","translation":"Makasih udah ngajak aku mampir."}
+{"id":"sharedassets0.assets:5015:dialogueText","source_sha256":"dd8e94b72a19d217015bd9b4dc763152a84897f7596fb0ec276c74ff6164ab2f","translation":"<hide=carla>Dia mengecupmu sekilas sebelum kembali masuk."}

@@ -1,0 +1,25 @@
+{"id":"sharedassets0.assets:2368:dialogueText","source_sha256":"39136e11c020c2fc5fd785bf35b942ea11f12f69eb6c6c8fd0a239009314be45","translation":"ماذا عني؟"}
+{"id":"sharedassets0.assets:2804:dialogueText","source_sha256":"a44cdfe8beed9390e61f6442f696f2e52032186bcd00ee826ee20b0a42fb498e","translation":"<ov=nervous>أنت...<page>\nأنا فقط..."}
+{"id":"sharedassets0.assets:3169:dialogueText","source_sha256":"a988720bb66ec1baa2ac00e40bee24b03f905b0a1189449813d69acbb05a2ffe","translation":"يبدو أن اتّساع دائرة من يمكنني مواعدتهم يزعجكِ.<page>\nألستِ غيورة ممن قد تصبح شريكتي؟"}
+{"id":"sharedassets0.assets:3225:dialogueText","source_sha256":"aafdd60ad2585e0ad864f7141503b8e69ef3cb42975fb2cb18d8a3bdb7b3b08f","translation":"<emotion=shocked>تظلّ للحظة تحدّق فيك مذهولة."}
+{"id":"sharedassets0.assets:3922:dialogueText","source_sha256":"c682f8be909bfd15844812332bdd405047579bc8cbb705565403d4e41440c60d","translation":"لا بأس، لم أكن أفرط في الشرب."}
+{"id":"sharedassets0.assets:5249:dialogueText","source_sha256":"37ebf1ddb50cfe800ddcc06df96764431bc8be3b59a6117a307677110ed3e405","translation":"تدير عينيها استنكارًا وتشيح بنظرها."}
+{"id":"sharedassets0.assets:5495:dialogueText","source_sha256":"95723f4e1183894dd7a161c4a470ece3c029b4fe5bd937b8495050a964e9cb63","translation":"تشير إلى شرابك، وهو مشروب غازي عادي خالٍ من الكحول."}
+{"id":"sharedassets0.assets:6655:dialogueText","source_sha256":"5f5d6059b3df4e12e1c2d3fc136e9421e31347de4ff55425043c59c60b04e8a3","translation":"يبدو أنك رجل بسيط في نهاية المطاف.<page>\nلا بأس."}
+{"id":"sharedassets0.assets:7313:dialogueText","source_sha256":"c829e19e498da4325187704e769b02f8c0b4bdc75c622db929c45359dd3c36ef","translation":"ثمن زهيد لتضاجع من تشاء وتحظى بدعم الحكومة فوق ذلك. "}
+{"id":"sharedassets0.assets:7313:choices[0].choiceText","source_sha256":"76683a41d32b44c38e189ccd8732f86fe77980adf16061c5a04d5f7ea144e5fe","translation":"أظهِر استياءك"}
+{"id":"sharedassets0.assets:7313:choices[1].choiceText","source_sha256":"c8c55c11eaaed68d5a7e528a4e7fd4c7171088f3dacc8953427dd4c0439f1240","translation":"اقلِب الكلام عليها"}
+{"id":"sharedassets0.assets:8466:dialogueText","source_sha256":"368e78d53e13214056681436cb1e8d5504734be73fe598c6a24923af842041ab","translation":"يبدو واضحًا جدًا أنها تريد تغيير الموضوع."}
+{"id":"sharedassets0.assets:8814:dialogueText","source_sha256":"30a70705df15e2831570e974e6199de70a88220e78e3b06f4ea9cf212887c2b0","translation":"لحظة... ما الذي دعاكِ إلى هذا فجأة؟"}
+{"id":"sharedassets0.assets:9025:dialogueText","source_sha256":"4d345df1ed19ad134c1850c029ff1a3ba3775bc363bf02b6535ba97e1584cf08","translation":"آه، أمم، لا أستطيع شرب شيء قويّ الكحول تقريبًا. <page>\nهذا... أثر جانبيّ للمصل."}
+{"id":"sharedassets0.assets:9072:dialogueText","source_sha256":"9d965accbe03394e499e861b31c50086ae554963c3f271c4a178cbf5f68c5747","translation":"أنا... لا أظن أنها فكرة جيّدة."}
+{"id":"sharedassets0.assets:9094:dialogueText","source_sha256":"a897f5ded9fc963fa583cb0cae67f8a0b58ccd55818a60f4c60abb4275e18822","translation":"طلبت منك دانا أن تجمع أكبر قدر ممكن من المعلومات، وقد تكون هذه فرصة لفعل ذلك."}
+{"id":"sharedassets0.assets:9094:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"وافِق"}
+{"id":"sharedassets0.assets:9094:choices[1].choiceText","source_sha256":"23f719aab4642e136d32852c2e7c1b81ff255682558ff510325f384e1872d0c0","translation":"اسألها عن السبب"}
+{"id":"sharedassets0.assets:9094:choices[2].choiceText","source_sha256":"92a545c4ffb44b9608fe749d61a33bc65656401c08463590549c183945d550b9","translation":"ارفُض دعوتها"}
+{"id":"sharedassets0.assets:9625:dialogueText","source_sha256":"02fafdd1a16ba2c963a52ace0e8b92b62ae81576c987914e3255868ec457199c","translation":"أتريد... أن نذهب إلى بيتي؟"}
+{"id":"sharedassets0.assets:9762:dialogueText","source_sha256":"40cf3566594a5c0b8cc31519a1b8983734f85db1e91b389c8a020f8cdc0ea2de","translation":"تنهي شرابها وتشيح بنظرها عنك، ويخيّم التوتّر بينكما."}
+{"id":"sharedassets0.assets:9949:dialogueText","source_sha256":"1a78465c31f9de76d988819923dc7d284c5ceb293c2a8ce75896492a4a3050b0","translation":"آه... أجل، بالطبع."}
+{"id":"sharedassets0.assets:10408:dialogueText","source_sha256":"48cf447a868b990245c3794c2b0bc3451b07f30aa1155aab07f01fb4f563d0e9","translation":"<ov=nervous>هذا... مؤسف. أنا آسفة."}
+{"id":"sharedassets0.assets:10498:dialogueText","source_sha256":"60f57d8925e0b97a1a94e10fda542d99577735d594ad0f15a4ab8d862a38489d","translation":"تتأمّلك لحظة لتحكم على صدق كلامك، وتقرّر أنك تقول الحقيقة.<page>\nلسبب ما، يبدو أن هذا يزعجها."}
+{"id":"sharedassets0.assets:10895:dialogueText","source_sha256":"4b39793cc46c9191b4f23d6063579bae37e9f09a28eae0695fa7fb97dbcffd34","translation":"لم أرد أيًّا من هذا الهراء، مفهوم؟<page>\nما الصعب في فهم ذلك؟"}

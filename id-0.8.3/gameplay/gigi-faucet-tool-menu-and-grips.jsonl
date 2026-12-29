@@ -1,0 +1,16 @@
+{"id":"sharedassets0.assets:1903:dialogueText","source_sha256":"354528c0598061b1bf70ae3b0f08ac47034b1e2e774bc8f09eb00353c7504d9c","translation":"Perkakas apa yang ingin kamu pakai?"}
+{"id":"sharedassets0.assets:1903:choices[0].choiceText","source_sha256":"5c4a86a81eca111d4f09d9c877b5e3a0c5c0a713fd4834a66112807410d633cb","translation":"Sarung Tangan"}
+{"id":"sharedassets0.assets:1903:choices[1].choiceText","source_sha256":"bcf057618e03ffa76cb77982edeb81e8ee18255f82f50762650e1b5a9b2e501d","translation":"Kunci Inggris"}
+{"id":"sharedassets0.assets:1903:choices[2].choiceText","source_sha256":"3e21b6da330217c7376e210a109705487e1b1f7285cfb8e10a4a7ac2d82386b3","translation":"Obeng"}
+{"id":"sharedassets0.assets:1903:choices[3].choiceText","source_sha256":"cf8363970c5e12830b0f367d7e57921d2cd0c68238ff508275e085dc4ce9d2bb","translation":"Palu Ketuk"}
+{"id":"sharedassets0.assets:1903:choices[4].choiceText","source_sha256":"0d7b89bdb5a5916235aafb83a314fe334e14af39cefb2e2910e146f829f932d9","translation":"Pita"}
+{"id":"sharedassets0.assets:1903:choices[5].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Batal"}
+{"id":"sharedassets0.assets:9118:dialogueText","source_sha256":"968be35fcca51d12fc46856308a05c9c62716355fc140a8dae964eeee6234f2b","translation":"Obeng ini sebenarnya nggak berguna untuk perbaikan ini."}
+{"id":"sharedassets0.assets:9655:dialogueText","source_sha256":"7d57856f9bf9f2a883098ce6294b033b8769349b0927222b49aebdecc8c5f7ad","translation":"Kedua tanganmu sedang memegang pita."}
+{"id":"sharedassets0.assets:10757:dialogueText","source_sha256":"b9166d0d337d61156a32863f6b9d7eb1e7c22545f847d6d3b9ccffc9a0bb6202","translation":"Kamu memakai sarung tangan."}
+{"id":"sharedassets0.assets:5322:dialogueText","source_sha256":"717f7e7fdea8c27792fafd3fcb5e6b9867537dec99cb7e024e25af7b9be586a3","translation":"Kamu melepas sarung tangan."}
+{"id":"sharedassets0.assets:8006:dialogueText","source_sha256":"a42e4d0a5564819c333e2f318c5c3a8650aba0dd5594ac012cbdcd3a4a795855","translation":"Sebaiknya aku pakai sarung tangan dulu."}
+{"id":"sharedassets0.assets:1946:dialogueText","source_sha256":"739599ab23049e5acf7369b268202f99364e6e3cf5e46361a8320ee3a2ce10ac","translation":"Kamu mengambil kunci Inggris."}
+{"id":"sharedassets0.assets:3514:dialogueText","source_sha256":"de2aa2c226ac06cebe0d009366245fa5e52ae350a4bd488926100b6152ebf467","translation":"Kamu meletakkan kunci Inggris."}
+{"id":"sharedassets0.assets:3589:dialogueText","source_sha256":"54688c52bba1eedb5cf9b22563ea369e26ef0143872c3fdb95fefa3d240e3910","translation":"Kamu mengambil palu ketuk."}
+{"id":"sharedassets0.assets:10626:dialogueText","source_sha256":"d814000f5749dcc97ec2d7872cebf84cd498ad2824e76c8fa9b618bb469baf52","translation":"Kamu meletakkan palu ketuk."}

@@ -1,0 +1,87 @@
+{"id":"sharedassets0.assets:9269:dialogueText","source_sha256":"004289254fc9441094338ffa244f54efaf937d0b0a8d84694f729c79a8b818fd","translation":"<hide=bridgette><music=none>잠시 기다리면서 너도 회사 일을 두어 가지 처리하고 주차장으로 나간다. 브리짓은 자기 차 옆에서 기다리고 있다."}
+{"id":"sharedassets0.assets:1062:dialogueText","source_sha256":"49c0eb0eeaebc24f79d5c647b43fc2ed8f5fe9c9e93c7bab3eac1324057cb6c7","translation":"<music=SmoothLovin>제가 차를 좀 빠르게 모는데 괜찮으려나 모르겠네요."}
+{"id":"sharedassets0.assets:3740:dialogueText","source_sha256":"cdab4e29c62063026e11d84968e20256b813368c3f27ec6def1f3bcba6620717","translation":"주차장 한쪽에 멋진 럭소스도 세워져 있는데, 뜻밖에도 브리짓이 서 있는 건 예상했던 차 옆이 아니다.<page>\nCEO가 몰 법한 차보다 잔뜩 튜닝한 길거리 경주용 차처럼 생겼다."}
+{"id":"sharedassets0.assets:3740:choices[0].choiceText","source_sha256":"a1ea8b51bee847d6d58e2174f16c48ea143d92e3a81153487314dc22ae4bb87f","translation":"차에 대해 묻기"}
+{"id":"sharedassets0.assets:3740:choices[1].choiceText","source_sha256":"daec6c20587cc32ced26bcd77ef1fe6523025c54d4b6a6f9205dbd7f1a8416be","translation":"타기"}
+{"id":"sharedassets0.assets:8175:dialogueText","source_sha256":"8674aafd02adfe7fe57116a2f39ae17462dd8f228aa09903c38e2f3b4d4ad894","translation":"<i>이게</i> 브리짓 차예요? 예상 밖인데요."}
+{"id":"sharedassets0.assets:8205:dialogueText","source_sha256":"ab0de0e189b8b4dccc06001d1b3493a73d444fa6e4a00dd3eb5c1b5d8fe7af88","translation":"헤, 네. 고등학교 마지막 학년 때부터 탔어요.<page>\n제 손으로 이것저것 많이 고쳐서 정이 들었거든요."}
+{"id":"sharedassets0.assets:8205:choices[0].choiceText","source_sha256":"1c331772e395a1c2835059eb1c1affbb9d30894e04ca138c91ed6dc63e01bbdb","translation":"감탄하기"}
+{"id":"sharedassets0.assets:8205:choices[1].choiceText","source_sha256":"0456069cccd3bf095dc2f8a63db45e988f42cbff2adb52cb97c95d72759fafc5","translation":"시큰둥하게 답하기"}
+{"id":"sharedassets0.assets:4297:dialogueText","source_sha256":"65dad3bf42f50151a7409cc1cb31f385249a760bb7e0ce779d5763829b06dd3b","translation":"<music=SmoothLovin>차에 올라 둘이 출발한다."}
+{"id":"sharedassets0.assets:5547:dialogueText","source_sha256":"259c47c8f5c817043f3e7002f6fb76c7bff771160288871bd060de0ae59753d0","translation":"멋지네요. 그냥 더 고급스러운 차 타실 줄 알았어요."}
+{"id":"sharedassets0.assets:7759:dialogueText","source_sha256":"3400f18c41fcd4e4caca4709de8e2dc0d8af216c21dab2db1a7d7ca385781cbd","translation":"와, 손수 고쳤어요?<page>\n대단하네요. 자기 차를 직접 고치는 사람은 별로 없는데."}
+{"id":"sharedassets0.assets:1463:dialogueText","source_sha256":"ced222a477b6ef51814b3586da50a61a28f396a3a2b1792826c1dadd0396075c","translation":"뭐, 제 눈엔 고급스러워요…<page>\n아무튼 시간 아까우니까 가죠."}
+{"id":"sharedassets0.assets:7200:dialogueText","source_sha256":"c2d1026aee4690edde267a48fbbdd3cb4e04793fb12d699779c498d15dc10a99","translation":"고마워요! 네, 저한텐 자식 같은 차예요…<page>\n타요. 이 녀석이라면 금방 갈 거예요."}
+{"id":"sharedassets0.assets:3712:dialogueText","source_sha256":"58a9880eb2dfc649c7e63a764720765e444b262b3e3e0b0419f7ce4e6546411f","translation":"차 말이에요… 손봤다고 했죠. 어떤 걸 했어요?"}
+{"id":"sharedassets0.assets:997:dialogueText","source_sha256":"285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe","translation":"그래서…"}
+{"id":"sharedassets0.assets:997:choices[0].choiceText","source_sha256":"a1ea8b51bee847d6d58e2174f16c48ea143d92e3a81153487314dc22ae4bb87f","translation":"차에 대해 묻기"}
+{"id":"sharedassets0.assets:997:choices[1].choiceText","source_sha256":"880309e8da15e7897f25a541d17af37a1098e106e102fbe9f0a71886cd83a47b","translation":"술집에 대해 묻기"}
+{"id":"sharedassets0.assets:997:choices[2].choiceText","source_sha256":"67bd8f7c3fcb96d427465b4f9f6477ec543c63e643054e1e9d4f9fda3091fbb9","translation":"브리짓에 대해 묻기"}
+{"id":"sharedassets0.assets:997:choices[3].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"그만두기"}
+{"id":"sharedassets0.assets:7842:dialogueText","source_sha256":"0bb70d2cb5f3c4d9acbc53039655c1f2211eba5a6e91306f72ffea89d61ec846","translation":"편안하게 달리지만 예상보다 오래 걸린다.<page>\n브리짓의 가슴을 흘끗 보지 않으려고 애를 쓴다… 기어를 바꿀 때마다 출렁여서 특히 어렵다.<page>\n다행히 브리짓은 운전하는 동안 앞만 보고 있다."}
+{"id":"sharedassets0.assets:7842:choices[0].choiceText","source_sha256":"fd29252c154087144f0ed0bd9f62c5ec3f51c183f2e3c9289b365d9c59ce120f","translation":"말 걸기"}
+{"id":"sharedassets0.assets:7842:choices[1].choiceText","source_sha256":"f7e3bc90f1a5cd38babd2940cdc1cb87ea5f58bba022a9fab8b38f6ae9b995f5","translation":"조용히 있기"}
+{"id":"sharedassets0.assets:4332:dialogueText","source_sha256":"e31f2b4c615008079de0973d858c9bbcb0ff00bb60dab478027e12b8549187e2","translation":"음, 흡기 매니폴드를 바꾸고 스로틀 보디 구경 넓힌 거 달고 볼트온 터보 달고…<page>\n<fast>인터쿨러, 경량 플라이휠, 연료 펌프, 인젝터…</fast><page>\n<vfast>촉매 뺀 캣백 배기, ECU 튜닝, 코일오버 스프링, 스트럿 바, 캠버각 조정, 네 바퀴 디스크 브레이크<autoadvance>\n\n"}
+{"id":"sharedassets0.assets:10442:dialogueText","source_sha256":"9d88233da8038045564c498207f43b72266975c91926aaade78fe0848ba77a8a","translation":"아, 캠의 술집이요?<page>\n제 친구가 하는 가게예요. 그 친구가 가게를 열기 전엔 술집에 별로 안 갔어요.<page>\n술 마시는 게 취하려고 가는 것보다 좋은 사람들과 함께하려고 가는 경우도 있거든요."}
+{"id":"sharedassets0.assets:4675:dialogueText","source_sha256":"475108cda1ec3ddd355f8a8fb5b0a01056c11dd7bd17b9cba804fa166d1a9829","translation":"음, 차에 타 보셔서 알겠지만 전 운전을 아주 좋아해요.<page>\n조금 지나치게 좋아하나 봐요. 경주하다 몇 번 체포됐거든요."}
+{"id":"sharedassets0.assets:9257:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"음?"}
+{"id":"sharedassets0.assets:8613:dialogueText","source_sha256":"99b46db5ebd145a615949700da9f6aa30f61cb22321562f5bb4f56bd62b177e6","translation":"아, 아무것도 아니에요."}
+{"id":"sharedassets0.assets:2616:dialogueText","source_sha256":"06c1c590c54a10e2d5f787407a40f00ca716fe1252a32c4cf4a46fa23ea608a8","translation":"<advancetime><music=none><settime=18>얼마 지나 목적지에 도착한다."}
+{"id":"sharedassets0.assets:2158:dialogueText","source_sha256":"9e1bd4dc02d8892ba69d41bc2fe55c98c0bf73f09012985d6f68e070c25e1631","translation":"브리짓이 숨도 안 쉬고 개조 부품을 늘어놓으니 머리가 어질어질하다."}
+{"id":"sharedassets0.assets:3374:dialogueText","source_sha256":"0832950576929574c5ea0797253ec6f221dd574476b5fdccf76c38e3a9007c4e","translation":"길거리 레이서를 꿈꾸는 사람이라면 원하는 건 다 했죠. "}
+{"id":"sharedassets0.assets:7860:dialogueText","source_sha256":"11988e8b552a5d6376c7012550994baef457ba23fbd79eb091aeb4d13da4e56f","translation":"길거리에서 경주해요?"}
+{"id":"sharedassets0.assets:1239:dialogueText","source_sha256":"968f5718d133461296ffcc51762ee9aedf929c7da0500dd4804ddd13c3babb87","translation":"예전엔 했죠… 적어도 해 보고 싶어 했고요…"}
+{"id":"sharedassets0.assets:10818:dialogueText","source_sha256":"7c76c874b16ce77a20d1b2d9ea757a1badb7f7645c68203a350e853fdb73d29e","translation":"브리짓이 잠시 입을 다문다."}
+{"id":"sharedassets0.assets:7702:dialogueText","source_sha256":"c612a027ee1f910a6208c9c6206ad29ccabf4948839bb9c9894240581ff4fd2d","translation":"과거를 돌이켜 보는 눈빛에 추억이 반짝인다."}
+{"id":"sharedassets0.assets:8601:dialogueText","source_sha256":"6f1352898082771eecfde34efa4b66d57132e24fa4e83d5e50904a187d241e3d","translation":"예전에는 한밤중에 고속도로를 날아다니곤 했어요. 도로에는 저랑 내달리는 다른 차들밖에 없었죠…<page>\n…밤이 서늘하고 고요하면 가끔은 꿈속을 달리는 기분이었어요…"}
+{"id":"sharedassets0.assets:8601:choices[0].choiceText","source_sha256":"d76ee7c84b22a0902e20ae32bffa77a44734c05c59ce5b9a5143f0dc6d61c59d","translation":"멋지겠어요"}
+{"id":"sharedassets0.assets:8601:choices[1].choiceText","source_sha256":"b679f61234d1b87b61e33df8b6aad3fd627008a990b7b6f098683f65df1cc12e","translation":"위험하겠어요"}
+{"id":"sharedassets0.assets:10764:dialogueText","source_sha256":"f7167cc8dd04c2799668b4509adad106249348546f0917e453bc200439a9e4a8","translation":"위험해 보여요. 도로가 비어 있어도 과속은 하면 안 되죠."}
+{"id":"sharedassets0.assets:1945:dialogueText","source_sha256":"119e607b80cea3e41c9fe8723c85d8ef9a1f803fa4c894dc8e067991d3b199a7","translation":"정말 멋지겠네요…<page>\n그런데 이제는 안 해요?"}
+{"id":"sharedassets0.assets:7128:dialogueText","source_sha256":"eca4b7e3c11206880defa4375ab555a945b69b32b03c15cde172a09dab3a3cf9","translation":"네,<delay=1> 뭐… 당연히 이제는 안 하죠."}
+{"id":"sharedassets0.assets:3811:dialogueText","source_sha256":"416e1640b39c054ae2031604b6e3696a7dd2b4d7d497e4bae7b27dc82656d372","translation":"즐거이 추억에 잠겼던 표정이 사라진다."}
+{"id":"sharedassets0.assets:1232:dialogueText","source_sha256":"a94c52b3ebd05c9dfbdc0834a5b8e5e4d93cf6e4c24f0d356c1dccf400f52c0b","translation":"브리짓의 얼굴이 조금 굳으며 기쁨이 가신다."}
+{"id":"sharedassets0.assets:9891:dialogueText","source_sha256":"777d151c433c24c8a99120b7e75f854b7ac52c4cee044bd0294a67acfc6adc6b","translation":"시간이 없어서요… 일이 이 지경인데 뭐. 자야죠, 특히 주말에는.<page>\n…그리고 뭐, <i>약간</i> 불법이기도 하고요…<page>\n요즘 제 낙은 술집에 가는 거예요.<page>\n차가 꽉 막힐 때도 문을 여니까 전 좋아요."}
+{"id":"sharedassets0.assets:8473:dialogueText","source_sha256":"0a625b58214e0d472669546dbc222ad0858288bfb37ac99e6aaf04dafd131bf0","translation":"그 뒤로 대화가 잦아든다."}
+{"id":"sharedassets0.assets:7627:dialogueText","source_sha256":"49f6e5c1dc4b12b16dccd3f6549954f5cf62b7de59dc9082901f5051a07bf0b1","translation":"브리짓 얘기를 좀 더 해 줘요. 일 안 할 땐 뭘 좋아하세요?"}
+{"id":"sharedassets0.assets:3875:dialogueText","source_sha256":"4ec2c747c9e16b75b9465bbe1269cc4cd870a4ee83bf4eddda971a361b825f00","translation":"이곳은 어떻게 알게 됐어요?"}
+{"id":"sharedassets0.assets:2149:dialogueText","source_sha256":"ab3a8aec08adf00da7be9f3a08dc9a8a5624beee48bb91beb4b6e84af11f7c2d","translation":"저도 좋은 사람 축에는 들었으면 좋겠네요."}
+{"id":"sharedassets0.assets:10672:dialogueText","source_sha256":"a36dfb45872e94d98b21191f63b5ab09ed1d557833055d17583516c5f6b567e0","translation":"브리짓은 키득대며 너한테 활짝 웃는다."}
+{"id":"sharedassets0.assets:7705:dialogueText","source_sha256":"6e4a4ff508e25b16ef222c4f16ac6efbb4824a4e6a8d7563f667e79c46d06f8d","translation":"걱정 마요, 같이 있으면 <i>당연히</i> 즐겁죠!"}
+{"id":"sharedassets0.assets:7332:dialogueText","source_sha256":"b96b41b238ca487796412a010da4ad8a2b868863769ab014efc84950c3679f74","translation":"둘은 함께 웃고 술집으로 가는 동안 더 이야기를 나눈다."}
+{"id":"sharedassets0.assets:8370:dialogueText","source_sha256":"9d72a3ba999a9abdd1daee4a7c3f3fa94fbe096e1203d2c7d6ae7d8e77cad4f4","translation":"<music=studyandrelax>네온 불빛이 있는데도 술집은 차분하고 조명이 어둑하다.<page>\n"}
+{"id":"sharedassets0.assets:5332:dialogueText","source_sha256":"92cb060beaaaed81e1ec3fd087a5d06fb65f37f99723f2622d753a9ee2148c95","translation":"<position=center><show=bridgette>여기예요. 바에 앉아요."}
+{"id":"sharedassets0.assets:4856:dialogueText","source_sha256":"154f3c0f947d58c8321fc894bae2709d59f338ad6dc09200f994f77a57341398","translation":"<position=left,bridgette,1><position=right,cam><show=cam>바텐더가 뒤에서 나타나 브리짓에게 미소를 짓는다."}
+{"id":"sharedassets0.assets:6536:dialogueText","source_sha256":"5f89eba18c8237551e3ed44d350dec4f1b65366e099b68071c33875249122fea","translation":"<emotion=talking>어이, 브리지, 새 남자 친구야?"}
+{"id":"sharedassets0.assets:4262:dialogueText","source_sha256":"09cca4d8533d0b465b14d5fb9425ab0c13c9f5215aba5869548e77d44ded6e37","translation":"<emotion=worry><i>하</i>, 어… <i>재밌네</i>, 캠.<page>\n이쪽은 내 부하 직… 아니, <i>동료</i> (you) 씨. "}
+{"id":"sharedassets0.assets:1421:dialogueText","source_sha256":"293a6775151d10858cc8cdd1e08419d1cdd705cd2f6635fe985d11dfba957c9a","translation":"만나서 반가워요."}
+{"id":"sharedassets0.assets:10820:dialogueText","source_sha256":"cb45f1c791b7cd3d4079c5fc1eb98527a8a42b51513d2f69263f7b4ef92a4b72","translation":"…미안해요."}
+{"id":"sharedassets0.assets:6151:dialogueText","source_sha256":"78aa52a721a70ced4b944246d3f85bcddbe9277c975bb190f53b530066bc1cc0","translation":"아유, 괜찮아요, 친구."}
+{"id":"sharedassets0.assets:1029:dialogueText","source_sha256":"5af35db6f8fe39ad7419a02803f002172cf4eb9530b21188e2c81497136783d2","translation":"음…"}
+{"id":"sharedassets0.assets:9111:dialogueText","source_sha256":"5f84e154faef77070d16d7d358d7e5b0441fb6dc96a5d53c1748a03b5878745b","translation":"저도요. 두 분은 뭘 드실래요?"}
+{"id":"sharedassets0.assets:4589:dialogueText","source_sha256":"bea22ee4994e4d743a00639ef04e49c94396abe6fd09a368ae00558c74d330aa","translation":"술을 주문하고 자리를 잡는다.<page>\n<advancetime>마시고 이야기하며 시간을 보낸다.<page>\n<advancetime>저녁이 깊어지자 브리짓이 자꾸 너한테 눈길을 준다."}
+{"id":"sharedassets0.assets:4589:choices[0].choiceText","source_sha256":"23a27e1f697f781c06b865012ce1a9e612313f220f9fdc7caad4597cc6375717","translation":"추파 던지기"}
+{"id":"sharedassets0.assets:4589:choices[1].choiceText","source_sha256":"10fbc0adc03f9aba7524bdb0cc04b5e6d9afb984c8a2c752dbeef44225d70e06","translation":"업무적인 태도 유지하기"}
+{"id":"sharedassets0.assets:10803:dialogueText","source_sha256":"76f999ec58586a8c68817e474f14e1188e5d3dbb6eedfbe896fb7dc8dc6de95f","translation":"<hide=bridgette><hide=cam>술보다 <i>저한테</i> 더 관심 있으신 것 같은데요."}
+{"id":"sharedassets0.assets:4007:dialogueText","source_sha256":"164bd6581b8ebe227a93cacfc447a719836906616721b5a7247f2b48c1b40ebd","translation":"<hide=bridgette><hide=cam>한결 편해 보이네요."}
+{"id":"sharedassets0.assets:9898:dialogueText","source_sha256":"34016fa167fd23a46b75cfda50b600430d2b4a49d292614018e9b2e77357efe7","translation":"…<page>\n그렇게 티 나요?"}
+{"id":"sharedassets0.assets:4812:dialogueText","source_sha256":"d79fbc0b4f4fd59116b0cd7d56f14be2b2d8fc71f4ac359885f5fb342ad93384","translation":"네, 조금요.<page>\n그래도 나쁜 건 아니에요."}
+{"id":"sharedassets0.assets:3283:dialogueText","source_sha256":"54d7ea6601b167f86ca59fda263723002be2cd2f8d1d92fa76de177327df96cf","translation":"그렇다니 다행이네요…<page>\n사실 얼마 전까지는 그냥 부하 직원으로만 봤어요.<page>\n이상하게도, 우리한테 팔 걷어붙이고 도와주기 시작할 무렵에 마음이 바뀌었거든요."}
+{"id":"sharedassets0.assets:4527:dialogueText","source_sha256":"251e6c6a1002e5e60ff5bc007a1995e6cf8e3949f4f23c2fed984f38452a05d9","translation":"좋네요. 이게 필요했어요.<page>\n그냥 몇 시간 맘 편하게 놀면서 긴장을 푸는 게 큰 도움이 돼요."}
+{"id":"sharedassets0.assets:4527:choices[0].choiceText","source_sha256":"147fb813a2515718ef6121c61c9636d6ffbcb055bcdb45dbb483af667aa94c8b","translation":"공감하기"}
+{"id":"sharedassets0.assets:4527:choices[1].choiceText","source_sha256":"bead1be3fa973b5005fb88838bd033f21160dbc6a13d004bd3f500de517a99a9","translation":"걱정하기"}
+{"id":"sharedassets0.assets:8343:dialogueText","source_sha256":"e18665a45e3de7f5509ee62e70af63c968a01b1d76ddfab169960e15621a2490","translation":"바로 그러려고 사람들이 술을 만든 거겠죠."}
+{"id":"sharedassets0.assets:2919:dialogueText","source_sha256":"403ee6569eb956b13bc7588fe170f79c91b34e4ef7b9e7cf9eff2812f66d8509","translation":"그럼 자주 이러세요? 몸에 안 좋을 수도 있는데요."}
+{"id":"sharedassets0.assets:2160:dialogueText","source_sha256":"72131b6eb4c2512829971cda772fbccf1b5766e0e2c005dce5ea5ce5df48e077","translation":"하, 그렇고말고요."}
+{"id":"sharedassets0.assets:4335:dialogueText","source_sha256":"86086a4dc7b29f97ecb0574c42d5915fbc41bb3c14a466da02c52426523d1508","translation":"브리짓이 잔을 들어 둘이 건배한다."}
+{"id":"sharedassets0.assets:9400:dialogueText","source_sha256":"48200148fbc0d7d58951416e9a462d8c90b5748d0abedd062260187f5abe9b8c","translation":"점점 에마랑 똑같은 소리 하네요."}
+{"id":"sharedassets0.assets:5114:dialogueText","source_sha256":"d60b2cd810b8717ff9714f2ef4b9c3ec7854ecfd04e69b2aa2a9a70621a344d0","translation":"에마요? 진짜요?"}
+{"id":"sharedassets0.assets:6203:dialogueText","source_sha256":"7ff5c01b7f45c3f570353e88a060e8f5d75262a674304ba2c62b2705fcc642bc","translation":"네, 진짜예요. 사람하고 안 어울릴 땐 그나마 조용한데, 그 밖에는 다들 뭘 잘못하나 싶어서 들볶거든요.<page>\n좀 열받아요."}
+{"id":"sharedassets0.assets:6203:choices[0].choiceText","source_sha256":"f559b17390c8ec5954ed66a176570d14646e888290ee739bf15d41ead2cfa8df","translation":"해고하라고 하기"}
+{"id":"sharedassets0.assets:6203:choices[1].choiceText","source_sha256":"69b8ef4d394287bde194adb0cde73314d40dd4225c569fb8bcdeb01b5501bbf3","translation":"에마가 맞다고 하기"}
+{"id":"sharedassets0.assets:10543:dialogueText","source_sha256":"9ab340ab0b74ae43d1bfdd0021dc988797c371c3e30a3d9fbf47a8e53051c716","translation":"그럼 그냥 잘라 버리면 어때요?"}
+{"id":"sharedassets0.assets:4322:dialogueText","source_sha256":"0132dd707bf4b28acbac29cc2dc2b728c4c26c4e6d9e26a3e3e5b09f4caf36eb","translation":"그래도 맞는 말이잖아요."}
+{"id":"sharedassets0.assets:2749:dialogueText","source_sha256":"4689cec6e1eba34b6c5baac86ae973d7dde21567c5bc3d877f426e4b68ed6362","translation":"제가 멍청하진 않으니까요. 지금까지 데리고 있던 직원 중 최고예요.<page>\n엄청 성가신 사람이지만 우리한테 프로젝트 참여 기회가 간 건 사실상 에마 덕분이죠."}
+{"id":"sharedassets0.assets:7945:dialogueText","source_sha256":"fe003b130a6fe2784b9a9b33a47b00abfb6ca891d57bf06c0f7f5040621f0a7a","translation":"그래도…<page>\n이 잘난 사람들이 내 인생을 어떻게 살라고 참견하는 건 좀 질려요."}
+{"id":"sharedassets0.assets:6494:dialogueText","source_sha256":"c2afca961e153874ca7326af98f35d3b5a90aca99d762e2b68e238f64fed26cd","translation":"브리짓이 너를 살짝 노려본다.<page>\n그동안 쌓아 올린 성과에도 불구하고 네가 거슬리는 건 확실하다."}
+{"id":"sharedassets0.assets:9892:dialogueText","source_sha256":"dedbb9561eac7c8867b873ba27337dbbce4a93c845147254fbafb6f87ca463e3","translation":"네, 알아요. 자기 인생이 있으신 분인데 제가 이래라저래라 하려는 건 아니에요.<page>\n그렇게 들리지 않을지도 모르지만 그냥 걱정돼서요.<page>\n에마도 그런 게 아닐까요."}

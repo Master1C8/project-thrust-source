@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:1266:dialogueText","source_sha256":"337b8ad7e0a613580eb476c6d45305630f97b0432014978daf979c8ad11b20b2","translation":"همم... حسنًا، أنت الخاسر يا عزيزي."}
+{"id":"sharedassets0.assets:2890:dialogueText","source_sha256":"d9cc30ce9a09a00ce167407391037ac112570a2aaae0a0cc583192af1400c2a2","translation":"ينادي زبون على طاولة مجاورة طالبًا نادلةً، فتنتبه سامر."}
+{"id":"sharedassets0.assets:2924:dialogueText","source_sha256":"721183c06d36b1e877804080edad7384c3b2fddef42aed5f16355d96e7adf6ba","translation":"في الواقع، نعمل على إنقاذ السكّان. هدفنا هو التهجين. "}
+{"id":"sharedassets0.assets:3732:dialogueText","source_sha256":"f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a","translation":"جميل، كنت بحاجة إلى استراحة. <page>\n...بالمناسبة، لم أرك هنا من قبل. هل أنت جديد في المدينة؟ "}
+{"id":"sharedassets0.assets:4199:dialogueText","source_sha256":"cb7d910f16810bb710bec594773b0a5312faa32d0b7b2a0f83fe4e884cb3c903","translation":"هاها، رائع!"}
+{"id":"sharedassets0.assets:4698:dialogueText","source_sha256":"b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0","translation":"ذاك المختبر، صحيح؟ تطبخون المخدّرات هناك أو ما شابه؟"}
+{"id":"sharedassets0.assets:4698:choices[0].choiceText","source_sha256":"3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b","translation":"أجب بجدّية"}
+{"id":"sharedassets0.assets:4698:choices[1].choiceText","source_sha256":"2099dd4a8e9f919c0eb782c7fd6340855b29ee0bcb1b7e34b3f97754c703978f","translation":"جارِ أسلوبها"}
+{"id":"sharedassets0.assets:4698:choices[2].choiceText","source_sha256":"64fcf5b25b5a7c8abbecde354e6ac3e4d7411196117676f3457c7c53a4508f8c","translation":"أكمل مزحتها"}
+{"id":"sharedassets0.assets:5500:dialogueText","source_sha256":"0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd","translation":"أمم... ماذا؟"}
+{"id":"sharedassets0.assets:6147:dialogueText","source_sha256":"e7e77be68af568f077dffcf562430a6ca831129a39c040cd8e190f4c5738fc7f","translation":"حقًّا؟<page>\nلأنك بدوت وحيدًا فقلت أجلس معك. "}
+{"id":"sharedassets0.assets:6147:choices[0].choiceText","source_sha256":"6febd5eb46610c907f254c79639eb83ea334fe140e17de644bfc3d9d8c8e38fa","translation":"ارفض جلوسها"}
+{"id":"sharedassets0.assets:6147:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"اقبل صحبتها"}
+{"id":"sharedassets0.assets:6194:dialogueText","source_sha256":"caafc26682c969746e8a81914dfc46fa2c999b87d2d5661f9bb271ef64bd9ee2","translation":"أجل. لكن في وقت فراغي سأتقمّص دور فرانكنشتاين بالتأكيد. "}
+{"id":"sharedassets0.assets:6398:dialogueText","source_sha256":"f8aa9a7beefd35aa07919066ce1cf9f49cbb892ff71210566fa44edc44b159d8","translation":"بل أهوالٌ بيولوجية يعجز عقلك عن تصوّرها. أو أمصال تنقذ السكّان، هذا وارد أيضًا."}
+{"id":"sharedassets0.assets:6659:dialogueText","source_sha256":"ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba","translation":"لا، أنا هنا منذ مدّة، لكنني بدأت العمل قرب هذا المكان للتوّ. في TGI. "}
+{"id":"sharedassets0.assets:6701:dialogueText","source_sha256":"3f438bc793b6ea6e285b054aa44c49c2f95297ed1ec04116bd7d7a50af997e9e","translation":"حقًّا؟ سمعت عن ذلك. إنه مشروع لمنع تناقص عدد السكّان أو شيء من هذا القبيل، صحيح؟ "}
+{"id":"sharedassets0.assets:7168:dialogueText","source_sha256":"863640b2c6745105663702fdfdc27206b0b0b540bf01d76dfc100fbd6039176b","translation":"هاه! حسنًا يا سيّد هايزنبرغ، أتمنّى أن تشتري هذا المطعم وتتّخذه واجهةً لأعمالك إذًا. أريد الخروج من هنا. "}
+{"id":"sharedassets0.assets:7450:dialogueText","source_sha256":"8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55","translation":"آه، لا أمانع."}
+{"id":"sharedassets0.assets:9642:dialogueText","source_sha256":"698d5d72d827dc477720d3e380599d352fbbdfb42486749e3613769b855221c2","translation":"<hide=summer>حسنًا، انتهت الاستراحة. شكرًا على الدردشة يا عزيزي."}
+{"id":"sharedassets0.assets:9745:dialogueText","source_sha256":"3eede57146cf577a148e5b0b236fd7121dbcd6fdc33ff8f64d428e411bddf8e9","translation":"أجل، النوع الأزرق. أنا الخطر. "}
+{"id":"sharedassets0.assets:10505:dialogueText","source_sha256":"0badbb1d593d84b9eae20cd69e17a7515993d3e8b3b7bca152b71ed4f67ed87e","translation":"<hide=summer><position=center,0><override=none>تتركك تكمل وجبتك."}

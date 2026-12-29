@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:1142:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"หืม?"}
+{"id":"sharedassets0.assets:3982:dialogueText","source_sha256":"04b44d3520ce2ae5156b9c05b7a4e0ebfa115a9e028d81d2f567e4fd0375826a","translation":"...เอ่อ... ผมเห็นว่าคุณดู..."}
+{"id":"sharedassets0.assets:5029:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"หืม?"}
+{"id":"sharedassets0.assets:6788:dialogueText","source_sha256":"0f98bf82781b71332d5243c170790f3faa57a1b3f166a4db4379f061af4e79bd","translation":"เดนาดูไม่สะทกสะท้านอะไร แค่สงสัยว่าคุณพูดถึงอะไรจนกระทั่งมองตามสายตาคุณ"}
+{"id":"sharedassets0.assets:2172:dialogueText","source_sha256":"7d3ad3b50c10806a562654fbc5e8ffce35337b94353453a4c8c72090f293f411","translation":"อ๋อ ใช่<page>\nฉันท้อง ฝีมือคุณทั้งนั้นแหละ"}
+{"id":"sharedassets0.assets:6777:dialogueText","source_sha256":"2c7e7b61b24f4d1dff99d0e2c48af4a198d2123eb596e7f760ad520742a68165","translation":"เธอกลอกตานิด ๆ ที่เห็นคุณจ้องตาค้าง"}
+{"id":"sharedassets0.assets:9153:dialogueText","source_sha256":"1a14c982a34d8a02ae3b47ab5c4b09013f65a4e86f53ed3dd4dc301ec0dce1e8","translation":"คุณเล่นอัดมาให้ซะขนาดนั้น จะไม่ท้องได้ยังไง<page>\nวันถัดมาฉันเดินแปลก ๆ ไปทั้งวัน"}
+{"id":"sharedassets0.assets:1403:dialogueText","source_sha256":"1ce20e2e6574e178e4b9eadf85c9cebc6cc628d68c02d15164ee08bedeb568f8","translation":"อ่า... ใช่ แต่... คือ... ทำไม เอ่อ ทำไมคุณถึงท้องแก่ขนาดนี้ได้ในเวลาแค่นี้ล่ะครับ?"}
+{"id":"sharedassets0.assets:5305:dialogueText","source_sha256":"b1a0799e2407d61788bd34d8f4077e9862c904c8d7650248bf32c6fe17c03c1d","translation":"หืม?<page>\nคุณไม่รู้เรื่องพวกเราเหรอ?<page>\nก็จริงที่ท้องแก่เร็วขนาดนี้ ต่อให้เป็นแอนโทรก็ยังถือว่าเร็ว แต่ฉันว่าเซรุ่มน่าจะมีส่วนด้วย<page>\nมองในแง่ดี ฉันก็ไม่ต้องปวดหลังนาน"}
+{"id":"sharedassets0.assets:10784:dialogueText","source_sha256":"195b4c9f8cd8d066013a99f94fa869e3539dc16ec79e18ea9ff3a8522948a568","translation":"เธอลูบท้องเบา ๆ ด้วยความทะนุถนอม มืออีกข้างประคองหลังขณะยืดตัวให้ตรงขึ้นนิดหนึ่ง"}
+{"id":"sharedassets0.assets:5040:dialogueText","source_sha256":"c9368b9d8b689f8c776d912d012dafe4d932ea7c8aaea8710f4e68655a4cfe44","translation":"เอาเถอะ..."}
+{"id":"sharedassets0.assets:4977:dialogueText","source_sha256":"0869efb4fa1bb04efdc32a67e1ec1ab90ac3fef9b3bb1137dde22f9bb0898d04","translation":"หวัดดี (you)"}
+{"id":"sharedassets0.assets:10161:choices[0].choiceText","source_sha256":"ce786ad1e3f5dbed710a6bf4f6d65f09f1eedf2cce13ed8b6ede06bbb49a15ee","translation":"แค่แวะมาทัก"}
+{"id":"sharedassets0.assets:10161:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"คุยเรื่องจุดเฝ้าเวร"}
+{"id":"sharedassets0.assets:10161:choices[2].choiceText","source_sha256":"0cbc9ba91da2e3ec5d77907a952a4ed0e7a796a9c0403c6757d0e187ab2787db","translation":"ชวนมาสนุกกัน"}
+{"id":"sharedassets0.assets:10161:choices[3].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"ให้ดอกไม้"}
+{"id":"sharedassets0.assets:10161:choices[4].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"ให้คุกกี้"}
+{"id":"sharedassets0.assets:10161:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"ให้เทียน"}
+{"id":"sharedassets0.assets:10161:dialogueText","source_sha256":"b86971f0953fc58f284a1453f287604a370d5c302a24628a3ce18ddd5be1c40a","translation":"เป็นไงบ้าง?"}
+{"id":"sharedassets0.assets:6789:dialogueText","source_sha256":"baf2520fbaf99a3ac5c4078fac17dd7b3ff47ae61aed2c2de964f81ab83806b4","translation":"ฟังดูน่าสนุก แต่ตอนนี้ขอผ่านก่อนนะ<page>\nรอเจ้าตัวเล็กคลอดก่อนแล้วค่อยว่ากัน"}
+{"id":"sharedassets0.assets:8922:dialogueText","source_sha256":"c7a605370a28ce854d63c3c73617838a67303f44a75941c9dd8a715ff47dabd2","translation":"อ้อ ก็ลองถามดูไม่เสียหายใช่ไหมครับ?"}
+{"id":"sharedassets0.assets:4177:dialogueText","source_sha256":"c2ff9b638448155d90632c0eec16a30077894ecdc44bdd5630f583c023ed2bb3","translation":"หึ ก็จริง...<page>\nอย่าไปหาเรื่องใส่ตัวนะ (you)"}
+{"id":"sharedassets0.assets:6946:dialogueText","source_sha256":"9ddb62c79a41de3be59bc402c4d67c32f47a98a494fff80ebb87daa2c90b4d04","translation":"ไม่รับปากนะครับ"}

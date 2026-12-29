@@ -1,0 +1,19 @@
+{"id": "sharedassets0.assets:8145:dialogueText", "source_sha256": "8b5e5f51a8950834481ae8443524374c4fa10bd5edcbf4dafe9145e2e87d0eb0", "translation": "<position=center><ov=none><outfit=none><show=bridgette><emotion=standing>Привіт, ше- <i>ого</i>.<page>\nТи…"}
+{"id": "sharedassets0.assets:5853:dialogueText", "source_sha256": "ccffee499f9c15fa1f25d5c8fac0533e0dfff0508731ecdb97ecd47cdd0c6c24", "translation": "Бріджетт тихенько сміється, помітивши, що ти задивився на її живіт."}
+{"id": "sharedassets0.assets:7815:dialogueText", "source_sha256": "4cf7b653da282f12eccd0d45879d8d7208439590540285e8c9d4a4ad02bf836c", "translation": "Так, уже добре видно, що я вагітна.<page>\n…і я дуже щаслива.<page>\nХоча, мабуть, схожа на дирижабль."}
+{"id": "sharedassets0.assets:7114:dialogueText", "source_sha256": "9ded272c1e950efaf0fb46efb8c94cc583bc4c7954e59adb4c93584662eeb1b0", "translation": "Ти прекрасна. "}
+{"id": "sharedassets0.assets:10581:dialogueText", "source_sha256": "805e7ece3ed24591c4085e87f7bea58fa92c319e39131ffc02530b32839b96d9", "translation": "<emotion=worry>(you)…<page>\n<emotion=talking>Ну й залицяльник!<page>\nХай там як… здається, ти зайшов із якоюсь справою…"}
+{"id": "sharedassets0.assets:3157:dialogueText", "source_sha256": "68dda99d75c895ad233acb7df2865d5eba7a9f94ae60817cf5794c3739929d38", "translation": "<position=center><ov=none><outfit=none><show=bridgette><emotion=standing>Привіт, шефине."}
+{"id": "sharedassets0.assets:1272:dialogueText", "source_sha256": "60a7090556900cde60b49cc7e0a58d0a18107263c699d5140c7ff8a88ff9d96d", "translation": "О, (you)! "}
+{"id": "sharedassets0.assets:7380:dialogueText", "source_sha256": "4d35ea21b30d114140bb2b6bbefc7d60c9d1f7be18e78b05201c79ecfc5f84f1", "translation": "Чим можу допомогти?"}
+{"id": "sharedassets0.assets:7380:choices[0].choiceText", "source_sha256": "4a1cd3c744efdca95b4c9c32bbbbb5007e76d880acf43bc42b1d41b0057dcc35", "translation": "Просто зайшов"}
+{"id": "sharedassets0.assets:7380:choices[1].choiceText", "source_sha256": "cee21f07742d9ee3bd114cf26597ad49f930da732d123fc7b987eb1f0c4ee162", "translation": "Питання щодо роботи"}
+{"id": "sharedassets0.assets:7380:choices[2].choiceText", "source_sha256": "4b18fa3ed2f2b3d2034f64ca52ed6b4b28034129e9f0ade1968c0a045b95cb57", "translation": "Щодо запрошення поїсти"}
+{"id": "sharedassets0.assets:7380:choices[3].choiceText", "source_sha256": "0292d3af0e0ab628edfe8315867b0b621da94f93d248f9565acd6301f467ce3f", "translation": "Провести час разом"}
+{"id": "sharedassets0.assets:7380:choices[4].choiceText", "source_sha256": "7f9599064c1eb95137c1bbf1e13821945f7348205afed1e86df9e04276ce4290", "translation": "Де була Бріджетт"}
+{"id": "sharedassets0.assets:7380:choices[5].choiceText", "source_sha256": "3a9f938a9fb4dd90d3f8c6431bc0600befd5857b6d4130a806ff08f9bed16a13", "translation": "Де Емма"}
+{"id": "sharedassets0.assets:7380:choices[6].choiceText", "source_sha256": "f73f1665eb940dc0dca15ac5f9302b987e7dea07685254a74099c97539b4d4ff", "translation": "Щодо запрошення випити"}
+{"id": "sharedassets0.assets:7380:choices[7].choiceText", "source_sha256": "1d56d489552a54a6a44c2e6c9439a0560413d7e7b39e136d83295007ca040c7f", "translation": "Участь у Проєкті"}
+{"id": "sharedassets0.assets:7380:choices[8].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "Подарувати квіти"}
+{"id": "sharedassets0.assets:7380:choices[9].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "Подарувати печиво"}
+{"id": "sharedassets0.assets:7380:choices[10].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "Подарувати свічки"}

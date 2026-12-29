@@ -1,0 +1,20 @@
+{"id":"resources.assets:2452:dialogueText","source_sha256":"fa5c250383f00b1db191a58b955524f56876308baf4100022be9172e9d54c5e7","translation":"تبّاً يا صاح، كلّ هالكمية!<page>\nكنت تخزّنه ولا إيش؟"}
+{"id":"resources.assets:2454:dialogueText","source_sha256":"2957d2757dd52493a13a0e111dc5ec7c1a0250e0f6c0fa0bd030d1d14f721a6e","translation":"تركّز على طلبها وتتحرّك معها حتى تفرغ، فيندفع منيّك إلى الخارج من موضع اتّصالكما."}
+{"id":"resources.assets:2460:dialogueText","source_sha256":"7470b389c486d3feb6a6cc13348f2bc9d5e3128410cd6f12e9301db5643ff641","translation":"تنفجر داخل سامر فتنتفخ بطنها من غزارة ما تقذف، فيما تمسك بها بقوّة.<page>\nتئنّ سامر من الصدمة والذهول. يخالجك قلق من أن تكون تؤلمها، لكنّ حركات وركيها وهي تستحثّ المزيد منك تبدّد ذلك القلق."}
+{"id":"resources.assets:2477:dialogueText","source_sha256":"824ddfaf1e285656b0295411877435f5eff7d8fa000f0b36527b4babb959b549","translation":"مو قصدك تضاجعني في كهف بحريّ، صح؟"}
+{"id":"resources.assets:2483:dialogueText","source_sha256":"84e1609371c6fff29920fd7749b2aac37dd1b16ab7d7d29a1462c4bee7045366","translation":"أعرف شيئاً يمكننا فعله لكي... نقضي الوقت."}
+{"id":"resources.assets:2494:dialogueText","source_sha256":"eaaef4d983cfc3bc36ba27c358ceba88ee268bde236cdd2dfd7ffaf81f904873","translation":"آخ... لا عليك، بس، آه-... طلّعه كلّه."}
+{"id":"resources.assets:2548:dialogueText","source_sha256":"78aa9fcc54871eaeb49e542d7bafe15821de05ed755571ed5d06f602edb8af58","translation":"خلّنا نشوف وش عندك."}
+{"id":"resources.assets:2557:dialogueText","source_sha256":"218dc6480622f40e7c98723c8be8a3b8a8fa0beab86d6363eea0050556f0ace7","translation":"ترتدي الجزء العلويّ أيضاً فتجاريها وترتدي سروال سباحتك وتجلس إلى جانبها. تسترخيان لتلتقطا أنفاسكما بعد هذا اللقاء المثير. "}
+{"id":"resources.assets:2588:dialogueText","source_sha256":"941f3a1b2deac89f58dd439618bdc88872aa359fea658e3df1e77cdfa2011b5b","translation":"<settime=19>بعد وقت، تتيقّنان أن المدّ لا بدّ أن يكون قد انحسر."}
+{"id":"resources.assets:2597:dialogueText","source_sha256":"03fa225ebabe596ed5ac1da2c8bc1b886c97d3dd6d18b9a18b78775dc3918f19","translation":"هذا بالضبط ما أقصده."}
+{"id":"resources.assets:2602:dialogueText","source_sha256":"124da94d433a1bc5e965e7792ac57c2c5e793c5a271b0d58212fe2407dbfcc0f","translation":"هه... شكراً."}
+{"id":"resources.assets:2631:dialogueText","source_sha256":"eb9cf4c4846041117cccd8f8855396e7b50e72fd1b862c9f4c1adf83be9be9c3","translation":"آه... تبّاً... هاه؟ أخزّنه؟"}
+{"id":"resources.assets:2643:dialogueText","source_sha256":"570cc9a47f773d04d8bb5ea186062b05a214f639759d489c5bf0e5d164872e35","translation":"من الواضح أنها تبالغ في التمثيل وتسخر، تاركةً لك زمام المبادرة."}
+{"id":"resources.assets:2643:choices[0].choiceText","source_sha256":"0cf656dc4ef41e7af03e67eadf344664fb4ec94924d94777d76f7a60cfccebf8","translation":"اقترح المضاجعة"}
+{"id":"resources.assets:2643:choices[1].choiceText","source_sha256":"ced89368422af36e9182143dd00715e0b67770c28865b00a14de92de5c023811","translation":"ارفض المضاجعة"}
+{"id":"resources.assets:3145:dialogueText","source_sha256":"97d1a7c68de560bf674cb3e9c3e779482175b8080be8145f10d50c6bf595a8e5","translation":"أفهم ما ترمين إليه، لكن... آه... لست في مزاج مناسب.<page>\nربما في وقت آخر؟"}
+{"id":"resources.assets:3178:dialogueText","source_sha256":"f32c80d9427027e87364f4d9b35b02306950019467a278a8cef157d67d3ac389","translation":"آآه، أنا طفشانة <i>موووت</i>!"}
+{"id":"resources.assets:3273:dialogueText","source_sha256":"7f9f4f218edf66f044faed8c0e5dbae8ec54670a13eff0ebe775967ac9193525","translation":"آه، تبّاً، إيه يا صاح.<page>\nأحبّ خصيتيك على فكرة، ضخمتان بشكل رهيب."}
+{"id":"resources.assets:3288:dialogueText","source_sha256":"55e3ebb0dccaf9178afd931cc045f3d0975bca33d3284c186d19723339548190","translation":"تندفع أعمق، فيدفعك الإحساس ببلوغ أقصاها إلى تجاوز ذروتك."}
+{"id":"resources.assets:3296:dialogueText","source_sha256":"4c21a3a91390ddf242a40c8bcf7581dd32254526e7e731cc5483e59c37b6339c","translation":"<music=none,2>تبتعد عنك بعد أن تفرغ وتتنهد بارتياح، ثم تلتقط الجزء السفليّ من لباس سباحتها وترتديه بينما لا يزال شيء من منيّك ينساب منها."}

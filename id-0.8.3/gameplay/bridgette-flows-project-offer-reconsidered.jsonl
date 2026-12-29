@@ -1,0 +1,14 @@
+{"id":"sharedassets0.assets:3460:dialogueText","source_sha256":"078496665cdb46b9e4694066a259c681837b66f30c7dcc80884f8e6a514b70ed","translation":"Aku mau tanya soal ikut program itu."}
+{"id":"sharedassets0.assets:2036:dialogueText","source_sha256":"2a69cbda69b1a16aace7039d2466eccd5132086e9b3373ee126e7d42637fe8f2","translation":"Oh, kamu berubah pikiran?<page>\nMelony bakal sangat menghargainya kalau kamu mau ikut."}
+{"id":"sharedassets0.assets:2036:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Iya"}
+{"id":"sharedassets0.assets:2036:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nggak"}
+{"id":"sharedassets0.assets:9194:dialogueText","source_sha256":"c4929ceea8f91905cfda7db6f55ff092368617f2f61252f2097be97a2a5faafb","translation":"Aku udah pikir-pikir dan aku mau ikut program bareng Melony."}
+{"id":"sharedassets0.assets:2541:dialogueText","source_sha256":"3765ea16037b1bc3a463f8fe8b02e133ab6d3eb72d7cb4748dacec664684bc1f","translation":"Bagus!"}
+{"id":"sharedassets0.assets:1436:dialogueText","source_sha256":"2fb37da893b23f2bb7692e815b2e61e02b1aa2708922c8e353c2f4b7217faeac","translation":"Ah, pas sekali."}
+{"id":"sharedassets0.assets:1370:dialogueText","source_sha256":"5f725a0c9f7f321287e78ec1d23b3a2278d3c8b163676ad0936dc85b7c86453f","translation":"Ruangannya udah siap. Kamu mau mulai sekarang?"}
+{"id":"sharedassets0.assets:1370:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Iya"}
+{"id":"sharedassets0.assets:1370:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nggak"}
+{"id":"sharedassets0.assets:1309:dialogueText","source_sha256":"65d4fc72cb632404b08ec72a7211034ef8131bb83b068fdb38c94448f6c3d712","translation":"Ah, nggak...<page>\nMungkin kalau orangnya lain?"}
+{"id":"sharedassets0.assets:3475:dialogueText","source_sha256":"5291cfcc96d469ede7470d17ace4fd06a36f71f1974b106f7111ccd8694893d6","translation":"Mungkin ada calon lain selain Melony, tapi dia yang paling cocok jadi subjek pertama.<page>\nKita bisa coba menunggu, tapi kayaknya belum akan ada peserta lain yang memenuhi syarat dalam waktu dekat.<page>\nApa itu mengubah keputusanmu?"}
+{"id":"sharedassets0.assets:3475:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Iya"}
+{"id":"sharedassets0.assets:3475:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nggak"}

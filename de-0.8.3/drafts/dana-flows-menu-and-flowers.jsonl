@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:4977:dialogueText","source_sha256":"0869efb4fa1bb04efdc32a67e1ec1ab90ac3fef9b3bb1137dde22f9bb0898d04","translation":"Hey, (you)."}
+{"id":"sharedassets0.assets:10161:choices[0].choiceText","source_sha256":"ce786ad1e3f5dbed710a6bf4f6d65f09f1eedf2cce13ed8b6ede06bbb49a15ee","translation":"Hallo sagen"}
+{"id":"sharedassets0.assets:10161:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Über deinen Posten"}
+{"id":"sharedassets0.assets:10161:choices[2].choiceText","source_sha256":"0cbc9ba91da2e3ec5d77907a952a4ed0e7a796a9c0403c6757d0e187ab2787db","translation":"Rummachen"}
+{"id":"sharedassets0.assets:10161:choices[3].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Blumen schenken"}
+{"id":"sharedassets0.assets:10161:choices[4].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Kekse schenken"}
+{"id":"sharedassets0.assets:10161:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Kerzen schenken"}
+{"id":"sharedassets0.assets:10161:dialogueText","source_sha256":"b86971f0953fc58f284a1453f287604a370d5c302a24628a3ce18ddd5be1c40a","translation":"Wie läuft’s?"}
+{"id":"sharedassets0.assets:6789:dialogueText","source_sha256":"baf2520fbaf99a3ac5c4078fac17dd7b3ff47ae61aed2c2de964f81ab83806b4","translation":"Klingt gut, aber jetzt muss ich passen.<page>\nVielleicht, wenn das Kleine da ist."}
+{"id":"sharedassets0.assets:8922:dialogueText","source_sha256":"c7a605370a28ce854d63c3c73617838a67303f44a75941c9dd8a715ff47dabd2","translation":"Na ja, einen Versuch war’s wert, oder?"}
+{"id":"sharedassets0.assets:4177:dialogueText","source_sha256":"c2ff9b638448155d90632c0eec16a30077894ecdc44bdd5630f583c023ed2bb3","translation":"Heh, klar ...<page>\nHalt dich von Ärger fern, (you)."}
+{"id":"sharedassets0.assets:6946:dialogueText","source_sha256":"9ddb62c79a41de3be59bc402c4d67c32f47a98a494fff80ebb87daa2c90b4d04","translation":"Ich verspreche nichts."}
+{"id":"sharedassets0.assets:6346:choices[0].choiceText","source_sha256":"7b588d45ef6a7dfe0c90346dacf9b95c4556c8775eb816c8ab245ac212881c7a","translation":"Sich reiten lassen"}
+{"id":"sharedassets0.assets:6346:choices[1].choiceText","source_sha256":"0cbdff0adf9aa9ba74dd4324c41e9eb8d28cbe534b662e29bc77be2cced8fd06","translation":"Nur mit den Händen"}
+{"id":"sharedassets0.assets:6346:dialogueText","source_sha256":"76ef17a70a2c736449580dce4d9429b54f7b7650fea71cc041fe4114de23ad18","translation":"Oder wir gehen vielleicht ... in dein Schlafzimmer und ich reite dich wieder?"}
+{"id":"sharedassets0.assets:6815:dialogueText","source_sha256":"dc70a9b57c05afee820fdb2a406cef5eb6a117d104017f97244cba5dfb969fd2","translation":"Ich glaube, ein bisschen „Fummeln“ ist genau das, was ich brauche."}
+{"id":"sharedassets0.assets:5360:dialogueText","source_sha256":"c0e632d4e5e838873f992fc26eec2a2656cd6204354df8d438c5f2db04c392c5","translation":"Das Zweite. Ganz klar das Zweite."}
+{"id":"sharedassets0.assets:5797:dialogueText","source_sha256":"e898c2d82ef4041e21fe1bad0b3388b1ed0a42bb2cd8b5210fdf606cac7d6f1e","translation":"Hm, okay."}
+{"id":"sharedassets0.assets:6264:dialogueText","source_sha256":"b2c7670c3434f06eda5aeca2809b4c423d547569906df5735499d2e5eb9d75be","translation":"Ha! Rein da, du Dussel."}
+{"id":"sharedassets0.assets:6304:dialogueText","source_sha256":"2157f4db80d2d8d96a343c59ad01b3b346fd0509a2e5f095aa5f8cd8f4804af4","translation":"Sie schiebt dich vorwärts, als ihr euch auf den Weg ins Schlafzimmer macht. Sie will ganz offensichtlich da weitermachen, wo ihr beim letzten Mal aufgehört habt."}
+{"id":"sharedassets0.assets:3292:dialogueText","source_sha256":"81f918dc99b575fb009117947f32b90a9e5b5279027f1292ec5bcf319fb25896","translation":"Ganz gut ... ich hab, äh, was für dich."}
+{"id":"sharedassets0.assets:6809:dialogueText","source_sha256":"413c1c9a0cd57900817af578e8adccf176d23eaef217b52bf39f361c15ffdff6","translation":"Nicht noch ein Problem, hoffe ich?"}
+{"id":"sharedassets0.assets:8265:dialogueText","source_sha256":"93e619353e49a5dd3abe7ccb8a23c5c145d93c8818a75538c75846c8a4803e83","translation":"Du hältst ihr die Blumen hin, und sie weicht ein Stück zurück."}
+{"id":"sharedassets0.assets:6610:dialogueText","source_sha256":"cbe6d26e8dc6b891420c15cb8a24f1e6e4d4cca328cc92219db4c3639e3588e8","translation":"<i>Uff</i> ... äh, die riechen ... <i>ganz schön stark.</i>"}
+{"id":"sharedassets0.assets:5173:dialogueText","source_sha256":"719adf0030966ca2f7132fd6c034dec302da2b1aa62a07446449301ee330f80f","translation":"Hm? Sie ... gefallen dir nicht?"}
+{"id":"sharedassets0.assets:5301:dialogueText","source_sha256":"f70f2a7544555816dcf4a26d16f30df17b6ea592ccfe0d5327093b5fd2671dd8","translation":"Doch, doch. Ich hab nur ... eine ziemlich empfindliche Nase.<page>\nSchenk sie lieber jemand anderem."}
+{"id":"sharedassets0.assets:10445:dialogueText","source_sha256":"b6217228ca4315d901f6c44782f99cb1e8e3f73de47e48454ebdeaf23cff1496","translation":"Ah, okay ..."}
+{"id":"sharedassets0.assets:1846:dialogueText","source_sha256":"4bc1d2ea1bfad7242d76679f92ed0949ccde47b470c8c9dfbfe1ad41668a73c2","translation":"Hey, lass den Kopf nicht hängen. Sind doch nur Blumen."}

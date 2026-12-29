@@ -1,0 +1,26 @@
+{"id":"sharedassets0.assets:9043:dialogueText","source_sha256":"b75eb328e26a018a71b51316cb15f7544f46e9a39427bd8f6b21cc68721da9a2","translation":"<position=left><music=smoothlovin>公寓里飘着诱人的饭菜香，隐隐还夹着一丝丁香花的味道。<page>\n"}
+{"id":"sharedassets0.assets:2100:dialogueText","source_sha256":"620e368ddb08eb83c272afbf3be32d03ac74543a54fda38f94a5f9d2f364aca9","translation":"<position=right>两股香气混在一起，你一时闻不出做的是什么菜。不过，反正很快就知道了。<page>\n"}
+{"id":"sharedassets0.assets:9549:dialogueText","source_sha256":"4be489a5c191f1722668fe5bc156be110479779c2345f3853f6328b422f642d7","translation":"<show=lilly><show=gigi>母女俩都在，餐桌上正好摆了三副餐具。"}
+{"id":"sharedassets0.assets:5039:dialogueText","source_sha256":"261668425856c2157f2f3fea5679503eae8237eaffc31faa4ec6b5aed66dc02c","translation":"欢迎，(you)！"}
+{"id":"sharedassets0.assets:1380:dialogueText","source_sha256":"e3c67871f335c950e00f23b0ba8f421b7f76967f8897cfccd0b89dcd46452ef6","translation":"<emotion=standing>……"}
+{"id":"sharedassets0.assets:8229:dialogueText","source_sha256":"b840d157028be764c1a66e3c88209c46c9d2fb9628a92ae32b74d804fd5eb865","translation":"莉莉低着头在手机上划来划去。离得有点远，你看不清她在看什么，也没打算偷瞄。"}
+{"id":"sharedassets0.assets:6480:dialogueText","source_sha256":"cc92a755d1d496322dd6d8638ed67e19ee9be33465a094273f2c6daf77173dc5","translation":"莉莉，好好跟客人打个招呼！"}
+{"id":"sharedassets0.assets:2916:dialogueText","source_sha256":"ba2b5437befb2b6d99b3068a34ac6faa36d93fe10722dc8b136c4469bcba07cd","translation":"哦，呃，你好？"}
+{"id":"sharedassets0.assets:3867:dialogueText","source_sha256":"b0f6a035d967156765337599328ba5bf8a7bd01eec9b50128826cf7dd3c196fb","translation":"吉吉有些不高兴，但还是压住了火气，把注意力转回你身上。"}
+{"id":"sharedassets0.assets:8339:choices[0].choiceText","source_sha256":"37657fda24480dadac7668eb44b5eac5fcca73ee36ecc55dc64c802c18bf4416","translation":"不介意"}
+{"id":"sharedassets0.assets:8339:choices[1].choiceText","source_sha256":"8d68845f7d507807c7b1651ee6ca5c748cdb909d1ccf3e9a0b87da859ddd648f","translation":"有点不安"}
+{"id":"sharedassets0.assets:8339:choices[2].choiceText","source_sha256":"3fd57fb1efa3b52aba62fd0413801c260d9e311f8507555848fc500044f64dd8","translation":"难以接受"}
+{"id":"sharedassets0.assets:8339:dialogueText","source_sha256":"f037db99ce5cbd4a57ef0e9346d6857c8aefff41f72239b92f5b45e47f79219c","translation":"希望你别介意，我做了道可能有点争议的菜。<page>\n<ov=shocked, lily><i>真</i>烤鸭。"}
+{"id":"sharedassets0.assets:4851:dialogueText","source_sha256":"f96313288ff2b76cf68611f56e3b513feb8000e3847943ade78e018e946e3e82","translation":"哦，没关系。<page>\n我想应该是用人道的方式取得的吧？"}
+{"id":"sharedassets0.assets:8057:dialogueText","source_sha256":"856adc6dca1d5146224d9a83d4baf8bbd5b91455cccdac308a4e19727b38e420","translation":"哦，呃……这……<i>合法吗？</i>"}
+{"id":"sharedassets0.assets:5791:dialogueText","source_sha256":"763c5098372c9ea1a9f77994c4655c88b5a7c1a3fff3be9b194e74493fa930e9","translation":"<music=none>等等，你说什么？ <page>\n拜托，告诉我你在开玩笑。"}
+{"id":"sharedassets0.assets:8362:dialogueText","source_sha256":"ff52acbb4e3b79b6a72bea828024990a0fa2114f938cbfdf48c4e078dbd075b9","translation":"合法啊！ <page>\n这附近有个野生动物种群管理中心，他们需要削减数量的时候就会——<autoadvance>"}
+{"id":"sharedassets0.assets:9190:dialogueText","source_sha256":"4e06893501581c1f803bb92807b99b6d22a9ff489c160c6151cd1e270664497a","translation":"莉莉似乎也被她妈的话惊到了，你的反应同样出乎她的意料。"}
+{"id":"sharedassets0.assets:9071:dialogueText","source_sha256":"e3762f5da860dbab05f2a08cadf6155ae43bace47a162a79edb84f394f9c465d","translation":"莉莉起身要回自己房里。"}
+{"id":"sharedassets0.assets:7797:dialogueText","source_sha256":"c4b905b8b088b283d95c0895ad23025bbd34f20d9ac2050b8dad2d60d08f41ba","translation":"<ov=annoyed><music=none><i>我一点都不饿。</i>"}
+{"id":"sharedassets0.assets:1852:dialogueText","source_sha256":"048f297e331a60752b098c03a7c696c992e7504f3b0107ae4bd0171559d65cdb","translation":"莉莉！别没礼貌！他是客人，我们得照顾他和他族人的饮食习惯！"}
+{"id":"sharedassets0.assets:1562:dialogueText","source_sha256":"7bc7ab7943b3376d75e0f94d8b06fa93f4d77345acdc283a825d29ab8fedbaf6","translation":"我才不吃那个。你知道我有多介意。"}
+{"id":"sharedassets0.assets:2155:dialogueText","source_sha256":"37351ce85f27e1695087956579fe9af9e707d4143b3ad7aacab3d092b4f07448","translation":"<hide=lilly>莉莉气冲冲地走了。"}
+{"id":"sharedassets0.assets:5141:dialogueText","source_sha256":"2965e9ccf70a30e824cb441961902ab7b50ed952e47a77103d7e50fac2f8db17","translation":"<ov=annoyed>妈，你<i>搞什么鬼啊？</i>"}
+{"id":"sharedassets0.assets:3878:dialogueText","source_sha256":"a90c5d4ee4e1bce780ee6666f57391c9cba76a1f48c35ad0855804c9cfd9f766","translation":"怎么了？来源合乎伦理啊！<page>\n亲爱的，我们是食肉的，就得吃这种东西。<page>\n而且，(you)，我还以为你也能接受呢。人类不是吃肉的吗？"}
+{"id":"sharedassets0.assets:1324:dialogueText","source_sha256":"9fa6d9cd807b8876a9ce51111e1cd98722d2aeccc49f087f6183af41916ae1b7","translation":"是吃肉，或者说以前吃，可我们很多人现在只吃设备里培养出来的那种……从来就没活过的肉。<page>\n很多人看到真肉会很不自在。"}

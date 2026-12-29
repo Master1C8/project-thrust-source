@@ -1,0 +1,25 @@
+{"id": "sharedassets0.assets:10024:dialogueText", "source_sha256": "0bb81a830d190046f3e1ccb40fdec006e3f3b4f3c01b933cf3003cd1679b3ed0", "translation": "Не може бути! <i>Ви</i> — запліднювач?"}
+{"id": "sharedassets0.assets:8844:dialogueText", "source_sha256": "5fa9665f7f9d2145a6cf5f2decdd5c6cacd895d642751510056ad98bbb223ad6", "translation": "Здається, це називається «піддослідний». Ця галузь науки ще зовсім молода...<page>\nАле вже підтвердили... Дитина практично така сама, як мати.<page>\nТож я можу мати дітей із ким завгодно, за рідкісним винятком...<page>\n<i>Із Саммер теж</i>, якщо <i>вона</i> цього захоче."}
+{"id": "sharedassets0.assets:2659:dialogueText", "source_sha256": "39aa13809dfab167cad53a7a0a1bdbcdabf9ae547c0b4c376f07cf0a245e3ad3", "translation": "Вона на мить відводить погляд, задумливо торкається підборіддя й раптом розслабляється."}
+{"id": "sharedassets0.assets:7568:dialogueText", "source_sha256": "18ba35b3a81b36935003cdb692df9c1ec8d43bb7da2823062bc256e9b21f9561", "translation": "Така сама, як мати... кажете?<page>\nЩо ж, це неважливо."}
+{"id": "sharedassets0.assets:9834:dialogueText", "source_sha256": "82762c5c200be41b4808480a7885b60df127aa161ec0d648ec42a02e352418ba", "translation": "Га? Але ж я думав, ви не хочете, щоб вона мала-<autoadvance>"}
+{"id": "sharedassets0.assets:6635:dialogueText", "source_sha256": "67f9b749f5c9fb79d38708f8e8e87bc4de4fe91e12881d8ffdf873cab15616c4", "translation": "<music=none><i>Ви припините зустрічатися з моєю донькою.</i><page>\n<i>Ви скажете їй, що втратили до неї інтерес.</i><page>\n<i>Ви зрозуміли?</i>"}
+{"id": "sharedassets0.assets:6635:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:6635:choices[1].choiceText", "source_sha256": "1b630425929f6a69c1cba09f5a3d7097a78b5cfd7459a11753ccd7cf3d3f583b", "translation": "Спитати, що вона робить"}
+{"id": "sharedassets0.assets:6635:choices[2].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:10593:dialogueText", "source_sha256": "38ec81d26c4beaa09e5815e7ce64d900edbfe8d0232be59161b66dd902730aca", "translation": "Е-е... Я розумію, що ви не хочете, щоб у неї були діти, але ж..."}
+{"id": "sharedassets0.assets:5716:dialogueText", "source_sha256": "51a195e4f20a63a93615826bed9a5e91c43c8d87e2e6b9fe223bd85833001e04", "translation": "Вона нахиляється вперед і дивиться тобі просто в очі. Її очі наче іскряться."}
+{"id": "sharedassets0.assets:4462:dialogueText", "source_sha256": "4b26c92279d38336b567e1d795909feeca7983a320184fc3b348f313267a4a26", "translation": "<i>Ви зрозуміли?</i>"}
+{"id": "sharedassets0.assets:8008:dialogueText", "source_sha256": "5394012f1ac72fd0e9eaff1d0a878d004c59d701b75f9f85d4e0547e7262511a", "translation": "...<page>\nЦе якийсь розіграш?"}
+{"id": "sharedassets0.assets:8659:dialogueText", "source_sha256": "14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037", "translation": "Ви..."}
+{"id": "sharedassets0.assets:3409:dialogueText", "source_sha256": "acd70c2b52c50ac83003fd46d99be54f304b7ce96f2e451aa93d510939b773cf", "translation": "Вона люто дивиться на тебе."}
+{"id": "sharedassets0.assets:7079:dialogueText", "source_sha256": "876e2821bd6e95bdfbefcf666fcb7f6437668114351892e8257e9585501de3c5", "translation": "На вас це не діє, так?"}
+{"id": "sharedassets0.assets:7026:dialogueText", "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e", "translation": "Га?"}
+{"id": "sharedassets0.assets:4853:dialogueText", "source_sha256": "620d868f9cf957e1691db869e94727ab59ffb935840dfe8d4cb09e62384d9a62", "translation": "Дістаньте телефон і розблокуйте його."}
+{"id": "sharedassets0.assets:4853:choices[0].choiceText", "source_sha256": "bd00fc929b46fd2dc668931da026c5b98e82ac47417262a039173b43ddcd1133", "translation": "Зробити, як вона каже"}
+{"id": "sharedassets0.assets:4853:choices[1].choiceText", "source_sha256": "2631349bff4daf19b287ab6001f42bd858f85fd7869e9731bd12cc19893e6a3a", "translation": "Відмовитися"}
+{"id": "sharedassets0.assets:4578:dialogueText", "source_sha256": "f07eeeffcd2f22f9d5805b92f03eb07776666b94d665c1982d5a180325c8c04b", "translation": "Е-е... гаразд?<page>\nЦе якийсь фокус?"}
+{"id": "sharedassets0.assets:8358:dialogueText", "source_sha256": "d69371a70021fb96e5e20a44707ead0bce0ba4e95fe4b3e6e1d726318022243c", "translation": "Ти дістаєш телефон, але поки його не розблоковуєш."}
+{"id": "sharedassets0.assets:10531:dialogueText", "source_sha256": "b8e70b853e6a455d0b352f5878e72614da733781176078a552f2cae0d65c4732", "translation": "Її погляд м’якшає, і на обличчі проступає цікавість."}
+{"id": "sharedassets0.assets:9321:dialogueText", "source_sha256": "a8e629df999c7ced0b97a54a48f01aa7d7f0d06d55362b098ebbbdb8707c6156", "translation": "На вас <i>справді</i> не діє."}
+{"id": "sharedassets0.assets:1507:dialogueText", "source_sha256": "324c358d82ac7dfbc14d172ebf74befe1ff026540dcb6e0ebb03acd3d990ba9b", "translation": "Ви намагалися мене загіпнотизувати?"}

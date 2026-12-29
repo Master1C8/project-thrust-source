@@ -1,0 +1,25 @@
+{"id":"sharedassets0.assets:4173:dialogueText","source_sha256":"a65aa254b5dec388983c74bd2b7a7aaf89a86d85dc7d229e153ed16d1534362a","translation":"알겠어요… 고마워요."}
+{"id":"sharedassets0.assets:7904:dialogueText","source_sha256":"928a8ec2261f08969e9ee9a0f6155f67b5760bee52c44ac265541aff72b1f7c3","translation":"멜로니 좀 배웅할게요. 다시 못 보면 좋은 하루 보내요."}
+{"id":"sharedassets0.assets:2267:dialogueText","source_sha256":"c4a93eaaa5a80f6820bfefd0aa85ba20402b532c89f2635760c00d7e7871215e","translation":"저야말로요."}
+{"id":"sharedassets0.assets:5852:dialogueText","source_sha256":"6ffe3aed267f60db30a5af2dedbfafe740c28baa79bb4a0536428fab5cdc8781","translation":"아, 네.<page>\n만나서 반가웠어요, 멜로니."}
+{"id":"sharedassets0.assets:6177:dialogueText","source_sha256":"e777da4bfcfcc64230179f1afcfc3814c4b40f8e79853583bfc84a7d5b5146bd","translation":"저도요. 좋은 하루 보내요, (you)."}
+{"id":"sharedassets0.assets:3341:dialogueText","source_sha256":"1a207264bdbfea5f9d804fbc8ea97aecce9ca651370b2f1c62a868e88baf153d","translation":"<music=none><hide=bridgette><hide=melony>브리짓과 멜로니가 사무실 밖으로 나간다. 브리짓 없이 그 방에 남아 있고 싶지 않아 뒤따라 나간다."}
+{"id":"sharedassets0.assets:10191:dialogueText","source_sha256":"c0127385461176f69e17ac73b36925121771eef2348b8699bc3527a7e806a9f0","translation":"<music=marchofthespoons><position=center,mel><ov=none><show=mel><emotion=hungry><i>오</i>, 저 여자 끝내주지 않아요?"}
+{"id":"sharedassets0.assets:5744:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"네?"}
+{"id":"sharedassets0.assets:8802:dialogueText","source_sha256":"22e7f836861de06d901fb2db1c6466d3a0d21f8a922a220b1c7fad5626eed124","translation":"<emotion=talking>에이, 그게 그거죠.<page>\n아까 두 사람이 얘기하는 거 들었어요.<page>\n그래서…<page>\n<emotion=hungry>할 거예요?"}
+{"id":"sharedassets0.assets:5723:dialogueText","source_sha256":"5cae93a75d69df6ac9197a072b87cc7a66b9614ecbf251f39f2659de2775d7c9","translation":"어어, 잘 모르겠어요.<page>\n생각 좀 해 봐야겠어요."}
+{"id":"sharedassets0.assets:7761:dialogueText","source_sha256":"ca1d80478490ae0e4d52ef46825eb0b4744aa5bf2fffe3b87aa98f9d92419cf4","translation":"그럴 것 같아요."}
+{"id":"sharedassets0.assets:9639:dialogueText","source_sha256":"17b993b8894111d29a5686c3a8dfa47e0e3af6b92f6f0a80cd01cbbc90538456","translation":"네??"}
+{"id":"sharedassets0.assets:9912:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"좋다고 하기"}
+{"id":"sharedassets0.assets:9912:choices[1].choiceText","source_sha256":"0c17d7fb35d53b163cfe68fe8a17ed0ba5513b1b3699b0f8846f56739b4faff6","translation":"나중에 하자고 하기"}
+{"id":"sharedassets0.assets:9912:choices[2].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"싫다고 하기"}
+{"id":"sharedassets0.assets:9912:dialogueText","source_sha256":"fcce1d8aceca971b1f88f34c5495de22ec0bfa60a3da51a20edd710fcb72da8d","translation":"아휴, 이 덩치 큰 바보야… <page>\n<i>나랑</i> 좀 놀고 싶냐고."}
+{"id":"sharedassets0.assets:3295:dialogueText","source_sha256":"85cf7a19c4549f40980af10db7724c4c8ca99b23d74f77af57ba4f3aab29d593","translation":"아, 그럼요. 당연히 좋죠."}
+{"id":"sharedassets0.assets:3061:dialogueText","source_sha256":"2b54cbcf0108de92cf767e12e2c2fb8da2bace4e8671683ed516ba619cbd5b64","translation":"으음… 다음에 하면 안 돼요?"}
+{"id":"sharedassets0.assets:9273:dialogueText","source_sha256":"69396b6980eb28d2de2e8185041dacb01d2c8076cd7de4d94e774ad4cc67328f","translation":"아, 싫어요."}
+{"id":"sharedassets0.assets:4910:dialogueText","source_sha256":"b6fd2ce2bcd817d761a48bf4aa0cd0e1f9d4653c7c871935eea5281812ddfc47","translation":"그래요? 그런 여신을 그냥 보낸다고요?<page>\n아니면 좀 더… <ov=hungry><i>낯익은</i> 사람한테 마음이 가나 봐요?<page>\n그 마음을 표현해 볼래요?"}
+{"id":"sharedassets0.assets:10136:dialogueText","source_sha256":"77baa446732b6f4a816684ee09b382512f64756fc1d814f6672ec04010403f1a","translation":"씨발, 좋아요. 가요!"}
+{"id":"sharedassets0.assets:4246:dialogueText","source_sha256":"bda979d883ee2022108bf0327b71f3dbed49614cc00fbbdf1fd2b2379245fd25","translation":"<ov=none><emotion=talking><i>우우우</i>, 재미없어요!<page>\n좋아요, 그래도 오래 기다리게 하진 마요. 오늘따라 더 심심하단 말이에요."}
+{"id":"sharedassets0.assets:2634:dialogueText","source_sha256":"83d2f4afc912a54b29cd9d72976f3608be56d0c1d503a4bb72ef595d8fb52101","translation":"<ov=none><emotion=talking><i>우우우</i>, 재미없어요!<page><page>\n됐어요. 마음 바뀌면 알려 줘요."}
+{"id":"sharedassets0.assets:7755:dialogueText","source_sha256":"d2dc8345cd0822527620c5787e53b46a98d6069ae0dad686d7a4c627aec9ae45","translation":"<i>‘바뀌면’이라고요?</i>"}
+{"id":"sharedassets0.assets:1497:dialogueText","source_sha256":"a463abfe173471c744099f2533c2e1413a9a1c7d78bacfb7b48bec64e526108f","translation":"멜이 윙크하고 접수대로 돌아간다."}

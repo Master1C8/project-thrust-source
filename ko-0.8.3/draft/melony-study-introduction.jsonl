@@ -1,0 +1,46 @@
+{"id":"sharedassets0.assets:3340:dialogueText","source_sha256":"8753f2c887e1c3769d336a0b147101cdf20c07e38bc0febea346391ecf07a4ad","translation":"<music=none><hide=bridgette>브리짓이 전화를 한 통 걸고 나서 둘이 복도로 향한다."}
+{"id":"sharedassets0.assets:1122:dialogueText","source_sha256":"ee813dbf88ba5d01c8d8157025c54005316b64dbdf057941012309424aaab45a","translation":"브리짓이 한 번도 가 보지 않은 복도로 안내한다. 시설이 이렇게 큰 줄은 몰랐다.<page>\n이윽고 어느 방에 도착하자 브리짓이 안으로 들여보내 준다."}
+{"id":"sharedassets0.assets:10932:dialogueText","source_sha256":"f99ace3466e1858b7f156ca73ae92a036c93de14df687b7ec33c7bc7e2301ac2","translation":"문 옆 벽에 달린 커다란 거울과 구석에 놓인 카메라를 빼면 안은 침실처럼 보인다."}
+{"id":"sharedassets0.assets:3344:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"질문하기"}
+{"id":"sharedassets0.assets:3344:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"넘어가기"}
+{"id":"sharedassets0.assets:3344:dialogueText","source_sha256":"e24de64e197d18fcfc84bfc19671c994210a8f1e560d3ae318acb5a131a2487e","translation":"<position=center><show=bridgette>도착했어요.<page>\n보시다시피 나중에 검토하거나 안전을 확인할 수 있도록 관찰할 설비를 갖춰 놨어요.<page>\n멜로니가 오기 전에 질문 있으세요?"}
+{"id":"sharedassets0.assets:10482:choices[0].choiceText","source_sha256":"52f54fd014a695e28a5b6c93caf7d721504a5d1a2220f616ab553ebfc6117149","translation":"브리짓의 마음"}
+{"id":"sharedassets0.assets:10482:choices[1].choiceText","source_sha256":"be0ef43a85ff406b40144a1911b9b668f09f811de5a67d0ba7e5a9779761a72d","translation":"거울 뒤"}
+{"id":"sharedassets0.assets:10482:choices[2].choiceText","source_sha256":"67e1bca0889ba21ce995cb2e05f0a0f19aad003a39ddcd8a336eaadb9c8a1b4f","translation":"묻지 않기"}
+{"id":"sharedassets0.assets:10482:dialogueText","source_sha256":"2bbaa73b8aa51b96ba5475fb76b67218ae30c225169fbb3835e60ba0dc2b8594","translation":"<emotion=talking>뭐가 궁금하세요?"}
+{"id":"sharedassets0.assets:4351:dialogueText","source_sha256":"99693c79da424d8b3102d5b04fb67cf083eb1184f8f3726109905a2b498652b4","translation":"<i>브리짓은</i>… 이 일이 어때요?"}
+{"id":"sharedassets0.assets:4626:dialogueText","source_sha256":"690dee04e435273e8cb7797c9bb8efe5d3489b255f88b5c6cd7e17ac2113658f","translation":"누가… 우릴 지켜보는 거죠?"}
+{"id":"sharedassets0.assets:1550:dialogueText","source_sha256":"c601679bea46533aeaad2162d4fd5de41df9d7a7529060364401f912a1e30e1c","translation":"아, 됐어요. 저는 괜찮을 것 같아요."}
+{"id":"sharedassets0.assets:2771:dialogueText","source_sha256":"0a3d7d78d0ca0803a25c311bfde43f36bb80dc9768ac91967e4211dc6ab1c06f","translation":"음… 아뇨, 괜찮을 것 같아요."}
+{"id":"sharedassets0.assets:7811:dialogueText","source_sha256":"e4e203590f41be96efb4fea215d49a7ee2749ce2cafd8b19f180060fdd330c83","translation":"음, 저하고 아키악 경관… 아, <i>어거스트</i>요. 그리고 멜로니나 다른 참가자가 참관을 허락한 분들이요."}
+{"id":"sharedassets0.assets:2338:dialogueText","source_sha256":"03af561c6e26a7cacca7ab3b405224b1090817aa7badfce19b4d5488d8565188","translation":"커다란 단방향 거울을 가리킨다. "}
+{"id":"sharedassets0.assets:5786:dialogueText","source_sha256":"36576930bfbae4d1fa4a82ee28daa02ec8b429fcc93911ff1751037ad923441d","translation":"아… 음."}
+{"id":"sharedassets0.assets:2669:dialogueText","source_sha256":"1569b1f5994866279c683640d68b181a6771312af2a06753bb8ee142255d2230","translation":"<emotion=talking>물론 녹화본은 나중에 더 많은 사람이 보게 되겠죠.<page>\n<emotion=worry>괜찮으시겠어요?"}
+{"id":"sharedassets0.assets:3051:dialogueText","source_sha256":"08ce1cf69b3521d5bcb91dba8b5636057a4f6a685cb168aa84302d8f197e96d0","translation":"아, 아뇨. 이해해요. 그냥 잠깐 다른 생각을 했어요."}
+{"id":"sharedassets0.assets:4456:dialogueText","source_sha256":"568559fa7717150b8230ca0fdfabfd8fa047647c767cb0550023c8dbe172e972","translation":"<ov=worry>마냥 기쁘다고는 할 수 없죠…<page>\n소중한 사람이지만… 프로젝트가 우선이에요… 그리고 믿어요."}
+{"id":"sharedassets0.assets:7855:dialogueText","source_sha256":"c8ac7dce03b1b9b73d09f9d628650393280722336ab394f0fe830107d597c867","translation":"무슨 말이에요?"}
+{"id":"sharedassets0.assets:1410:dialogueText","source_sha256":"06c8b92babf05c4ab19f5059c3cd6fd63e32b336eef8c38312ba276813639488","translation":"데이트 상대가 무너지는 모습을 보고도 곁에 남는 남자는 흔치 않으니까요."}
+{"id":"sharedassets0.assets:1005:dialogueText","source_sha256":"630524316d17b2a78dcb01bbdbe3f4b8b3a5f957208e05e5db7765293ee6f49a","translation":"오, 그게 데이트였다고 생각하셨군요?"}
+{"id":"sharedassets0.assets:5136:dialogueText","source_sha256":"cc1dd84265df99883b0ea8f7f46502b1957b3ff5d669e5153de84168c9e06616","translation":"자, 잠깐만요!<page>\n무슨 뜻인지 알잖아요…<page>\n좋은 사람이고 다른 사람을 도우려고 하는 거라는 걸 알아요. 그 말을 하고 싶었어요.<page>\n그러면 견딜 수 있어요.<page>\n<ov=none><emotion=talking>나한테도 계속 돌아와 줘요."}
+{"id":"sharedassets0.assets:7364:dialogueText","source_sha256":"7ff8203371587211c5c988a3413513ea282eaea046a95af77bff54d55823437d","translation":"최선을 다할게요…<page>\n흠, 그런데 생각해 보니까… 또 뭐가 있었는데…"}
+{"id":"sharedassets0.assets:4318:dialogueText","source_sha256":"3f79af82ff2b28312c826699bbe4f139b1fae4f35d13757d9203ee3c17296573","translation":"브리짓과 한동안 이야기를 나누고 나니 문 두드리는 소리가 난다."}
+{"id":"sharedassets0.assets:7748:dialogueText","source_sha256":"27f37de7ddb68adbd12ff8468789ebe6d2e26ebac538cedbe08b49067e503921","translation":"<position=right,melony><position=left,1,bridgette><show=melony>멜로니, 어서 와요!"}
+{"id":"sharedassets0.assets:2093:dialogueText","source_sha256":"c938b62edb74770993085adf5a1e5f2e2d9a25f8d16c0fc4ab32a0581d25dbb7","translation":"안녕하세요, 브리짓… (you)."}
+{"id":"sharedassets0.assets:7633:dialogueText","source_sha256":"50142d457ab34cf5d1430bbc0cc741e0f250a33aa2d808a6506127cdaa1463fc","translation":"절차를 시작할 준비 되셨어요?"}
+{"id":"sharedassets0.assets:7147:dialogueText","source_sha256":"e7366850b10e80f48373868ca298b1bf1c1688d76de4dd55a281ce775b16cbcb","translation":"네. 남편도 와 있으니 너무 흥분하지 않으려고 애써 봐요, (you)."}
+{"id":"sharedassets0.assets:7394:dialogueText","source_sha256":"fb66f52f56a2d71c229948ec17b527a28e2f9e4e451e4c609fbb0c28fb6229cf","translation":"아, 어… 최대한 예의를 지킬게요."}
+{"id":"sharedassets0.assets:10880:dialogueText","source_sha256":"15edc7e7486ad0dd696362a8258f91fa58a1277222d03f29b4bb665a6abbe95d","translation":"남편이 지켜보고 있다는 걸 생각하니 마음 한구석에서 비명이 터진다. 그래도 두 사람이 동의했다면 어쩔 도리가 없다."}
+{"id":"sharedassets0.assets:7642:dialogueText","source_sha256":"51366d6a8dee7ca9f8c9313d8f42a49a4a3a863b3dc601a89c900e97885d7290","translation":"그럼, <i>*흠흠*</i>…<page>\n두 분만 있게 자리를 비울게요."}
+{"id":"sharedassets0.assets:5024:dialogueText","source_sha256":"49ec02819dc1071ac6fc5e7f4007717d7b6ffb312390a81a9e0da2788a201701","translation":"<hide=bridgette><position=center,1,melony>브리짓이 밖으로 나가 문을 닫으면서 문틈으로 어색하게 엄지를 올려 보인다."}
+{"id":"sharedassets0.assets:2340:dialogueText","source_sha256":"ed1de5dba950b1344828e5b3f889052650f59ecd60b6608da498393a167481ac","translation":"그럼… 이제 시작해야겠—<autoadvance>"}
+{"id":"sharedassets0.assets:9155:dialogueText","source_sha256":"79facf7fb752b330d13a0965a05c94cdc1802101ae42287ad1815fcb4da247a0","translation":"<i>*딸깍* 여러분, 안녕하십니까.</i>"}
+{"id":"sharedassets0.assets:8820:dialogueText","source_sha256":"3e500cb64919259bde27b3ba5607c56e6c9348c7387d020454e7fa0ce28a7d8e","translation":"천장에 달린 스피커에서 브리짓의 목소리가 크게 울린다."}
+{"id":"sharedassets0.assets:8761:dialogueText","source_sha256":"7f9beced720d96f88cba508b49da8bf500fc1958c16158dd9f47f15d01a589d6","translation":"두 사람이 가볍게 웃음을 터뜨린 뒤 방 안은 다시 고요해진다."}
+{"id":"sharedassets0.assets:6857:dialogueText","source_sha256":"285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe","translation":"그럼…"}
+{"id":"sharedassets0.assets:1992:dialogueText","source_sha256":"e9fec0114c31d2d10771b9abce119e0b666f7403e32726b704e0d937c55d370e","translation":"<music=pastsadness>멜로니가 침대에 앉는다. 그 눈빛에 이끌린다. "}
+{"id":"sharedassets0.assets:4733:dialogueText","source_sha256":"aec8294cf3ccd9903ef084d9cf649159dadf6a854bac023de888cd847a0d0e19","translation":"…시작할까요? "}
+{"id":"sharedassets0.assets:10080:dialogueText","source_sha256":"93440db05d948a97d6dbc1d8207316784fbb89cb478619b8e07fb223884d8812","translation":"고개를 끄덕이고 옷을 벗기 시작한다. 그러는 동안 멜로니도 팬티를 내린다."}
+{"id":"sharedassets0.assets:8915:dialogueText","source_sha256":"6607bf3d4567c394efa92bf544cb891348276d6bc0bbe668c5f1d7f3e957d1d5","translation":"꼿꼿이 선 자지를 드러내고 바짝 다가가자 멜로니가 그 크기에 눈을 크게 뜬다."}
+{"id":"sharedassets0.assets:1680:dialogueText","source_sha256":"1516e1ea7ba9b7a91bfeb5569983df39332723dbbda305598ea2dd920ec2882c","translation":"어머!<page>\n제법 훌륭한 걸 달고 계시네요!"}
+{"id":"sharedassets0.assets:2755:dialogueText","source_sha256":"9dfdef25636b4083a51e65a83eb3fa0c6e69d3fde49c95e75c86db1e13e98475","translation":"아, 네. 그런 말 많이 들어요.<page>\n너무 크지는 않죠?"}
+{"id":"sharedassets0.assets:1366:dialogueText","source_sha256":"09c253feb2d760c9b9801fcac8cbeaefbe31674058690deb6ae80f5531dc4e0a","translation":"아, 전혀요. 제 남편 게 더 커요.<page>\n이 정도는 문제없이 받아들일 수 있어요."}

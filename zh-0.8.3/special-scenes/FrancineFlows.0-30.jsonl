@@ -1,0 +1,33 @@
+{"id":"sharedassets0.assets:8040:dialogueText","source_sha256":"b92d7512385bc4f6d3e835f816a2240f4ae80328b439fd34d92671a4cc82d4e9","translation":"<ov=none>你注意到一位女士正在写字板上记着什么。你走近时，她抬头看向你。 "}
+{"id":"sharedassets0.assets:1074:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"关于隔间"}
+{"id":"sharedassets0.assets:1074:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"关于弗朗辛"}
+{"id":"sharedassets0.assets:1074:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"没事了"}
+{"id":"sharedassets0.assets:1074:dialogueText","source_sha256":"c957f9c306d7ccfbaf21d930415cbeac26c1cf972798e610e4a73b7105c51d1a","translation":"<ov=none><emotion=talking>您好！<page>\nTheraSci 有什么可以为您效劳的吗？"}
+{"id":"sharedassets0.assets:9497:dialogueText","source_sha256":"09279bb9a4ed4b307e6d0d2e8b660f59f5273ff0e3250fe510ff6564bea3570a","translation":"您好，请问这—— <autoadvance>"}
+{"id":"sharedassets0.assets:3601:dialogueText","source_sha256":"d88688877563f0363f16b15623cdfe81758b09361f1088b48d411672fb564d0c","translation":"<music=marchofthespoons><emotion=talking>您好，先生！<page>\n您听说过 TheraSci 在促生育技术方面取得的最新突破吗？"}
+{"id":"sharedassets0.assets:9766:dialogueText","source_sha256":"df5f34f0b646a08ffd93ad3334ed245e9842e0bc577562c2201082105f8331bc","translation":"她冷不丁就说起了企业宣传词，你一时愣住了。 "}
+{"id":"sharedassets0.assets:6412:dialogueText","source_sha256":"0eb70d3e268b347707495b9e27191322b75568fd1caa2630c0b09e4300ba0b44","translation":"呃……没、没有，我没听说过。"}
+{"id":"sharedassets0.assets:5465:dialogueText","source_sha256":"a1db1580c894c55f19c85e0f1002e013a16a1cc8eada5c1ab90ab0d6e6f7b995","translation":"<emotion=talking>那您来得正好！<page>\n我叫弗朗辛，是 TheraSci 的代表。今天我想为您介绍一个令人振奋的新机会，既能为社区出一份力，又能给您自己缓解压力。"}
+{"id":"sharedassets0.assets:4668:dialogueText","source_sha256":"18dd4b638f390bdebc45b58b47435ce9dfa4d0f6cb0b7565ceeca82a4a24ea78","translation":"您看到广场上那座小建筑了吗？"}
+{"id":"sharedassets0.assets:2831:dialogueText","source_sha256":"e79e4b011a14791257d673ac8eb80302c8b13ce1a3ab9d27696419a971524c18","translation":"看到了，嗯，那是小商铺之类的吗？"}
+{"id":"sharedassets0.assets:6473:dialogueText","source_sha256":"17b25dde345078c25530e16b5063b841500f1124882a1788dd2c9186cf226b20","translation":"不是，先生！那是 TheraSci 的专利产品，发情缓解私密隔间！<page>\nTheraSci 深知发情期有多难熬，因此把这些隔间作为公共服务提供给大家。<page>\n两名自愿参与者可从隔间两侧分别进入，互相帮助，缓解压力。<page>\n如果您有兴趣，我可以为您登记使用权限。您只需要阅读并同意条款与条件，再签署免责协议。"}
+{"id":"sharedassets0.assets:9662:dialogueText","source_sha256":"9088d4bdb8a2a50a413ae3c813a29dd52eb99d1663c11c62bc3df3d93f4849a8","translation":"等等，这么说……这是给人上床用的？"}
+{"id":"sharedassets0.assets:8827:dialogueText","source_sha256":"583d23dac81302b5dc3f8bd16cb34a9eb246343d3dc6ffe19d50ddb15405f2b0","translation":"<emotion=angry>她脸一皱，把头扭到一边，显然很不高兴。"}
+{"id":"sharedassets0.assets:2167:dialogueText","source_sha256":"70a64e7dc0f7c39597d5470bc10b74bf56528ee8479c5e2a12c498b773ba0be0","translation":"先生，这个隔间用于缓解压力和发情。<page>\n您非要用这么粗俗的说法，那没错，确实也可以用来……<i>做那个。</i><page>\n<emotion=talking>总、总之，我，呃——<i>TheraSci</i> 一向欢迎新用户登记使用隔间。当然，完全免费。<page>\n请注意，您必须遵守有关规章和法律，才能继续使用。<page>\n您想登记吗？"}
+{"id":"sharedassets0.assets:1241:dialogueText","source_sha256":"a7455e704254bc467b8789260d8e2f14d8e866fcbd73d66f31fb5bfaf745a838","translation":"完全免费？<page>\n嗯，好吧，可以。"}
+{"id":"sharedassets0.assets:10928:choices[0].choiceText","source_sha256":"d40cf3279129460060934cdf6800ba06e22407a9679fcf333983666865c5ca25","translation":"阅读条款"}
+{"id":"sharedassets0.assets:10928:choices[1].choiceText","source_sha256":"bde54c3e0c47195cebd11eebbb0a24e8ce7820554afd6d240a4af7adcb91cc2a","translation":"不看条款，直接签字"}
+{"id":"sharedassets0.assets:10928:dialogueText","source_sha256":"028d254c0f00d27ff5df613eb76189406eda6d97c3d4b5f210bd24ea7837dc0e","translation":"<music=none,10>太好了！<page>\n这些是条款与条件。请先仔细阅读，再签署免责协议和登记表。"}
+{"id":"sharedassets0.assets:8173:dialogueText","source_sha256":"ad2e85ab29ed1daf178a4806ad198f7f302a67f40622e360af63f6d99af6934f","translation":"你的视线从字里行间滑了过去。<page>\n「什么什么，不能违法，什么什么，年龄得够」。<page>\n「诸如此类，不用负责」。<page>\n看到这儿你挑了挑眉，不过也懒得深究。<page>\n你签上名字，把写字板还给弗朗辛。 "}
+{"id":"sharedassets0.assets:6798:dialogueText","source_sha256":"00a92dbc1e40b8d8d4cd6a92f0ad25bd08f1ca83dab05eeaaab86784da4ddf14","translation":"这些规则看起来挺常规的，不过你没想到，连这种情况下的「提供方」也有保障。<page>\n既然免费，你还是决定登记，把写字板还给了弗朗辛。"}
+{"id":"sharedassets0.assets:3673:dialogueText","source_sha256":"eb81673837adc42b8602752a3ad32f0f2739e56a3719b9bc8d928a562a80a4b4","translation":"给你，都填好了。"}
+{"id":"sharedassets0.assets:5000:dialogueText","source_sha256":"1b41d1b7c2bcbd8c91f0f199ee90b506209bba529aba8374360c0d1102c90f37","translation":"嗯……那可真够满的。"}
+{"id":"sharedassets0.assets:9721:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"啊？"}
+{"id":"sharedassets0.assets:1639:dialogueText","source_sha256":"a683c65e7a22e26c6dcb81909ac5beaa02374cab730ddcdd47752e6b41e58a7d","translation":"哦，不好意思，我在核对您的资料。<page>\n我看看……给您。"}
+{"id":"sharedassets0.assets:1484:dialogueText","source_sha256":"6562ea1646b7ea17e53a36e78fff05bc08a9d9ab3a7126b46e70a6f29cc9878f","translation":"她递给你一张卡，上面有一串识别号码和一个条形码。"}
+{"id":"sharedassets0.assets:6884:dialogueText","source_sha256":"82f1b7a0792b6b937bab8d90117a01189346fab5415453306089cf5e78401c56","translation":"这是您的临时使用卡。<page>\n我已登记了卡号。您可以随时使用隔间，只需扫描条形码即可。"}
+{"id":"sharedassets0.assets:6254:dialogueText","source_sha256":"55c679ec5fcc5a936a324a13ffb914dfdacdb693be3eed8069b7022050f3cf4e","translation":"太好了。谢了，呃，你叫弗朗辛，对吧？"}
+{"id":"sharedassets0.assets:1624:dialogueText","source_sha256":"5b9e9587d5ee93927bc056a330aba7bff1525751aa0da0646d5e9348c89f6b3e","translation":"<emotion=shocked,Francine>不知为什么，她一下子绷紧了身体。"}
+{"id":"sharedassets0.assets:9095:dialogueText","source_sha256":"66fb53e8d66437273b09cabc79d7071d4c330c7a8e8606c38d65c6500f51266e","translation":"<emotion=shy>是、是的，那是我的名字。<page>\n您不用客气，先生。"}
+{"id":"sharedassets0.assets:6978:dialogueText","source_sha256":"079c017e170b06794f5d0d34837145df8430227b01fea9b5219115d4743ea5ec","translation":"<hide=francine>她冲你点点头，悄悄溜开去招揽其他可能愿意登记的人。 "}
+{"id":"sharedassets0.assets:3934:dialogueText","source_sha256":"d493fc0b64d5b274189b4d21783b3e49d4be10e828283e303f07e7e5317c5423","translation":"你好，我想问问隔间的事……"}

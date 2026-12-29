@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	זוגות שנותרו: 
+ui	gene.required-stability	Required Stability: 	יציבות נדרשת: 
+ui	gene.sequence-stability	Sequence Stability: 	יציבות הרצף: 
+ui	gene.bypassed	Bypassed	הושלם אוטומטית
+ui	gene.bypassed	Success?	הצלחה?
+ui	gene.success	Success!	הצלחה!
+ui	gene.failed	Failed	נכשל
+ui	name.too-long	Name too long!	השם ארוך מדי!
+ui	contact.height	{0} cm / {1}' {2}"	{0} ס״מ / {1}' {2}"
+ui	contact.weight	{0} kg / {1} lbs	{0} ק״ג / {1} ליברות
+ui	save.new	New Save	שמירה חדשה
+ui	save.overwrite-prefix	Overwrite Save:\n	לדרוס את השמירה:\n
+ui	save.load-prefix	Load Save:\n	לטעון את השמירה:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\nהתקדמות שלא נשמרה תאבד.
+ui	save.notice-saved-prefix	Saved to 	נשמר במיקום 
+ui	save.notice-loaded-prefix	Loaded from 	נטען מהמיקום 
+ui	gallery.page	Page {0} of {1}	עמוד {0} מתוך {1}
+ui	gallery.unlocked	{0} of {1} Unlocked	נפתחו {0} מתוך {1}
+ui	gallery.unlocks-version	Unlocks in v	ייפתח בגרסה v
+ui	cardio.target	Target: {0}	יעד: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	צעדים לדקה: {0}
+ui	log.you	You	אתה
+ui	clock.am	AM	לפנה״צ
+ui	clock.pm	PM	אחה״צ
+ui	clock.day-prefix	Day {0}, 	יום {0}, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	אזהרה: חבילת שפה זו הוכנה לגרסה 
+ui	language.version-warning-current	.\nCurrent version is 	.\nהגרסה הנוכחית היא 
+ui	language.version-warning-end	. Some text may not be translated.	. ייתכן שחלק מהטקסט לא תורגם.

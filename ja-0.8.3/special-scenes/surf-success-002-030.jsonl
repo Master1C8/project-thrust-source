@@ -1,0 +1,24 @@
+{"id": "resources.assets:2627:dialogueText", "source_sha256": "d80ae0732cd44a55c87d2d9f92db3dbf3d78f647b537d7170d85a22b5529d353", "translation": "<advancetime>もうしばらく波に乗ってから、岸へ戻った。"}
+{"id": "resources.assets:2651:dialogueText", "source_sha256": "045573f716a38102e00896aff27ce3ea4fb39b2059466c28b7f869c5e5aa5a9b", "translation": "ふう！<page>\n楽しかったね！"}
+{"id": "resources.assets:3220:dialogueText", "source_sha256": "f529271121306f5d375e9017f9984625b6d608a93731f5b1e967f3031933502f", "translation": "<advancetime>サマーとしばらく波に乗り、切り上げてビーチへ戻ることにした。"}
+{"id": "resources.assets:2502:dialogueText", "source_sha256": "b5989c11736a488aae75613812fc8158b1a2b9f496964e5595d19102f7599e11", "translation": "<outfit=casual><show=summer>いい乗りっぷりだったじゃん！<page>\n今日はちょっと疲れたけど、また一緒に波に乗ろうよ。"}
+{"id": "resources.assets:2540:dialogueText", "source_sha256": "f2b4ce2f0ad9dc2f7af6166fbd9dae86c21f4162a3ed5b4904320e4df0de92b0", "translation": "もちろん。またな！"}
+{"id": "resources.assets:3181:dialogueText", "source_sha256": "ccf21a01312fdc29890d59c92dce43a73a1498c8fcbe3e97d49d8c9802fc693c", "translation": "今日は波がとくに荒く、少し息が上がったのでひと休みする。周りを見回すと、サマーはまだ波に乗っていた。"}
+{"id": "resources.assets:2451:dialogueText", "source_sha256": "96411c1d32b1abafafca49289414323460ea17a37550173eb0a428a77da82854", "translation": "背後で次のうねりが盛り上がると、彼女は体勢を整える。その動きも構えも熟練のものだ。<page>\n目元は見えないが、顔つきには迷いがない。"}
+{"id": "resources.assets:3197:dialogueText", "source_sha256": "1e743e3d9b75d64301639d288c54c12171d9cdb60de0e94a693997e70622e58b", "translation": "サマーは軽々と波をつかみ、喜びを顔いっぱいに浮かべて歓声を上げた。<page>\nこれが彼女の得意な場所なのだと分かる。今はほかのことなんて何も頭にないはずなのに、ふとこっちを見て、笑みをいっそう広げた。"}
+{"id": "resources.assets:2571:dialogueText", "source_sha256": "93625a6ddba3c7d8f7ee781255ea0c03224eb31fad5e4423e1567ddaa96ce24f", "translation": "波が過ぎると、そのまま滑って勢いを落とした。ふっと力を抜き、海に「またあとで」とでも言うように振り返る。"}
+{"id": "resources.assets:3305:dialogueText", "source_sha256": "d6a7528635bc5643533592162d91309cc5d0f2d7ddd4e1add1c6d341f4f6ecd6", "translation": "彼女は俺のそばまで泳いできて、またボードに腰を下ろす。少し息は上がっているが、今の波を見ていただけの俺よりずっと落ち着いていた。"}
+{"id": "resources.assets:3142:dialogueText", "source_sha256": "9a2cd4186acdfe3e511f16491163c0a318cb8b837f6cdf4b65acd14d193b9e1e", "translation": "ふう！　楽しかった！"}
+{"id": "resources.assets:3183:dialogueText", "source_sha256": "b44b0dc7ff56b1f33704f2ef00e4f122d7e19c263e2c7b114c5db613e45a00aa", "translation": "ああ、見てれば分かるよ！"}
+{"id": "resources.assets:3250:dialogueText", "source_sha256": "145aad5e8a8ba45c27976da77f89673a279ac330fc611ada50da7138b94a4483", "translation": "彼女がまた満面の笑みを浮かべ、何か言おうとした瞬間、いきなり二人の上に影が落ちた。<page>\n<music=none>雲かと思って見上げると、そこには青い壁しかない。<page>\n<music=SCPx1x>突然現れた大波が、二人を今にものみ込もうとしていた。 "}
+{"id": "resources.assets:3230:dialogueText", "source_sha256": "ddc6ee0e475bd6203da1ffab622d210b2a4e4a8b2ad0e8115823fe3ac49a9299", "translation": "考える暇もなく、サマーは立ち上がって波に乗り切ろうとする。だが足元からボードをさらわれ、それが膝の裏に跳ね上がって、彼女は勢いよく投げ出された。<page>\n俺はボードの先を押し下げ、ドルフィンスルーで波の下に潜ろうとするが、間に合わない。 <page>\n海が顔に迫る。水越しに空が一瞬見えた気がした、そのとき――<autoadvance>"}
+{"id": "resources.assets:3309:dialogueText", "source_sha256": "80b57b6f47820c231bce1293d0b09dcd1d095d0a61957ac61abdbcc543f27006", "translation": "<music=none><i><b>ドン！</b></i><page>\n視界が闇に落ちる。<page>\n……<page>\n……"}
+{"id": "resources.assets:3303:dialogueText", "source_sha256": "41fe2e9148fe01bfb96b8889ada311cc0fad4ecc9476dff9834df790dc651ece", "translation": "<advancetime>ねえ、(you)、大丈夫？"}
+{"id": "resources.assets:2524:dialogueText", "source_sha256": "97754febc2cbe3dfc0cac931b74a5331cd6b05b82f01a1f5ca7083fcaf020dc8", "translation": "意識が戻り始めたが、視界はまだぐらぐらしている。"}
+{"id": "resources.assets:2666:dialogueText", "source_sha256": "effcff5945f32b3ea7cf57904dc3b0f86a22ce80e8b6303eb1168453d61785e8", "translation": "え？　……ん？<page>\n何があった？"}
+{"id": "resources.assets:3159:dialogueText", "source_sha256": "c5e9615bdb08b0e5d31a7b6c42eb80d2d97c35b11be97b0a3a20aa25e83cbad3", "translation": "急に来た大波にやられたんだ。<page>\n私もしばらく水の中にいたけど、うちらの種族は長く息を止めてられるからさ。<page>\nあんたのほうは、石みたいに沈んでたけどね。<page>\nちゃんと引っ張り上げたよ。"}
+{"id": "resources.assets:2652:dialogueText", "source_sha256": "4674dc36d46fb09519dea7781113a790c60b0958bab054ed4139cdaaec055b0a", "translation": "ありがとう……ここは……どこ？"}
+{"id": "resources.assets:2637:dialogueText", "source_sha256": "0c1e844a818ae20220b002800688c715d20a5e9c092a1038ddd6397b4f5156cc", "translation": "海食洞。<page>\n波がヤバくなって、岸に戻るよりここに来るほうがずっと近かったからさ。<page>\nちょっと……潮を甘く見てたけど。<page>\n<music=ancient rite>なんか閉じ込められちゃった。"}
+{"id": "resources.assets:3191:dialogueText", "source_sha256": "2372827befbe1df78dbce75c74aa6df557171deb63b64fdd70348ae41d87399d", "translation": "閉じ込められた！？　なんで？"}
+{"id": "resources.assets:3205:dialogueText", "source_sha256": "1fab80df1683621aba843c28c18e7f52d1f4df9371b6c1ea626e942fcf2e9ae4", "translation": "潮が満ちて、外に出るまで水だらけ。<page>\n泳いで出られると思うし、少なくとも私なら余裕だけど、ボードは置いていかないと。<page>\n潮が引くまで待ったほうが楽じゃない？"}
+{"id": "resources.assets:3262:dialogueText", "source_sha256": "a940f5538de9197b40009478dcdd93995872c1a6a2fc931dd47424d3c72e6d37", "translation": "そっか、そっか……じゃあ、ここで待つか？ "}

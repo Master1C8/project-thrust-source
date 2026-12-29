@@ -1,0 +1,7 @@
+{"id":"sharedassets0.assets:7593:dialogueText","source_sha256":"706110a9c7a16b935ab22d934cf02378599713cd3e4def718517dcaf9d235c4d","translation":"Ayolah, mana mungkin kamu tahu.<page>\nKita saja belum tahu apa ini ada hubungannya dengan serum."}
+{"id":"sharedassets0.assets:10249:dialogueText","source_sha256":"369202978bcc3161a00c7173bfffd6ca3f55d84a2fe36dab4d30124f9df92458","translation":"Kamu benar, kita belum tahu."}
+{"id":"sharedassets0.assets:7583:dialogueText","source_sha256":"61a392016e07ca709942969f03c9071a8ed5560f8cd2cee5026374ff280b428a","translation":"Mungkin... tapi kamu juga nggak mungkin bisa menduganya, kan?"}
+{"id":"sharedassets0.assets:3720:dialogueText","source_sha256":"644e298d89f966a7dfe74254b405f2a711c668fbd45fcfdaf0939bca56f25a11","translation":"Iya, benar."}
+{"id":"sharedassets0.assets:8356:dialogueText","source_sha256":"ff5423bda51f7527b82e68d02b9e51aae849938ac21d6fae61cf2d1bf2a84b61","translation":"...itu sebabnya kamu perlu diperiksa lagi di rumah sakit sebelum boleh kembali kerja di TGI.<page>\nAku mau tahu persis kenapa ini bisa terjadi dan apa lagi yang perlu kita waspadai."}
+{"id":"sharedassets0.assets:8356:choices[0].choiceText","source_sha256":"649e926730a7d42e6eabe67af8ab481c2d6b53485d30c4a023b26a8f103beb52","translation":"Tolak"}
+{"id":"sharedassets0.assets:8356:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Setuju"}

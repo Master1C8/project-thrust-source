@@ -1,0 +1,38 @@
+{"id":"sharedassets0.assets:4678:dialogueText","source_sha256":"883503b80fbd66169e06b84cb36b253cd89c69289ccf0ad4b6255b61726b840d","translation":"Mielőtt válaszolhatnál, megcsörren a telefonja. Bosszúsan lenéz rá."}
+{"id":"sharedassets0.assets:6449:dialogueText","source_sha256":"fca5a425fe6eba846dd3e50c7ed78281478a57965d0e7dfb56ccf8b0ddbf5cfe","translation":"<emotion=annoyed>Jaj, bocsi, (you), majd találkozunk a stúdióban."}
+{"id":"sharedassets0.assets:8125:dialogueText","source_sha256":"aeee99ad14412e0c1bcc7bd1666a9899050d5fb2a23038bf9e333aa0d65aefeb","translation":"<hide=lilly>Elfordul, és becsukja az ajtót. Te meg csak állsz ott tanácstalanul."}
+{"id":"sharedassets0.assets:9055:dialogueText","source_sha256":"030308c2e73ee8e9677e38a140284e61ce871fe94d86440ab992c1d7fc9fe152","translation":"Hát, megszabadíthatnál ezektől."}
+{"id":"sharedassets0.assets:3224:dialogueText","source_sha256":"01f09a9e1cc7bec9c680d3ad81538e0c9871ee8a993d139d4e9b334ed3cb2945","translation":"Átnyújtod Giginek a virágcsokrot. Látod rajta a meglepetést, aztán összeszedi magát."}
+{"id":"sharedassets0.assets:7726:dialogueText","source_sha256":"ef1e4a2acb0b1d1f74d95c6812ce20d4e528d1465f55c9636fd0879c2679423b","translation":"Jaj, te jó ég!<page>\nEzt nekem? Hát igazán nem kellett volna!"}
+{"id":"sharedassets0.assets:3694:dialogueText","source_sha256":"bca374576285b249196ae9eddfde78fe0cf55f62c546c498a5fdc79d6e04f623","translation":"Beszívja a virág illatát, és vágyakozva néz rád."}
+{"id":"sharedassets0.assets:4480:dialogueText","source_sha256":"f72090c11474c2e420246d813ed9cf5c7a1cbd451e123809b70833f889932fbb","translation":"Azt hittem, Lillynek hozod, nem nekem…<page>\nDe nem mondok nemet… "}
+{"id":"sharedassets0.assets:8307:dialogueText","source_sha256":"0f5cda61b394efb90e601346300cb85f48d3d920eb77a28c46d9e244675765c1","translation":"Örülök, hogy tetszik."}
+{"id":"sharedassets0.assets:4499:dialogueText","source_sha256":"cc4a769e2e754b9d4bbdb19006ccab4e4e7cbb72ff683af6bdb914ac385207bc","translation":"De még mennyire, édesem. Köszönöm!"}
+{"id":"sharedassets0.assets:4359:dialogueText","source_sha256":"10aff5fba6ccc9a1daca4b71976929d11e7042d0dfb6d9a23dc22962b40c7586","translation":"Hol az egyik, hol a másik lábára áll, fontolgat valamit, aztán döntésre jut."}
+{"id":"sharedassets0.assets:10842:dialogueText","source_sha256":"dd06669769700b95d3b381bacae6616434ea2d209fd5c147779d852839134d7f","translation":"Még szagolgatja egy kicsit a virágot, aztán visszatér a valóságba."}
+{"id":"sharedassets0.assets:2308:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Igen"}
+{"id":"sharedassets0.assets:2308:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nem"}
+{"id":"sharedassets0.assets:2308:dialogueText","source_sha256":"8f213f86dc5b8fde24a68c839305f355cc32356ab3900c61365a6c6bb65505bd","translation":"Szeretnél… <i>bejönni</i>…?"}
+{"id":"sharedassets0.assets:2739:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Igen"}
+{"id":"sharedassets0.assets:2739:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nem"}
+{"id":"sharedassets0.assets:2739:dialogueText","source_sha256":"9e2949f1dbfdd7fdac2b6a250b9bf2395d8c8f8b6d0df59d17cb352c29f02471","translation":"Segíthetek még valamiben, szépfiú?"}
+{"id":"sharedassets0.assets:1056:dialogueText","source_sha256":"4d1f3dd696eab360b4f9857003154bb4d2f2aee8ede4059bd425c51d4251fca4","translation":"Ami azt illeti, igen…"}
+{"id":"sharedassets0.assets:2109:dialogueText","source_sha256":"e462d9280285b9c041e87a36215710e97f97dd7adb98272393e9bd76fef81741","translation":"Á, nem, csak ennyi volt."}
+{"id":"sharedassets0.assets:3293:dialogueText","source_sha256":"ca0a431cb31870e7822380411280e4d213ce5e0db4609ccd437b47e98166895e","translation":"Hát, köszönöm. Ettől úgy érzem magam, mint a bál királynője."}
+{"id":"sharedassets0.assets:3534:dialogueText","source_sha256":"59fd57a3bed435e6ef40065b6cc026c339a5ce374767ccae0a008833e0904bcf","translation":"Közelebb hajol, jó szorosan megölel, és puszit nyom az arcodra."}
+{"id":"sharedassets0.assets:2934:dialogueText","source_sha256":"f04981a171b7fc844236431f11654dbfd732d6422d9741c64c0fae4610ace362","translation":"Legyen szép napod, édesem!"}
+{"id":"sharedassets0.assets:2595:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"Úgy lesz."}
+{"id":"sharedassets0.assets:10786:dialogueText","source_sha256":"7c42ceccb03ad890b3a2b00a2e7ea5ba264084fb4507ae87b7cb7da0a1102e1d","translation":"Gigi visszamegy, miközben még mindig az ajándékot csodálja."}
+{"id":"sharedassets0.assets:7907:dialogueText","source_sha256":"d8563c88f8b8a6f467417d2dd741b90edafc7fe8e16c66296eed839fcbb6a3c1","translation":"…Nagyon szívesen."}
+{"id":"sharedassets0.assets:4785:dialogueText","source_sha256":"a5fbe154bc906262ade505aefd4a0899cc13fb94d639505efb9cb172f7eab3e3","translation":"Szeretnék… de most nem tudok… Bocsi."}
+{"id":"sharedassets0.assets:10353:dialogueText","source_sha256":"dd913065f73e3ca4816470c2a5ac84274a41057362abb7826f1763bf1c685973","translation":"Ó, emiatt ne aggódj, szépfiú. Nekem bőven elég ez a csokor… *egyelőre*."}
+{"id":"sharedassets0.assets:10416:dialogueText","source_sha256":"0c4fe351364a16dc581376d81d6d2989298bb46e7f4a66623d9a913eaae28493","translation":"Gyere be, drágám, előkészítek mindent."}
+{"id":"sharedassets0.assets:10728:dialogueText","source_sha256":"379e940ab8c4957ae9d6fa48805e83401a9f77a1e26f49ec32904880874e4f8d","translation":"Nos, ezt szeretném neked adni."}
+{"id":"sharedassets0.assets:1757:dialogueText","source_sha256":"9bf7f908ffff34888a4e0d6ec617c4cf3e81b68c7d3261471de0bae4c6fe8c74","translation":"Előveszed a virágot, ő pedig csak bámul rád."}
+{"id":"sharedassets0.assets:7757:dialogueText","source_sha256":"7419e640a5c1ce14377fe4f401696cedeb080f0d9c6306a8b93ef35ee8a05b57","translation":"Öö… jó?"}
+{"id":"sharedassets0.assets:1704:dialogueText","source_sha256":"45939dfb72814d871c5276c546c4e9199bc3bb14a0fd34de8de14bda37f82241","translation":"Átveszi tőled, de láthatóan nem hatódik meg."}
+{"id":"sharedassets0.assets:8798:dialogueText","source_sha256":"554e6ec0bec97ecc209b48546b45280204074b5fb33144fa949856ab16fada6f","translation":"Még valami?"}
+{"id":"sharedassets0.assets:2845:dialogueText","source_sha256":"716357ece1eec099873dc6c2c69232c6c2c13ba627767710a14ec089348f1d36","translation":"Öö… nem, azt hiszem…"}
+{"id":"sharedassets0.assets:4337:dialogueText","source_sha256":"08e08be8bc53394c1e669755df046081f539d6afa3a31a373978eacd099ffde3","translation":"Király, szia."}
+{"id":"sharedassets0.assets:5147:dialogueText","source_sha256":"8074ed052f9fac1b6694739978085766942e7b131b9a92bbdbfdc0f905b98ea2","translation":"<hide=lilly>Visszamegy a lakásba, és már be is csukja az ajtót, miközben bekiált."}
+{"id":"sharedassets0.assets:1159:dialogueText","source_sha256":"7215d6b3f7bc55ba214c61836e3684aefa190072cb6e0ffc4c7912c8cb64db53","translation":"Anya, (you) hozott nekünk virágot…"}

@@ -1,0 +1,56 @@
+{"id":"sharedassets0.assets:9729:choices[0].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"聊聊天"}
+{"id":"sharedassets0.assets:9729:choices[1].choiceText","source_sha256":"bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42","translation":"只是打个招呼"}
+{"id":"sharedassets0.assets:9729:dialogueText","source_sha256":"6d66c43d14d6628c893efd53d88ca16fb8c0ba743fb9c586099ccb839f1f011f","translation":"哦，嗨，(you)，什么事？"}
+{"id":"sharedassets0.assets:1454:dialogueText","source_sha256":"34dfea0ae849ed06f93a5b5a357959048a55c5179ae7f3d0daf7870fb13a493a","translation":"你不是在等公交吗？我寻思来陪你打发打发时间。"}
+{"id":"sharedassets0.assets:1868:dialogueText","source_sha256":"4a45c54cebf6d655aac55f4c722cda6739d31fd606c3699bd8acdddac5608a88","translation":"就是想打个招呼。"}
+{"id":"sharedassets0.assets:4834:dialogueText","source_sha256":"f6a8bacdf78ca5034253483a5a48bec58ba2b373d7b58144ab49658219efe347","translation":"哦，好啊。祝你今天顺利。"}
+{"id":"sharedassets0.assets:3360:dialogueText","source_sha256":"0d7e51633a6b78b74eb85491de79eefa51574c88004c733275cc6068da81797a","translation":"你也是。"}
+{"id":"sharedassets0.assets:7343:dialogueText","source_sha256":"efd5fcd8569d1365f1b90e15d41dedf6bb7f402ec8084eee5d69c9fd3248f5dc","translation":"谢了，我正愁没事打发时间。"}
+{"id":"sharedassets0.assets:5712:choices[0].choiceText","source_sha256":"50f90734aeb5a4ff625ee1f34d83f441eeb1e52bab122eecf90c98628b5121d4","translation":"问问大学里的事"}
+{"id":"sharedassets0.assets:5712:choices[1].choiceText","source_sha256":"adff6a7784266ba59aa2d9151d630c01b9b3d3ae4727f7a4f3f72d71f7a496f7","translation":"问问接下来的安排"}
+{"id":"sharedassets0.assets:5712:choices[2].choiceText","source_sha256":"8ef18ef4b15fd1eb5284487753023be5592a518207da4d88cba9a1b34fd68d3f","translation":"问问爱好"}
+{"id":"sharedassets0.assets:5712:choices[3].choiceText","source_sha256":"004aed3266619b057444e09bf12ecfefecab7413b67c09eab23432721c25f66d","translation":"问问近况"}
+{"id":"sharedassets0.assets:5712:choices[4].choiceText","source_sha256":"fda4312ad35f2f28bc8a8919b808b4c7282d792a09b2728a1b8175bc390baa0f","translation":"帮她复习"}
+{"id":"sharedassets0.assets:5712:choices[5].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"送鲜花"}
+{"id":"sharedassets0.assets:5712:choices[6].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"送蜡烛"}
+{"id":"sharedassets0.assets:5712:choices[7].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"送曲奇"}
+{"id":"sharedassets0.assets:5712:dialogueText","source_sha256":"efd5fcd8569d1365f1b90e15d41dedf6bb7f402ec8084eee5d69c9fd3248f5dc","translation":"谢了，我正愁没事打发时间。"}
+{"id":"sharedassets0.assets:9779:dialogueText","source_sha256":"b2843ca7c94c3c060d7104c6d56babe666764a83e335faf7eaaa00e8ea39702d","translation":"<advancetime>你俩聊了聊各自的近况，直到她的公交车到站。"}
+{"id":"sharedassets0.assets:7590:dialogueText","source_sha256":"bfc85faf2a96c8eedf95e59029be8dcd69ce686b7eed92076367ab48813c1dae","translation":"大学上得怎么样？ "}
+{"id":"sharedassets0.assets:8080:dialogueText","source_sha256":"daa471a6bb80e3503a9a2c7189370f57ee6982a79e9136d28994705c5b8403a3","translation":"下课以后有什么安排吗？"}
+{"id":"sharedassets0.assets:4296:dialogueText","source_sha256":"6d069679d7111b79877657096e7be1de1c0589b586bcab508b1704af9ae6fb8f","translation":"我一直想问，你平时有什么爱好吗？ "}
+{"id":"sharedassets0.assets:3537:dialogueText","source_sha256":"0e462b243f8a212d11fe81ccf95b5e5eb922ac9039a6c29c3a64f61cfd276634","translation":"最近过得怎么样？"}
+{"id":"sharedassets0.assets:8292:dialogueText","source_sha256":"c77f65fdb2c07d7b7d9cfb6bb9f338527e090486d0a2ef75e7e9f85052735530","translation":"<sfx=busstop>好了，我的车来了。<page>\n祝你今天顺利。 "}
+{"id":"sharedassets0.assets:3542:dialogueText","source_sha256":"fbd17e73062082d41dfeae172d7798cc5470b4858ff4ed254108a4e8e05a45ed","translation":"你也是！"}
+{"id":"sharedassets0.assets:9573:dialogueText","source_sha256":"085b9172c4f53609fc0903513bae59e231743584eefea06c9aa765f9432b543e","translation":"<hide=Carla>卡拉上了公交。车开走时，她从车窗里朝你挥了挥手。 "}
+{"id":"sharedassets0.assets:9485:dialogueText","source_sha256":"67bb10084183502d2a5cee24bb9924489abc49a0b904ee9d78553c1e40056513","translation":"<advancetime>你们接着聊下去，直到你看见她那班公交从街角转出来，停到了站台前，话题只好就此打住。"}
+{"id":"sharedassets0.assets:10605:dialogueText","source_sha256":"5fe0fe9c85bd7f259439856fa69d27b97bc90f6a05ae676c5c6802c02b6f87b8","translation":"其实<i>糟透了</i>。<page>\n两个专业偏偏都要交长论文，截止日期还基本撞在了一起。<page>\n我都想骂自己了，干嘛这么早上大学……还一口气读两个学位……"}
+{"id":"sharedassets0.assets:4868:choices[0].choiceText","source_sha256":"ac9e2cacfba09524c9ce8f3c7ed4a567ddf99881b99e412423ed7d38a2dfc181","translation":"帮忙"}
+{"id":"sharedassets0.assets:4868:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"数落她"}
+{"id":"sharedassets0.assets:4868:choices[2].choiceText","source_sha256":"8c9e4500ef63e328a2ced6149fcb84e789f8d11abe8c6d71398be8e4acd1ff5c","translation":"换个话题"}
+{"id":"sharedassets0.assets:4868:dialogueText","source_sha256":"93c101fc3adb9dba3c33df4318ac4a02c7658d3e50958d02013806bd0237f25a","translation":"你可真不容易啊，朋友。"}
+{"id":"sharedassets0.assets:2780:dialogueText","source_sha256":"d555b399bfac4c3ba3a9daf2ffdc3a1a94d1f219126e82dd94c0429e6df3e7a8","translation":"你真以为把自己累垮了也能撑得住？这么做挺不负责任的。"}
+{"id":"sharedassets0.assets:6192:dialogueText","source_sha256":"dc26c56a08d0ba3149397b9fe5c56f2290e278460c434243c94b102091b64fa7","translation":"那个……你看到昨晚那场离谱的表演了吗？"}
+{"id":"sharedassets0.assets:10483:dialogueText","source_sha256":"274377327acee1d94ca614268b6066e08f7dae3ece01c5a004842c53339abe3e","translation":"……也许吧。 <page>\n可我要是缩手缩脚的，这辈子也别想走到我想去的地方。"}
+{"id":"sharedassets0.assets:7027:dialogueText","source_sha256":"4ad8c5e046da5e1dc35f10ebcf86359c0d011c3012440298ad5a69e1773649cc","translation":"你的话似乎刺中了她，可她意外地扛得住，看起来并没有动摇。"}
+{"id":"sharedassets0.assets:5575:dialogueText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"什么？"}
+{"id":"sharedassets0.assets:7920:dialogueText","source_sha256":"3c5a752f9b58a8b21ee619193596db4f113bee97296057efcbc79c68a7c4a658","translation":"啊，是一部老剧里的梗，不好意思。"}
+{"id":"sharedassets0.assets:4220:dialogueText","source_sha256":"aed97059ab3c888a0dea32aa8edec32235fecff05e6addc6dada3769a1a2c4fb","translation":"没事，我不介意偶尔怀个旧。<page>\n什么剧？"}
+{"id":"sharedassets0.assets:7462:dialogueText","source_sha256":"66c1f90e2f02f0ff09dfff4e5658f4991f943743b52812cba722c2267507706d","translation":"是一部喜剧，叫……"}
+{"id":"sharedassets0.assets:5132:dialogueText","source_sha256":"6fbb619172c041545aba063b26e4a21958f58321a1536e42993e1b001c731422","translation":"没问题，我这人就跟海绵一样，什么都吸收得快。"}
+{"id":"sharedassets0.assets:6580:dialogueText","source_sha256":"fffbfe8e707b97d33c6d73f67193cd4d0a2689a1ad0368fee12489640c3f845d","translation":"行了，海绵宝宝，冷静点。<page>\n本来想请你今晚过来的，不过我有事要忙。<page>\n下次见面记得提醒我。"}
+{"id":"sharedassets0.assets:1758:choices[0].choiceText","source_sha256":"ce4d7895bd6f50b79620ea6bedef12308904690759957a834054ea389d925eb7","translation":"聊她爸爸"}
+{"id":"sharedassets0.assets:1758:choices[1].choiceText","source_sha256":"35aee4ab2cd5609de95c42f71d6f55e02fff7f81b2828e667a6a37879acdc063","translation":"聊健身馆"}
+{"id":"sharedassets0.assets:1758:dialogueText","source_sha256":"c150f0ea65884a1fb023fba76c1541084beb198fc95a9fbb15ba79fac35d8aca","translation":"白天的课上完，我先找点东西吃，复习一会儿，然后就得回去上晚课。<page>\n晚课上完，我爸开车接我回家。他下班比一般人晚，时间倒也正好。<page>\n周末我就尽量补觉，要么就去健身馆。"}
+{"id":"sharedassets0.assets:6890:dialogueText","source_sha256":"0fb9b6b710e77a430d13c98e23470e85dd881e2149c916262baee477e431ac1b","translation":"你爸做什么工作的？"}
+{"id":"sharedassets0.assets:1711:choices[0].choiceText","source_sha256":"e0dad0623c7d2d1683d9e99acfa5d0c0e27538e41de5f6ee6dd416a093f5ff1b","translation":"听起来挺酷"}
+{"id":"sharedassets0.assets:1711:choices[1].choiceText","source_sha256":"a077262dfb0dd6e417f0260fe32d6a6691b01150eece38c2020264139a10b6b3","translation":"听起来挺危险"}
+{"id":"sharedassets0.assets:1711:dialogueText","source_sha256":"442a9a9ad4df10b199303d152862c7759083a94352bfe11a326d1f2559a5701a","translation":"他给彭德尔顿电力公司做外包。平时接到派工就得出门，修电网、装新设备之类的。"}
+{"id":"sharedassets0.assets:6476:dialogueText","source_sha256":"a4501d81d498402135b39121e25dcdac4349ccff581605db0271b5dd77019e26","translation":"我不喜欢他干这个……工作危险不说，他每次来接我下晚课，看起来都累坏了。"}
+{"id":"sharedassets0.assets:8509:dialogueText","source_sha256":"889ed5e2aaa7f0657dfd34f948e75e899c379d8064e14711bda812991116e595","translation":"是啊……天天对着一碰就能要他命的电线……"}
+{"id":"sharedassets0.assets:9821:dialogueText","source_sha256":"4c8a601dec48d05cc98d358362b5a31739cf8e86434188fabcfd095ef1f3c614","translation":"……不过他说自己喜欢这份工作，挣的钱也够我们过日子。 "}
+{"id":"sharedassets0.assets:3543:dialogueText","source_sha256":"9aacdae3a0ad7159e90118de8ab4a650b60d01fa32a39b6e186a0034d406ede5","translation":"听起来他人很好。"}
+{"id":"sharedassets0.assets:1155:dialogueText","source_sha256":"7e79b34f009e97b13940866e2110b3294c299ebc27c40f6e88e0a4c1bdac4be9","translation":"谢谢，他是挺好的。"}
+{"id":"sharedassets0.assets:976:dialogueText","source_sha256":"e24c32a9800917cee1a28c6311ed4aae0d032d792e2dcde34d624f3ae3e4c1e5","translation":"健身馆？第 68 街那家？"}
+{"id":"sharedassets0.assets:9185:dialogueText","source_sha256":"476155eb4b032533e4669e3ad87e8d09af85b23aef05eadfe894a625628e9093","translation":"对啊，你也知道？ "}
+{"id":"sharedassets0.assets:7217:dialogueText","source_sha256":"f17ba1e96998bbefa1794b3756efeb12c9e3748c1370e6cc21982397b6e2766f","translation":"嗯，我一直在那儿做康复训练。 "}

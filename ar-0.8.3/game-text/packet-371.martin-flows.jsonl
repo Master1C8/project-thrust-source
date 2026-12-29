@@ -1,0 +1,24 @@
+{"id":"sharedassets0.assets:2310:dialogueText","source_sha256":"2d730384f783e1ef5c37ef3696135c1415bc7b529b190bf77e37f8ea900ac703","translation":"نعم... أوه!<page>\nتشونسي، أهذا أنت؟ أين كنت طوال هذه السنوات؟"}
+{"id":"sharedassets0.assets:2482:dialogueText","source_sha256":"ed928ce1d7d73f09e5f2514ee713bd7ec72411471894f37c7cfdda902d620f18","translation":"هاه؟! من الطارق!؟"}
+{"id":"sharedassets0.assets:3440:dialogueText","source_sha256":"26a888f097be3c7ac16e893d5390486a26dc0ec761cbe0be5500a7d9c198a058","translation":"هاه؟ همم..."}
+{"id":"sharedassets0.assets:3965:dialogueText","source_sha256":"3e17dbf90bd4ae6beacf2beb43dbec4bed66870bf0c2feebdda2a40eae3d5be4","translation":"ماذا تريد؟"}
+{"id":"sharedassets0.assets:4242:choices[0].choiceText","source_sha256":"af02f5f8b875883597b3889194cd856f80df7dc7cce2554b619e60372a1e4833","translation":"اسأل عمّا حدث"}
+{"id":"sharedassets0.assets:4242:choices[1].choiceText","source_sha256":"f0d7b9350378b57f6cde7e868c8dbb7afca4c3e3d3bf34df33f61465eb18a751","translation":"اسأل عن الدافع"}
+{"id":"sharedassets0.assets:4242:choices[2].choiceText","source_sha256":"bdb5acb26515762e854a56fcff3868ee913636570b88872fc25148c8e6e4fccf","translation":"اسأل عن الحقيبة الممزّقة"}
+{"id":"sharedassets0.assets:4242:choices[3].choiceText","source_sha256":"e0e4f0abc22ac6054501f5925e619c4eb5718badcbfe2c719b792d6f2c56666f","translation":"اسأل عن طبعات الكفّ"}
+{"id":"sharedassets0.assets:4242:choices[4].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"دعك من ذلك"}
+{"id":"sharedassets0.assets:4481:dialogueText","source_sha256":"00ad076562f8edf9bdfa7bff32180544cc00750f38dcf68074a4b1bd9c8652a8","translation":"<show=martin>يفتح الباب رجل متقدّم في السنّ يبدو غاضبًا، ويرمقك بنظرة تكاد تخترقك."}
+{"id":"sharedassets0.assets:5041:dialogueText","source_sha256":"47039c8f14814a7608f55e8c9aced41115ed696676f9bc194c575fa3b13ca019","translation":"آه... عذرًا يا سيدي، ربما حسبتني شخصًا آخر..."}
+{"id":"sharedassets0.assets:6461:dialogueText","source_sha256":"1e11f98bc5783b09ecc761d46b4a7223d8b893e7801fd3b0f2e01c7c645aa06e","translation":"هممم... نعم، حسنًا حسنًا. اطرح أسئلتك."}
+{"id":"sharedassets0.assets:7049:dialogueText","source_sha256":"c766a9e0600d02a8f47d1b41b31971f6d314ebaf53d7ee6e38230670d8abf7f6","translation":"تطرق الباب وتنتظر جوابًا."}
+{"id":"sharedassets0.assets:7684:dialogueText","source_sha256":"7161b3a5a3fabe7ea32d20eccecf084351c77e693c7ec68c9afe40ff0c01e2a1","translation":"يقلّب الفكرة في رأسه لحظةً، ثم يهدأ بعض الشيء."}
+{"id":"sharedassets0.assets:8025:dialogueText","source_sha256":"6d542f20c7abf3ce11aa35cacb35bcd73e029c98d032660c7883fc72adcc3a40","translation":"أنا (you)، أساعد الضابط هيلر في القضية وأردت أن أسأل-<autoadvance>"}
+{"id":"sharedassets0.assets:9496:dialogueText","source_sha256":"6e054d3724645a343f6b1d3e9c8aa7d27474224db18746d0f6309c5cfc081564","translation":"آه... أنا لا أعمل لدى الحكومة يا سيدي، أنا... <i>طرف ثالث.</i>"}
+{"id":"sharedassets0.assets:9744:dialogueText","source_sha256":"9a56272eb23f4ce74c8373d622eb655b9b59cd84960687c289bb493742755254","translation":"أنت مارتن مورس، صحيح؟"}
+{"id":"sharedassets0.assets:9927:dialogueText","source_sha256":"01df5c5c6d19c7ac9c2cbeaf4d66a4fce38da5a94ff22bfb5155fd493896f499","translation":"أردت فحسب أن أسأل عن القضية وأحاول استجلاء الحقيقة."}
+{"id":"sharedassets0.assets:10059:dialogueText","source_sha256":"989748db515c666de6235773e6e83a7669f59a1a012ae87119dbe9202c6c29b1","translation":"آه، مرحبًا، أنت..."}
+{"id":"sharedassets0.assets:10205:dialogueText","source_sha256":"49284f131ad376b62f82ecc4b5c0d82876bdf5c957872b995cbdeccd79aa46c8","translation":"هممم..."}
+{"id":"sharedassets0.assets:10547:dialogueText","source_sha256":"cffd4ef9e4a6b6e1f213eec34ff0e9ffee1a6a759bc95380f66def02a8faa6ee","translation":"قلت لكم إنني لن أتكلّم مع جواسيس الحكومة!"}
+{"id":"sharedassets0.assets:10615:dialogueText","source_sha256":"5466144f3483c0b3ca08eadac911c3292122e97cd8c531539075e0fdd9757efc","translation":"تراجع الملاحظات في هاتفك لتتأكّد من تفاصيل القضية."}
+{"id":"sharedassets0.assets:10872:dialogueText","source_sha256":"20b3dc4255a7a393f23bc2c6f4f37700dc82c6255a96b8ad5df663ec16f67515","translation":"إذًا، حسبما رأيت أنت، ما الذي حدث بالضبط؟"}
+{"id":"sharedassets0.assets:10918:dialogueText","source_sha256":"96bd69a95e547b8efc3abb3fb09fab91cce3769283d6dd7d1b02f9e433e53435","translation":"يعدّل نظّارته قليلاً ليتمعّن فيك فيما تتابع كلامك."}

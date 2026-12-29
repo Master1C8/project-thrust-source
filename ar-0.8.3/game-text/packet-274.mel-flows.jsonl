@@ -1,0 +1,34 @@
+{"id":"sharedassets0.assets:1948:dialogueText","source_sha256":"6994ff577261d74a6ddb5c3cd17501f4f1c5846c26f2891bac86c80caed7fd3f","translation":"<ov=none><emotion=talking>شكرًا <3"}
+{"id":"sharedassets0.assets:2017:dialogueText","source_sha256":"b9632f5566e79f947a9e9c4f578bc2519426413764e26b15c57bc3e6c065a046","translation":"<ov=none><emotion=talking>ما أخبارك يا أخي؟"}
+{"id":"sharedassets0.assets:2017:choices[0].choiceText","source_sha256":"7604c7f45d58d0f060f3f938045e2cae2d72407fb7ba23c17420097fa3164097","translation":"أنا منهمك في العمل"}
+{"id":"sharedassets0.assets:2017:choices[1].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"جئت للزيارة فحسب"}
+{"id":"sharedassets0.assets:2017:choices[2].choiceText","source_sha256":"778c38fe766ddeae77480fa40aaa78bcfdfcbb5ab1fd877fc44cb3d762577500","translation":"هل رأيتِ بريدجيت؟"}
+{"id":"sharedassets0.assets:2017:choices[3].choiceText","source_sha256":"cffc5c0b4f42f3843cf536da43e8514e5a68e72603c6519f2ea5824f89a28bdf","translation":"أين أجد ميل؟"}
+{"id":"sharedassets0.assets:2017:choices[4].choiceText","source_sha256":"49c678432d9b4425c5968428138d31d3017c1652aef19503571c4deb23c9b9ff","translation":"أين إيما؟"}
+{"id":"sharedassets0.assets:2017:choices[5].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"قدّم زهورًا"}
+{"id":"sharedassets0.assets:2017:choices[6].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"قدّم بسكويتًا"}
+{"id":"sharedassets0.assets:2017:choices[7].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"قدّم شموعًا"}
+{"id":"sharedassets0.assets:2034:dialogueText","source_sha256":"c8c370b35622bc23b5a5a07d98add54bc276030e067cc75c549b02345c108c67","translation":"الشرطة منعتني من زيارتك. لم أستطع إثبات أنني كنت في مكان آخر إلا أمس. وقبل ذلك كانوا يشتبهون بي ولا يسمحون لي بالاقتراب منك."}
+{"id":"sharedassets0.assets:2635:dialogueText","source_sha256":"12f0ed6a18819f3f08fbbfe50bd2613d9eb8e42d113a4ec2e68d1f087c4f9c54","translation":"أجل... الأمر غريب نوعًا ما. لكن يبدو أنه ليست هناك آثار سلبية حتى الآن."}
+{"id":"sharedassets0.assets:2701:dialogueText","source_sha256":"97aa142aae5115eb612d78d3b0a83ad4eada7407894de7e05c1c1b5d357cdb6e","translation":"<ov=none><emotion=talking>كانت الأمور جنونية قليلًا. دخل وخرج عدد لا يُحصى من رجال الشرطة في الأيام الأولى بعد الحادثة. وسمعت عن، آه...<page>\n<emotion=nervous>«التحسين» الذي خضعت له؟"}
+{"id":"sharedassets0.assets:2701:choices[0].choiceText","source_sha256":"4523c28bd677f8a9dd3e93b409b899047fbd48406d2833e00a27fcbf8255b0b6","translation":"تجاوَز الموضوع"}
+{"id":"sharedassets0.assets:2701:choices[1].choiceText","source_sha256":"e9888e48242a0ee07c6871348f374601b13d6b44669ca0552b7336fe5a0f026e","translation":"صِف التفاصيل"}
+{"id":"sharedassets0.assets:3274:dialogueText","source_sha256":"6d6a710b71cd261fe61978b04536b22f2c39703d42b690a26003dd8a29dd5d3e","translation":"لم أرك منذ يومك الأول هنا."}
+{"id":"sharedassets0.assets:3666:dialogueText","source_sha256":"4071ec50808fbc0b9ac31c77ab962a289bbed0aa7c1ade62966c2a07c459dc61","translation":"هل منعكِ شيء من زيارتي؟"}
+{"id":"sharedassets0.assets:3955:dialogueText","source_sha256":"648777b39caad2f5198d37d34c46af67071ac4fab8d3e9826b8dcba8898eb3d1","translation":"<override=anxious><emotion=anxious>سمعت بما حدث. "}
+{"id":"sharedassets0.assets:4044:dialogueText","source_sha256":"b0bec04b3bb3e0acb38cb83e5d408b4a11f8162b26edf1772d83729ffe18ef5e","translation":"<emotion=hungry>لم أرك منذ «الغداء». "}
+{"id":"sharedassets0.assets:4912:dialogueText","source_sha256":"aed25b08fd663f7382b1804cca2cdccad4147b1e9aeeb0cc083acaca1224a48d","translation":"<ov=none><emotion=talking>أهلًا يا (you)! كيف حالك؟؟"}
+{"id":"sharedassets0.assets:5261:dialogueText","source_sha256":"9b039ea613838dd9a1bb1062fdb6fd79ff35e4bbe531db764f7d92a914454a7e","translation":"<ov=hungry>تغيّرت، هاه؟ هلّا شرحت بالتفصيل؟"}
+{"id":"sharedassets0.assets:5261:choices[0].choiceText","source_sha256":"33ef36bf9191524714a460ef881ce7d3357125a75abfc917cc0fb0a55a69d5bf","translation":"أعطِ تفاصيل أكثر"}
+{"id":"sharedassets0.assets:5261:choices[1].choiceText","source_sha256":"8316a5933fe44960b1706427001c82e0fb9d14b461045dcf16234888401ca9a7","translation":"تهرّب من السؤال"}
+{"id":"sharedassets0.assets:7055:dialogueText","source_sha256":"358f61f350cd14dcf84f5e2ae2579e5223afe796aeec9645f3c1cccd81b79b71","translation":"كيف كانت الأمور هنا؟ "}
+{"id":"sharedassets0.assets:7762:dialogueText","source_sha256":"50efcd7acd60f93baba0060543b1d052a2bed764b6e2797b71ded7721f7ccee5","translation":"أجل، أنا بخير الآن. أتعافى. "}
+{"id":"sharedassets0.assets:8278:dialogueText","source_sha256":"4667851203fe33dd0a1adcc822e72cab8753ea89b2a679c7b7b96303316e7407","translation":"لكن أحد الضبّاط ذكر لي أنك شهدت لصالحي."}
+{"id":"sharedassets0.assets:8581:dialogueText","source_sha256":"1e368c4365fd7f37f079f4d124e1ec6866caf977ed8f215d41af344f2c99f7c0","translation":"<ov=none><emotion=talking>هذا جيّد!<page>\n<ov=anxious>كنت سأزورك لكن..."}
+{"id":"sharedassets0.assets:8581:choices[0].choiceText","source_sha256":"0b598719cbafa852255c123de19f1dfbc01bfa16c83d78d03775cc918ce608bc","translation":"سامحها"}
+{"id":"sharedassets0.assets:8581:choices[1].choiceText","source_sha256":"899909dfd40817300167b316ccb25d7c6fab9af853ad40c97185d60242972151","translation":"اطلب التفاصيل"}
+{"id":"sharedassets0.assets:8581:choices[2].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"عاتبها"}
+{"id":"sharedassets0.assets:9079:dialogueText","source_sha256":"f55d39771d3c2003885836b294732fa95cff3fa8f5dc3abe07f49951f6e11663","translation":"أعرف، أنا آسفة! لكنّ الأمر..."}
+{"id":"sharedassets0.assets:9615:dialogueText","source_sha256":"39a8016168cd5e10c8d76ce36591434afd49f306871a5bb251a8024c3f3d8261","translation":"لا بأس. لم أكن أصلح للدردشة وأنا تحت تأثير كل تلك المسكّنات."}
+{"id":"sharedassets0.assets:9988:dialogueText","source_sha256":"d7a63e0b105aad964372f17c960dba92d42af09df35a6764d29f1f8597b630ec","translation":"أجل، أظنّ أن إصابة زميلك برصاصة قد تكون سببًا يدعوك إلى القلق. "}
+{"id":"sharedassets0.assets:10644:dialogueText","source_sha256":"750bde70e8d5e28d1ad81dd003a7fc842ba0f978febd82b5330ff4ea84356fda","translation":"آه، أجل، ذلك الأمر. إنه جنونيّ. لن تصدّقي كيف... <i>تغيّرت</i> بعض أجزاء جسمي."}

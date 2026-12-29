@@ -1,0 +1,9 @@
+{"id":"sharedassets0.assets:4912:dialogueText","source_sha256":"aed25b08fd663f7382b1804cca2cdccad4147b1e9aeeb0cc083acaca1224a48d","translation":"<ov=none><emotion=talking>Hei, (you)! Apa kabar??"}
+{"id":"sharedassets0.assets:4044:dialogueText","source_sha256":"b0bec04b3bb3e0acb38cb83e5d408b4a11f8162b26edf1772d83729ffe18ef5e","translation":"<emotion=hungry>Aku belum ketemu kamu lagi sejak \"makan siang\" itu. "}
+{"id":"sharedassets0.assets:3274:dialogueText","source_sha256":"6d6a710b71cd261fe61978b04536b22f2c39703d42b690a26003dd8a29dd5d3e","translation":"Aku belum ketemu kamu lagi sejak hari pertamamu."}
+{"id":"sharedassets0.assets:3955:dialogueText","source_sha256":"648777b39caad2f5198d37d34c46af67071ac4fab8d3e9826b8dcba8898eb3d1","translation":"<override=anxious><emotion=anxious>Aku dengar apa yang terjadi. "}
+{"id":"sharedassets0.assets:7762:dialogueText","source_sha256":"50efcd7acd60f93baba0060543b1d052a2bed764b6e2797b71ded7721f7ccee5","translation":"Iya, sekarang aku baik-baik saja. Lagi pemulihan. "}
+{"id":"sharedassets0.assets:8581:dialogueText","source_sha256":"1e368c4365fd7f37f079f4d124e1ec6866caf977ed8f215d41af344f2c99f7c0","translation":"<ov=none><emotion=talking>Syukurlah!<page>\n<ov=anxious>Sebenarnya aku mau menjenguk, tapi..."}
+{"id":"sharedassets0.assets:8581:choices[0].choiceText","source_sha256":"0b598719cbafa852255c123de19f1dfbc01bfa16c83d78d03775cc918ce608bc","translation":"Maafkan"}
+{"id":"sharedassets0.assets:8581:choices[1].choiceText","source_sha256":"899909dfd40817300167b316ccb25d7c6fab9af853ad40c97185d60242972151","translation":"Tanya Lebih Lanjut"}
+{"id":"sharedassets0.assets:8581:choices[2].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"Tegur"}

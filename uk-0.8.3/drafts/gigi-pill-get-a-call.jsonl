@@ -1,0 +1,13 @@
+{"id": "sharedassets0.assets:2254:dialogueText", "source_sha256": "a6463b2f4786474363dfcfddd56177974281cce5f8294a1af5509d6adc4b802b", "translation": "<sfx=phonevibe>Ти йдеш коридором, і раптом вібрує телефон."}
+{"id": "sharedassets0.assets:3264:dialogueText", "source_sha256": "0da72197e898ebe1814471a76048ed137a089f595c1e7038f2b70e98645e7652", "translation": "Алло?"}
+{"id": "sharedassets0.assets:7234:dialogueText", "source_sha256": "d023f9e1c56bdd9e9c331b3ccc5f3da3caae71fb2de16942c83eddfebd7cd1c9", "translation": "Hola, (you), можеш під’їхати до лікарні? Треба поговорити."}
+{"id": "sharedassets0.assets:10368:dialogueText", "source_sha256": "8372362e9ffe18f70579479df6210a92605edcf3a9dd2fbba023c89a06183c28", "translation": "Е-е, так, звісно, вже їду."}
+{"id": "sharedassets0.assets:2973:dialogueText", "source_sha256": "92190ccd63f6bdaa041789a294b80fe6577fe7277480d67fd96f40c5da3e52d2", "translation": "Ти спускаєшся вниз і сідаєш в автобус до лікарні.<page>\n<advancetime>Приїхавши, йдеш до кабінету, сподіваючись, що все гаразд.<page>\nЗа дверима чутно голоси, і ти стукаєш."}
+{"id": "sharedassets0.assets:2621:dialogueText", "source_sha256": "8d26ce38990fe852915f82f8a6fd7849659a5aee02f193d38fe2273b14babe7b", "translation": "<position=left,mercedes><position=right,sammy><position=center,gigi><show=mercedes><show=sammy><show=gigi>Двері відчиняються навстіж, і перед тобою ціле товариство красунь."}
+{"id": "sharedassets0.assets:9881:dialogueText", "source_sha256": "22f30aee2a8df06444d7a2d2a2b2bedf3464abb181b05a07aee4f3d3c897dcdc", "translation": "<music=summerday>А ось і він!"}
+{"id": "sharedassets0.assets:9835:dialogueText", "source_sha256": "7384fe1805dd5d0384099410252efa5430fc7319d96ff1c3c788e4c9c3343e67", "translation": "Привіт, любий!"}
+{"id": "sharedassets0.assets:4398:dialogueText", "source_sha256": "af63c7daa0c09c168d4d456597becc3f645f6618daaeb3072107ad44a40258b4", "translation": "Е-е-е... Привіт?"}
+{"id": "sharedassets0.assets:3031:dialogueText", "source_sha256": "1110ae2228bed215f9d32192379383876576ffd88aa3b4431403d79d7a9279be", "translation": "Hola, mijo, добре, що ти зміг приїхати.<page>\nДжіджі хотіла, щоб ти приїхав і дізнався добру новину."}
+{"id": "sharedassets0.assets:1173:dialogueText", "source_sha256": "5d2ca4ffa48bbe40c788aeebd1be3b074c296d965dab0d8c2cd6016e1c683c19", "translation": "Добру новину??"}
+{"id": "sharedassets0.assets:7018:dialogueText", "source_sha256": "a0858a73766a15c747bbbdc21b8fddb630621c0836705e5349a6e58c1431304b", "translation": "Я можу мати дітей!"}
+{"id": "sharedassets0.assets:10979:dialogueText", "source_sha256": "dd31b78eaf18deddbcea271f7e9d6089fafaa70aca605ebeef462db2f2469067", "translation": "Справді? Це ж чудово!"}

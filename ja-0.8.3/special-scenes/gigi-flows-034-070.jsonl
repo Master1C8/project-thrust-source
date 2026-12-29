@@ -1,0 +1,43 @@
+{"id": "sharedassets0.assets:4193:dialogueText", "source_sha256": "67eb2c261ad415b87362737d8cac7d5775eca62e5a3707fd0d2f5de7dc47c363", "translation": "うん、いいね。そうしよう。"}
+{"id": "sharedassets0.assets:6766:dialogueText", "source_sha256": "9b2afb76b4fdd9bd4ae7e84f8f26f2b8af841f4f3201c08e0c0013e04d55b4c3", "translation": "うーん、どうかな。今度でもいい？ "}
+{"id": "sharedassets0.assets:9858:dialogueText", "source_sha256": "784976613bf15ca5b3a53ac121c3dc83b65b9dcd289c597a2e40ad1fde681001", "translation": "あら、いいのよ。<page>\n恋のお相手を探したくなったら、いつでも私のところにいらっしゃい……"}
+{"id": "sharedassets0.assets:3036:dialogueText", "source_sha256": "1b8936dc7dc4d360d05e2f01ae765b5c6ac17dff9cb93ab407b9fd844de5eb26", "translation": "彼女はあなたを上から下まで眺める。その瞬間は見えなかったが、唇をなめた気がしてならない。 "}
+{"id": "sharedassets0.assets:2778:dialogueText", "source_sha256": "ae2167d71ff04bb5391f2685bf7d0a74b4b91cdfcdfec10f1a91b1cf81f50b92", "translation": "もちろん、娘とのお見合いを取り持つってことよ！"}
+{"id": "sharedassets0.assets:1983:dialogueText", "source_sha256": "b77e10e8f539217568348d4bc8eb670afc856c410fe1abc6aeebb05c1fce957d", "translation": "彼女はもう一度あなたを見回す。部屋の奥で電子音が鳴る。<page>\n<hide=Gigi>ジジは別れの挨拶をして、音のするほうへ戻っていく。 "}
+{"id": "sharedassets0.assets:2049:dialogueText", "source_sha256": "edae3d592f120d315416cabbf6b833eaac1d31ccb24db84bc5497547901b8b85", "translation": "うん、そうしてね。"}
+{"id": "sharedassets0.assets:5881:dialogueText", "source_sha256": "63add8df66e8daaebd80eb9745ae44ccac9eb76cf4e8408c5a29f91b8ca943f7", "translation": "はは、ありがとう。覚えとくよ。 "}
+{"id": "sharedassets0.assets:8036:dialogueText", "source_sha256": "84c65e412ae7cb620c24f016a697656028d0dae4c33ec44f4aa4c7a39e1782bb", "translation": "まあ、素敵！"}
+{"id": "sharedassets0.assets:3160:dialogueText", "source_sha256": "73dee94d309b6aa3c629b8b298ac812f5f9c4e36242e26fb5132a52593c831f4", "translation": "ちょうど夕食ができたところなの。よかったら上がって食べていって。<page>\nさっきも言ったけど、私のおごりよ。 "}
+{"id": "sharedassets0.assets:8537:dialogueText", "source_sha256": "3ef6eb8769ea5e12a94ebc4a0517c4e02ba89f523218ae198e09ea9c61b5e3a6", "translation": "今夜、夕食を食べにいらっしゃい。さっき言ったとおり、私のおごりよ。"}
+{"id": "sharedassets0.assets:5378:dialogueText", "source_sha256": "dde573e8332d72ed08920a6e764ec840461b3adc97e0ae6dd808e95fcd39be29", "translation": "ああ、そういう計画だったんだ？"}
+{"id": "sharedassets0.assets:6488:dialogueText", "source_sha256": "8ce9f9302344e420e1e1d8c9f94da94ef92393cc10266b8d8d9b7ad24a691f0b", "translation": "もちろん。素敵な青年においしいごはんを作ってあげられるし、娘の初デートもお膳立てできる。<page>\n迷う理由がないでしょ！"}
+{"id": "sharedassets0.assets:1080:dialogueText", "source_sha256": "18486a86b531f7c1614e6bdc506ac22ab4efa860975f0b7f2888761ca35fff0d", "translation": "夜になったらまたいらっしゃい。一緒においしいものを食べましょ。"}
+{"id": "sharedassets0.assets:4721:dialogueText", "source_sha256": "63281e2b7bee33f1fac26cf5156112f849eb0f79a6126707c8ec15e1ee3ccaf3", "translation": "ちょっと待っててね。支度してくるわ。"}
+{"id": "sharedassets0.assets:8197:dialogueText", "source_sha256": "8694267c1a729df2c9708848fc133da37d851fce64bc126210d2887796cfeda4", "translation": "<hide=gigi>彼女は部屋の奥へ戻る。あわただしく支度をし、リリーに手伝ってと声をかけるのが聞こえる。<page>\n数分で戻ってきて、中へ招いてくれる。"}
+{"id": "sharedassets0.assets:10796:dialogueText", "source_sha256": "325c45efa5c4c694a85a6ec4c502915a5f460281654467e5ab51a8d0a04b30ed", "translation": "<show=gigi>いらっしゃい、(you)！<page>\n夕食の支度ができてるわ。お腹空いた？ "}
+{"id": "sharedassets0.assets:10796:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "はい"}
+{"id": "sharedassets0.assets:10796:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "いいえ"}
+{"id": "sharedassets0.assets:2442:dialogueText", "source_sha256": "cdc7ebc001250566f659d99ecbb0365b1647e0de3b1af6fc98a49682b82c5806", "translation": "うん！"}
+{"id": "sharedassets0.assets:10266:dialogueText", "source_sha256": "65f7cc628a03a502239428e878fd44013b0a22c8772df0063c093437ba555c27", "translation": "よく考えたら、片づけなきゃいけない用事があってさ。<page>\nまた今度でもいい？"}
+{"id": "sharedassets0.assets:5335:dialogueText", "source_sha256": "0f93047572b0afdcda138ac8e32558c7d2381ef793fa8f84b78e5b8c7e2bcdb8", "translation": "あら、分かったわ、(you)。気にしないで。<page>\nでも、うちの娘をあんまり待たせちゃダメよ？"}
+{"id": "sharedassets0.assets:9293:dialogueText", "source_sha256": "f73adb19b6844cf522e95dbe34259afe6f5a64406cdd789c844013ede8d843aa", "translation": "もちろん、そんなことしないよ。"}
+{"id": "sharedassets0.assets:8506:dialogueText", "source_sha256": "fd3b2df1beaa5db05763560936bebd3e4b30481c3afaeea58deb2c9dc54bef55", "translation": "彼女はかすかにほほ笑み、部屋へ戻ってドアを閉める。"}
+{"id": "sharedassets0.assets:1217:dialogueText", "source_sha256": "e42a49b69fb1bc27f945a3c145a193a58e50d3b558ab9e26c2107320f3720b6b", "translation": "じゃあ、どうぞ上がって！"}
+{"id": "sharedassets0.assets:3569:dialogueText", "source_sha256": "078f452e9669296353cff65fbb4be917ca107464804a0fc29c7f3d91e6eaffb8", "translation": "彼女に招かれ、あなたは後について部屋に入る。"}
+{"id": "sharedassets0.assets:998:dialogueText", "source_sha256": "4e82bcc030f3f7cfec15a5d1a97c14dd2f3307f19b85d5add709214b24c4344c", "translation": "そうなのよ。この間の夜、あなたが帰ったあとにあの蛇口が大暴れしちゃって。<page>\nもしかして、工具を扱うのは得意だったりする？<page>\nうちの配管、誰かにいじってもらわないとダメみたいなの。"}
+{"id": "sharedassets0.assets:998:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "はい"}
+{"id": "sharedassets0.assets:998:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "いいえ"}
+{"id": "sharedassets0.assets:1716:dialogueText", "source_sha256": "9fe9759a0b86809d3f0286bb1e865d3fb69282b0b372372ddccff3af6e1db318", "translation": "やあ、ジジ。調子はどう？"}
+{"id": "sharedassets0.assets:3106:dialogueText", "source_sha256": "5969197f7920ced5d646760e4d1fb7a366e0de959b74034397d880921af9af24", "translation": "彼女は少し気が立っているようだ。 "}
+{"id": "sharedassets0.assets:10377:dialogueText", "source_sha256": "52f3235f96d3d58943950dfa9ba98ba1580aded50c67675968644e8420b8bf59", "translation": "はは、えっと……うん、実は得意なんだ。<page>\nその……俺でよければ、配管をいじってあげられるよ。"}
+{"id": "sharedassets0.assets:10228:dialogueText", "source_sha256": "8ac5b980bafb7a6d403338d0c31e7188877a70130c0c66b9135c057f4418e068", "translation": "うーん……ごめん。そのへんは詳しくないんだ。<page>\nでも、覚えとくよ。"}
+{"id": "sharedassets0.assets:9315:dialogueText", "source_sha256": "9e6611c13173004873bd5bc4842030c07998d38a451733ffa63fd292c30eec50", "translation": "まあ、頼もしい！<page>\n今、手伝ってもらえる？"}
+{"id": "sharedassets0.assets:9315:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "はい"}
+{"id": "sharedassets0.assets:9315:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "いいえ"}
+{"id": "sharedassets0.assets:2867:dialogueText", "source_sha256": "faafaf490dfe3c71d8119cc82ecf54c4d7d5afe4e814c0dfc9abca4c44d959ad", "translation": "そう、分かったわ。<page>\nそれはそれとして……"}
+{"id": "sharedassets0.assets:4001:dialogueText", "source_sha256": "65e2ad49da3c000400f4f34de918eca20db0ac1e204596b8e81550cf5ee8cc03", "translation": "ああ、いいよ。直そう！"}
+{"id": "sharedassets0.assets:1847:dialogueText", "source_sha256": "37ec887f158791742fb93017ec6f22d615d1b38cf2bcc0956cd92def11094f2e", "translation": "うーん、その前に済ませないといけないことがいくつかあってさ。"}
+{"id": "sharedassets0.assets:2709:dialogueText", "source_sha256": "940c6802eecf8a860d53b1137ad33562d7ab95c61880b76a91767bdf9aeb4278", "translation": "さあ、入ってちょうだい、色男さん！"}
+{"id": "sharedassets0.assets:6608:dialogueText", "source_sha256": "95dcbf980df83db46f8355e9ce88270ed1bd68c562f8c2fdaa86b7f6e4a29a9f", "translation": "あら残念！　まあ、分かったわ、色男さん。<page>\nじゃあ、今のうちに……"}
+{"id": "sharedassets0.assets:8460:dialogueText", "source_sha256": "796c6548ea90dc355b67829354ca38825a0fe79df15fbdab5425cb0d98ff43f3", "translation": "蛇口を直す時間が取れそうなんだけど、今手伝ってもいい？"}
+{"id": "sharedassets0.assets:6797:dialogueText", "source_sha256": "95a796e19d586f13ae9c41aff1abb4fa9f2e0a253aad14ba84a7dec37014e234", "translation": "もちろんよ！"}

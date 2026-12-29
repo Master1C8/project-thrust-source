@@ -1,0 +1,47 @@
+{"id":"sharedassets0.assets:1432:dialogueText","source_sha256":"43beda8f584ac50bb988a3abc8469e36bfca7f0067866248af83256023b76e59","translation":"你又想起她那栋公寓楼里传出的哭喊声。你不知道在火里尖叫的是她，还是另一个姑娘。<page>\n你甩开回忆，在艾玛面前装作若无其事，可你看得出来，你突然没了下文，她有点担心。"}
+{"id":"sharedassets0.assets:7465:dialogueText","source_sha256":"d6ac4ffedc0478f36c382021a43b2903b4696b6ef1619a239887d256f06848fe","translation":"我爸是为联合国家打仗的。<page>\n就是为了你们这种人。<page>\n「爱就是爱。」<page>\n呵…… "}
+{"id":"sharedassets0.assets:9735:dialogueText","source_sha256":"5ebe35b9cb3efc8453f266ce8ebda1eff9f908fbf52953c080d493fd35c43a93","translation":"喂……这不是——<autoadvance>"}
+{"id":"sharedassets0.assets:4477:dialogueText","source_sha256":"dcfad40129aedb584110a2e4e3928b00c4f3420a25651cc72b4b4320f54f1c17","translation":"她突然站住，你也跟着急停，差点绊了一跤。 "}
+{"id":"sharedassets0.assets:7426:dialogueText","source_sha256":"ff0869536d99381956078c951cd18bdc9bab95c1a8690c95624ec99d9aed3451","translation":"你看，爱把我们带到了哪一步？<page>\n有时候我倒觉得，要是大家都……只找自己同族的人，也许还好些。"}
+{"id":"sharedassets0.assets:3300:choices[0].choiceText","source_sha256":"6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795","translation":"表示理解"}
+{"id":"sharedassets0.assets:3300:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"出言责备"}
+{"id":"sharedassets0.assets:3300:dialogueText","source_sha256":"71e565aaba7e28432cf46fca6145687467e198449b62d1b3d108bbe73e997759","translation":"我知道，对，我…… <page>\n对不起，我只是……<page>\n我真的很想他。<page>\n我也庆幸人类权益阵线打输了，可是…… <page>\n我们现在面对的问题，我们做这份工作的原因，还有其他人类对我们的怨恨……<page>\n……还有那些我们失去的人。<page>\n本来是可以避免的。"}
+{"id":"sharedassets0.assets:3144:dialogueText","source_sha256":"e69143176385d64ef341639fd347af82f89b9db0b7725a182ec5026a152d2214","translation":"是啊……<page>\n可是……这是我们为了进步、为了让彼此接纳付出的代价。<page>\n我知道，塔尼娅看见今天的我，一定会高兴…… <page>\n我是说，我为什么去念书是一回事，可我为什么来 TGI 工作……那是为了她。<page>\n如果听起来太煽情，对不起，可是……<page>\n我觉得你父亲<i>一定</i>会为你现在做的事骄傲。<page>\n对我来说，这些事真的很重要。就算一路走来有那么多难处，也值得。"}
+{"id":"sharedassets0.assets:4301:dialogueText","source_sha256":"90788f5719e519fbdfdeaab3e6fc096edb19f94c116260b23c668eb7c315bd96","translation":"这么想，只会让整个族群固步自封。 <page>\n拖慢社会进步，禁锢思想……还让彼此更难接纳。<page>\n这是在开倒车，是感情用事。 <page>\n重要的是未来。"}
+{"id":"sharedassets0.assets:2683:dialogueText","source_sha256":"0950fb4d87d8c7e0733ae3ff54026824e64ff4e38a41b0fe38b9328da2f3cf13","translation":"是啊…… "}
+{"id":"sharedassets0.assets:3006:dialogueText","source_sha256":"88a45ab0a6b6bb222ad907e2fa8626a371cea43a5763bf684d3e21d9d4fdd9fb","translation":"<ov=none><emotion=shocked>我……"}
+{"id":"sharedassets0.assets:4878:dialogueText","source_sha256":"c761b69e31e0e1af8adca8b319392688e63ab656d73a1e5cd96b51c9febe64da","translation":"她被你这番话说得愣住了，一时不知该怎么回。"}
+{"id":"sharedassets0.assets:3833:dialogueText","source_sha256":"fbf0e4f31b8ba6af7f702c5340dda0d1539060aebc3f87e80f6476c16ff4b851","translation":"<emotion=nervous>你说得对。 <page>\n抱歉，刚才我有点消沉了。"}
+{"id":"sharedassets0.assets:3054:dialogueText","source_sha256":"d6729bbe75dcf2ead7e1b0f227136414c5625f2bab85346f7f3be979da0af808","translation":"没事的，谁没点旧伤呢。<page>\n不过今天，我们就别再揭彼此的伤疤了吧。"}
+{"id":"sharedassets0.assets:4930:dialogueText","source_sha256":"2d59b78d1e7324518e5d17a93a6c6f92812ca058df0692ddb40641fe258d423c","translation":"同意！"}
+{"id":"sharedassets0.assets:3451:dialogueText","source_sha256":"109c7f1c5a0510a085fcd923289d585eaeaf0f7ebff45ad985f62810a4d2f5f4","translation":"你们都愿意体谅彼此在这件事上的感受，她看起来也轻松多了。"}
+{"id":"sharedassets0.assets:9708:dialogueText","source_sha256":"35556d849b6ca4c070dd4ef8c68803d8faf322907e58ba8bc7a1da7db941a117","translation":"你们坐上公交，有一搭没一搭地闲聊。尤其是在刚才那番谈话之后，你尽量收起怀疑，也不多打听。"}
+{"id":"sharedassets0.assets:7816:dialogueText","source_sha256":"80abdd6ea332dd170b3ca0d1ec5ed939c0cb81d26d54ae4084ef5e88712efe83","translation":"<show=emma><music=crinolinedreams>没多久你们就到了餐厅，四下找服务员。"}
+{"id":"sharedassets0.assets:10088:dialogueText","source_sha256":"6e269d4b21c343e4bfc4c4a09c1ba337ce2091b0d5103de1e7e3d17574990fe9","translation":"<music=studyandrelax><position=left>你们到了酒馆，这会儿还挺清静。"}
+{"id":"sharedassets0.assets:2613:dialogueText","source_sha256":"1034971115884e7f457a304009325b9b1995b6aeae99ba8984ccc72f71b88b59","translation":"<show=emma><show=cam><emotion=talking>嘿，(you)。见到你回来真好。<page>\n这位漂亮的小姐是？"}
+{"id":"sharedassets0.assets:6391:dialogueText","source_sha256":"9d387cb736cf4370130963960b6ea1a43232d0d187f217d5a2ee5db9052f3ce8","translation":"<emotion=smile>呵，别夸啦，我哪有那么好。"}
+{"id":"sharedassets0.assets:9718:choices[0].choiceText","source_sha256":"455ba7e3f8b8c8d28cf6f3d9ad8fff028e7a1a9664cf9514847cd366cc27ba02","translation":"把她夸上天"}
+{"id":"sharedassets0.assets:9718:choices[1].choiceText","source_sha256":"0c53eb8a5e345b3887720aea157a18f599b2547548306410079355608954ce13","translation":"实话实说"}
+{"id":"sharedassets0.assets:9718:dialogueText","source_sha256":"9f7c4b92ee0e472af31acab5f7ebddd2ed539624dd9aa2bb089897a26a37460c","translation":"嘿，卡姆，这是艾玛。她和我还有布里奇特都在 TGI 工作。"}
+{"id":"sharedassets0.assets:3368:dialogueText","source_sha256":"c1eedf81d4c15e5ef17bc2e98b2f1cff6b8e219a218c8a3bf1a0800890c8b75e","translation":"她可是我们公司的顶梁柱。要不是她每天都那么能干，我估计都在那儿待不下去。 "}
+{"id":"sharedassets0.assets:3096:dialogueText","source_sha256":"6a0cbf21275362401d1943ed12bf7ba73d29c91c784a8946e30d7fb44d82cb2b","translation":"你好，很高兴认识你！"}
+{"id":"sharedassets0.assets:10160:dialogueText","source_sha256":"0e0f7b671570ec7e34ea08e15c75a24142f311604b22cf8ce1dfa5f242797c56","translation":"哇，幸会幸会。我叫卡姆，欢迎光临我的酒馆。<page>\n那么，两位喝点什么？"}
+{"id":"sharedassets0.assets:4138:dialogueText","source_sha256":"4dc5781d7f81f851fadf4e66027bcec7f763a9f02e7650535d4205d7b67a82eb","translation":"我也是！<page>\n那么，两位喝点什么？"}
+{"id":"sharedassets0.assets:2481:dialogueText","source_sha256":"7cfcf97ae7578c7cc15b0c24b1a9ccefcf0f55e173da0fd97c8679ed43558f72","translation":"对，布里奇特带我来的。 "}
+{"id":"sharedassets0.assets:10133:dialogueText","source_sha256":"bfe8150a65c688e306af67c18fc2a3579e1e33b35c36a05eb127f3b515ee46cd","translation":"<hide=cam><hide=emma>你们点了酒，找了个地方坐下。"}
+{"id":"sharedassets0.assets:4491:dialogueText","source_sha256":"63a0f7ed9429de5b85e8cbc0f59e4522aa22f56e91072753da0f5f25dbb5810b","translation":"<position=center><show=Emma>哇，没想到我以前都没听说过这个地方。"}
+{"id":"sharedassets0.assets:5296:dialogueText","source_sha256":"9c4ec18f201ee7d0bacd1c75c6c755a389895f85fbc59ed434fb31493fd92ea9","translation":"啊，原来她是在这儿喝得烂醉的。"}
+{"id":"sharedassets0.assets:7331:dialogueText","source_sha256":"87608246e8a5e545cc57479653698ef64ae941d1408d40cd99e202d54e04572a","translation":"你知道这事？"}
+{"id":"sharedassets0.assets:9487:dialogueText","source_sha256":"3f5467c6b2d64c7825ea4e56e57b9a2215334e98e690d678a59634686c21e20b","translation":"烂醉？她没那么爱喝酒吧？"}
+{"id":"sharedassets0.assets:1921:dialogueText","source_sha256":"86a81530be171ed1c4e3d537ce6ca8af8833802bc794c21c099680e46a50c65b","translation":"哦，有啊。<i>绝对</i>爱喝。<page>\n她有时候来上班还穿着前一天那套衣服，头发有点乱，身上香水味特别重。<page>\n不过酒味根本盖不住。<page>\n我倒也能理解……她的工作压力不小。<page>\n我不认同她这样……不过我能理解。<page>\n你呢？"}
+{"id":"sharedassets0.assets:10188:choices[0].choiceText","source_sha256":"cc3a062a97bf2935e0e12e1aee3bed944a81e1f4e4ca21eaa03b07be38628686","translation":"说实话"}
+{"id":"sharedassets0.assets:10188:choices[1].choiceText","source_sha256":"e982256a8757352e0ecad24f75858230ba09ccb73473480f6893561fe1cf1b01","translation":"撒谎"}
+{"id":"sharedassets0.assets:10188:choices[2].choiceText","source_sha256":"5001cf12b7d73713fbb420f2dbcccc26aaa180555f91d4d5ec0e616a0b854e11","translation":"半真半假"}
+{"id":"sharedassets0.assets:10188:dialogueText","source_sha256":"7aa268f2f01964a6d62ed3aea1fa83e524439a3e5a2018447d393a8cff8c1088","translation":"所以……<page>\n<ov=none><emotion=talking>你为什么答应跟我出来？"}
+{"id":"sharedassets0.assets:10853:dialogueText","source_sha256":"b915207ab7c45d065f70d0979ad9c0d51e814512d44be5692905e79733559705","translation":"我怀疑你。<page>\n你身上有很多事说不通。你防人防得太紧，看起来还藏着什么秘密。<page>\n而我……想知道真相。"}
+{"id":"sharedassets0.assets:7866:dialogueText","source_sha256":"98326112b813d4d82159c70e80b1b92b7c2f19a765160bd7421110aac43ed58e","translation":"我<i>一点</i>都不了解你，可我得弄明白你是什么样的人。<page>\n我想尽量多了解你一点。"}
+{"id":"sharedassets0.assets:7865:dialogueText","source_sha256":"886df16de397b3caf95dced527ef35d37c872e52282646f7f0c2bb1d00f299bb","translation":"你跟我道歉以后，我……有点对你改观了。<page>\n我猜你老装出一副高高在上的样子，其实是因为有那么点喜欢我。"}
+{"id":"sharedassets0.assets:8469:dialogueText","source_sha256":"5cf2aa3c263f6f10838d1c0604c61230c297e201798743091df62adac114bd09","translation":"这话……不太准。<page>\n我就是觉得平白无故对你那么刻薄，有点过意不去。<page>\n我还以为你要来顶我的位置呢，结果连个基因重测序仪你都摆弄不明白。 "}
+{"id":"sharedassets0.assets:8416:dialogueText","source_sha256":"5358e554f8acb9d4da39d00bf36f0c70365516086c60abc141c18295400d7c2c","translation":"她端起酒杯抿了一口，隔着杯沿朝你微微一笑。"}
+{"id":"sharedassets0.assets:4468:dialogueText","source_sha256":"8be80c1a0c861d3a5039aa23fa00f44910ad89700cdd020d410aa08d1759b247","translation":"你……你这是先把我损一顿，好撩我是吧？"}
+{"id":"sharedassets0.assets:1839:dialogueText","source_sha256":"ef3b5d8f7b031872551aa8fdb92ba5a796644ec2bc6dbc2a93ad7637c9dc8ef2","translation":"喂，你觉得我<i>想</i>挨枪子儿？<page>\n你觉得我是自愿把血清弄进自己身体里的？"}

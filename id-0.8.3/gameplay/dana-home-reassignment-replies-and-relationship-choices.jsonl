@@ -1,0 +1,9 @@
+{"id":"resources.assets:3293:dialogueText","source_sha256":"6dccf6755a855c8a1828674c5b06de916d5f4efc959e10a3434337d74fb9b17c","translation":"Apa? Kenapa??"}
+{"id":"resources.assets:3294:dialogueText","source_sha256":"21c3add3d4de60dc45a7f6e32d3e3d4df8d62608d6d560c8432abc6aa83faad0","translation":"Kayaknya aku ngerti. Aku sudah sering bikin kamu jengkel. Kelihatan banget kamu nggak mau birahimu bikin kamu tergila-gila sama aku padahal kamu benci banget sama aku."}
+{"id":"resources.assets:2453:dialogueText","source_sha256":"80951bcd467aaf66d3ffbff4668b709565be514a92fd03b5228c85291bc2158f","translation":"Apa? Nggak! Sama sekali bukan itu!"}
+{"id":"resources.assets:2675:dialogueText","source_sha256":"fe668e3e59c7981319e5f49ff7c277dedce4af3017a4876725c4a054807f71db","translation":"Soalnya... <page>\nAku sudah lama pengin ngajak kamu kencan... dan aku bakal sangat nggak profesional. Bahkan, bisa jadi melanggar hukum kalau kita... <i>pacaran.</i>"}
+{"id":"resources.assets:3139:dialogueText","source_sha256":"4829aa6ff0e8098ba63da88b536f86d253d004436118267272761c3d53408552","translation":"<i>Oh...</i>"}
+{"id":"resources.assets:2500:dialogueText","source_sha256":"dcd4b9e1594e69131fd46cb48b01b219747ce62a6ef23c244ec1bcfd55f4469c","translation":"Iya...<page>\nTapi setelah kejadian hari ini dan kemarin... <page>\nRasanya aku nggak mungkin meninggalkanmu.<page>\nAku cuma harus berusaha merahasiakannya.<page>\nK-kalau kamu, uh... masih mau kita tetap pacaran begini."}
+{"id":"resources.assets:2500:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"resources.assets:2500:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"resources.assets:2500:choices[2].choiceText","source_sha256":"1b0e609790e24f119cce76041158daddc4e37581623e42d447ba953c56a59776","translation":"Jelas Tidak"}

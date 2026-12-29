@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	Pares restantes: 
+ui	gene.required-stability	Required Stability: 	Estabilidad requerida: 
+ui	gene.sequence-stability	Sequence Stability: 	Estabilidad de la secuencia: 
+ui	gene.bypassed	Bypassed	Omitido
+ui	gene.bypassed	Success?	¿Éxito?
+ui	gene.success	Success!	¡Éxito!
+ui	gene.failed	Failed	Falló
+ui	name.too-long	Name too long!	¡El nombre es demasiado largo!
+ui	contact.height	{0} cm / {1}' {2}"	{0} cm / {1}' {2}"
+ui	contact.weight	{0} kg / {1} lbs	{0} kg / {1} lb
+ui	save.new	New Save	Nueva partida guardada
+ui	save.overwrite-prefix	Overwrite Save:\n	¿Sobrescribir partida guardada:\n
+ui	save.load-prefix	Load Save:\n	¿Cargar partida guardada:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\nSe perderá el progreso sin guardar.
+ui	save.notice-saved-prefix	Saved to 	Guardado en 
+ui	save.notice-loaded-prefix	Loaded from 	Cargado desde 
+ui	gallery.page	Page {0} of {1}	Página {0} de {1}
+ui	gallery.unlocked	{0} of {1} Unlocked	{0} de {1} desbloqueados
+ui	gallery.unlocks-version	Unlocks in v	Se desbloquea en v
+ui	cardio.target	Target: {0}	Objetivo: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	Pasos/min: {0}
+ui	log.you	You	Tú
+ui	clock.am	AM	AM
+ui	clock.pm	PM	PM
+ui	clock.day-prefix	Day {0}, 	Día {0}, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	Advertencia: este paquete de idioma se creó para la versión 
+ui	language.version-warning-current	.\nCurrent version is 	.\nLa versión actual es 
+ui	language.version-warning-end	. Some text may not be translated.	. Parte del texto puede aparecer sin traducir.

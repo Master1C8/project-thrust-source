@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:972:dialogueText","source_sha256":"0b6a129165030e410ebe61fbf3c292609adea5137bb3f0ae3d737b42f603df99","translation":"عذرًا يا سيدي، طاولة لشخص واحد من فضلك."}
+{"id":"sharedassets0.assets:1337:dialogueText","source_sha256":"fd8b07b3f01328682428b6f4133767d26fdcd38d0372181a0259ce3c6d8d063f","translation":"همم. حسنًا، سأمهلك قليلًا لتختار ثم أعود لأخذ طلبك."}
+{"id":"sharedassets0.assets:1814:dialogueText","source_sha256":"60e432816d7cf90d5fbe276d62eb57b337584771e6aabb0e443ffe1d3bea9ef4","translation":"تقودك إلى طاولة صغيرة بمقعدين وتضع قائمة طعام أمامك. <page>\nثم تتوقّف وهي تهمّ بإخراج قائمة أخرى."}
+{"id":"sharedassets0.assets:3280:dialogueText","source_sha256":"10be7aeb40b8e6caf99f230dcadf7d44f79f30f14284d710585e38884857b0e0","translation":"<hide=Summer>آه-نعم. أمانع."}
+{"id":"sharedassets0.assets:4300:dialogueText","source_sha256":"9b8b1d1575444c857896b8698c96156b392bbe71789062150fed9c82eee3f614","translation":"هل أعجبتك الوجبة؟"}
+{"id":"sharedassets0.assets:4724:dialogueText","source_sha256":"20a3a282b8683a3c30486c78cd1121f97d97b943b031f43a1f53b1f235fc9d81","translation":"إنها رائعة! شكرًا!"}
+{"id":"sharedassets0.assets:5252:dialogueText","source_sha256":"75603010f711f6008778f466197a9752d94b1712a5ab263f471de68ff435939c","translation":"أتمانِع لو جلستُ معك؟ "}
+{"id":"sharedassets0.assets:5252:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:5252:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:5252:choices[2].choiceText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"ماذا؟"}
+{"id":"sharedassets0.assets:6282:dialogueText","source_sha256":"75b6743c42fa31a445d56076ebaca808da1190117a465bb5e01323d8ef1611eb","translation":"تتذكّر أن في الجوار مطعمًا إيطاليًّا حسن السمعة، فتقرّر أن تمرّ به لتناول الغداء. "}
+{"id":"sharedassets0.assets:6302:dialogueText","source_sha256":"200ff7c444af65a0b93cda3e43cacccfad98e9ca67a5d0699f69eb5d7a1ee23b","translation":"<override=none><emotion=standing>همم؟"}
+{"id":"sharedassets0.assets:6886:dialogueText","source_sha256":"c8bed9e1a95304bad19f9d2b44702716168c03a1eef4caa822d4ca5fee74e31e","translation":"لا بأس، تفضّل من هنا."}
+{"id":"sharedassets0.assets:7326:dialogueText","source_sha256":"b7a859930939644422e96b7548fb9b08fc529b6396aac9b6d94d049bef1ff007","translation":"<hide=summer>بعد قليل تطلب وجبتك، ولا تلبث أن تصل.<page>\nالطبق لذيذ، وتعتزم العودة حتمًا في المستقبل... إن لم تكن الفاتورة باهظة.<page>\n<show=summer>تعود النادلة وأنت في منتصف وجبتك. وطبعًا تختار اللحظة التي يكون فيها فمك مليئًا بالطعام."}
+{"id":"sharedassets0.assets:7399:dialogueText","source_sha256":"7777dd9059f860b50ca168477375b2a7dd71ade1bb0ef530ec7bd2b6020f2b6f","translation":"آه، أمم، لا. أنا وحدي اليوم، شكرًا."}
+{"id":"sharedassets0.assets:7983:dialogueText","source_sha256":"9e1684e13ba8d5d339c2c8a1968a8127e20b4e49a317468ec10b1d7e4c52c58a","translation":"<music=crinolinedreams>تدخل، فتغمرك رائحة الخبز والمعكرونة والصلصات.<page>\n<show=Summer>تلمح أحد العاملين في المطعم وتحاول أن تلفت انتباهه. "}
+{"id":"sharedassets0.assets:8399:dialogueText","source_sha256":"916becafcb3d0a5e2fa219664ebd5aeeca31725a742dc447f81f531d385d9ce6","translation":"آه، آسف. طاولة لشخص واحد من فضلكِ، يا آنسة. "}
+{"id":"sharedassets0.assets:8576:dialogueText","source_sha256":"927f79fde15b9954da545b8069a951b33573094cc292ce6e749d8a3c7904c006","translation":"هل سينضمّ إليك أحد؟ "}
+{"id":"sharedassets0.assets:10280:dialogueText","source_sha256":"2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c","translation":"بدوت وحيدًا، فقلت أجلس معك."}
+{"id":"sharedassets0.assets:10280:choices[0].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"ارفض جلوسها"}
+{"id":"sharedassets0.assets:10280:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"اقبل صحبتها"}
+{"id":"sharedassets0.assets:10827:dialogueText","source_sha256":"c5391f815e715ae141c0d6e85002bf92a3787ac6de2ba291ecabe67571372f6a","translation":"تجلس قبالتك وتتنهد. "}

@@ -1,0 +1,8 @@
+{"id":"sharedassets0.assets:3585:dialogueText","source_sha256":"408925373c8cac1c8d4e2302d22a52bc7be3397599c27df5f504f599940eb86c","translation":"<show=lilly>Kamu mengetuk pintu dan Lilly yang membukanya."}
+{"id":"sharedassets0.assets:4614:dialogueText","source_sha256":"87632e505b5ebe5a9d430460bb2978f8c7947031a120bab47222e26c05c08fae","translation":"<ov=annoyed><i>Kamu.</i>"}
+{"id":"sharedassets0.assets:7353:dialogueText","source_sha256":"dbb335c5992d74d737e24daa97bb9da37bceb2cb35404c3cfef1a0244e0dd088","translation":"<i>Aku?</i>"}
+{"id":"sharedassets0.assets:1733:dialogueText","source_sha256":"32189bb58790878bac0aa48d836d846f174da8e210c9160b5d9f85a0219edd33","translation":"Kamu habis ngapain?"}
+{"id":"sharedassets0.assets:10575:dialogueText","source_sha256":"c8a9e8e922c81b98f32c5aff38838f813f11c154cbdffe2ad490c56e2f3d7e71","translation":"Aneh banget cara nyapanya... kamu ngomongin apa?"}
+{"id":"sharedassets0.assets:10810:dialogueText","source_sha256":"79369ca02b77ea157a3658aff3d64575f54281d1b4c2ff89cadb8a7309ca7922","translation":"Gigi udah lama murung di apartemen.<page>\nJadi, coba jelasin. Kamu habis ngapain?"}
+{"id":"sharedassets0.assets:10810:choices[0].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"Nggak Percaya"}
+{"id":"sharedassets0.assets:10810:choices[1].choiceText","source_sha256":"c1f0fd9541852381e46762ffe04feaa21e8d5915d954145a42b85176464e0464","translation":"Khawatir"}

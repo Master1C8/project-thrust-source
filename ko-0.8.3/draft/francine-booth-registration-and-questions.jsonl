@@ -1,0 +1,50 @@
+{"id":"sharedassets0.assets:8040:dialogueText","source_sha256":"b92d7512385bc4f6d3e835f816a2240f4ae80328b439fd34d92671a4cc82d4e9","translation":"<ov=none>클립보드에 뭔가 적고 있는 여성이 보인다. 다가가자 네게 시선을 돌린다. "}
+{"id":"sharedassets0.assets:1074:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"부스에 대해 묻기"}
+{"id":"sharedassets0.assets:1074:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"프랜신에 대해 묻기"}
+{"id":"sharedassets0.assets:1074:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"아무것도 아니에요"}
+{"id":"sharedassets0.assets:1074:dialogueText","source_sha256":"c957f9c306d7ccfbaf21d930415cbeac26c1cf972798e610e4a73b7105c51d1a","translation":"<ov=none><emotion=talking>안녕하세요!<page>\n오늘 테라사이가 어떻게 도와드릴까요?"}
+{"id":"sharedassets0.assets:9497:dialogueText","source_sha256":"09279bb9a4ed4b307e6d0d2e8b660f59f5273ff0e3250fe510ff6564bea3570a","translation":"안녕하세요, 무슨— <autoadvance>"}
+{"id":"sharedassets0.assets:3601:dialogueText","source_sha256":"d88688877563f0363f16b15623cdfe81758b09361f1088b48d411672fb564d0c","translation":"<music=marchofthespoons><emotion=talking>안녕하십니까, 고객님!<page>\n테라사이가 최근 선보인 획기적인 출산 장려 기술을 들어 보셨습니까?"}
+{"id":"sharedassets0.assets:9766:dialogueText","source_sha256":"df5f34f0b646a08ffd93ad3334ed245e9842e0bc577562c2201082105f8331bc","translation":"느닷없이 회사 홍보를 늘어놓는 바람에 잠시 얼떨떨하다. "}
+{"id":"sharedassets0.assets:6412:dialogueText","source_sha256":"0eb70d3e268b347707495b9e27191322b75568fd1caa2630c0b09e4300ba0b44","translation":"어… 아, 아뇨… 못 들어 봤어요."}
+{"id":"sharedassets0.assets:5465:dialogueText","source_sha256":"a1db1580c894c55f19c85e0f1002e013a16a1cc8eada5c1ab90ab0d6e6f7b995","translation":"<emotion=talking>그럼 잘 오셨습니다!<page>\n제 이름은 프랜신입니다. 지역 사회에 보탬이 되면서 개인적인 욕구도 풀 수 있는 새로운 기회를 소개하러 테라사이를 대표해 나왔습니다."}
+{"id":"sharedassets0.assets:4668:dialogueText","source_sha256":"18dd4b638f390bdebc45b58b47435ce9dfa4d0f6cb0b7565ceeca82a4a24ea78","translation":"여기 광장의 작은 건물이 보이십니까?"}
+{"id":"sharedassets0.assets:2831:dialogueText","source_sha256":"e79e4b011a14791257d673ac8eb80302c8b13ce1a3ab9d27696419a971524c18","translation":"네, 보여요. 뭐 작은 상점 같은 건가요?"}
+{"id":"sharedassets0.assets:6473:dialogueText","source_sha256":"17b25dde345078c25530e16b5063b841500f1124882a1788dd2c9186cf226b20","translation":"아닙니다, 고객님! 저게 바로 테라사이가 특허를 받은 발정 완화 부스입니다!<page>\n테라사이는 발정을 감당하는 어려움을 이해하고 공공 서비스로 이 시설을 제공합니다.<page>\n참가를 원하는 두 사람이 부스 양쪽으로 들어가 스트레스를 해소하고 서로 도움을 줄 수 있습니다.<page>\n관심이 있으시면 이용 등록을 도와드리겠습니다. 이용 약관을 읽고 동의하신 뒤 면책 동의서에 서명하시면 됩니다."}
+{"id":"sharedassets0.assets:9662:dialogueText","source_sha256":"9088d4bdb8a2a50a413ae3c813a29dd52eb99d1663c11c62bc3df3d93f4849a8","translation":"잠깐, 그러니까… 섹스하는 곳이에요?"}
+{"id":"sharedassets0.assets:8827:dialogueText","source_sha256":"583d23dac81302b5dc3f8bd16cb34a9eb246343d3dc6ffe19d50ddb15405f2b0","translation":"<emotion=angry>프랜신이 얼굴을 찌푸리며 고개를 돌린다. 분명히 짜증이 난다."}
+{"id":"sharedassets0.assets:2167:dialogueText","source_sha256":"70a64e7dc0f7c39597d5470bc10b74bf56528ee8479c5e2a12c498b773ba0be0","translation":"고객님, 이 부스는 스트레스와 발정을 완화하는 시설입니다.<page>\n그렇게 저속한 표현을 꼭 쓰신다면, 네, 실질적으로… <i>그런</i> 시설은 맞습니다.<page>\n<emotion=talking>아, 아무튼 저, 어— <i>테라사이</i>는 새로 부스 이용 등록을 하시는 분을 언제든 환영합니다. 물론 전액 무료고요.<page>\n계속 이용하시려면 규정과 법을 준수하셔야 한다는 점만 유의해 주시면 됩니다.<page>\n등록하시겠습니까?"}
+{"id":"sharedassets0.assets:1241:dialogueText","source_sha256":"a7455e704254bc467b8789260d8e2f14d8e866fcbd73d66f31fb5bfaf745a838","translation":"전액 무료라고요?<page>\n음, 그래요, 해 보죠."}
+{"id":"sharedassets0.assets:10928:choices[0].choiceText","source_sha256":"d40cf3279129460060934cdf6800ba06e22407a9679fcf333983666865c5ca25","translation":"약관 읽기"}
+{"id":"sharedassets0.assets:10928:choices[1].choiceText","source_sha256":"bde54c3e0c47195cebd11eebbb0a24e8ce7820554afd6d240a4af7adcb91cc2a","translation":"읽지 않고 서명하기"}
+{"id":"sharedassets0.assets:10928:dialogueText","source_sha256":"028d254c0f00d27ff5df613eb76189406eda6d97c3d4b5f210bd24ea7837dc0e","translation":"<music=none,10>훌륭합니다!<page>\n이용 약관입니다. 면책 동의서와 등록 양식에 서명하시기 전에 읽어 주십시오."}
+{"id":"sharedassets0.assets:8173:dialogueText","source_sha256":"ad2e85ab29ed1daf178a4806ad198f7f302a67f40622e360af63f6d99af6934f","translation":"문구를 건성으로 훑어본다.<page>\n“어쩌고저쩌고, 법을 지키고, 어쩌고저쩌고, 연령 기준을 충족할 것.”<page>\n“이러쿵저러쿵, 따로 책임질 일 없음.”<page>\n그 부분에서 눈썹이 올라가지만 자세히 들여다보진 않는다.<page>\n이름을 서명하고 클립보드를 프랜신에게 돌려준다. "}
+{"id":"sharedassets0.assets:6798:dialogueText","source_sha256":"00a92dbc1e40b8d8d4cd6a92f0ad25bd08f1ca83dab05eeaaab86784da4ddf14","translation":"대체로 표준적인 규정 같지만 이런 일에서 ‘제공자’를 보호해 준다는 점은 조금 놀랍다.<page>\n어차피 무료라 이용 등록을 하기로 하고 클립보드를 프랜신에게 돌려준다."}
+{"id":"sharedassets0.assets:3673:dialogueText","source_sha256":"eb81673837adc42b8602752a3ad32f0f2739e56a3719b9bc8d928a562a80a4b4","translation":"여기요, 다 적었어요."}
+{"id":"sharedassets0.assets:5000:dialogueText","source_sha256":"1b41d1b7c2bcbd8c91f0f199ee90b506209bba529aba8374360c0d1102c90f37","translation":"음… 채워졌겠죠."}
+{"id":"sharedassets0.assets:9721:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"네?"}
+{"id":"sharedassets0.assets:1639:dialogueText","source_sha256":"a683c65e7a22e26c6dcb81909ac5beaa02374cab730ddcdd47752e6b41e58a7d","translation":"아, 죄송합니다. 고객님 정보를 확인하고 있었습니다.<page>\n어디 보자… 여기 있습니다."}
+{"id":"sharedassets0.assets:1484:dialogueText","source_sha256":"6562ea1646b7ea17e53a36e78fff05bc08a9d9ab3a7126b46e70a6f29cc9878f","translation":"프랜신이 식별 번호와 바코드가 적힌 카드를 건넨다."}
+{"id":"sharedassets0.assets:6884:dialogueText","source_sha256":"82f1b7a0792b6b937bab8d90117a01189346fab5415453306089cf5e78401c56","translation":"임시 출입 카드입니다.<page>\n식별 번호는 등록했고, 언제든 부스를 이용하실 수 있습니다. 바코드를 찍으시면 됩니다."}
+{"id":"sharedassets0.assets:6254:dialogueText","source_sha256":"55c679ec5fcc5a936a324a13ffb914dfdacdb693be3eed8069b7022050f3cf4e","translation":"좋네요. 고마워요, 어, 프랜신 맞죠?"}
+{"id":"sharedassets0.assets:1624:dialogueText","source_sha256":"5b9e9587d5ee93927bc056a330aba7bff1525751aa0da0646d5e9348c89f6b3e","translation":"<emotion=shocked,Francine>무슨 이유인지 프랜신의 몸이 잠시 굳는다."}
+{"id":"sharedassets0.assets:9095:dialogueText","source_sha256":"66fb53e8d66437273b09cabc79d7071d4c330c7a8e8606c38d65c6500f51266e","translation":"<emotion=shy>네, 네, 제 이름이 맞습니다.<page>\n별말씀을요, 고객님."}
+{"id":"sharedassets0.assets:6978:dialogueText","source_sha256":"079c017e170b06794f5d0d34837145df8430227b01fea9b5219115d4743ea5ec","translation":"<hide=francine>프랜신이 고개를 끄덕이고 다른 등록자를 찾으러 슬그머니 자리를 뜬다. "}
+{"id":"sharedassets0.assets:3934:dialogueText","source_sha256":"d493fc0b64d5b274189b4d21783b3e49d4be10e828283e303f07e7e5317c5423","translation":"안녕하세요, 부스에 대해 궁금해서요…"}
+{"id":"sharedassets0.assets:1147:dialogueText","source_sha256":"757dd75dca1ed1d40043e47bed4e9c59233524c94de2c678bfda5df17ad34121","translation":"안녕하세요, 프랜신. 잘 지내요?"}
+{"id":"sharedassets0.assets:5109:dialogueText","source_sha256":"c7934cef73af7f228f5b1c16172114a0cf30e9b3ebc6b492fea53fc11e51cc55","translation":"아, 별일 없어요. 그냥 둘러보는 중이에요."}
+{"id":"sharedassets0.assets:10529:dialogueText","source_sha256":"8acd3d21a9bd854b1b6a2023b6796991ec0c31d9a77c0ce3089ebe156659f843","translation":"<emotion=shocked,francine>자기를 콕 집어 묻자 놀라서 몸이 굳는다. "}
+{"id":"sharedassets0.assets:1330:choices[0].choiceText","source_sha256":"23db860e293a4d6611a979ea24b4c4946b48628749ea5daff37f57d5924775a6","translation":"노골적으로 긍정하기"}
+{"id":"sharedassets0.assets:1330:choices[1].choiceText","source_sha256":"908af9f65e435ff45f31320f2f56faccf3522e44f633764bf500f3f6f44be192","translation":"정중하게 긍정하기"}
+{"id":"sharedassets0.assets:1330:choices[2].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니라고 하기"}
+{"id":"sharedassets0.assets:1330:dialogueText","source_sha256":"fd9bbcb99a6a83c58df8eb63dfa1d9c522b1db9918034feb920a21d700d16a9c","translation":"<ov=shy>아, 어, 저는 어… 잘 지냅니다.<page>\n오늘 그… 부스를 이용하실 예정입니까?"}
+{"id":"sharedassets0.assets:9200:dialogueText","source_sha256":"b07f620e6ec7fb6e1ef13bad5fdea3dddbb85485ac8bb980747d7764066f737a","translation":"당연하죠. 쏟아 낼 게 잔뜩 있거든요. 무슨 뜻인지 알죠?"}
+{"id":"sharedassets0.assets:5562:dialogueText","source_sha256":"3781e80d8ebfd0c6da02a8ddbfaeec935298f5d3d4a34398e71dbf10e681efc5","translation":"네, 사실 오늘 유난히 스트레스가 심했거든요. 다른 사람도 도움이 필요하다면 서로 좀 풀 수 있으면 좋겠어요."}
+{"id":"sharedassets0.assets:1630:dialogueText","source_sha256":"fd3bf4961a637dd1ba0cfb4866228ceb4c47d6a820e23fd36bda65141bf148ad","translation":"아, 아뇨.<page>\n오늘은 아니에요."}
+{"id":"sharedassets0.assets:2722:dialogueText","source_sha256":"82e4887bb188bd0f157572ce5d4c61d81ec46b2e3557c81e862a43868d96808e","translation":"<ov=none><emotion=angry>으…<page>\n뭐, 그러시든지, 이 <i>변태</i>…"}
+{"id":"sharedassets0.assets:8327:dialogueText","source_sha256":"ca5fe5bc3f89f6047e20c4a0f9efcfc0766a34b1a3e2fc8df9e0bace423ca342","translation":"뭐라고요? "}
+{"id":"sharedassets0.assets:4623:dialogueText","source_sha256":"1f1cfd3a14f20a452d6471b78886b71d3afef7f458e92a4753bdeab1dc4d7124","translation":"<emotion=shocked,francine>네가 입을 열고 나서야 프랜신은 자기가 그 모욕을 소리 내어 말한 걸 깨닫는다."}
+{"id":"sharedassets0.assets:5673:dialogueText","source_sha256":"2e9753b43ae735b1005c21a04148da7279428c85cf3bf253bdfd3247ec61a04e","translation":"어, 테라사이의 부스를 즐, 즐겁게 이용하십시오, 고객님. 좋, 좋은 하루 되세요!"}
+{"id":"sharedassets0.assets:8027:dialogueText","source_sha256":"0042f2d242f77cb37cbc6f30c43ea85cd2fdd15c5fa65ff54abfd0ab72961053","translation":"<ov=none><emotion=talking>아, 그러시군요. 테라사이가 도와드릴 수 있어서 다행입니다.<page>\n<i>나도 회사에서 허락한다면 당장 써 볼 텐데.</i>"}
+{"id":"sharedassets0.assets:6690:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"네?"}
+{"id":"sharedassets0.assets:6974:dialogueText","source_sha256":"3499db5ff7508a008fa6cac6baf94e8dbb106f43ab5b5d1d153dbabdc9d4e6d3","translation":"<emotion=shocked,francine>프랜신은 자기 상상이 소리 내어 입 밖으로 새어 나왔다는 걸 몰랐다."}

@@ -1,0 +1,64 @@
+{"id":"sharedassets0.assets:7536:dialogueText","source_sha256":"c8d75e9e89fb8c9ecc16ef4f422cc5406accdb1b8f634061a93d9530bd95dbc9","translation":"경고 표시가 붙어 있는데도 고소 작업차의 붐에서 손자국이 보인다."}
+{"id":"sharedassets0.assets:3939:dialogueText","source_sha256":"276f28566cba4c238ecb2d8864eadb9a40cd60b6f2e8080bd7f9c56983f3dbed","translation":"그거… 이상하네."}
+{"id":"sharedassets0.assets:10231:dialogueText","source_sha256":"072d2dd4395f926ba9c1f2d69da8aef990ac6798c103d55498ded20a330f8021","translation":"나중을 위해 사진을 찍어 둔다."}
+{"id":"sharedassets0.assets:10793:dialogueText","source_sha256":"c1191891930359d0b81f692f9b564f9f554cf8fd14f7b439aa9add991b332949","translation":"작업대 옆면에서 손자국을 발견한다."}
+{"id":"sharedassets0.assets:5519:dialogueText","source_sha256":"0a35cc194509069272f0c85f83d75a179fe58dfcb84a218abf3f688cbb61f316","translation":"흠… 단서가 될지도 모르겠는데."}
+{"id":"sharedassets0.assets:2618:dialogueText","source_sha256":"d81ca490c28aa3c1c8bb46b834cf02ef7bf2700c16894552976b34aa34ebe870","translation":"나중을 위해 사진을 찍어 둔다."}
+{"id":"resources.assets:3310:dialogueText","source_sha256":"85234b937a1518ed56d8864d6e9dec4c4609432c0319964ef1b6802e6e2c0cac","translation":"은은하고 편안한 향이 나는 양초 세트. 후각이 예민한 사람도 쓸 수 있게 만들었다.<page>\n소중한 사람에게 선물하면 좋을지도?"}
+{"id":"sharedassets0.assets:9471:dialogueText","source_sha256":"a5187559681d4eaf192333bd739d0f2abd7619d2992cd71eb856fcc80849c609","translation":"맞은편 사람을 귀찮게 하지 않기로 하고 유치실 안을 서성이면서 시간을 보낸다.<page>\n잠시 후 복도 끝에서 문 열리는 소리가 들린다."}
+{"id":"resources.assets:2506:dialogueText","source_sha256":"5d720d6b69b6e051d947b3d85b7118e981eec7bad063e50d308bd859be273840","translation":"거의 누구나 먹을 수 있게 만든 비건 쿠키 한 상자.<page>\n맛있는 간식이자, 마음에 둔 특별한 사람에게 주기 좋은 선물 같다."}
+{"id":"sharedassets0.assets:4549:dialogueText","source_sha256":"8ff5e62f0ebcdeceda5fa7d87b56950488783e94b819f2da329d2b7d31bb20fc","translation":"조사하러 가기 전에 도울 수 있다고 칼라에게 먼저 말하는 게 좋겠다."}
+{"id":"sharedassets0.assets:1776:dialogueText","source_sha256":"27330d471168f8184d6a34a95e6c2e4e883ac23f3a86ff41acbd12792e843268","translation":"<b>[체험판] </b><i>이 캐릭터의 이야기는 정식판에서 이어집니다.</i>"}
+{"id":"sharedassets0.assets:6738:dialogueText","source_sha256":"55d83acdb4dc2621a0b8ea9248f1d8c42f4abfd6eea039156f110e9890844833","translation":"<b>[체험판] </b><i>이 장소는 체험판에서 갈 수 있는 범위를 벗어납니다.</i>"}
+{"id":"sharedassets0.assets:1103:dialogueText","source_sha256":"28bc40a7ccdbc82650ca5aaaabfbf36735c76069e3dd6b718790faa64aee085f","translation":"지금 돌아다니는 건 좋지 않겠어. 집에 가고 싶은데."}
+{"id":"sharedassets0.assets:9076:dialogueText","source_sha256":"4ed112a18dffed41d2792eac937417ce27664cf9ec5622e79f3c247f73740404","translation":"그쪽으로 가려는 순간 보이지 않는 장벽에 부딪친다.<page>\n개발자가 게임의 이 부분을 아직 완성하지 않은 모양이다.<page>\n허공에 큰 글씨로 \"체험판에서는 이용할 수 없습니다\"라고 떠 있다.<page>\n아쉽네."}
+{"id":"sharedassets0.assets:9941:dialogueText","source_sha256":"4b9db81fe875e73ce96e32fc2fa8f96eb2d088a3dbd62ab11b84047ba9fd0a1b","translation":"수도꼭지 관이 잠겨 있다."}
+{"id":"resources.assets:2657:dialogueText","source_sha256":"d31a769f231a4f87e5d28970295276a252bde7d1e841154bd79cb8d2ac9552a4","translation":"대부분의 종족이 안심하고 받을 수 있도록 꾸린 꽃다발. 아는 사람에게 선물하기 좋다."}
+{"id":"sharedassets0.assets:3173:dialogueText","source_sha256":"8eda18da8e40506ebe2018b0f0fa84186c66d1517c3b7345babc0a7db9017177","translation":"손상된 유전자 배열을 복구할 때 쓰는 작업 단말기다.<page>\n작업을 할까?"}
+{"id":"sharedassets0.assets:3173:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"예"}
+{"id":"sharedassets0.assets:3173:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:10384:dialogueText","source_sha256":"68c35cf92e2f7240015580fe7c745d8ee1e8b2f23b6dc034396c79f8069b8014","translation":"시간이 꽤 늦었다. 무리하지 말아야지."}
+{"id":"sharedassets0.assets:5099:dialogueText","source_sha256":"b0640cef51c53bcb3c55f3271b41545860b09fb5927efd77669b9537226d6fec","translation":"그러려면 먼저 테이프를 내려놓아야 한다. "}
+{"id":"sharedassets0.assets:7437:dialogueText","source_sha256":"717f7e7fdea8c27792fafd3fcb5e6b9867537dec99cb7e024e25af7b9be586a3","translation":"장갑을 벗는다."}
+{"id":"sharedassets0.assets:4142:dialogueText","source_sha256":"4e179a0d3bbedb10772373b7235c1c6a9f22b8113043f2c543fb94776737631f","translation":"<i>*크흠*</i>, 실례합니다, <i>시민분</i>. 이 범행 현장은 출입 금지입니다.<page>\n<ov=none><emotion=talking>한 걸음 물러나시죠."}
+{"id":"sharedassets0.assets:10495:dialogueText","source_sha256":"2cdca663ed9f30d63a63ddec2c69c41138104d0b39413518d5e46fa4ac8c0921","translation":"메르세데스가 기혼이라는 걸 아직 어떻게 받아들여야 할지 모르겠다… 다음에 다시 와야지."}
+{"id":"sharedassets0.assets:1430:dialogueText","source_sha256":"23a9051e2088590596a199819acb16636ca2c91072b1d08c3425e6a06138dd99","translation":"근무하는 동안 개인 물건을 넣어 두는 사물함이다.<page>\n당신과 새미, 에마에게 하나씩 배정돼 있다. 자물쇠는 없지만 다른 사람 물건을 건드려 봐야 좋을 게 없다.\n"}
+{"id":"sharedassets0.assets:3155:dialogueText","source_sha256":"3f91dcffc975fa448854371a0b3f054459ebb68b43596dfe2d261b61c7d388e6","translation":"표지판에는 \"영업 종료\"라고 적혀 있다."}
+{"id":"sharedassets0.assets:1607:dialogueText","source_sha256":"2dc91ea472128848b47aaa7140ff3f413af75f978b5963dc0f3b129971e29b6e","translation":"창문에 \"공사로 인한 임시 휴업\"이라는 표지판이 붙어 있다."}
+{"id":"sharedassets0.assets:8302:dialogueText","source_sha256":"07849a366793d907109dcf42595240e16d4152f3a72b03ca4050cc9965856ecf","translation":"내일 다시 와야겠다."}
+{"id":"sharedassets0.assets:10769:dialogueText","source_sha256":"d814000f5749dcc97ec2d7872cebf84cd498ad2824e76c8fa9b618bb469baf52","translation":"말렛을 내려놓는다."}
+{"id":"sharedassets0.assets:5476:dialogueText","source_sha256":"51ea454c6ac532bbc4af78cecebc18f15303bcf25b19b8a6346cfa06c593e84b","translation":"수도꼭지가 이미 풀려 있어 말렛은 더 필요 없다."}
+{"id":"sharedassets0.assets:8139:dialogueText","source_sha256":"54688c52bba1eedb5cf9b22563ea369e26ef0143872c3fdb95fefa3d240e3910","translation":"말렛을 집는다."}
+{"id":"sharedassets0.assets:7224:dialogueText","source_sha256":"a088fbef7ce324b02914cd10bb4ee47e731cc1f661b876e769825b01a8fd4c17","translation":"수도꼭지의 나사산이 그대로 드러나 있다. 전에 쓴 밀봉재가 닳아서 물이 새게 된 모양이다."}
+{"id":"resources.assets:2445:dialogueText","source_sha256":"cf3ce496ae1a148cc8a57bbe8835dd2f77f1c69dbaf7bf16fe532a8e7b776168","translation":"돈. 물건을 사는 데 쓰는 화폐다."}
+{"id":"resources.assets:2466:dialogueText","source_sha256":"b2617b08f52d077ecdde17d1550cd03d25095905e4c07e9dfe0d931a8dc6ea11","translation":"빈털터리인 것 같다…<page>\n그래도 주머니를 하나씩 뒤져 보니, 오!<page>\n5달러를 찾았다!"}
+{"id":"resources.assets:2469:dialogueText","source_sha256":"2bbef54259bec0d324d4c540d5d816a16760dab6092e32af13825ff3dda1d23c","translation":"아껴 쓰자."}
+{"id":"sharedassets0.assets:8521:dialogueText","source_sha256":"3cd8e0df6a5f61b80ed3e66b7f5f4c958b332325fd245b60eb7d0c58c27520fa","translation":"지금은 정말 저기로 돌아가고 싶지 않은데…"}
+{"id":"sharedassets0.assets:2237:dialogueText","source_sha256":"35ace9d76cee97f17442a605c4589fc677da461651e741b50afd76b81b638bad","translation":"서머는 지금 집에 없는 게 분명하다. 나중에 다시 와야겠다."}
+{"id":"sharedassets0.assets:5259:dialogueText","source_sha256":"64ed4688a6126c4a42f7f2da319a4b824d00050859cbfb8687dafd30d420b274","translation":"제대로 검진받을 때까지 돌아오지 않겠다고 브리짓과 약속했다. 약속은 지켜야지.<page>\n버스로 병원에 갈 수 있을 거다."}
+{"id":"sharedassets0.assets:4203:dialogueText","source_sha256":"d6a4f155fd10c0f97526454a25d6b5165285c92a76fa433f80fdf0775c1c2b23","translation":"시간이 좀 늦었다. 사무실이 열려 있을 때 다시 와야겠다."}
+{"id":"sharedassets0.assets:7713:dialogueText","source_sha256":"d7055962e06977447e2aaf2f220acb66b3998330e7daeeac9e6cbf7d622e0baa","translation":"오늘은 사무실 문을 안 여네. 달리 할 일을 찾아야겠다."}
+{"id":"sharedassets0.assets:9668:dialogueText","source_sha256":"f623fbc605b371509d96772bb75e62019a2ad48fdb180a049fd181cd8698418a","translation":"좋아, 이제 단서를 찾아보자."}
+{"id":"sharedassets0.assets:1011:dialogueText","source_sha256":"19ea2991bb9a7d123b4d270b7313d27c8027c7e5d886b5360bdf291d6338bf70","translation":"테이프를 집기 전에 손에 든 공구를 내려놓아야 한다. 양손이 필요하다."}
+{"id":"sharedassets0.assets:3571:dialogueText","source_sha256":"45144a0a711621b88ad7bc2a1b8e1ca5e7c776138fae0c57178efdfd1e3c971b","translation":"수도꼭지 나사산에 이미 테이프가 감겨 있다. 테이프는 더 필요 없다."}
+{"id":"sharedassets0.assets:9381:dialogueText","source_sha256":"439725ca17c034b56be0a920aa948485038dead09541c7b273e841f0218f2563","translation":"테이프를 내려놓는다."}
+{"id":"sharedassets0.assets:9177:dialogueText","source_sha256":"bab12fa687c8f60daa40c4f917462cc9f2cb49342889c72b1fbf7f4b1ec80be1","translation":"테이프를 쓰기 전에 수도꼭지를 열고 뭐가 문제인지 확인해야 한다."}
+{"id":"sharedassets0.assets:2699:dialogueText","source_sha256":"cb85900d8f3c909f1779b3d72536e553521406a376331c83cbc31392f8449e4f","translation":"흠… 이 사이로 렌치가 빠져나갈 수 있었을까… 그런데 천이 꽤 두꺼운데."}
+{"id":"sharedassets0.assets:2747:dialogueText","source_sha256":"d1d679332b228c31465a85e0102a386e9e431b6525969b360dfae7ae32049490","translation":"…아무래도 수상해. 헬러에게 얘기해야겠다."}
+{"id":"sharedassets0.assets:8207:dialogueText","source_sha256":"e334307f59c9d000d4f89d56fa29d3c217a305126fb868d4359a884eb5091e19","translation":"몸을 숙여 바닥에 튄 피를 살펴본다.<page>\n자외선 조명 아래에서는 검게 보인다. 이걸 비추기 전에는 바닥에 있는 줄도 몰랐다.\n"}
+{"id":"sharedassets0.assets:9564:dialogueText","source_sha256":"3f5b251cd7256542956718b7182cb73e8765db9493744304e14ba14d0332739c","translation":"아무래도 청소하고도 조금 남았나 본데…"}
+{"id":"sharedassets0.assets:10870:dialogueText","source_sha256":"b3cf9ab152586c16e40799a1ca3dd09a2f44c4142f3cc4bd02c744545ef01d40","translation":"데이나라면 이게 무슨 뜻인지 알아낼 수 있겠지…"}
+{"id":"sharedassets0.assets:10642:dialogueText","source_sha256":"4dfc66c2d573d415c93ab3fcce5e3510553c11800263d1412af0dfe27a5b222a","translation":"바닥의 핏자국은 닦아 냈는데도 자외선 조명에 보인다."}
+{"id":"sharedassets0.assets:6193:dialogueText","source_sha256":"306d25e85eafc790998f6e8d2be116f660276796b6209356997a4313632e16bd","translation":"흠… 별것 아닐지도 모르지만, 일단 기록해 두자. "}
+{"id":"sharedassets0.assets:8405:dialogueText","source_sha256":"5a4c121ab0ad5af05c721649990817ef4034564a7e70650bf1fb315599237ab4","translation":"누구 자국일까…"}
+{"id":"sharedassets0.assets:4732:dialogueText","source_sha256":"7341b8baaae9c2f427a2572c7a4f35294dc69761b7afd88f0bc3e53f88a49a8a","translation":"손을 갖다 대고 크기를 가늠해 본다. 당신 손보다 작지만 큰 차이는 없다. <page>\n데이나에게 보여 주려고 사진을 찍기로 한다."}
+{"id":"sharedassets0.assets:9799:dialogueText","source_sha256":"781d3ee5637a1ebea4552fdd6968d2b18682500029d75cb7c171dd97a1f673e6","translation":"남의 물건을 뒤지는 건 옳지 않은 것 같다… 좀 수상하기는 해도."}
+{"id":"sharedassets0.assets:3050:dialogueText","source_sha256":"4d556bc9b067cfbd90659726021bcf378d49feb17e51f7c75da4be01457bbd8f","translation":"뭐야, 씨발…"}
+{"id":"sharedassets0.assets:6214:dialogueText","source_sha256":"2c6d8a27bc84dcd213ed8d5156b8c5ad0f973dae0e98be749360235f2fdfd61d","translation":"이건 꼭 사진을 찍어 둬야겠는데…"}
+{"id":"sharedassets0.assets:8394:dialogueText","source_sha256":"042905c6ea80262c9c494c94427684e8da641bb968fcc8c6950e272bc12d7064","translation":"나중에 데이나가 확인할 수 있도록 사물함 안쪽을 찍어 둔다."}
+{"id":"sharedassets0.assets:5869:dialogueText","source_sha256":"2e9d0c826141d1ccae511c86422052159ed693bd4092bc815d0c8631c8eb9cb3","translation":"보는 사람이 있다. 몰래 살펴보는 건 나중에 하는 게 좋겠다."}
+{"id":"sharedassets0.assets:7557:dialogueText","source_sha256":"5d288aea5f168ac40296d89103f85d0dea6c96ed2e206809f800c063b9b200a9","translation":"여기는 그걸 쓰기에는 충분히 어둡지 않다."}
+{"id":"sharedassets0.assets:5408:dialogueText","source_sha256":"be4bc4fc32629b9ca45a22f7a1de87f996e0acca202a7a70c8b607cbfa1c0a06","translation":"이상하네… 데이나한테 보여 줄 사진을 찍어야겠다."}
+{"id":"sharedassets0.assets:5077:dialogueText","source_sha256":"ba6033b564a8ff6bed3c7d14a300e09ce98317b0cfbbb3797f4928082bf9e7ab","translation":"지금은 해변이 일반인에게 폐쇄돼 있다. 내일 다시 와야겠다."}
+{"id":"resources.assets:2581:dialogueText","source_sha256":"213d953a77db70fb1d319cfe2906de02b27a15a5fe5f78d4a3f72e8fe3702a88","translation":"<sfx=phonevibe>-윙- -윙- -윙-<page>\n휴대폰이 울려 잠에서 깬다. 알람이 아니라 전화가 온 거다.<page>\n잠이 덜 깬 채 손을 더듬어 \"받기\"를 누른다."}
+{"id":"resources.assets:3193:dialogueText","source_sha256":"76345792ea9da422facf4cba7b3f196219c7c829038628be61f38cfeecb0ac02","translation":"으음… 여보세요?"}

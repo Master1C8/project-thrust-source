@@ -1,0 +1,42 @@
+{"id":"sharedassets0.assets:3223:dialogueText","source_sha256":"d9424eecb38ee3c26d6b168da04340974c32699ed508de2b3d4b9408660b1b2a","translation":"<sfx=phonevibe>전화기가 울려 잠에서 화들짝 깬다. 광고 전화가 아니길 바라며 전화를 받는다."}
+{"id":"sharedassets0.assets:4309:dialogueText","source_sha256":"225e652c5017018f47dee61da6bbf93df236ac0382309ffcd16f876d80324c0e","translation":"으음… 여보세요?"}
+{"id":"sharedassets0.assets:10668:dialogueText","source_sha256":"643dd2a7ad37ad6c4a0b2ff9df483d0f01b81773d6935d21ac863a6f577edb04","translation":"야, (you)!<page>\n나 지금… 진통 시작됐나 봐?"}
+{"id":"sharedassets0.assets:5329:dialogueText","source_sha256":"93951b359a06280e790d431af52993e232c68c7c9cd02a407e41f17c867bdef8","translation":"<music=breakdown><b><i>뭐가 시작됐다고?!</i></b>"}
+{"id":"sharedassets0.assets:7760:dialogueText","source_sha256":"7790619e57cc9dfac5ee2bfa608e7f47b35b0ccf0a033e45ea83cdc8071d3514","translation":"괜찮아. 약 좀 줬는데 지금 완전 <i>붕 떠 있어</i>.<page>\n아무튼 나 병원이니까<autoadvance>"}
+{"id":"sharedassets0.assets:10227:dialogueText","source_sha256":"afc1660de94c17e77b82f4405109dd7f0660ca3d451b8fa02e57a2ce8b416400","translation":"지금 갈게!<page>\n데이나!"}
+{"id":"sharedassets0.assets:9085:dialogueText","source_sha256":"9a008edfe5ed9a90ae8739cb4ca217f51c020dbe9f15fb461b52c204d77c3a8f","translation":"전화를 끊자마자 크게 부르며 옷을 입는다.<page>\n<show=dana>데이나가 총을 뽑아 든 채 방으로 뛰어든다."}
+{"id":"sharedassets0.assets:2790:dialogueText","source_sha256":"b5ff93046a07c5f77848bccda219a3515b59fc4d4be340c5bfa402047eb93359","translation":"어디 있어!?"}
+{"id":"sharedassets0.assets:10330:dialogueText","source_sha256":"0ad7480f0372a9510e57d917e7f6351c53f550e9ee120ea318f93770213c8dd4","translation":"아, 젠장. 왜 이렇게 살벌해! 난 괜찮은데 병원까지 태워 줘야겠어.<page>\n서머가 진통이 왔대!"}
+{"id":"sharedassets0.assets:2904:dialogueText","source_sha256":"7699102558738887f81ca9d4906e30e92ac91cd45cc582d44d92c33c858568ff","translation":"<hide=dana>데이나는 총을 집어넣더니 네 옷깃을 잡아 아파트 밖 순찰차까지 끌고 간다.<page>\n사이렌을 켜고 있는 힘껏 병원으로 내달린다."}
+{"id":"sharedassets0.assets:1904:dialogueText","source_sha256":"bb6c1d79a949b554e330b1c9c786d363d0f2157cb4e9185c7f616209afa18dfa","translation":"몸을 웅크려 굴렀다가 벌떡 일어나 계단을 뛰어올라 뉴펜들턴 종합병원 문을 통과한다."}
+{"id":"sharedassets0.assets:2144:dialogueText","source_sha256":"0550e3cf61aaa1c4bf84904149706baf2dc3539e265dcc3e08d8f24869b294e2","translation":"<music=none,5><show=mercedes>복도에 들어서자 서머의 병실 문 곁에 메르세데스가 보인다.<page>\n숨이 차서 말이 나오지 않는 사이, 메르세데스가 먼저 입을 연다."}
+{"id":"sharedassets0.assets:5260:dialogueText","source_sha256":"7d1568dd4b3f1d8ec8731972ec8cbf5307c51ab14fc9c3c21ea2996458926e66","translation":"Hola, (you)! 늦었네요!"}
+{"id":"sharedassets0.assets:10816:dialogueText","source_sha256":"a2e6e92d1daa3edaa086b1eb1acf130e3b5146354189273b30b1434ee273c508","translation":"젠장! 아… 진짜요??"}
+{"id":"sharedassets0.assets:5314:dialogueText","source_sha256":"a509aeef2d9b00f43dde939379d6080eda0e4c24977c07d1af3251bca3e41948","translation":"Si, 아키악 씨는 아주 순조롭게 출산했어요. 들어가 보세요."}
+{"id":"sharedassets0.assets:6231:dialogueText","source_sha256":"abaad983aa643b54113fbc8a7f0a2c3e4ba28b6ee2100d392c13b72c3db77c3c","translation":"*<i>헉*</i>… 고마워요."}
+{"id":"sharedassets0.assets:1088:dialogueText","source_sha256":"54525d2864c1f4ef558c73c23d00b8a2e5529d2a77aa180ac26e8519b7b1af7d","translation":"숨을 고르고 문을 밀어 서머의 병실에 들어간다."}
+{"id":"sharedassets0.assets:987:dialogueText","source_sha256":"1af7b9a27cc6bd39be2cee2614797fb2b3b660846d2699a917c455d343c46c5e","translation":"<music=sincerely>서머는 벌써 잠든 너희 아이를 다정하게 바라보고 있다.<page>\n널 보더니 목소리를 낮춰 말을 건다."}
+{"id":"sharedassets0.assets:7802:dialogueText","source_sha256":"ebc8afca3b4961d8bd0c81db54e27249aebbb8c787c9724f9c639f72849d0c5b","translation":"야아… 친구, 이것 좀 봐!<page>\n아빠 왔다!<page>\n봐, 아빠 진짜 멋있지!<page>\n미안, 나보다 더 잠꾸러기야. 하!"}
+{"id":"sharedassets0.assets:6313:dialogueText","source_sha256":"1d05f2a8f329a54cae575ccc7c43c8125ddf6ea92bd4deadcafb854dab911e30","translation":"다가가 서머와 깊게 입 맞추고 둘을 바짝 끌어안는다."}
+{"id":"sharedassets0.assets:7319:dialogueText","source_sha256":"2efed98f21aa6ea2439edc820ab491719f2a1083cab088510fc2f23d7a2352d0","translation":"와… 나… 믿기지가 않아.<page>\n너희 둘 다 너무 예뻐."}
+{"id":"sharedassets0.assets:9358:dialogueText","source_sha256":"05d69da547b00c897ed143160a3d175bde4b5e6de70a5066a07ce2fcaf7cc3d6","translation":"갑자기 그렇게 감상에 젖지 마, 친구. 나도 겨우 참고 있단 말이야…<page>\n진짜 신기하다… 너 만나기 전엔 내가 애를 갖고 싶어 할 줄도 몰랐는데 이제…<page>\n이제 너 때문에 출산 실적이라도 채울 작정인 것처럼 뒤뚱거리고 다니잖아."}
+{"id":"sharedassets0.assets:7472:dialogueText","source_sha256":"7d1a4601d388a0a58468b0dc5d4a58f9751861a9ac9bd6f0c38450530b66a4b4","translation":"헤, 미안!"}
+{"id":"sharedassets0.assets:8726:dialogueText","source_sha256":"4eb1806df4ec8e907808a91cc61db6a154d3fc46f22cf04c29bf510d840d66da","translation":"음, 아무튼 고마워. 진짜 멋지고 정성스러운 선물이야… <i>네가 주는 게 늘 그렇듯이.</i>"}
+{"id":"sharedassets0.assets:7499:dialogueText","source_sha256":"bcf79df3d5806cf744c0ec8ef28ccb0cbef56016edd9b860fd088cab8e7a822b","translation":"그래도 다음엔 좀 일찍 와 봐. 여기서 <i>끝내주는</i> 약을 줬거든!"}
+{"id":"sharedassets0.assets:10588:dialogueText","source_sha256":"7ea63040225887b8d9db53690e1c3cbf3744c2eeaa420da1b1c6d21237e61e7a","translation":"하, 아빠들한텐 안 줄걸."}
+{"id":"sharedassets0.assets:8456:dialogueText","source_sha256":"9288783098779c8989bc4f6fdae0001c008f73750d9f4ba746d41031a528e583","translation":"<i>너무하네!</i>"}
+{"id":"sharedassets0.assets:6355:dialogueText","source_sha256":"9af85960ad7945ede6d0c56b6d603a62533b3c2481214c9460c2cd57c16f7420","translation":"그리고 나한테 무슨 저주라도 걸렸나 봐. 무슨 일만 나면 제때 못 오네."}
+{"id":"sharedassets0.assets:3693:dialogueText","source_sha256":"723326d8214b9ebfbbe9cd795190c4c2384fe47312d88d85472f270598b6c985","translation":"아, 뭐. 별일 아니지.<page>\n지금 네가 와 있어서 좋아."}
+{"id":"sharedassets0.assets:10148:dialogueText","source_sha256":"d4c0e94a8434993e4722a903597317e37ab59b989d23581c4df642139ce12904","translation":"서머는 입이 찢어지게 하품하고 아기를 자기 배 위로 옮긴다."}
+{"id":"sharedassets0.assets:9576:dialogueText","source_sha256":"b281a1f509fb36b734f03e5d3398e719a881a2283fc25a45210b2db6d7bfc084","translation":"아, 기운 다 빠졌어… 한숨 자야지.<page>\n넌 다시 일하러 가든지, 평소 하던 거 하고 있어."}
+{"id":"sharedassets0.assets:10111:dialogueText","source_sha256":"2924a9c5e60e1743420dd25f14912f3772b422cbb6d347689a8e5e5459f2e453","translation":"헤, 알겠어. 메르세데스한테 말해 둘게."}
+{"id":"sharedassets0.assets:1771:dialogueText","source_sha256":"b851c7b1c63d681d24688e07a3522f21892c42d88592b87f2478025c86d2b090","translation":"다시 깊게 입을 맞춘다. 입술을 떼었을 때 서머는 벌써 눈을 감고 잠에 빠져들고 있다."}
+{"id":"sharedassets0.assets:2600:dialogueText","source_sha256":"19e6118730fb2b45a6510f70425c18c8520ccc693b7b1ed3bf0a5d01d0316c91","translation":"으으음… 오기가 엄청 좋아하겠다…"}
+{"id":"sharedassets0.assets:4739:dialogueText","source_sha256":"a10830ae4010f2581cf59883549d9b11e52f1f71c51cb5aa1a9442092802bd00","translation":"<music=none,5>복도로 돌아 나오자 메르세데스가 벌써 기다리고 있다."}
+{"id":"sharedassets0.assets:9647:dialogueText","source_sha256":"b97133280e7aebc965b2f80e2f022b49d5b08189098be0cd9c1a1ea3fc460abd","translation":"Bien?"}
+{"id":"sharedassets0.assets:4833:dialogueText","source_sha256":"7cfb9d67048dbabfb2697b32f4691cc7ae095b56e7df2da5257edf0705011965","translation":"<i>Muy.</i><page>\n일단 아기랑 좀 쉬겠대요."}
+{"id":"sharedassets0.assets:6173:dialogueText","source_sha256":"3d02f9d692c7f28e7791d4c81bef9fa8895c617ae6828294e6c20ef7726b0870","translation":"잘됐네요. 아까 데이나 씨가 올라와서 뭐라더라, 집에는 버스 타고 가라고 했던가요?"}
+{"id":"sharedassets0.assets:4002:dialogueText","source_sha256":"61a59bb395e82e9d2d53c898bfdd62085429109e22540432df911f0380c31abd","translation":"네, 그랬을 것 같네요…<page>\n고마워요, 메르세데스."}
+{"id":"sharedassets0.assets:5614:dialogueText","source_sha256":"c9f691da81b46a510161cc11dcafa7bff0d33c79cacf83a50f28777ec7b34cc7","translation":"언제든지, mijo."}
+{"id":"sharedassets0.assets:1255:dialogueText","source_sha256":"03f4866be7e9e7e803c5d4482ea319675b847cb8a3aa3f028b4170b4463cce37","translation":"<hide=mercedes>메르세데스가 너를 안아 준다. 작별 인사를 하고 아래층으로 내려가 병원 문을 나서니 밝은 새날이 시작되어 있다."}
+{"id":"sharedassets0.assets:1465:dialogueText","source_sha256":"ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46","translation":"…"}

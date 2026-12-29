@@ -1,0 +1,41 @@
+{"id":"sharedassets0.assets:1758:choices[0].choiceText","source_sha256":"ce4d7895bd6f50b79620ea6bedef12308904690759957a834054ea389d925eb7","translation":"เรื่องพ่อของคาร์ลา"}
+{"id":"sharedassets0.assets:1758:choices[1].choiceText","source_sha256":"35aee4ab2cd5609de95c42f71d6f55e02fff7f81b2828e667a6a37879acdc063","translation":"เรื่องฟิตเนส"}
+{"id":"sharedassets0.assets:1758:dialogueText","source_sha256":"c150f0ea65884a1fb023fba76c1541084beb198fc95a9fbb15ba79fac35d8aca","translation":"พอเลิกเรียนภาคกลางวัน ฉันก็หาอะไรกิน อ่านหนังสือสักพัก แล้วกลับไปเรียนภาคค่ำต่อ<page>\nพอเลิกเรียนพ่อก็ขับรถมารับ พ่อเลิกงานช้ากว่าคนอื่นอยู่แล้ว เวลามันเลยพอดีกัน<page>\nเสาร์อาทิตย์ถ้าไม่ได้นอนชดเชยก็อยู่ฟิตเนส"}
+{"id":"sharedassets0.assets:6890:dialogueText","source_sha256":"0fb9b6b710e77a430d13c98e23470e85dd881e2149c916262baee477e431ac1b","translation":"พ่อคุณทำงานอะไรเหรอครับ?"}
+{"id":"sharedassets0.assets:1711:choices[0].choiceText","source_sha256":"e0dad0623c7d2d1683d9e99acfa5d0c0e27538e41de5f6ee6dd416a093f5ff1b","translation":"ฟังดูเท่ดี"}
+{"id":"sharedassets0.assets:1711:choices[1].choiceText","source_sha256":"a077262dfb0dd6e417f0260fe32d6a6691b01150eece38c2020264139a10b6b3","translation":"ฟังดูเสี่ยง"}
+{"id":"sharedassets0.assets:1711:dialogueText","source_sha256":"442a9a9ad4df10b199303d152862c7759083a94352bfe11a326d1f2559a5701a","translation":"พ่อรับงานให้เพนเดิลตันการไฟฟ้า ส่วนใหญ่ก็ออกไปตามที่เขาเรียก ไปซ่อมระบบจ่ายไฟ ติดตั้งอุปกรณ์ใหม่ อะไรทำนองนั้น"}
+{"id":"sharedassets0.assets:6476:dialogueText","source_sha256":"a4501d81d498402135b39121e25dcdac4349ccff581605db0271b5dd77019e26","translation":"ฉันไม่ชอบเลย... งานมันเสี่ยง แล้วทุกครั้งที่พ่อมารับฉันหลังเลิกเรียนภาคค่ำ พ่อก็ดูหมดแรง"}
+{"id":"sharedassets0.assets:8509:dialogueText","source_sha256":"889ed5e2aaa7f0657dfd34f948e75e899c379d8064e14711bda812991116e595","translation":"ใช่... ทำงานกับสายไฟที่คร่าชีวิตพ่อได้ในพริบตา มัน..."}
+{"id":"sharedassets0.assets:9821:dialogueText","source_sha256":"4c8a601dec48d05cc98d358362b5a31739cf8e86434188fabcfd095ef1f3c614","translation":"...แต่พ่อบอกว่ารักงานนี้ แถมรายได้ก็พอให้เราอยู่กันได้ "}
+{"id":"sharedassets0.assets:3543:dialogueText","source_sha256":"9aacdae3a0ad7159e90118de8ab4a650b60d01fa32a39b6e186a0034d406ede5","translation":"ฟังดูเป็นคนดีนะครับ"}
+{"id":"sharedassets0.assets:1155:dialogueText","source_sha256":"7e79b34f009e97b13940866e2110b3294c299ebc27c40f6e88e0a4c1bdac4be9","translation":"ขอบใจนะ พ่อเป็นคนดีจริง ๆ"}
+{"id":"sharedassets0.assets:976:dialogueText","source_sha256":"e24c32a9800917cee1a28c6311ed4aae0d032d792e2dcde34d624f3ae3e4c1e5","translation":"ฟิตเนสที่ถนนสาย 68 น่ะเหรอครับ?"}
+{"id":"sharedassets0.assets:9185:dialogueText","source_sha256":"476155eb4b032533e4669e3ad87e8d09af85b23aef05eadfe894a625628e9093","translation":"ใช่ นายรู้จักด้วยเหรอ? "}
+{"id":"sharedassets0.assets:7217:dialogueText","source_sha256":"f17ba1e96998bbefa1794b3756efeb12c9e3748c1370e6cc21982397b6e2766f","translation":"ครับ ผมไปทำกายภาพบำบัดที่นั่น "}
+{"id":"sharedassets0.assets:3198:choices[0].choiceText","source_sha256":"c939327ca16dcf97ca32521d8b834bf1de16573d21deda3bb2a337cf403787a6","translation":"ไปได้ดี"}
+{"id":"sharedassets0.assets:3198:choices[1].choiceText","source_sha256":"6fe7d7112caaba1b1bc7bfa656974ac4016cc525a7286117494f5b29dfec1f77","translation":"ไปได้ไม่ดี"}
+{"id":"sharedassets0.assets:3198:dialogueText","source_sha256":"d8330e7db5a0fdac5771f66b378627a994d0e73e901a0ae770a2706f8f90a411","translation":"อ้อ จริงสิ ฟื้นตัวเป็นยังไงบ้างล่ะ?"}
+{"id":"sharedassets0.assets:7775:dialogueText","source_sha256":"3c7f495d304c519822dfe890ecb7746bfc0d279dc9df102bb21dc80b67c60ff0","translation":"ดีเลยครับ ถึงจะหนักแต่ผมก็รับมือมาได้เรื่อย ๆ เผลอ ๆ ผมจะแข็งแรงกว่าเมื่อก่อนด้วยซ้ำ มีแค่แผลเป็นอยู่บ้าง "}
+{"id":"sharedassets0.assets:6534:dialogueText","source_sha256":"6da8321163b46666c7c117331f5fb2abf157b7cb9ff013dbcce0b6cda0143620","translation":"<i>ก็</i>..."}
+{"id":"sharedassets0.assets:7659:dialogueText","source_sha256":"b21349bf86e2564c38bce1e00fd02955d7868c0165b24d2732778826dac31c84","translation":"คุณเริ่มเล่าสารพัดปัญหาตอนพักฟื้น สีหน้าเธอก็เริ่มไม่สู้ดี<page>\nไป ๆ มา ๆ เธอดูเหมือนไม่ค่อยตั้งใจฟังแล้ว"}
+{"id":"sharedassets0.assets:10912:dialogueText","source_sha256":"81f4c098bd00d82ba3a45aeb7dee365f70d23ae044f4bd04b08b9e07a9a2d970","translation":"...แล้วตอนตื่นเช้าผมก็ปวดเมื่อยกว่าเดิมเยอะเลยครับ"}
+{"id":"sharedassets0.assets:2727:dialogueText","source_sha256":"72d01ff61c0add32161b8467e86dbcb506b3ecbf1ae84edf3cda523314381f99","translation":"อืม *โห* ฟังดูนายคงต้องทำกายภาพบำบัดต่อเนื่องกว่านี้แล้วละ"}
+{"id":"sharedassets0.assets:1763:dialogueText","source_sha256":"c3cb566533f559a46d6c57106e2f442f473d89752a5164650b5e62370ca2568f","translation":"ฟังดูนายรับมือได้ดีเลยนะ!<page>\nถ้าไปวันเสาร์อาทิตย์ก็อาจจะเจอฉันที่นั่นด้วย<page>\nเผื่อจะให้ฉันดูว่าปกตินายฝึกยังไง"}
+{"id":"sharedassets0.assets:8161:dialogueText","source_sha256":"75464afd303f5f2336acd852a7cc3ef15785e4491335a4fa75ef0c036808955a","translation":"ได้สิครับ มีคนคุยด้วยก็ดีเหมือนกัน"}
+{"id":"sharedassets0.assets:9127:dialogueText","source_sha256":"e65cab3c1f5d1945c4332e5f2c6436b501ea3ff4bcd948f0572f49dea7e6d098","translation":"ครับ ผมจะทำต่อ แค่ช่วงนี้มันหนักจริง ๆ"}
+{"id":"sharedassets0.assets:8028:choices[0].choiceText","source_sha256":"be2d3a867c2a5ae535f3f40cb03d5ae226ad363675a15acc3a8ff0915c94fd65","translation":"ฟังดูสนุก"}
+{"id":"sharedassets0.assets:8028:choices[1].choiceText","source_sha256":"917c313d6e4af372fbd0bf00c2633904d2b9e5984c5284492d77b7e5a8c757c8","translation":"ฟังดูน่าเบื่อ"}
+{"id":"sharedassets0.assets:8028:dialogueText","source_sha256":"13ab92dd8b3fc4cb2e1e2fe69c4131b5b633a968cae640585655f49012863a59","translation":"อืม... <page>\nเมื่อก่อนฉันชอบดูหนังมาก<page>\nฉันกับพ่อเคยนั่งดูหนังกันสบาย ๆ ทั้งคืนจนถึงเวลาที่ฉันต้องเข้านอนเลยละ<page>\nแต่ตอนนี้ไม่มีเวลาแล้ว"}
+{"id":"sharedassets0.assets:1861:dialogueText","source_sha256":"a3337771783e0f7e316079f57689e7b5da350d6d901167f070da1342382d8103","translation":"โห ฟังดูสนุกมากเลยครับ!"}
+{"id":"sharedassets0.assets:5232:dialogueText","source_sha256":"2b576df85640a8a20a790eeb8afaf2ce1c0cd0c8a89886da03c4bdf36b570cb5","translation":"โห เอ่อ... ครับ ฟังดูเสียเวลาไปหน่อยนะ"}
+{"id":"sharedassets0.assets:2920:dialogueText","source_sha256":"f89c9745f4c9926da9ade68115c3f40bc04f5de924a6683fe102a227bcb15e5a","translation":"ใช่ สนุกจริง ๆ..."}
+{"id":"sharedassets0.assets:2626:dialogueText","source_sha256":"5dbeccd99950e2016a2bf5093173830450c69783510f3f986cb93b65f22a3930","translation":"อือ ก็แบบว่า... <page>\n...นั่นมันความเห็นของนายไง เพื่อน"}
+{"id":"sharedassets0.assets:1251:dialogueText","source_sha256":"e5956e8ea2015b9c03e89d186eece83728e74a70e4e71d73026b31b005280368","translation":"เธอเหม่อมองไปไกลอยู่ครู่หนึ่ง ก่อนหันกลับมามองคุณ"}
+{"id":"sharedassets0.assets:5740:dialogueText","source_sha256":"35884cc6dac05ee774df6d1aa8fc75869e8061f271a69797b42c5ce16696209a","translation":"ขอบใจที่ถามนะ"}
+{"id":"sharedassets0.assets:10303:dialogueText","source_sha256":"2ee8541f8a7b1511d7e2867e8368a288fe22daf4a8c75f6e03eed06cccb913fb","translation":"ขอโทษครับ ผมแค่หมายถึงว่ามีอะไรให้ทำตั้งเยอะ ดีกว่านั่งจ้องจอเฉย ๆ"}
+{"id":"sharedassets0.assets:4566:dialogueText","source_sha256":"04fb31dced0a1db0ceb8063d480baf7bf9a0ebe5f3ed2937ecdadadbf7039ebe","translation":"ฉันว่าอยู่กับใครสำคัญกว่าทำอะไรนะ"}
+{"id":"sharedassets0.assets:3597:dialogueText","source_sha256":"44934ce2a883e9cc5d46bf8ae23d72314ee4759120ca2e0fe7fb3abd5643c866","translation":"อืม... ก็จริงครับ"}
+{"id":"sharedassets0.assets:8652:dialogueText","source_sha256":"371df082d5684612492d4fc3ac09a4cc8d9225ad63662626757d8a593f69f1d8","translation":"ดีเลยละ! เหนื่อย หนัก... แต่ก็ดี ฉันกำลังมาถูกทางแล้ว"}
+{"id":"sharedassets0.assets:7638:dialogueText","source_sha256":"2cfcd9467bd976a5cb4d6b4e552739d278c7a7f9b4b9f30df5a69996fd99c9b5","translation":"มาถูกทางเรื่อง...? "}
+{"id":"sharedassets0.assets:10204:dialogueText","source_sha256":"fa812ceb3ca9096f505289ec31d92fdc3faa77c935413f608cec375d4a051e6e","translation":"เรื่องเรียนไง เรื่องเกษียณด้วย... อ้อ ฉันคงยังไม่เคยบอกนายสินะว่า<i>ทำไม</i>...<page>\nแม่เสียตอนฉันยังเด็ก หลังจากนั้นก็เหลือแค่ฉันกับพ่อ<page>\nพ่อทำงานหนักมากเพื่อเลี้ยงดูเรา ส่งฉันเข้ามหาวิทยาลัย ทำอะไรให้อีกตั้งเยอะ... ฉันเลยอยากตอบแทนพ่อ อยากหางานดี ๆ ทำ พ่อจะได้ไม่ต้องทำงานอีก"}

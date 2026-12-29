@@ -1,0 +1,20 @@
+{"id":"sharedassets0.assets:2671:dialogueText","source_sha256":"507d407d89c2d93e3e0e260e4f1477339c0155ce9233c7b965b178ad84576ca0","translation":"<show=dana>Kumusta ang imbestigasyon?"}
+{"id":"sharedassets0.assets:1318:dialogueText","source_sha256":"e17409f4f65f890fab3e77ab73703b15aa8b142df436421a8bfc271a6f822342","translation":"Tinanong ko na silang lahat, gaya ng mungkahi mo. "}
+{"id":"sharedassets0.assets:4844:dialogueText","source_sha256":"76cc845a86a4577a4db94e7f7d3ae5af354ac983cdad6444d8b1c1115f28402b","translation":"Mabuti. Balikan natin ang mga sinabi nila."}
+{"id":"sharedassets0.assets:5775:dialogueText","source_sha256":"45f925e326d1c4924b42266a6d8db2e444341b65602a1746c3dea3e09ae888ee","translation":"Inisa-isa ninyong dalawa ang mga detalye ng alibi ng mga katrabaho mo."}
+{"id":"sharedassets0.assets:1083:dialogueText","source_sha256":"f13c0634b1c9c5d734388313361139627316b83f2f03586ffaff3860bdd6082a","translation":"Oo, kakaiba <i>nga</i> 'yon. Ano'ng sinabi niya sa inyo?"}
+{"id":"sharedassets0.assets:9129:dialogueText","source_sha256":"efa07196b665d713b4de6ee8d91693c57a146560be485e3b5dcc848a632d7d72","translation":"Sabi niya, pauwi siya galing sa lakad nila no’ng gabing ’yon, kasama ang ilan sa mga kaibigan niyang babae mula pa sa kolehiyo."}
+{"id":"sharedassets0.assets:7719:dialogueText","source_sha256":"93acf708325a163d586f1e24deb1dcbee0691360a261c3a6f2d465f28dd6d3b8","translation":"May mga kaibigan siya?"}
+{"id":"sharedassets0.assets:8626:dialogueText","source_sha256":"a197f04ff1c47d4e1b5857ecb592de2cb13a1215723f283555993a4db0951142","translation":"Magpokus ka, (you).<page>\nKinausap namin ang isa sa kanila at pinatotohanan din niya ang kuwento.<page>\nPero nakapagtatakang hindi niya binanggit iyon. Para siyang...<page>\n<i>May itinatago</i>."}
+{"id":"sharedassets0.assets:9791:dialogueText","source_sha256":"7d17a83f66455436323636a6d659cd3be11f158ea8ed31290b598f7abfbf0571","translation":"Kakaiba nga talaga.<page>\nAno pa?"}
+{"id":"sharedassets0.assets:5441:dialogueText","source_sha256":"457a0dd5794f54d180870ce66e549720b34fe286c56bd542c3b66c9417a7ebe1","translation":"O, ano'ng gagawin natin?"}
+{"id":"sharedassets0.assets:10306:dialogueText","source_sha256":"08e6bdbc428c6530c11487d4921b09167dd266eb3ed949652e6a4c78c3a6950a","translation":"Walang tayo. <i>Ikaw</i> ang kikilos."}
+{"id":"sharedassets0.assets:10306:choices[0].choiceText","source_sha256":"e9b0c34f435782de5f72f8f998f6356fa05d275413a167147867faf449b672ab","translation":"Sabik na Tumulong"}
+{"id":"sharedassets0.assets:10306:choices[1].choiceText","source_sha256":"fce40201765d5a21a9f79daf1dd33e8eb5427413da1d97b830a0f8a11199ce7f","translation":"Mag-atubili"}
+{"id":"sharedassets0.assets:10580:dialogueText","source_sha256":"0f8b0307d319a74d6260ec8cbf0643ffa65721cd9874e3c68772dfe4189820c0","translation":"Gawin mo akong katuwang na pulis, opisyal."}
+{"id":"sharedassets0.assets:7995:dialogueText","source_sha256":"84448ee2b59f87dbdc0e4af2dcde98a6d6a866870287001182f9bdc3ffa988b3","translation":"Relax ka lang, loko."}
+{"id":"sharedassets0.assets:7059:dialogueText","source_sha256":"506eb2ed00ecb77c3c8c8cf6af5ea11ef7384107f98b72d2d95fcbf64659e612","translation":"Ako?? Talaga??"}
+{"id":"sharedassets0.assets:7408:dialogueText","source_sha256":"38194566bfe122b5a7a126592d3f4f7509a25a9aa488ee31cfef7dca1379079a","translation":"Tama na ang reklamo. Dito lang ako puwede, naaalala mo?"}
+{"id":"sharedassets0.assets:5726:dialogueText","source_sha256":"c0f460bb1b5ca24014f1c14cc34515f607e46d57bb80bbc64c6747c1445263f3","translation":"O, ibigay mo muna sa akin ang telepono mo."}
+{"id":"sharedassets0.assets:5726:choices[0].choiceText","source_sha256":"c6402106c8212060a327a1f37524a814dd135a068ae74ac965f20aa69b9f1a6c","translation":"Ibigay"}
+{"id":"sharedassets0.assets:5726:choices[1].choiceText","source_sha256":"3aef55314d67c48fa707263909244aa4a2273125dd7f1372e184dc06282ce4ae","translation":"Huwag Ibigay"}

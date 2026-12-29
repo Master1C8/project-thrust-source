@@ -1,0 +1,26 @@
+{"id":"sharedassets0.assets:2514:dialogueText","source_sha256":"613c942e95cea20ff64658a3e8be329d65e38ae53d43448555a9a662f9c341d5","translation":"<show=carla,center>저기, 괜찮으세요? "}
+{"id":"sharedassets0.assets:9498:dialogueText","source_sha256":"13218d0a847ae0a03d16fd9f66bd9a191364850cf790509257cecb9eb29e0a33","translation":"<override=none><emotion=standing>네?<page>\n<emotion=talking>무슨 일이시죠? "}
+{"id":"sharedassets0.assets:9090:dialogueText","source_sha256":"36612315b43c228e994525856271ba670163d73a44e213f38d8c8393b43651fd","translation":"뭔가 속상한 일이 있으신 것 같아서요."}
+{"id":"sharedassets0.assets:10366:dialogueText","source_sha256":"f7753a5db94b86ba14af0d07d351b428085335c7e3a09af9e140f8f13db72977","translation":"아, 괜찮아요. 그냥 너무 피곤해서요. 학위를 두 개나 한꺼번에 따는 게 생각보다 좀 힘들더라고요. "}
+{"id":"sharedassets0.assets:10366:choices[0].choiceText","source_sha256":"2b818fce8ac932f732690611703af68d25ea1f549ffd40a2fdbf32facdd08aa3","translation":"놀라기"}
+{"id":"sharedassets0.assets:10366:choices[1].choiceText","source_sha256":"1c331772e395a1c2835059eb1c1affbb9d30894e04ca138c91ed6dc63e01bbdb","translation":"감탄하기"}
+{"id":"sharedassets0.assets:10366:choices[2].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"못 믿겠다는 반응 보이기"}
+{"id":"sharedassets0.assets:10091:dialogueText","source_sha256":"3e62de7af4b4af016e1c132dcb867871b941af278281469013f83c52feae319f","translation":"네. 문제라면 학교에서 두 과정 다 가르치긴 하는데 이 바보 같은 교복을 입힌다는 거죠.<page>\n그래도 사회에 나가면 단번에 주목받을 거예요. 앞으로 몇 달만 어떻게든 버티면 돼요.<page>\n그 뒤로는 수업 일정이 좀 널널해져요."}
+{"id":"sharedassets0.assets:10305:dialogueText","source_sha256":"7062c02adea47194ce56a01b3ba92b4c70bfc1829aba99435574dad2646607c6","translation":"흥, 그래요. 믿든 말든요. 길에서 처음 만난 아저씨가 제 의욕을 이해하긴 힘들겠죠.<page>\n그쪽은 어때요, 양복에 넥타이까지 맨 신사분? 어디 보자, 하루 종일 칸막이 책상에 갇혀 일하는 월급쟁이죠?"}
+{"id":"sharedassets0.assets:5020:dialogueText","source_sha256":"ae97baeef955f0304d4bbde051a3aed3546cf4be7b99c03132ffe86c2ba57a0b","translation":"헤, 좀 그렇죠. 사실은 앞으로 하고 싶은 게 많아요. 마흔 줄에 은퇴하려면 시작부터 전력으로 달려야 하잖아요. <page>\n게다가 두 전공이 조금 겹치니까 할 만하고요."}
+{"id":"sharedassets0.assets:5302:dialogueText","source_sha256":"382092e63be20ba5717c434ef6d5e8cd7d1313d4fd6878ae18172c488f224d53","translation":"<sfx=busstop>아, 제 버스 왔네요… 가기 전에, 이름이 뭐예요?"}
+{"id":"sharedassets0.assets:7080:dialogueText","source_sha256":"8632e04c96073069e23ae04e399ca93213ec20da176c25fb641d862a43786544","translation":"멋지네요. 꼭 잘됐으면 좋겠어요!"}
+{"id":"sharedassets0.assets:8053:dialogueText","source_sha256":"cad2c3e9fd8ba6486b7aaa8d864d5a75b1351de9ceb5df789292b444608ca9a8","translation":"고마워요. 저도 그러길 바라요."}
+{"id":"sharedassets0.assets:8845:dialogueText","source_sha256":"80e6014a8f15949a8a423be66ee09818330f90f5da1eb400899452136de19038","translation":"뭐라고요? 저기, 월급쟁이 아니라니까… 오늘 아주 이름난 연구소에 첫 출근하는 날이라 조금이라도 일 잘하는 사람처럼 보이고 싶었어요."}
+{"id":"sharedassets0.assets:3039:dialogueText","source_sha256":"7ef830892112dad287d69bb76cab5db2613b694cd4f456a3fbdf7ee78fedc797","translation":"아, 그래요? 어디인데요? "}
+{"id":"sharedassets0.assets:1813:dialogueText","source_sha256":"789e7184fc0112976b74024285e178ab2630b79c4b1995423ad0a5e9b22f7389","translation":"제네시스 연구소요."}
+{"id":"sharedassets0.assets:9434:dialogueText","source_sha256":"34fc3eee3a6086d1c5f767c0b664166bf8d08ccf1c50c48f9c27294e86c08a6a","translation":"흠… 처음 생각했던 것만큼 멍청하진 않을지도 모르겠네요."}
+{"id":"sharedassets0.assets:10900:dialogueText","source_sha256":"e68201184871fef7594e8bfc5cad0a0d2ae427cf3d2d9e0181467ec95ffee344","translation":"<call=ShowNameInput>…"}
+{"id":"sharedassets0.assets:2380:dialogueText","source_sha256":"f0ecdf09b56db41cdc1503dd608bad483b3eaedc12e922e7c1fca84827873fe0","translation":"<advancetime=1>십 분쯤 더 지나 목적지에 도착한다. 깔끔하고 비교적 새 건물이다. 지어진 지 십 년 남짓밖에 되지 않았다.<page>첫 출근이라 긴장되지만, 주위 풍경을 보니 마음이 절로 차분해진다.<page>마음을 다잡으려 숨을 한 번 들이쉬고 건물 안으로 들어간다."}
+{"id":"sharedassets0.assets:10501:dialogueText","source_sha256":"4ae1e011c157682c73f6121468ed9fa33104b12d9b225c11e6dfd34a38d6c7ca","translation":"<music=none>안은 서늘하지만 쾌적하고, 은은한 계피 향에 긴장이 한층 풀린다.<page>주위를 둘러봐도 처음엔 아무도 보이지 않는다. 그러다 접수대 뒤에서 부스럭거리는 소리가 들린다…"}
+{"id":"sharedassets0.assets:10792:dialogueText","source_sha256":"b59970d68e4dcf06aaffc0e7d7bb4c083d9de5279e381e2eb2d4acd7b264f58d","translation":"<call=HideCarla>그 말을 끝으로 젊은 여성이 버스에 올라탄다. 잠시 뒤 당신도 다시 직장으로 향한다."}
+{"id":"sharedassets0.assets:8119:dialogueText","source_sha256":"a6196587f0068bd3b2bc53d78d77db109b492e48b84d11a463b7750a0f0e384e","translation":"음, 전 칼라예요.<page>\n얘기해 줘서 고마워요, (you) 씨. 잠 좀 깰 일이 필요했거든요."}
+{"id":"sharedassets0.assets:10864:dialogueText","source_sha256":"28bb24a830750d2c827486f8976bc31e34d396c4f6619421f1750513e57f48a7","translation":"잠깐, 그게 돼요? 복수 전공 같은 게 아니라, 정말로 학위가 <i>두 개</i>라고요?"}
+{"id":"sharedassets0.assets:6632:dialogueText","source_sha256":"d1e9c9bf8f7583a7b80489d1ef63ff7bb95e56e1c624152cd3813bda9ce00664","translation":"…말도 안 돼요. 이제 막 고등학교를 졸업한 것처럼 보이는데요."}
+{"id":"sharedassets0.assets:7839:dialogueText","source_sha256":"1fcc9455b7871b6d8e2082530b5fd8535be92108e3b6b88f6788644606b6639f","translation":"와, 무슨 천재라도 돼요? 술 마실 나이도 안 된 것 같은데요."}
+{"id":"sharedassets0.assets:9464:dialogueText","source_sha256":"85e985a35ba3cd31e7441cdfb3dcd4e2b0e99623998107b8bfa51ed9fb8638c5","translation":"새 직장 이름을 듣는 순간 상대의 눈썹이 올라간다."}

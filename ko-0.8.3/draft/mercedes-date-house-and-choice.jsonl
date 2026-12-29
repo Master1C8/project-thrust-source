@@ -1,0 +1,52 @@
+{"id":"sharedassets0.assets:1027:dialogueText","source_sha256":"db23310d6352327910e389d3e3d4fc6195cf0ffc5c310b604f21319efe8d8e72","translation":"<position=offright,cam,0>메르세데스가 코앞까지 다가가 알아듣기 힘들 만큼 빠르게 욕설을 쏟아 낸다."}
+{"id":"sharedassets0.assets:9062:dialogueText","source_sha256":"99ec7b53a1ca5e76ded861a0adb82596ff7123297e593eef3d30a210d1ed0765","translation":"<show=cam><position=right,cam,2>곁눈질로 캠이 다가오는 게 보인다."}
+{"id":"sharedassets0.assets:5055:dialogueText","source_sha256":"c6c904c6f500a0e1d6beda89d102bdf39c5944c1c11bf2592f730e3f8e74baff","translation":"<ov=angry,mercedes>야, 너희 지금 존나 시끄러워. 다 나가 줘야겠다."}
+{"id":"sharedassets0.assets:3204:dialogueText","source_sha256":"a263939fe57313df803e7f7eb6e21488d7b6cfba1a0ba182534ccc5748505a80","translation":"<ov=angry>내가 일하러 돌아가야 해서 둘 다 운 좋은 줄 알아.<page>\n당장 집으로 들어가, 메르세데스.<i> 지금.</i>"}
+{"id":"sharedassets0.assets:9678:dialogueText","source_sha256":"79b15b0a8d95850517d87a3b2f903b137e93f429397a2e863d2bd76aa6ac1dbe","translation":"<position=offright,1,kai>카이가 씩씩거리며 자리를 뜬다."}
+{"id":"sharedassets0.assets:6526:dialogueText","source_sha256":"e3415205d3ccb783215e1185bc84ae1242cb0968ca7aee3e0ced87b1d781307e","translation":"<ov=none,mercedes>너희 둘도 나가. 미안, 너희는 괜찮은데 누구라도 다시 와서 한판 더 붙는 건 싫어. 알겠지?"}
+{"id":"sharedassets0.assets:7095:dialogueText","source_sha256":"4aff81cc20d3f83bfcd6c6723b1a65c206fbf3075ecfd7881a6f6fa823b94967","translation":"<hide=kai><hide=mercedes><hide=cam>카이가 기다리고 있을까 조금 걱정하며 밖으로 나간다. 막상 밖에 나와 보니 주위에 아무도 없다."}
+{"id":"sharedassets0.assets:9801:choices[0].choiceText","source_sha256":"be91940b79f469101df9a50544b6873aa5509a12f1f93f1cb5e3be3990d344b3","translation":"편들기"}
+{"id":"sharedassets0.assets:9801:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"나무라기"}
+{"id":"sharedassets0.assets:9801:dialogueText","source_sha256":"8708043a251394951745012eedd19fb5bc6cc634b3d26161d544492292b4686a","translation":"<show=mercedes>(you)… 미안해요."}
+{"id":"sharedassets0.assets:11003:dialogueText","source_sha256":"5a00ddfd680ed98b79390c259764708ef24783c8d702e46db4cd8318939690c4","translation":"네? 아니에요. 잘못한 거 없어요.<page>\n…오히려 제 편을 들어 줘서 정말 고마워요."}
+{"id":"sharedassets0.assets:5720:dialogueText","source_sha256":"64d1dff752548259cc028e5e33ee9d773bf26e44608829efa227e24d8f69663c","translation":"이건… 카이한테 미리 말했으면 그렇게까지 난리치진 않았을 텐데요."}
+{"id":"sharedassets0.assets:3433:dialogueText","source_sha256":"6086829f6bc7caa2045e53e32aacaff51de07fa4f7a484b6cb2807b72aff88e8","translation":"<emotion=confused>내가 딴 남자 만나는 것도 모자라 그 사람이랑 술집에 간다고 남편한테 말할 순 없잖아요."}
+{"id":"sharedassets0.assets:9541:dialogueText","source_sha256":"aa61f4a65b8890d9d9e3205008ba91a05d7fa56dc8cdc5c45506a95e1e4932a2","translation":"그 정도는… 내가 당연히 해야죠."}
+{"id":"sharedassets0.assets:10643:dialogueText","source_sha256":"e1f968b2c5af43c63b0f7a085d4a7698725630ced6ef6ef9b9595d0c1c3690a1","translation":"음… 맞는 말이네요. 미안해요."}
+{"id":"sharedassets0.assets:5233:dialogueText","source_sha256":"6885c2ed50abad14c34ba323dfa3de432ca31023eb0694ea705c37bd87b5a555","translation":"그럼… 이제 집에 가야겠어요.<page><page>\n…근데 좀 걱정돼요.<page>\n카이가 거기 있으면… 폭력적인 사람은 아니지만, pero…<page>\n혼자 마주치고 싶지 않아요."}
+{"id":"sharedassets0.assets:5659:dialogueText","source_sha256":"950eaa822329bbbb8e447735568a0e8ae0332ead320377929e9ebb04a04ff264","translation":"같이 갈게요."}
+{"id":"sharedassets0.assets:8114:dialogueText","source_sha256":"72a99af506389ff1d13b61bbe3ad21481c3a549f1a80f61edd29652f3053e00e","translation":"¿qué?<page>\n아니, (you), 그 사람이 혹시…"}
+{"id":"sharedassets0.assets:9592:dialogueText","source_sha256":"5e960e851e77e701409fab08df07873cc35f41edc0effde41e8548ae35952aa1","translation":"메르세데스는 잠시 생각하고 말을 잇는다."}
+{"id":"sharedassets0.assets:10845:dialogueText","source_sha256":"553a38077474f60f45f0e5d62b4218ad2dd7caf55422d3cffa96c128434a2edd","translation":"Si, 알겠어요.<page>\n하지만 카이가 혹시 그래도 절대 싸우지 않겠다고 약속해요…"}
+{"id":"sharedassets0.assets:3290:dialogueText","source_sha256":"194bdd3a14904670ffb8edff1ab6b97831c975cf950eb426d17215589595df7b","translation":"약속해요… <i>(어차피 제가 갈기갈기 찢기겠죠.)</i>"}
+{"id":"sharedassets0.assets:2354:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"응?"}
+{"id":"sharedassets0.assets:5751:dialogueText","source_sha256":"92b0a7b1ea09867b3eb0762bc409525a61046ffaabcac595bb817e9c991816be","translation":"아, 아무것도 아니에요. 어서 가요."}
+{"id":"sharedassets0.assets:8020:dialogueText","source_sha256":"efd509c8851c721a85324cb9f2c66fb8f83b88de86b41d185400deb990b3f2ad","translation":"<hide=mercedes>메르세데스를 따라 차에 타고 둘이 함께 메르세데스의 집으로 간다.<page>\n<advancetime>도착하자 메르세데스가 차에서 기다려 달라고 하고 집을 살핀다. 아무도 없는 것 같자 안으로 들어오라고 부른다.\n"}
+{"id":"sharedassets0.assets:10579:dialogueText","source_sha256":"b273fc7e3abd90030d074ae83c6fa01651ff5a68f3dbae047c71a9e73afb991e","translation":"그럼… 카이가 왜 이러는지 설명해야겠네요…"}
+{"id":"sharedassets0.assets:7277:dialogueText","source_sha256":"603fcfacc0c61b65d26e29a645af49ebeeddce5339bf3f5371e13fc2cc468ab5","translation":"그러면… 좋겠어요, 네.<page>\n무슨 일이 있었어요?"}
+{"id":"sharedassets0.assets:9150:dialogueText","source_sha256":"905c376e5828fff9972f275217e6d36d536cb6a21c7a5444233c10ee455790af","translation":"음… 그러니까, 우리가 사이가 멀어지기 시작한 게…<page>\n아기를 가지려고 여러 번 시도했어요.<page>\n그런데… 우리 사이엔 아이가 생길 수 없어요, no somos compatibles así.<page>\n카이는 우리가 둘 다 곰류니까 될 줄 알았고요…<page>\n내 탓을 하지만 그냥 생물학적인 문제예요."}
+{"id":"sharedassets0.assets:10722:dialogueText","source_sha256":"fd332abaac9bcb331fe03637831d70d627df8ab23eeff06fc68ff53dea0f641e","translation":"아… 그럼 사이가 틀어질 만도 하네요."}
+{"id":"sharedassets0.assets:8788:dialogueText","source_sha256":"8fbc40386e6ae09217caeddba14b909edea6d4813cef57d828d9c5d03f819ec8","translation":"솔직히 말할게요… 당신이랑 그 사업에 대해 알게 됐을 때…<page>\n(you), 나 아기를 갖고 싶어요… 머지않아 카이와도 가능해질 거라는 건 알지만, pero…<page>\n기다리고 싶지 않아요…<page>\n나이도 있어요. 기다릴 수 없어요. 1년조차도…"}
+{"id":"sharedassets0.assets:5837:dialogueText","source_sha256":"c15a241bcc34b07e7af8c7db4bfdbaff27fc38912450cb31d9f67906bc1c6308","translation":"위험 부담이 있죠, 네…"}
+{"id":"sharedassets0.assets:2837:dialogueText","source_sha256":"8e93e557dad402b2e454fc32f48a7a0bbc2719ee5554e58ae523eb47d3aa4dea","translation":"나… 당신이 나를 좋아해 주길 바랐어요…<page>\n혈청이 효과가 있다면…"}
+{"id":"sharedassets0.assets:2502:dialogueText","source_sha256":"2a2bbaf84cc4a573564f57823007337aa222cd4819df0ce18842d0735d2df8bf","translation":"메르세데스의 목소리가 잦아든다. 무슨 뜻인지 짐작할 수 있다."}
+{"id":"sharedassets0.assets:9475:dialogueText","source_sha256":"54df1106690945fae21b271e327ff5d452e9565a5387dc14b9adcc6cc81a17a9","translation":"아… 제가 그걸 해 주길 바라는 거군요…<page>\n어… 그런데 카이는요?\n"}
+{"id":"sharedassets0.assets:2940:choices[0].choiceText","source_sha256":"879e172f76c9d2110a2ff66878f4950a4ca5190d2f3cf5db3fa4cad7545ad5af","translation":"카이와 헤어지라고 하기"}
+{"id":"sharedassets0.assets:2940:choices[1].choiceText","source_sha256":"c0febab0639cd9ffd845e36c3583390c98e3f6677d2bdeff12664ef7ec873500","translation":"비밀에 부치기"}
+{"id":"sharedassets0.assets:2940:dialogueText","source_sha256":"7ac6416756c95f6af6c91a77c8d6391551383b5d9b56d2197d98a3e5537d1199","translation":"아기한테 아빠가 있으면 좋겠어요.<page>\n카이가 좋은 아빠가 될 거란 건 마음 깊이 알아요.<page>\nPero… 나도 의지할 사람이 필요해요… 게다가 당신 아기일 테고요."}
+{"id":"sharedassets0.assets:6894:dialogueText","source_sha256":"c7eb697eec75cc4ac1af7e4921f54e92518b8ab04ead256cd5000269642abdc1","translation":"카이와 이혼하는 게 좋겠어요.<page>\n제가 곁에 있을게요.<page>\n어차피 카이는 좀 재수 없는 놈이잖아요."}
+{"id":"sharedassets0.assets:7295:dialogueText","source_sha256":"f74c2f74887a96510b77d7a9a9847e29d34b1d515ac67359ea0fb44bcb0f0461","translation":"우리끼리만 알면… 아기도 갖고 카이와 계속 지낼 수도 있어요."}
+{"id":"sharedassets0.assets:8758:dialogueText","source_sha256":"5fc243e751822288e3cc642d836b3eb0513a522fa0bf511451a55f7a2c8c4588","translation":"(you)…<page><page>\nSi, 재수 없죠.<page>\n…알겠어요. 그럴게요."}
+{"id":"sharedassets0.assets:10108:dialogueText","source_sha256":"766993116e0e4d8d447ef30dec19bbea255a68c525806f00e0e6f7aff616b4a0","translation":"메르세데스가 몸을 기울여 뺨에 살짝 입을 맞춘다. 잠깐 서로의 눈을 들여다보며 넋을 잃었다가 입술에도 다정하게 입을 맞춘다."}
+{"id":"sharedassets0.assets:8440:dialogueText","source_sha256":"2a337fb1101ca450898f08bb39977ce7d0335ec029de306a7b8fc10b6429ba34","translation":"나를 위해서… 그렇게 해 줄 거예요?"}
+{"id":"sharedassets0.assets:10824:dialogueText","source_sha256":"5cd8d617e7cc2d4428e3843ffad14f68c80cfadb2581eed288d946b77d885055","translation":"네. 메르세데스도 행복할 자격이 있잖아요."}
+{"id":"sharedassets0.assets:6999:dialogueText","source_sha256":"92bf9da297d7826678bf0bfd06c72bd2f246a581f271b696f541a801e4fd8f97","translation":"<position=center><show=mercedes><i>*휴*</i> 일하러 돌아간 모양이에요. 고생시켜서 미안해요, (you).<page>\n같이 와 줘서 다시 한번 고마워요."}
+{"id":"sharedassets0.assets:2486:dialogueText","source_sha256":"e1ac610152e959fa87d4b54363e93aa176f642a94943fd98a61ebd15e1ec8d7e","translation":"거실에서 서성이는 동안 메르세데스가 물을 한 잔 따른다.<page>\n집 안에는 갓 구운 빵 같은 좋은 향이 난다.<page>\n메르세데스가 물을 가져와 조심스럽게 네게 건넨다."}
+{"id":"sharedassets0.assets:4077:dialogueText","source_sha256":"1b57210b4df730f14a1f960631db85ebde44d678c95544893a9e3986a7f4d9f0","translation":"이제 집까지 데려다줄 수 있어요… 원하면요."}
+{"id":"sharedassets0.assets:9782:dialogueText","source_sha256":"6cc78728d0125a6b8b5a195dff031890fcbc88de335778ccd57e54555fe79b16","translation":"몸을 좌우로 살짝 흔들며 너를 훑어보는 게 보인다."}
+{"id":"sharedassets0.assets:4223:dialogueText","source_sha256":"85addcd7543316e35dc761ea3d20c57faedf03dcc95a095bc9422b5595dbcb57","translation":"침실은 어떻게 생겼어요?"}
+{"id":"sharedassets0.assets:1802:dialogueText","source_sha256":"42252f7c754f50a315fa4491238b4c878749143afc8a7c6696228ac4607bc528","translation":"메르세데스가 얼굴을 새빨갛게 물들이며 바싹 다가온다."}
+{"id":"sharedassets0.assets:5410:dialogueText","source_sha256":"f090b68f5f87a7e191ec9a1b38e9a28bc1a9bc1455b1f4003a4d1cf7ef705fdd","translation":"¡Ay, Papi!<page>\n지금 보고 싶어요?"}
+{"id":"sharedassets0.assets:6642:dialogueText","source_sha256":"a2b59d7ccb27e7be50cdd2d571a58928f7c8857fbce1828672aa06d151b08ca8","translation":"그게 더 좋으면 그냥 거실에 있어도 되고요."}
+{"id":"sharedassets0.assets:7287:dialogueText","source_sha256":"32ba1ce9a741c52f095fcf196518a85cd87d22ad2e9357621fe12cb69c3cc0f0","translation":"Ay, no!"}
+{"id":"sharedassets0.assets:3272:dialogueText","source_sha256":"30b40f9c6ddf913996ab7b702d753428dee7a6f1af66b39853211501c9073138","translation":"메르세데스가 장난스럽게 네 가슴을 찰싹 때리고 팔을 잡아 침실로 이끈다."}

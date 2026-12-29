@@ -1,0 +1,63 @@
+{"id":"sharedassets0.assets:6282:dialogueText","source_sha256":"75b6743c42fa31a445d56076ebaca808da1190117a465bb5e01323d8ef1611eb","translation":"你突然想起附近有家口碑不错的意大利餐厅，决定过去吃顿午饭。 "}
+{"id":"sharedassets0.assets:7983:dialogueText","source_sha256":"9e1684e13ba8d5d339c2c8a1968a8127e20b4e49a317468ec10b1d7e4c52c58a","translation":"<music=crinolinedreams>你走进去，面包、意大利面和酱汁的香味扑面而来。<page>\n<show=Summer>你看见一个服务员，便招呼了一声。 "}
+{"id":"sharedassets0.assets:972:dialogueText","source_sha256":"0b6a129165030e410ebe61fbf3c292609adea5137bb3f0ae3d737b42f603df99","translation":"打扰一下，先生，一位。"}
+{"id":"sharedassets0.assets:6302:dialogueText","source_sha256":"200ff7c444af65a0b93cda3e43cacccfad98e9ca67a5d0699f69eb5d7a1ee23b","translation":"<override=none><emotion=standing>嗯？"}
+{"id":"sharedassets0.assets:8399:dialogueText","source_sha256":"916becafcb3d0a5e2fa219664ebd5aeeca31725a742dc447f81f531d385d9ce6","translation":"哦，不好意思。小姐，我一个人。 "}
+{"id":"sharedassets0.assets:6886:dialogueText","source_sha256":"c8bed9e1a95304bad19f9d2b44702716168c03a1eef4caa822d4ca5fee74e31e","translation":"没事，这边请。"}
+{"id":"sharedassets0.assets:1814:dialogueText","source_sha256":"60e432816d7cf90d5fbe276d62eb57b337584771e6aabb0e443ffe1d3bea9ef4","translation":"她把你带到一个小小的双人卡座，放下一份菜单。 <page>她正要再拿一份，又停住了。"}
+{"id":"sharedassets0.assets:8576:dialogueText","source_sha256":"927f79fde15b9954da545b8069a951b33573094cc292ce6e749d8a3c7904c006","translation":"还有人要过来吗？ "}
+{"id":"sharedassets0.assets:7399:dialogueText","source_sha256":"7777dd9059f860b50ca168477375b2a7dd71ade1bb0ef530ec7bd2b6020f2b6f","translation":"哦，呃，没有。今天就我一个，谢谢。"}
+{"id":"sharedassets0.assets:1337:dialogueText","source_sha256":"fd8b07b3f01328682428b6f4133767d26fdcd38d0372181a0259ce3c6d8d063f","translation":"嗯，好。你慢慢选，我待会儿过来帮你点单。"}
+{"id":"sharedassets0.assets:7326:dialogueText","source_sha256":"b7a859930939644422e96b7548fb9b08fc529b6396aac9b6d94d049bef1ff007","translation":"<hide=summer>过了一会儿，你点了餐，菜也很快端了上来。<page>\n菜做得特别好，你打算以后一定再来……前提是账单别太贵。<page>\n<show=summer>吃到一半，刚好塞了一嘴食物，你那桌的服务员又回来了。"}
+{"id":"sharedassets0.assets:4300:dialogueText","source_sha256":"9b8b1d1575444c857896b8698c96156b392bbe71789062150fed9c82eee3f614","translation":"这顿饭吃得怎么样？"}
+{"id":"sharedassets0.assets:4724:dialogueText","source_sha256":"20a3a282b8683a3c30486c78cd1121f97d97b943b031f43a1f53b1f235fc9d81","translation":"很好吃！谢谢！"}
+{"id":"sharedassets0.assets:10827:dialogueText","source_sha256":"c5391f815e715ae141c0d6e85002bf92a3787ac6de2ba291ecabe67571372f6a","translation":"她叹了口气，在你对面坐了下来。 "}
+{"id":"sharedassets0.assets:5252:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"介意"}
+{"id":"sharedassets0.assets:5252:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"不介意"}
+{"id":"sharedassets0.assets:5252:choices[2].choiceText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"什么？"}
+{"id":"sharedassets0.assets:5252:dialogueText","source_sha256":"75603010f711f6008778f466197a9752d94b1712a5ab263f471de68ff435939c","translation":"介意我坐会儿吗？ "}
+{"id":"sharedassets0.assets:3280:dialogueText","source_sha256":"10be7aeb40b8e6caf99f230dcadf7d44f79f30f14284d710585e38884857b0e0","translation":"<hide=Summer>呃……介意。我介意。"}
+{"id":"sharedassets0.assets:10280:choices[0].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"婉拒"}
+{"id":"sharedassets0.assets:10280:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"让她坐下"}
+{"id":"sharedassets0.assets:10280:dialogueText","source_sha256":"2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c","translation":"看你一个人挺孤单的，我就想来陪你坐坐。"}
+{"id":"sharedassets0.assets:5500:dialogueText","source_sha256":"0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd","translation":"呃……什么？"}
+{"id":"sharedassets0.assets:6147:choices[0].choiceText","source_sha256":"6febd5eb46610c907f254c79639eb83ea334fe140e17de644bfc3d9d8c8e38fa","translation":"婉拒"}
+{"id":"sharedassets0.assets:6147:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"让她坐下"}
+{"id":"sharedassets0.assets:6147:dialogueText","source_sha256":"e7e77be68af568f077dffcf562430a6ca831129a39c040cd8e190f4c5738fc7f","translation":"哦？<page>\n我看你挺孤单的，就想来陪你坐坐。 "}
+{"id":"sharedassets0.assets:7450:dialogueText","source_sha256":"8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55","translation":"哦，我不介意。"}
+{"id":"sharedassets0.assets:3732:dialogueText","source_sha256":"f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a","translation":"好啊，正好我也想歇会儿。 <page>……我以前没在这儿见过你。刚搬来吗？ "}
+{"id":"sharedassets0.assets:1266:dialogueText","source_sha256":"337b8ad7e0a613580eb476c6d45305630f97b0432014978daf979c8ad11b20b2","translation":"嗯……好吧，你自己错过的哟，亲爱的。"}
+{"id":"sharedassets0.assets:10505:dialogueText","source_sha256":"0badbb1d593d84b9eae20cd69e17a7515993d3e8b3b7bca152b71ed4f67ed87e","translation":"<hide=summer><position=center,0><override=none>她走开了，让你自己把饭吃完。"}
+{"id":"sharedassets0.assets:6659:dialogueText","source_sha256":"ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba","translation":"没，我住这儿有一阵子了，只是刚到附近上班。TGI。 "}
+{"id":"sharedassets0.assets:4698:choices[0].choiceText","source_sha256":"3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b","translation":"认真回答"}
+{"id":"sharedassets0.assets:4698:choices[1].choiceText","source_sha256":"2099dd4a8e9f919c0eb782c7fd6340855b29ee0bcb1b7e34b3f97754c703978f","translation":"顺着她的语气聊"}
+{"id":"sharedassets0.assets:4698:choices[2].choiceText","source_sha256":"64fcf5b25b5a7c8abbecde354e6ac3e4d7411196117676f3457c7c53a4508f8c","translation":"接她的梗"}
+{"id":"sharedassets0.assets:4698:dialogueText","source_sha256":"b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0","translation":"就是那个实验室，对吧？你在里头制毒啊，还是干什么的？"}
+{"id":"sharedassets0.assets:6398:dialogueText","source_sha256":"f8aa9a7beefd35aa07919066ce1cf9f49cbb892ff71210566fa44edc44b159d8","translation":"更像是造点超出你想象的生物怪物。或者研制拯救人口的血清，这个也有可能。"}
+{"id":"sharedassets0.assets:2924:dialogueText","source_sha256":"721183c06d36b1e877804080edad7384c3b2fddef42aed5f16355d96e7adf6ba","translation":"其实我们在想办法阻止人口下降，目标是实现杂交繁殖。 "}
+{"id":"sharedassets0.assets:9745:dialogueText","source_sha256":"3eede57146cf577a148e5b0b236fd7121dbcd6fdc33ff8f64d428e411bddf8e9","translation":"对，蓝色那种。我就是危险。 "}
+{"id":"sharedassets0.assets:7168:dialogueText","source_sha256":"863640b2c6745105663702fdfdc27206b0b0b540bf01d76dfc100fbd6039176b","translation":"哈！那海森堡先生，祝你早日买下这儿，把它改成你的掩护。我正想走人呢。 "}
+{"id":"sharedassets0.assets:6701:dialogueText","source_sha256":"3f438bc793b6ea6e285b054aa44c49c2f95297ed1ec04116bd7d7a50af997e9e","translation":"哦，是吗？我听说过那事。是要稳住人口的什么计划，对吧？ "}
+{"id":"sharedassets0.assets:6194:dialogueText","source_sha256":"caafc26682c969746e8a81914dfc46fa2c999b87d2d5661f9bb271ef64bd9ee2","translation":"对，不过下班以后，我肯定还要客串一下弗兰肯斯坦。 "}
+{"id":"sharedassets0.assets:4199:dialogueText","source_sha256":"cb7d910f16810bb710bec594773b0a5312faa32d0b7b2a0f83fe4e884cb3c903","translation":"哈哈，酷毙了！"}
+{"id":"sharedassets0.assets:2890:dialogueText","source_sha256":"d9cc30ce9a09a00ce167407391037ac112570a2aaae0a0cc583192af1400c2a2","translation":"附近一桌有客人喊服务员，萨默听见了。"}
+{"id":"sharedassets0.assets:9642:dialogueText","source_sha256":"698d5d72d827dc477720d3e380599d352fbbdfb42486749e3613769b855221c2","translation":"<hide=summer>得，这会儿也歇不成了。谢啦，亲爱的，跟你聊得挺开心。"}
+{"id":"sharedassets0.assets:9558:dialogueText","source_sha256":"f610b827edf7d42befcb230885b11f022512033f034a1e7d54fbc0a88c75cb6d","translation":"哦哟，听着挺重要啊。你是个大人物吗？ "}
+{"id":"sharedassets0.assets:10717:dialogueText","source_sha256":"8156126566fd28e889421018ecd605d618dc1d7be3c66fd9c305224954afc3e1","translation":"算是吧。"}
+{"id":"sharedassets0.assets:4963:dialogueText","source_sha256":"a11b37e1127fd7e81388e6610cf9bba266faf76101bf52049f5ba086fb3ccee0","translation":"她显然觉得你这回答没劲，失望地轻叹一声。"}
+{"id":"sharedassets0.assets:5116:dialogueText","source_sha256":"b7556e51de7ee826718c69a15569ab82274485861a7e1464c058f508b8e5d59a","translation":"呃，好吧，你就坐这儿吧。"}
+{"id":"sharedassets0.assets:3026:dialogueText","source_sha256":"514c596338439cc3996405780997a735200075eb3f22c4cb166873cc348279c9","translation":"<emotion=standing><advancetime><music=none>你吃完付了钱，走出餐厅，正想回实验室，却看见艾玛迎面过来。<page>\n<show=emma,center>她好像要去公交站。"}
+{"id":"sharedassets0.assets:8879:dialogueText","source_sha256":"b5f4fa917b6856de079e9d14ea155f25f18a51b048d504982db4b63249805500","translation":"艾玛？"}
+{"id":"sharedassets0.assets:8677:dialogueText","source_sha256":"8bc22338861c1341e7cd7fdda086cbb00be33e86ca569a5cac35575446d33253","translation":"<music=pleasantporridge><emotion=shocked>嗯？<page>\n<emotion=talking>哦……你是 (you)，对吧？"}
+{"id":"sharedassets0.assets:9246:dialogueText","source_sha256":"1362ee44f0a847b1fcc0c077b6fa880bbeca389a627b82243a8a9721cdd6c079","translation":"是我！ <page>\n你……出来吃午饭？"}
+{"id":"sharedassets0.assets:4122:dialogueText","source_sha256":"acc9f7f2e5ebb748c390f6da1fae39201545813a445f762a2fc3ae6da3eb26ab","translation":"想到她先前冷淡的态度，你尽量保持公事公办的礼貌。"}
+{"id":"sharedassets0.assets:10143:choices[0].choiceText","source_sha256":"b39e75e9b73559b3ef56b972d3c402ca5e2d2a526aea964131d7b5efa38b4c00","translation":"表示怀疑"}
+{"id":"sharedassets0.assets:10143:choices[1].choiceText","source_sha256":"bc815f636bd19230e754e1d8e2c06a3e23e9d741751c27ce907dd64918c037b7","translation":"相信她"}
+{"id":"sharedassets0.assets:10143:dialogueText","source_sha256":"ec6710df0fb95eeeb6a7a3cdb93918ea4abd9d025266b7f169a7ca93f5e147f3","translation":"不是，我要回家。实验室今天提早关门。<page>\n你也可以早点回家。"}
+{"id":"sharedassets0.assets:3563:dialogueText","source_sha256":"7e5370f00bcd1177058c1811ba012fffbb6db3961d856d59a58d70b8dd1f4246","translation":"是吗？我以为布里奇特会打电话告诉我。"}
+{"id":"sharedassets0.assets:4837:dialogueText","source_sha256":"3255ec43b8e4d23f59f9de5d1417dbd83cbfae89d942c5c26f2a16731bdbd265","translation":"哦，这样啊。那我也回家好了？"}
+{"id":"sharedassets0.assets:1347:dialogueText","source_sha256":"a3a13962c7f0699f922ba11d2fdcdc557999d03aad629900d360755f2202a6fd","translation":"应该是吧……<page>\n喂，给你个忠告……<page>\n<emotion=faceaway>……别碍我的事。"}
+{"id":"sharedassets0.assets:10797:dialogueText","source_sha256":"e73c879dbc20e73a09ad03a7949f14508051f6ab0168a0506bf79b9676a21e27","translation":"<hide=emma>她又来这套，还没等你回答就走了。 <page>\n不过她屁股那么好看，看她转身走人也没那么扫兴。<page>\n你不知道她怎么回事，不过眼下显然也拿她没办法。"}
+{"id":"sharedassets0.assets:1860:dialogueText","source_sha256":"64d14a5879df2730ae76a2ebb7237be3ee4f1501fba2fb68ac2c28f68252ab31","translation":"<music=none>你给办公室打了个电话，从梅尔那里确认实验室今天不再开放，于是决定回家。"}
+{"id":"sharedassets0.assets:1185:dialogueText","source_sha256":"87474c5bd8cdf14b8f0379180dce695ab93307ec5fb6b5f4456a11b3c1e439f6","translation":"<emotion=smile>问得好，你有理由怀疑。<page>\n<emotion=talking>布里奇特现在很忙，让梅尔等大家吃完午饭回来再通知。<page>\n<emotion=smile>不过你不用信我。给办公室打个电话吧，梅尔应该能告诉你是怎么回事。<page>\n<emotion=faceaway>行了，我真得走了。Ciao。"}
+{"id":"sharedassets0.assets:1417:dialogueText","source_sha256":"2f018b65ad58dc206df771eb5e86a01a28f4e612035c0b1183b5f5517c4a8886","translation":"<hide=emma>你觉得有点怪，被你质疑，她好像还挺开心的。<page>\n这个人真难琢磨……<page>\n她又来那一套，在你答话前就转身走了。不过她屁股那么好看，你倒也不介意看她远去。"}

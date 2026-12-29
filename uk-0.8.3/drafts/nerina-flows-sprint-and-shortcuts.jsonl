@@ -1,0 +1,18 @@
+{"id": "sharedassets0.assets:1856:dialogueText", "source_sha256": "0af7568efb24f3be9bd82178323580563902a7f8f410520f321a8dab7fbaa62b", "translation": "Аякже. Що далі?"}
+{"id": "sharedassets0.assets:6325:dialogueText", "source_sha256": "c2e9749dfbc71782f8df2aceba00b22e8406d31aae6d62d607f8ebdebf2a751c", "translation": "Як завжди, кардіо, а тоді, може, трохи розважимося в сауні?"}
+{"id": "sharedassets0.assets:6325:choices[0].choiceText", "source_sha256": "ccfac97974178b0ec606e4cb4143fc7d64f40a67c983920da6797d9352890e36", "translation": "На бігову доріжку"}
+{"id": "sharedassets0.assets:6325:choices[1].choiceText", "source_sha256": "d9a18356e150a9df11be4144ede0bfd2e5dcaeb360f9256fcece2d036a97f8fd", "translation": "Пропустити"}
+{"id": "sharedassets0.assets:10963:dialogueText", "source_sha256": "5b244937218be13a7a35fba9ba1af67e723684fc186a4621f6393846621f3872", "translation": "Давай."}
+{"id": "sharedassets0.assets:2650:dialogueText", "source_sha256": "df4dccb8222764cbabd7b46e37f7610a92d86e203e5e804a8eed9dc00e5f4457", "translation": "Ви підходите до бігових доріжок і вмикаєте режим спринту."}
+{"id": "sharedassets0.assets:7614:dialogueText", "source_sha256": "0bf8f2b8cb41707a9bd79b01f673b0a8ebb2a63ddb8011e30b1524e73d24410c", "translation": "Е-е... Я думав, може, відразу перейдемо до справжніх розваг."}
+{"id": "sharedassets0.assets:3291:dialogueText", "source_sha256": "a3d3aa6a084cdd26e1645ae7789c3657caec99cb868088dd61f80daef2dd3a41", "translation": "Ага, не можеш устояти, еге ж?<page>\nТо ходімо в сауну?"}
+{"id": "sharedassets0.assets:3291:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:3291:choices[1].choiceText", "source_sha256": "371c773a61148e29fc793d21d9108f68faac222c1095de5981e1fcb1ea5112cd", "translation": "\"Масаж\""}
+{"id": "sharedassets0.assets:6607:dialogueText", "source_sha256": "4c88ec2007ce142ca6ed8ccc4eb751ab2923ac5c84d3c4fd9b1e2852bc4813c5", "translation": "Ти прочитала мої думки."}
+{"id": "sharedassets0.assets:8876:dialogueText", "source_sha256": "b4527413ea9f5e01b41526a6ae205c6a19783eef36f32847ffe0d51adaede078", "translation": "Ходімо, <i>\"великий\" </i>хлопче."}
+{"id": "sharedassets0.assets:1411:dialogueText", "source_sha256": "7d34d0ee5258f4c0d05291252dfbce58b0a391e2e3347178937fbe52a28cfd12", "translation": "Власне, я думав про ще один <i>\"масаж\"</i>."}
+{"id": "sharedassets0.assets:992:dialogueText", "source_sha256": "40947df3e62157fa201252af4a64b12d063344215f47674222d32a01e9c68886", "translation": "О-о-о, граєшся з вогнем, малий.<page>\nМені це подобається.<page>\nХодімо."}
+{"id": "sharedassets0.assets:9137:dialogueText", "source_sha256": "a3d3aa6a084cdd26e1645ae7789c3657caec99cb868088dd61f80daef2dd3a41", "translation": "Ага, не можеш устояти, еге ж?<page>\nТо ходімо в сауну?"}
+{"id": "sharedassets0.assets:1998:dialogueText", "source_sha256": "5becc2de246b3ac8721421cc94bad8094e4d97fd1ff7d7880f802a86d1566212", "translation": "Ну, небагато, чемпіоне. З такими спринтами, які тобі вже вдаються, ти добряче просунувся у відновленні.<page>\n<i>Але-е</i> якщо хочеш і далі бігати на доріжці, я не проти.<page>\nОсобливо якщо після цього підемо в сауну. "}
+{"id": "sharedassets0.assets:2120:dialogueText", "source_sha256": "45f55096c40b20222200c18ac98030b88aaaff47b5ead440484743877eb1c61e", "translation": "Мене влаштовує... Може, наступного разу пропустимо кардіо?"}
+{"id": "sharedassets0.assets:8770:dialogueText", "source_sha256": "b9b8f3628e19d829300b5361c98fa6d01680433a85d912c2e7e6b69a4e55aed2", "translation": "Хм-м, гаразд. <i>Наступного разу.</i>"}

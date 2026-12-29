@@ -1,0 +1,48 @@
+{"id": "sharedassets0.assets:6836:dialogueText", "source_sha256": "626d6030c5b319433c255ea7c57dbd4343c58a082ccc1e0b073898eec6246e31", "translation": "ええ……まあね。<page>\n私たちの種族は……見た目より力があるのよ。 "}
+{"id": "sharedassets0.assets:6836:choices[0].choiceText", "source_sha256": "42f56fa90fd50aed5882b6ad42f2928cb93c19bc5c755dd222712778aef1037e", "translation": "冗談を言う"}
+{"id": "sharedassets0.assets:6836:choices[1].choiceText", "source_sha256": "a608cabd9188bee422c32f81183da2bfc42cbc135d9d131fdcbdeb473e2fbade", "translation": "お礼を言う"}
+{"id": "sharedassets0.assets:1000:dialogueText", "source_sha256": "f66f2ca8ba2fb1096417d370cf9d60cd3a0f60e8c35f573380228c7bbc231a51", "translation": "じゃあ……待って、俺を抱えて階段を上がったんですか？"}
+{"id": "sharedassets0.assets:1528:dialogueText", "source_sha256": "56aa4879ea45e5db37e5e3bc8882f71aa617b4ce8e64de18e7ea123eea3db112", "translation": "彼女が少しはにかむ。"}
+{"id": "sharedassets0.assets:11008:dialogueText", "source_sha256": "581e2f9b05e61c507e5ec70391d725feb76c65fe618e2dfd608a4ee08b3f1b6d", "translation": "社長って？"}
+{"id": "sharedassets0.assets:6451:dialogueText", "source_sha256": "3fe9944456769e0992592cd07803c8bf3a9842bb346d5cfcf0f6bdeaabc8da56", "translation": "ははっ！ 違うわよ、もう。"}
+{"id": "sharedassets0.assets:7105:dialogueText", "source_sha256": "edb9921fa590e44ed6ff485a1dfb22b820090fb8b7727710cac43bc4f6d761c7", "translation": "ありがとう……助かりました。"}
+{"id": "sharedassets0.assets:1437:dialogueText", "source_sha256": "031fcca389fb34b5f10bd44ba020c86f640094a648b168ab4b5fa8566931f233", "translation": "<ov=worry>仕事着のままでごめんね。勝手なことはしないほうがいいと思って。"}
+{"id": "sharedassets0.assets:9722:dialogueText", "source_sha256": "6f174554ba723d0c42e770ced0c820f45238307672f2ea0cc388e4b27f26e3ef", "translation": "彼女が、服を脱がせる機会を逃して残念そうにこちらの体を眺めているのに気づく。<page>\n気づかなかったことにする。"}
+{"id": "sharedassets0.assets:5599:dialogueText", "source_sha256": "ec5bb0e453707b76578ff33552d2cd2484d9f539c13546402f7169df0e56882d", "translation": "それで、泊まっていったんですか？"}
+{"id": "sharedassets0.assets:6369:dialogueText", "source_sha256": "c3afa7ce1f22b14f3f7b7a36a15bd20b0aa1893f96181e7f6a2451844d94cd7f", "translation": "当然でしょ。心配だったんだから。<page>\n……それに、デイナさんが警察官なのは分かってるけど、あなたを二人きりにして大丈夫か分からなかったし。"}
+{"id": "sharedassets0.assets:7482:dialogueText", "source_sha256": "07d46616686cfb4e714810b072f48eb9e25dde32397a0b5b7f8c8554910fd2dd", "translation": "うーん……まあ、今は平気です。<page>\nむしろ、かなり気分がいいくらいで。"}
+{"id": "sharedassets0.assets:5806:dialogueText", "source_sha256": "00e069d992eab5b1048d38942a3890f8b942c191cbe8d269216b4f50880a1cb9", "translation": "平気なわけないわ。私のせいよ。<page>\n血清の影響がある以上、何を摂ったらどう反応するか分からないのに。<page>\n飲みに誘う前に考えるべきだった。"}
+{"id": "sharedassets0.assets:5806:choices[0].choiceText", "source_sha256": "2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04", "translation": "責任はないと言う"}
+{"id": "sharedassets0.assets:5806:choices[1].choiceText", "source_sha256": "da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63", "translation": "同意する"}
+{"id": "sharedassets0.assets:5195:dialogueText", "source_sha256": "013a30ae4d3ddd860b2195f76c03636524dfd1f280a5178a42b0d7d93a55186b", "translation": "ブリジットは口を開きかけるが、その顔に悲しげな色が差す。"}
+{"id": "sharedassets0.assets:7593:dialogueText", "source_sha256": "706110a9c7a16b935ab22d934cf02378599713cd3e4def718517dcaf9d235c4d", "translation": "いや、分かりようがなかったでしょう。<page>\nそもそも血清が関係してるかどうかも分からないんです。"}
+{"id": "sharedassets0.assets:7583:dialogueText", "source_sha256": "61a392016e07ca709942969f03c9071a8ed5560f8cd2cee5026374ff280b428a", "translation": "そうかもしれませんけど……予測できたわけじゃないでしょう？"}
+{"id": "sharedassets0.assets:10249:dialogueText", "source_sha256": "369202978bcc3161a00c7173bfffd6ca3f55d84a2fe36dab4d30124f9df92458", "translation": "そうね。まだ分からないわ。"}
+{"id": "sharedassets0.assets:3720:dialogueText", "source_sha256": "644e298d89f966a7dfe74254b405f2a711c668fbd45fcfdaf0939bca56f25a11", "translation": "そうね。"}
+{"id": "sharedassets0.assets:8356:dialogueText", "source_sha256": "ff5423bda51f7527b82e68d02b9e51aae849938ac21d6fae61cf2d1bf2a84b61", "translation": "……だから、TGIの仕事に戻る前に、もう一度病院で詳しく検査を受けて。<page>\nどうしてこうなったのか、ほかに何に気をつければいいのか、はっきりさせたいの。"}
+{"id": "sharedassets0.assets:8356:choices[0].choiceText", "source_sha256": "649e926730a7d42e6eabe67af8ab481c2d6b53485d30c4a023b26a8f103beb52", "translation": "反論する"}
+{"id": "sharedassets0.assets:8356:choices[1].choiceText", "source_sha256": "da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63", "translation": "同意する"}
+{"id": "sharedassets0.assets:5033:dialogueText", "source_sha256": "0927ee5c9c402c2cd6679562365406b7498a179bb33fa2967dbba9f61654a621", "translation": "そうですね。まだ知らないだけで、もっとひどい反応を起こすものがあるかもしれない。"}
+{"id": "sharedassets0.assets:8903:dialogueText", "source_sha256": "20a77e6f78ea0a8a42283c1aed9a421270c7a3ac16e87f7a2618c63968d8fc14", "translation": "いや、仕事中に飲むわけじゃないんですよ。<page>\nほら、元気です。酒に弱くなったってだけです。"}
+{"id": "sharedassets0.assets:3041:dialogueText", "source_sha256": "44a8338098da1a91415c3c60dc67f6fc4f08ad7279a09c7d5edce0c563701d12", "translation": "それだけじゃないわ。ほかにどんな反応が出るか分からないのよ。<page>\nエナジードリンクを飲んで心臓が止まったらどうするの？<page>\nそんな危険は冒さないで。"}
+{"id": "sharedassets0.assets:5623:dialogueText", "source_sha256": "c29724c63e51067d97d7327d22136f632e90eb37ab89474c28b5ba129d974364", "translation": "ああ……そうですね。"}
+{"id": "sharedassets0.assets:2453:dialogueText", "source_sha256": "670e9fe595b5a9b9f88299c6f9eb8181bc55914b4d062b8b1db29a13b7c8e1b7", "translation": "よかった。<page>\n結果が出たら、オフィスに来て教えてね。"}
+{"id": "sharedassets0.assets:2166:dialogueText", "source_sha256": "03cadf5bcacb465ce3feb94abee10a8abff305e7a1eb5b275a7ede770696f5d4", "translation": "はいはい。<page>\nちゃんと知らせます。"}
+{"id": "sharedassets0.assets:9370:dialogueText", "source_sha256": "f2448625f4d7d9f589dd0ab9469e140d5d69e935a948b9ee843438b37e292816", "translation": "ありがとう。<page>\n私はもう行くわね。あなたは念のため、もう少し休んでて。"}
+{"id": "sharedassets0.assets:8852:dialogueText", "source_sha256": "067c1e9bcb59edf82e89bfa77c5fdc4a17c7493fc83214ece55fd5705122d8e0", "translation": "<hide=bridgette><position=center,dana>ブリジットが部屋を出る。デイナに手短に挨拶する声に続いて、玄関のドアが開いて閉まる音が聞こえる。<page>\nしばらく静かになり、それから寝室のドアがノックされる。<page>\n誰かと思う間もなく、相手は返事を待たずに入ってくる。<page>\n<show=dana>デイナだ。入ってくるなり、じっとこちらを見据える。"}
+{"id": "sharedassets0.assets:10677:dialogueText", "source_sha256": "268c8f0aa70d45ce4590b17e51067c88cf708661be8308314042210ae855dc3e", "translation": "あの人に何かされた？"}
+{"id": "sharedassets0.assets:2261:dialogueText", "source_sha256": "e0e0cb5684c4236d41a0b4cd273859c076e2354258c25e03c682bef9cc066c2a", "translation": "……<i>は？</i>"}
+{"id": "sharedassets0.assets:6256:dialogueText", "source_sha256": "f1f1090ee3250077ae177e6cef63bcdc3090948082b799e6d3e12ba26bcfaf36", "translation": "昨夜、あなたを連れてきたとき、ろくに説明もしなかったのよ。<page>\n二人の間に何があったの？<page>\n無理やり何かされた？<page>\n私には話していいのよ。"}
+{"id": "sharedassets0.assets:6977:dialogueText", "source_sha256": "f2cc793fe6765f3042adfdc9dda9e4c7571e8adea302078b07a31831dc9101b6", "translation": "彼女は妙にそわそわしている。まるで……"}
+{"id": "sharedassets0.assets:6977:choices[0].choiceText", "source_sha256": "599dd63b59b3e9a05bbbc3cf362e697bba8dba514129fb26e01e0ba620e2b83f", "translation": "嫉妬してる？"}
+{"id": "sharedassets0.assets:6977:choices[1].choiceText", "source_sha256": "f150bff831456b2d1fec9311699b1b0e7bd7cb2b0e28ac4fa94e722075cdebe8", "translation": "いや、大丈夫だ"}
+{"id": "sharedassets0.assets:1130:dialogueText", "source_sha256": "29c8005918b322f5c8df7921fcad5f8d248206925a1199c83a4f0ae065020029", "translation": "何だって？ <i>違う</i>、大丈夫だよ。何もされてない。"}
+{"id": "sharedassets0.assets:8452:dialogueText", "source_sha256": "68020fa38ce57175e217728d05fe05439399981906998f5a8d5651ca6bbe8ddf", "translation": "まさか……<i>嫉妬してる</i>のか？"}
+{"id": "sharedassets0.assets:9077:dialogueText", "source_sha256": "c3a944584a01267fc3532f738fbb1b4ae03a3ce41823f7d03739fc6cda231bc4", "translation": "よかった。誰かに襲われそうになったら、私に言って。そいつは私が取り押さえる。"}
+{"id": "sharedassets0.assets:7962:dialogueText", "source_sha256": "783dce64c127fab33eec05db6fb448fe6ad331cbfe9d7f77369741ddaaa538f3", "translation": "俺は容疑者だったんじゃ？"}
+{"id": "sharedassets0.assets:4356:dialogueText", "source_sha256": "88209166929d2c6319b1b9941a9df4458be58652bd799067a04084198e0c79b2", "translation": "あなたの出入りを見てたら、そんな気は失せたわ。<page>\nその不器用さと間抜けっぷりで、強盗や裏工作ができるわけないもの。 "}
+{"id": "sharedassets0.assets:5178:dialogueText", "source_sha256": "f6fbc30d801ee0099d6451c6b2aef7af0444a74e1b91c75976c988d8f4ec9a44", "translation": "うわ、そりゃどうも。"}
+{"id": "sharedassets0.assets:2150:dialogueText", "source_sha256": "08e5f2d62e1993bb293d5040d34775f423de9ec926fdf7aaa351d4ce04c4f09e", "translation": "どういたしまして。<page>\nじゃあ、持ち場に戻るから。怪しい人や物を見かけたら、私に知らせてよね。"}
+{"id": "sharedassets0.assets:8514:dialogueText", "source_sha256": "b089072500c439a201731ff7226ef4e4ec96eb53615f2d167f64cc80b556350e", "translation": "ち、違うに決まってるでしょ。<page>\nあなたの安全を確かめるのが仕事なの。<page>\nそれで、無理やり何かされたの？<page>\n被害届を出したい？"}
+{"id": "sharedassets0.assets:6817:dialogueText", "source_sha256": "47ec8da5219ce5055dec98cf14c38a3afc3eaf1e24ada148a2b2ce2517ea6a84", "translation": "<hide=dana>彼女は部屋を出て、ドアを閉める。少し眠気が戻ってきたので、もうひと眠りすることにする。<page>\n<settime=12>目を覚ますと、もう昼だった。<page>\nその分よく眠れたおかげで、気分はすっきりして体に力がみなぎっている。"}
+{"id": "sharedassets0.assets:2103:dialogueText", "source_sha256": "25cb34e538f50f1b33dcf8a18c502d2c25c1980e4b4db3aba04f5a864fffd6f1", "translation": "さて、そろそろ動くか。"}

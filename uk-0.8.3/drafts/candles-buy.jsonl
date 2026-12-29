@@ -1,0 +1,7 @@
+{"id": "sharedassets0.assets:10008:dialogueText", "source_sha256": "b5ccaead552cb91814151f16be239c4aacbe5ac30bb8acb0db4cbfa7e173820a", "translation": "У мене вже є свічки. Перш ніж купувати ще, треба знайти, кому їх подарувати."}
+{"id": "sharedassets0.assets:3646:dialogueText", "source_sha256": "e8ef2460b9b08eb73c7e3e01f8551e72710a3e7c353fd74a46c2cc25d654bcdd", "translation": "У цих свічок спеціально підібрані склад і аромати. Свічки приємні й безпечні для більшості видів. Коштують $15."}
+{"id": "sharedassets0.assets:3005:dialogueText", "source_sha256": "e2552dce414c6e476af89b7ffc13bd34883972986511c93631c606f0887f3309", "translation": "Тобі не вистачає грошей на цю покупку."}
+{"id": "sharedassets0.assets:9237:dialogueText", "source_sha256": "595356b9ca05daac6f98938f341f8f1cc2390b07c2eb14fdad92be9ca3617cc6", "translation": "Хочеш купити свічки?"}
+{"id": "sharedassets0.assets:9237:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:9237:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:1307:dialogueText", "source_sha256": "ba2adcd7c5d7ba3451fe9025c305b4a04532d9b7bbc50e06e727d5f9e47e27c1", "translation": "Ти купуєш свічки, а Ленор складає їх у коробку."}

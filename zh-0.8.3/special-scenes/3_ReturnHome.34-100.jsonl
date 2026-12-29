@@ -1,0 +1,68 @@
+{"id":"sharedassets0.assets:7220:dialogueText","source_sha256":"27b26b372badd0e4f65d03b17f5c57c4eca2f32dd48b258e1afdec71dc5ca658","translation":"……随你怎么说，罪犯先生。"}
+{"id":"sharedassets0.assets:2409:dialogueText","source_sha256":"216a1677af0cc5465eff40055d7c8ef450ca71fa592eacd7da15092ee9661ced","translation":"谁他妈让你进我公寓的？你这是违法。"}
+{"id":"sharedassets0.assets:4082:dialogueText","source_sha256":"9975adc27a8f81fe70efec7e79937fcdd8f035ad8c77b28451ed626cf6ea0ba2","translation":"物业经理给我开的门。我有搜查令。你那堆信里应该就有一份。你没看？ "}
+{"id":"sharedassets0.assets:8954:dialogueText","source_sha256":"3c73b1170b2f18af346bf6f0d9200de8c33ce47a970a35495980ed2100e8419e","translation":"……你没看见我怀里这一堆还没拆的信吗？ "}
+{"id":"sharedassets0.assets:3386:dialogueText","source_sha256":"4d7b3d6dcf54bdf3de81f9dab51a7d168fbecf62acdef3241d04e28fbe88aa2d","translation":"那还不赶紧看，懒鬼。"}
+{"id":"sharedassets0.assets:10071:dialogueText","source_sha256":"3e8bf4f1020c9e58935c99b9bdd5971076e7650267fb47929c0e6e419ed270d4","translation":"行啊，等你走了我就看。"}
+{"id":"sharedassets0.assets:7804:dialogueText","source_sha256":"027387c57792a5469fc56c517493be3778aeeb3641579e2c24113408c4ca8262","translation":"相信我，我倒是想走。可我不能放着你没人看管。 "}
+{"id":"sharedassets0.assets:7566:dialogueText","source_sha256":"1b98f455991d933ea4b857a39b438f736a6c2ff24402667449eea3312558f3d8","translation":"非得进我家才能看管？ "}
+{"id":"sharedassets0.assets:6760:choices[0].choiceText","source_sha256":"ecdf82aad3a42c0a13115887c4f498c3b5fc940e6a62d0f334cbceeac41bdc40","translation":"绝对不行。"}
+{"id":"sharedassets0.assets:6760:choices[1].choiceText","source_sha256":"cf49185f3776216083695418d1fd6fa89f86c62ccd1c484e7f007650e26eeecb","translation":"……行吧。"}
+{"id":"sharedassets0.assets:6760:dialogueText","source_sha256":"ca7189b393a99ef18b1f2e2b0e9e11f91165fd8948d33dfc16f5078b7696df2e","translation":"我也可以在外面等，可万一你翻窗跑了呢？<page>\n或者，万一真那么巧你不是犯人，有人从你家窗户爬进来怎么办？我待在里面，你更安全。"}
+{"id":"sharedassets0.assets:5376:dialogueText","source_sha256":"e17a91c2aa525581caa107ee977b702c4f24f4489d9e0d0a59bf645ed1cfd40b","translation":"绝对不行。去你妈的。 "}
+{"id":"sharedassets0.assets:10692:dialogueText","source_sha256":"acad118c3e86fcc90c61a2dc599e0b5f7e3faaeefb63979501492a00128ca1b1","translation":"……行吧，但别指望我伺候你。你是来执法的，除此之外什么都免谈。<page>\n还有，你睡沙发。我可不让床。"}
+{"id":"sharedassets0.assets:10855:dialogueText","source_sha256":"402c8dc8223ba4bf99a8dbc0c6324c132e59d05d9b7e0455e55a59a227962b96","translation":"没问题。你别来碍我的事，我也不碍你的事。"}
+{"id":"sharedassets0.assets:9462:dialogueText","source_sha256":"695b038db47de4fd9989e7ffb5b191de9333b32034a33510cb99a967a2da8627","translation":"行，那我就在外面等。你要敢搞什么花样，有你好受的。"}
+{"id":"sharedassets0.assets:1136:dialogueText","source_sha256":"09c2f6f2ab746917fe52a09edcfadc44cbafd19e8c38ee5b365cb1ed673cdd39","translation":"随你怎么说，疯子。"}
+{"id":"sharedassets0.assets:6547:dialogueText","source_sha256":"736da8b9e3e1ed1c921f588216bc3dc25da90dfae5920cde706b280b09b03ecf","translation":"<hide=dana><music=latenightradio>她终于不来烦你了，你也能拆信了。<page>\n你果然找到了搜查令，还有一张保护令，以及其他几份说明你目前处境的文件。<page>\n倒是那几封垃圾邮件，让你在这一团乱麻中找回了几分平常日子的感觉。<page>\n其中一封信确认了你的康复训练安排。第一次就在明天。 <page>\n你的教练「内丽娜」要你一大早到场。"}
+{"id":"sharedassets0.assets:10841:dialogueText","source_sha256":"dc4e2f468c27e58353c1186fdf56ad87fb80f56dde0bedfa9b8f0e11960c3302","translation":"<settime=22>几个小时过去了，幸好那疯警察一直没来找你。你上床休息。 "}
+{"id":"sharedassets0.assets:6868:dialogueText","source_sha256":"a4caeffda92d943736967ec10e8c3e3dfd8504d9170e4e49d77fc839103f173d","translation":"你把头往枕头上一搁。几个星期以来，你头一回睡得这么轻松、这么舒服。<page>\n回家真好。"}
+{"id":"sharedassets0.assets:9930:dialogueText","source_sha256":"332619095f372feb0164e0ebb6296965f7108f3d03e5d5313a6ea1493d2c678c","translation":"<settime=6><setday=wednesday>闹钟响了，你开始收拾，准备去健身馆。"}
+{"id":"sharedassets0.assets:2269:dialogueText","source_sha256":"5a16f7ea1fcb7efbc8f016451133eec6490477823978fc51c9653b448da93890","translation":"在家冲个澡、刮个胡子，从没觉得这么舒服过。"}
+{"id":"sharedassets0.assets:8214:dialogueText","source_sha256":"991f766c8864d628f4d15bd8b4bc476bf4fda807a9708c5e9b1a8f6b15bebec4","translation":"<music=none>你走进客厅，发现达娜一丝不挂地躺在你沙发上睡觉。"}
+{"id":"sharedassets0.assets:8620:dialogueText","source_sha256":"fe49f55dfd99e801098da7b228e616d1d961f95eff7ec15cd51d9c1f089d5cd6","translation":"<music=marchofthespoons>呃——打扰一下？！"}
+{"id":"sharedassets0.assets:3392:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"嗯？"}
+{"id":"sharedassets0.assets:1115:dialogueText","source_sha256":"2d0453437c94633a6d2895104771d339c262a884f1cf0e877f72060d4663a354","translation":"她醒了，若无其事地站起来，捡起衣服穿上。你赶紧移开视线。"}
+{"id":"sharedassets0.assets:8076:dialogueText","source_sha256":"a975082d32d18b3c434a021bed03f73431e74bbfb8baf3b9289c845cc9c440c8","translation":"<show=dana><emotion=talking>早上好。"}
+{"id":"sharedassets0.assets:2776:dialogueText","source_sha256":"b9e9f3fb4b64745026fce48163cc4771e8fd1c3453017e986b71b9c0c70d3ecb","translation":"早上好？！你光着身子躺在我沙发上，到底在干什么？！"}
+{"id":"sharedassets0.assets:6385:dialogueText","source_sha256":"872768be0bec4e7a52cc99ef26b09267b3f6c07cd41d29822c2e87b335a795a4","translation":"睡觉啊。你傻吗？"}
+{"id":"sharedassets0.assets:7333:dialogueText","source_sha256":"bcd24540afcc8608c3460e24cff2519e976f1fbea62821679e7bd96797271491","translation":"啊！不是，我是问你干吗<b><i>光着身子？？"}
+{"id":"sharedassets0.assets:8609:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"有"}
+{"id":"sharedassets0.assets:8609:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"没有"}
+{"id":"sharedassets0.assets:8609:dialogueText","source_sha256":"4a95f041797c8d6caed4deb78bf6ba71356d413813c44953352ae0ef5db848e0","translation":"哦。我习惯裸睡。<page>\n有问题吗？"}
+{"id":"sharedassets0.assets:1491:dialogueText","source_sha256":"6d8459426fd91ae093d615e71a79254d1eb822d6df87d609eb365cc8f645ae2f","translation":"呃，有。当然有。"}
+{"id":"sharedassets0.assets:7119:dialogueText","source_sha256":"c7b314f1454f5fccc3d9211da1e2a893f24c065c35db93dfe9a7a2acfe3904f5","translation":"呃……我的意思是……应该没有。就是吓了我一跳。"}
+{"id":"sharedassets0.assets:1979:choices[0].choiceText","source_sha256":"878636daa34286776713ff3b4e79c13fd4d5fb2e132d5b1749dda4264701fe29","translation":"把她赶出去"}
+{"id":"sharedassets0.assets:1979:choices[1].choiceText","source_sha256":"467e674eaca905d45f0f246d58017774b6ac8c0bf3fec7580c104db5d74e464a","translation":"让她穿衣服睡"}
+{"id":"sharedassets0.assets:1979:choices[2].choiceText","source_sha256":"3cde1fabbeafa7d2db32bf8ddb3d97cfb542bcd103efd079b22bede96d11fa54","translation":"随她去"}
+{"id":"sharedassets0.assets:1979:dialogueText","source_sha256":"3facb2f6041914dbcec2536b6d64ea3783ff225be1be4c4243f031b4e04df42d","translation":"那你他妈想让我怎么办？"}
+{"id":"sharedassets0.assets:9324:dialogueText","source_sha256":"0862e338bb0ea2682f613a6468d6ee078dfe1a7d382ca7a8d00ff30566b9c375","translation":"抱歉，你不能待在这儿了。我知道我之前答应过，但现在不行。你不能在我家光着身子晃来晃去。<page>\n我可不想再被你扣上什么罪名……你已经给我扣得够多了。 "}
+{"id":"sharedassets0.assets:10262:dialogueText","source_sha256":"57b912062937619335ff44e2e207414fc2c19969be8ebde023d3645f7f76f8ca","translation":"我不会。但看得出来你不信我，这也正常。<page>\n我也不信你。"}
+{"id":"sharedassets0.assets:9631:dialogueText","source_sha256":"b4421528931306d48b22d84c5626fd3bfa55e2beb8605b9331ee665021067c90","translation":"可你却敢在隔壁房间裸睡？？？"}
+{"id":"sharedassets0.assets:1600:dialogueText","source_sha256":"b71f3a01b7ec3e560171e668f60bbaaa2428f8843355b61df962cc1d03799322","translation":"哦，那跟信不信你没关系。你对我构不成威胁。"}
+{"id":"sharedassets0.assets:8032:dialogueText","source_sha256":"754380367c062a4db76c25181659ec6f55cb0a2cd55125ce2ff9aaa0cd226048","translation":"我他妈管你怎么想，出去。这事到此为止。"}
+{"id":"sharedassets0.assets:9360:dialogueText","source_sha256":"0fab646dfab47d086516332da37efd71b73e3acfa734705d71f1d46c654b7f52","translation":"行，随你的便。"}
+{"id":"sharedassets0.assets:5624:dialogueText","source_sha256":"8071cd91b5522d0f7f170ac9fcf019beb17400f324d29d6ce76e30162d67a38a","translation":"<hide=dana>她收拾好剩下的东西出了门，改在走廊里守着。"}
+{"id":"sharedassets0.assets:4455:dialogueText","source_sha256":"d1761b614e13115d6444dffb7aaea0b7e19f6cf520798876c74368f96ef8ba33","translation":"你就不能穿点什么再睡？这还用问？"}
+{"id":"sharedassets0.assets:2653:dialogueText","source_sha256":"5713b8674a500c4c8190359cd20617c7be09f14bf7de4f664ca37652fd10bef2","translation":"呃……也不用怎么样吧。说好了互不干涉，你怎么睡……确实也不碍我什么事。"}
+{"id":"sharedassets0.assets:9547:choices[0].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"否认"}
+{"id":"sharedassets0.assets:9547:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"承认"}
+{"id":"sharedassets0.assets:9547:dialogueText","source_sha256":"e07d34303175526eda31d8d2485a6a84051a3e5a705d2a0844a976fff9e1abf4","translation":"我看你倒挺爱看的，色鬼。 "}
+{"id":"sharedassets0.assets:6438:dialogueText","source_sha256":"43ec9ad6eba9c8ea0ae4412cc16df6cec230ca7e0074a2e510d12cbaae80e4f0","translation":"我才没有。 "}
+{"id":"sharedassets0.assets:2590:dialogueText","source_sha256":"8ca81a0273b90aca83bcf5e255f1ef3aa16c2856e313f06cc864cb210fc32e39","translation":"喂，我没……我是说……重点根本不在这儿！"}
+{"id":"sharedassets0.assets:5017:dialogueText","source_sha256":"5afbc4429306b100980c0505f2af575aa1166782732737538a6056b441405682","translation":"嗯哼，随你怎么说。我尽量在你起床前把衣服穿好，可不敢打包票。<page>\n我能不能休息好，比你觉得尴不尴尬重要。"}
+{"id":"sharedassets0.assets:8314:dialogueText","source_sha256":"4c22780f2e1ec3e56128bf6b94271a69daadd2caf2d24dfc0728946e028ff50e","translation":"啧……行吧。我找件勉强舒服点的穿。我穿什么你可别有意见。<page>\n还有，别以为我脱了制服就不是警察了。我随时都在执勤。"}
+{"id":"sharedassets0.assets:3163:dialogueText","source_sha256":"041ace465e6fbb42090208a6a0b79b6420864f5c0135fed028475ba928545d09","translation":"随便。谢谢你这么体谅我，警官。"}
+{"id":"sharedassets0.assets:1049:dialogueText","source_sha256":"bdfcb043c663a64fe344e2696451f00f9fe6e1693ba65ceba56fe8bbb4bc0208","translation":"行行行……"}
+{"id":"sharedassets0.assets:9280:dialogueText","source_sha256":"ec4ccedc1e98aa6061be966e57671ccb9f246ac1b673f9997bdcfa0de58cfc18","translation":"总之，我要出门了。还得去做康复训练。<page>\n要出门得先请示你，还是你也要跟过去？"}
+{"id":"sharedassets0.assets:10922:dialogueText","source_sha256":"60f38b44ea4a5666164ba4f25e2184c08725519c88a80ced19b87cc0ecbbda17","translation":"都不用。我的任务是看着你家。你本人要去哪儿，不归我管。<page>\n照我看，就该把你盯得更紧些，不过我得照命令办事。"}
+{"id":"sharedassets0.assets:8476:dialogueText","source_sha256":"1bc770be19d9aad9942347470100032c3deae11ffbd09a9cf9715e75db162c6c","translation":"那就替我谢谢你上司。回头见。"}
+{"id":"sharedassets0.assets:1613:dialogueText","source_sha256":"0185b03cefcfdbd14b3a6164275217edc3f888a1ae9a0cf22dc9a3736f9db43b","translation":"<hide=dana><music=none>你出门去了附近的公交站，准备坐车去健身馆。 "}
+{"id":"sharedassets0.assets:7968:dialogueText","source_sha256":"0313d4d5fbfd5a35bfeb0f418e95bb16a61fe12c8072cbbebcbdfe14656fb455","translation":"还好，看来达娜昨晚没有撬门闯进来，其他人也没有。"}
+{"id":"sharedassets0.assets:7028:dialogueText","source_sha256":"3457b41ea20ec779c9651df0adb466debb4001fa00fb5b6f1f67e24d82ee2acd","translation":"<show=dana>不过她果然在外面等着你。"}
+{"id":"sharedassets0.assets:8308:dialogueText","source_sha256":"71954c2ddf12d5f8f290c2295e6e08c5195f01d5be3d76ab2637fb5359523226","translation":"<music=marchofthespoons>呃，早上好？ <page>\n你在这儿守了一整夜？ "}
+{"id":"sharedassets0.assets:1355:dialogueText","source_sha256":"70bdd6e7ed7f2629e46faee4176cbbe23509f5cb08f2bae87c469cdbfa9c25b6","translation":"早上好，嫌疑人。<page>\n没有，我在警车里睡的。 "}
+{"id":"sharedassets0.assets:8727:dialogueText","source_sha256":"2e598698646f0c45f07bfe66bffbe1322871db49ac9a98a38d3d7256bd3f4294","translation":"那听起来……可不怎么好受。"}
+{"id":"sharedassets0.assets:1404:dialogueText","source_sha256":"4fc5450531dfc69a995616fa32f21ee5b7d7dda2d5b8798119545dfe4ea00bb6","translation":"也还行。我在哪儿都能睡。 <page>\n再说了，从外面能把你家窗户和走廊看得一清二楚。<page>\n你想偷偷溜出去干坏事，可没那么容易。"}
+{"id":"sharedassets0.assets:2305:dialogueText","source_sha256":"a649e67b40a101bbbfa12507f9131c0167b9e7b99a8a7e8701111e4c1cc883e6","translation":"嗯哼……"}
+{"id":"sharedassets0.assets:4584:dialogueText","source_sha256":"87ced0382c9e7a47c9be356554b3d1ae8e798ff4416a505c113cee2f35348d06","translation":"<hide=dana><music=none>你离开公寓，走去附近的公交站，准备坐车去健身馆。 "}

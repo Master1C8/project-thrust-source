@@ -1,0 +1,8 @@
+{"id":"sharedassets0.assets:970:dialogueText","source_sha256":"2a886f341a1b8624ab2bae4bc28572e84742d94ce3ff3f2bbd52b58c360eff53","translation":"<emotion=talking>Hei, (you)."}
+{"id":"sharedassets0.assets:1382:dialogueText","source_sha256":"3e5d278e6abb6a4aabac9f40e4d66aab7a88df7759452dbc5dd4f93d6d3bec04","translation":"Siap makan besar?"}
+{"id":"sharedassets0.assets:1382:choices[0].choiceText","source_sha256":"7b999e621945fe90362830e034ba335b52e762fe6c7f11c47eea545c9213c3e4","translation":"Siap!"}
+{"id":"sharedassets0.assets:1382:choices[1].choiceText","source_sha256":"60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061","translation":"Kalau dipikir lagi..."}
+{"id":"sharedassets0.assets:2610:dialogueText","source_sha256":"316a83b2fc252953641daf71b6ce03b26a1e7889b3365d63f39ade96e5ee93d8","translation":"Asyik, kamu datang berjemur lagi. Ada apa?"}
+{"id":"sharedassets0.assets:8019:choices[0].choiceText","source_sha256":"8655aaf2f3d1cd6c61f15b3d32c41500cd5d01cedc13d7239014101571a9ecf6","translation":"Cari Makan"}
+{"id":"sharedassets0.assets:8019:choices[1].choiceText","source_sha256":"8f8548a8c6415fb1ff03f9b75ed5b184f29a134522d7220b6440e3a228bdae8f","translation":"Ayo Berselancar"}
+{"id":"sharedassets0.assets:8019:choices[2].choiceText","source_sha256":"ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de","translation":"Jepit Rambut"}

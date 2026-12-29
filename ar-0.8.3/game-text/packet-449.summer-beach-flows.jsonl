@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:970:dialogueText","source_sha256":"2a886f341a1b8624ab2bae4bc28572e84742d94ce3ff3f2bbd52b58c360eff53","translation":"<emotion=talking>أهلًا، (you)."}
+{"id":"sharedassets0.assets:1190:dialogueText","source_sha256":"e39c7bead4c900a6c3c8addecd4f159a2739ec6e5ec6e269bad0f84868b96235","translation":"تتّجه إلى حيث تجلس سامر وتجلس قبالتها."}
+{"id":"sharedassets0.assets:1382:dialogueText","source_sha256":"3e5d278e6abb6a4aabac9f40e4d66aab7a88df7759452dbc5dd4f93d6d3bec04","translation":"مستعدّ للوليمة؟"}
+{"id":"sharedassets0.assets:1382:choices[0].choiceText","source_sha256":"7b999e621945fe90362830e034ba335b52e762fe6c7f11c47eea545c9213c3e4","translation":"أكيد!"}
+{"id":"sharedassets0.assets:1382:choices[1].choiceText","source_sha256":"60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061","translation":"بعد التفكير..."}
+{"id":"sharedassets0.assets:1959:dialogueText","source_sha256":"538a781834188ffeac284d666e99e17033abd84b2cdc150c5e1d7c961eab0c07","translation":"تنتظر قليلًا حتى يجهز الطعام ويناولك العامل وجبتيكما."}
+{"id":"sharedassets0.assets:2610:dialogueText","source_sha256":"316a83b2fc252953641daf71b6ce03b26a1e7889b3365d63f39ade96e5ee93d8","translation":"حلو أن أراك تستمتع بالشمس من جديد. ما الأخبار؟"}
+{"id":"sharedassets0.assets:2612:dialogueText","source_sha256":"175cf4027092ecffdc17e9ee408b39d1ae505a8965105dd908107c94960a3c66","translation":"حاضر، سأعود في لمح البصر."}
+{"id":"sharedassets0.assets:3115:dialogueText","source_sha256":"75def92c1b9d0d8741ca35ea52c904daddb87380a40e0e42796d933387cf9de3","translation":"حسنًا، سأطلب ثمّ ألحق بكِ."}
+{"id":"sharedassets0.assets:3347:dialogueText","source_sha256":"6815d9888c81a47e7f44978bf9e659bca8fffdbf533e797d52f61f8215d8d7fd","translation":"<hide=summer>تتّجه إلى الكشك وتطلب الطعام. <page>\nبعد قليل يناولونك جهاز تنبيه صغيرًا تأخذه إلى الطاولة ليُعلموك به حين يجهز طلبك."}
+{"id":"sharedassets0.assets:3347:choices[0].choiceText","source_sha256":"93721e0afac69150c08a615dedbf7e81c2c8690d7409df0c46a51ba170a69792","translation":"الحق بسامر"}
+{"id":"sharedassets0.assets:3347:choices[1].choiceText","source_sha256":"6d17daa914b37b293eb9462580d21714b989e7546fb7414c4a6e5fae2c2ab275","translation":"انتظر هنا"}
+{"id":"sharedassets0.assets:3705:dialogueText","source_sha256":"93248addbd691df11b8db00d76e684afde376dc0a18666bfc953f372470e7e9d","translation":"أتريدين أن نأكل شيئًا؟"}
+{"id":"sharedassets0.assets:5254:dialogueText","source_sha256":"c1297461f90e1192acee5c4cc0d0c3fb24275d425f29ff0af185152cd66ee522","translation":"<i>يع...</i>"}
+{"id":"sharedassets0.assets:6285:dialogueText","source_sha256":"e1bf55b19d116cdf45d6bfdf6863940d03d32be86ea405fbc5b4fb096175e3a1","translation":"طبعًا!<page>\nلكنني لا أعرف المكان جيّدًا. هل تنصحينني ببرغر معيّن؟"}
+{"id":"sharedassets0.assets:6427:dialogueText","source_sha256":"f3502a28e19315090730eac36d1b1838a1db7fcdfb3d6755bce0212535be8f1d","translation":"تحمل الطعام إلى الطاولة فتتأمّل سامر وجبتها بانبهار."}
+{"id":"sharedassets0.assets:6686:dialogueText","source_sha256":"51c5b16a6ce64ab64014febb79a9bdae42df7bb15108b6ac5fe5220ef26e2a33","translation":"هممم، أظنّ أن برغر هيكوري بوربون بلاستر سيعجبك.<page>\n«انفجارٌ من النكهة على لسانك!»، ها!"}
+{"id":"sharedassets0.assets:6686:choices[0].choiceText","source_sha256":"6484efbaed2115efe5bdab6bbb55bec9ff7a9f624e1362f1289f5f759a94ca39","translation":"يبدو لذيذًا"}
+{"id":"sharedassets0.assets:6686:choices[1].choiceText","source_sha256":"580f4474021dc417f0c168f347d95acb1534002adf3fce59c5d735bfdba6b327","translation":"يبدو مقرفًا"}
+{"id":"sharedassets0.assets:6976:dialogueText","source_sha256":"1e7125d3a53ed0070547b755a6bdbb4f84731bda1047d5ff83e887c4218ef367","translation":"خيار موفّق فعلًا."}
+{"id":"sharedassets0.assets:7146:dialogueText","source_sha256":"bf997de3b44a856277569d6ce3ffbc91ddb163985cf0dfc81ef06ba1ddd27bba","translation":"<i>رااائع!</i><page>\nاطلب لي واحدًا أيضًا!<page>\nسأجد لنا طاولة. اطلب وتعال عندي."}
+{"id":"sharedassets0.assets:7207:dialogueText","source_sha256":"72d50ab80ef2de569d281d8838a6f21418f2509752c0b3476d14822e1a6bd41e","translation":"أمم... طيب يا صاح، اطلب اللي يعجبك إذًا.<page>\nأنا سأذهب، يعني... لأختار لنا مكانًا، حسنًا؟<page>\nلكن اطلب لي واحدًا. قد يكون ذوقك سيّئًا، أمّا أنا فذوقي ممتاز."}

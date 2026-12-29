@@ -1,0 +1,54 @@
+{"id":"sharedassets0.assets:4912:dialogueText","source_sha256":"aed25b08fd663f7382b1804cca2cdccad4147b1e9aeeb0cc083acaca1224a48d","translation":"<ov=none><emotion=talking>やっほー、(you)！　元気？？"}
+{"id":"sharedassets0.assets:3274:dialogueText","source_sha256":"6d6a710b71cd261fe61978b04536b22f2c39703d42b690a26003dd8a29dd5d3e","translation":"初日以来だよね。"}
+{"id":"sharedassets0.assets:4044:dialogueText","source_sha256":"b0bec04b3bb3e0acb38cb83e5d408b4a11f8162b26edf1772d83729ffe18ef5e","translation":"<emotion=hungry>あの「ランチ」以来だよね。 "}
+{"id":"sharedassets0.assets:3955:dialogueText","source_sha256":"648777b39caad2f5198d37d34c46af67071ac4fab8d3e9826b8dcba8898eb3d1","translation":"<override=anxious><emotion=anxious>何があったか聞いたよ。 "}
+{"id":"sharedassets0.assets:7762:dialogueText","source_sha256":"50efcd7acd60f93baba0060543b1d052a2bed764b6e2797b71ded7721f7ccee5","translation":"ああ、もう大丈夫。順調に回復してるよ。 "}
+{"id":"sharedassets0.assets:8581:dialogueText","source_sha256":"1e368c4365fd7f37f079f4d124e1ec6866caf977ed8f215d41af344f2c99f7c0","translation":"<ov=none><emotion=talking>よかった！<page>\n<ov=anxious>お見舞いに行きたかったんだけど……"}
+{"id":"sharedassets0.assets:8581:choices[0].choiceText","source_sha256":"0b598719cbafa852255c123de19f1dfbc01bfa16c83d78d03775cc918ce608bc","translation":"気にするなと言う"}
+{"id":"sharedassets0.assets:8581:choices[1].choiceText","source_sha256":"899909dfd40817300167b316ccb25d7c6fab9af853ad40c97185d60242972151","translation":"事情を聞く"}
+{"id":"sharedassets0.assets:8581:choices[2].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"とがめる"}
+{"id":"sharedassets0.assets:9615:dialogueText","source_sha256":"39a8016168cd5e10c8d76ce36591434afd49f306871a5bb251a8024c3f3d8261","translation":"気にしなくていいよ。痛み止めをあれだけ飲んでたら、まともな話し相手にはなれなかったし。"}
+{"id":"sharedassets0.assets:9988:dialogueText","source_sha256":"d7a63e0b105aad964372f17c960dba92d42af09df35a6764d29f1f8597b630ec","translation":"そりゃ、同僚が撃たれたら心配するもんだと思うけどな。 "}
+{"id":"sharedassets0.assets:3666:dialogueText","source_sha256":"4071ec50808fbc0b9ac31c77ab962a289bbed0aa7c1ade62966c2a07c459dc61","translation":"何か行けない理由があったの？"}
+{"id":"sharedassets0.assets:2034:dialogueText","source_sha256":"c8c370b35622bc23b5a5a07d98add54bc276030e067cc75c549b02345c108c67","translation":"警察に止められてたの。昨日までアリバイを証明できなかったから。それまでは疑われてて、近づけてもらえなかった。"}
+{"id":"sharedassets0.assets:7055:dialogueText","source_sha256":"358f61f350cd14dcf84f5e2ae2579e5223afe796aeec9645f3c1cccd81b79b71","translation":"こっちはどんな感じだった？ "}
+{"id":"sharedassets0.assets:9079:dialogueText","source_sha256":"f55d39771d3c2003885836b294732fa95cff3fa8f5dc3abe07f49951f6e11663","translation":"分かってる、ごめん！　ただ……"}
+{"id":"sharedassets0.assets:8278:dialogueText","source_sha256":"4667851203fe33dd0a1adcc822e72cab8753ea89b2a679c7b7b96303316e7407","translation":"でも、警官の一人が、あたしをかばってくれたって言ってたよ。"}
+{"id":"sharedassets0.assets:1948:dialogueText","source_sha256":"6994ff577261d74a6ddb5c3cd17501f4f1c5846c26f2891bac86c80caed7fd3f","translation":"<ov=none><emotion=talking>ありがと <3"}
+{"id":"sharedassets0.assets:2701:dialogueText","source_sha256":"97aa142aae5115eb612d78d3b0a83ad4eada7407894de7e05c1c1b5d357cdb6e","translation":"<ov=none><emotion=talking>ちょっと大変だったよ。事件のあと数日は警官がひっきりなしに出入りしてたし。それに、あんたの、あの話も聞いたけど……<page>\n<emotion=nervous>「強化」だっけ？"}
+{"id":"sharedassets0.assets:2701:choices[0].choiceText","source_sha256":"4523c28bd677f8a9dd3e93b409b899047fbd48406d2833e00a27fcbf8255b0b6","translation":"さらっと流す"}
+{"id":"sharedassets0.assets:2701:choices[1].choiceText","source_sha256":"e9888e48242a0ee07c6871348f374601b13d6b44669ca0552b7336fe5a0f026e","translation":"詳しく話す"}
+{"id":"sharedassets0.assets:2017:dialogueText","source_sha256":"b9632f5566e79f947a9e9c4f578bc2519426413764e26b15c57bc3e6c065a046","translation":"<ov=none><emotion=talking>よっ、兄弟。どうしたの？"}
+{"id":"sharedassets0.assets:2017:choices[0].choiceText","source_sha256":"7604c7f45d58d0f060f3f938045e2cae2d72407fb7ba23c17420097fa3164097","translation":"仕事をする"}
+{"id":"sharedassets0.assets:2017:choices[1].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"顔を出しただけ"}
+{"id":"sharedassets0.assets:2017:choices[2].choiceText","source_sha256":"778c38fe766ddeae77480fa40aaa78bcfdfcbb5ab1fd877fc44cb3d762577500","translation":"ブリジットを見かけた？"}
+{"id":"sharedassets0.assets:2017:choices[3].choiceText","source_sha256":"cffc5c0b4f42f3843cf536da43e8514e5a68e72603c6519f2ea5824f89a28bdf","translation":"メルの居場所"}
+{"id":"sharedassets0.assets:2017:choices[4].choiceText","source_sha256":"49c678432d9b4425c5968428138d31d3017c1652aef19503571c4deb23c9b9ff","translation":"エマはどこ？"}
+{"id":"sharedassets0.assets:2017:choices[5].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"花を贈る"}
+{"id":"sharedassets0.assets:2017:choices[6].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"クッキーを贈る"}
+{"id":"sharedassets0.assets:2017:choices[7].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"キャンドルを贈る"}
+{"id":"sharedassets0.assets:2635:dialogueText","source_sha256":"12f0ed6a18819f3f08fbbfe50bd2613d9eb8e42d113a4ec2e68d1f087c4f9c54","translation":"うん……ちょっと変な感じだけど、今のところ悪い影響はないみたい。"}
+{"id":"sharedassets0.assets:10644:dialogueText","source_sha256":"750bde70e8d5e28d1ad81dd003a7fc842ba0f978febd82b5330ff4ea84356fda","translation":"ああ、あれか。いや、すごいぞ。俺のアレがどれだけ<i>変わった</i>か、びっくりすると思うよ。"}
+{"id":"sharedassets0.assets:5261:dialogueText","source_sha256":"9b039ea613838dd9a1bb1062fdb6fd79ff35e4bbe531db764f7d92a914454a7e","translation":"<ov=hungry>変わった、ねえ？　もうちょっと詳しく聞かせてよ。"}
+{"id":"sharedassets0.assets:5261:choices[0].choiceText","source_sha256":"33ef36bf9191524714a460ef881ce7d3357125a75abfc917cc0fb0a55a69d5bf","translation":"もっと詳しく話す"}
+{"id":"sharedassets0.assets:5261:choices[1].choiceText","source_sha256":"8316a5933fe44960b1706427001c82e0fb9d14b461045dcf16234888401ca9a7","translation":"話を避ける"}
+{"id":"sharedassets0.assets:6899:dialogueText","source_sha256":"df4a938845e89f4d66c41f177fbee2ca4d9beefd957c064c0137c598a73b0a4d","translation":"まあ、タマが腫れてさ。野球のボールくらい……歩くのもちょっと大変なんだ。医者は、その……定期的に<i>抜けば</i>問題ないって。<page>血清の主な副作用だよ……まあ、目的にはかなってるのかもしれないけど。<page>\n正直、今もちょっとつらいんだ。"}
+{"id":"sharedassets0.assets:10053:dialogueText","source_sha256":"da8f11941afef3a5667a18fa4f85bc45076fddcae2b87c5e09e76cc95fe1681c","translation":"うーん……細かい話はやめといたほうがいいかも。 "}
+{"id":"sharedassets0.assets:3167:dialogueText","source_sha256":"3f1f3a4f206ecd2bae6a7d869c63990adec5b822576503444900efe18bb8e158","translation":"うわ、パンパンみたいね……その、あたしが手伝えるかも……"}
+{"id":"sharedassets0.assets:2572:dialogueText","source_sha256":"ccf2b4baab481c27aea64f731d934bfe907763da4536894f7e46ab477ae1dd61","translation":"特に何も。今日は仕事でも進めようかなと思って。 "}
+{"id":"sharedassets0.assets:6474:dialogueText","source_sha256":"8ba68aabf8cd4f9970abdc31c06a1b29965e8539a931fb92d0a752921740aea1","translation":"まじめだねえ。少し休憩したら？"}
+{"id":"sharedassets0.assets:7665:dialogueText","source_sha256":"74b146e56ec912db7975ad3692b63b447c8419d53a7e317a1d1658c5fb48473a","translation":"うーん……また今度かな。でもありがとう。 "}
+{"id":"sharedassets0.assets:10381:dialogueText","source_sha256":"fce46b6a174ce3b18cc88d2f2e1821aae9dcf3110631a073a750b7eabbc008df","translation":"いいって。「ストレス発散」したくなったら言ってよ。 "}
+{"id":"sharedassets0.assets:8497:dialogueText","source_sha256":"b9ea6e167db8bc1a2302abac3dbc299a578b8d54c75b60ad0831db4de62eb17c","translation":"もちろんだ、行こう。"}
+{"id":"sharedassets0.assets:7569:dialogueText","source_sha256":"c40a9a71942173dd65b08e47f2faeb2bc169e847b4d98b078cd05d11941fd35c","translation":"……この話はちょっとしたくないな。じゃあ。"}
+{"id":"sharedassets0.assets:3234:dialogueText","source_sha256":"d6b200295bb5c45ddf7ba56cc9b398d83c904fb3febb7083e1a62f8d8921fdcd","translation":"<emotion=nervous>あ。そっか、その、ごめん。うん、じゃあね。 "}
+{"id":"sharedassets0.assets:3097:dialogueText","source_sha256":"e9c295ca871e749e3aa0af6f20ad94b394ea5a165cefc2d8bf063313b3eda8d9","translation":"おっと、いきなりどうした？"}
+{"id":"sharedassets0.assets:2702:dialogueText","source_sha256":"b79492a7898ac68dcb58a1ebf187eb42d5a59fb1592bd25c9c770d727e2d8991","translation":"それもそうだな。どこ行く？"}
+{"id":"sharedassets0.assets:5469:dialogueText","source_sha256":"9e2a8b2299a47a6e4f0a3fa7c4c0579fc5da888f69500026190d78f71caaf5e5","translation":"<ov=hungry>……ちょっと遊ばない？"}
+{"id":"sharedassets0.assets:5469:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"応じる"}
+{"id":"sharedassets0.assets:5469:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"応じる"}
+{"id":"sharedassets0.assets:5469:choices[2].choiceText","source_sha256":"2ac741e6203af759f29fdc95ae7a83ed1aa88fc199ee30fdf11e88e1446c7882","translation":"また今度"}
+{"id":"sharedassets0.assets:5469:choices[3].choiceText","source_sha256":"7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d","translation":"丁寧に断る"}
+{"id":"sharedassets0.assets:5469:choices[4].choiceText","source_sha256":"25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472","translation":"きっぱり断る"}
+{"id":"sharedassets0.assets:5469:choices[5].choiceText","source_sha256":"289aff12b04274cb04b8f7dbf486ba8b3528c6fd16b60b9a31d31ce23b339236","translation":"理由を聞く"}
+{"id":"sharedassets0.assets:10720:dialogueText","source_sha256":"d995afdfbca2ec3f55af32c10846d3db60098d809dd25b86db214f35a69091fc","translation":"<ov=hungry>メルは何か企んでいそうな目でこちらを見て、トイレの方を指し示す。"}

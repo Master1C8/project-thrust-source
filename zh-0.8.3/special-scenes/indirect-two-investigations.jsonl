@@ -1,0 +1,20 @@
+{"id":"sharedassets0.assets:5050:dialogueText","source_sha256":"1de0da1d396f531aeac1e019fd0c5e055709c526aa63bb0ead8c386fc11f5503","translation":"我家门口的摄像头拍到了我到家的画面。<page>\n看时间戳就知道，我根本不可能及时赶到实验室作案。<page>\n这够说明问题了吗？"}
+{"id":"sharedassets0.assets:1843:dialogueText","source_sha256":"bc7a7bb684f1c50f8037f590c6cf2ddc3877a87b9b4c4c20623965bd5d6a0d78","translation":"哦，不是我这么想啦，哥们。不过达娜确实觉得你和你同事都有点可疑。局里的头头们眼下也都听她的。 <page>\n我觉得不用太担心。她是那种……看谁都特别可疑的人，但熟了以后就会放松很多。<page>\n比如，她已经核实了，除了那个叫梅尔的姑娘和你，其他人的不在场证明都像模像样的。"}
+{"id":"sharedassets0.assets:1843:choices[0].choiceText","source_sha256":"3923083259ca56f14dacfae51282dcc3b9f0934505adbcc528251379e7adafca","translation":"替梅尔辩解"}
+{"id":"sharedassets0.assets:1843:choices[1].choiceText","source_sha256":"9ce8c2cc3cbe676199f2f50ec203332ddee32c708040f3a093a20413b016ca87","translation":"为自己辩解"}
+{"id":"sharedassets0.assets:4808:dialogueText","source_sha256":"9036e9402bd1d9383446f440878402dedf54fb90fbe367522f63c609ed8bd6d6","translation":"你提到自己中了枪，案子还在调查，不过你眼下只想养好伤。"}
+{"id":"sharedassets0.assets:1051:dialogueText","source_sha256":"ba991247fe9773889450e60a576d78e67a4daa88918ede6e2e137e1c351dc1d3","translation":"<show=lewis>请坐。<page>\n各位好，本庭今天审理联邦诉奥斯卡·丹尼尔斯一案……<page>\n请各方报明出庭身份。"}
+{"id":"sharedassets0.assets:3180:dialogueText","source_sha256":"d2dccdf1cc00fde570bbe8d5512ee2148cf91136eb34585451a069a56981010e","translation":"确实碎了……而且他们的计划还有一环，就是把服务器的数据清掉……<page>\n很遗憾……血清配方丢了。"}
+{"id":"sharedassets0.assets:1510:dialogueText","source_sha256":"0548a8a0ad8ef17143b89b273d5dbfe706441bf5140a444568156880e497c82f","translation":"请你再考虑一下吧。艾玛如果找不回配方……我们也许就撑不下去了。"}
+{"id":"sharedassets0.assets:1510:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"同意"}
+{"id":"sharedassets0.assets:1510:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"不同意"}
+{"id":"sharedassets0.assets:7176:dialogueText","source_sha256":"c6deb7964ccce91dccfe67ca889929450fcce5e66aa076b31438a6cde907f632","translation":"萨米刚才打电话来，说那会儿大家匆忙提前下班，艾玛手头最新一批血清很可能忘了收起来。<page>\n平常倒不是什么大事，我们可以再合成一份样品，可是……<page>\n我让大家提前回家，艾玛本来就很不高兴。要是最后发现她的心血全白费了……"}
+{"id":"sharedassets0.assets:7108:dialogueText","source_sha256":"db2f7811abf7b8c5a64589a4cf66c169ab08fbd3ba3484bdd5e11576907eff0c","translation":"马丁先生，美工刀上发现了你的手印。<page>\n<i>这一点</i>你怎么解释？"}
+{"id":"sharedassets0.assets:7129:dialogueText","source_sha256":"be80be6d880dd67c0d9e8010cc3711357900fa04cb9e5b80aad7b8a885d431c2","translation":"啊，是啊，可你的美工刀上找到了你的指纹！"}
+{"id":"sharedassets0.assets:3540:dialogueText","source_sha256":"a97274909b3c4d0365201e26668d834e7b18abad2718f22d31aaf44608ef4d1e","translation":"我们在莫尔斯家里发现了一把美工刀。可能有人用它割破了工具包。"}
+{"id":"sharedassets0.assets:3753:dialogueText","source_sha256":"a859e6a53a035439a514392c93aee25628acdf4a2303a37f80a6d5a6a13e0077","translation":"这把美工刀是在你家地界旁的公用设施通行带发现的……你认得吗？"}
+{"id":"sharedassets0.assets:8787:dialogueText","source_sha256":"68cb816129c9a5b6a7019c9ceea5f004d36350f033c01fa8d06624e60fa44587","translation":"那个破口其实更像是……一个「割口」。这么一来……<page>\n你还记得在公用设施通行带发现的那把美工刀吗？<page>\n那是你的，对吧？"}
+{"id":"sharedassets0.assets:4069:dialogueText","source_sha256":"1315e6eb153afcb310fb0ce1da3bfa6dcb0d235f4acbe6d5f8407c1e31f148c2","translation":"这是……<i>我的血？</i>"}
+{"id":"sharedassets0.assets:8200:dialogueText","source_sha256":"46f5a072aa5c38a77b8defed939961d89fb2a08284b9e9e17dd9eaeb5b1efb3f","translation":"好了，都做完了，mi amor。<page>\n结果在这儿……<page>\n血清让你对腺苷特别敏感。醒着的时间越久，大脑产生的这种物质就越多。<page>\n人到了晚上会觉得累，就是因为它。对你来说，喝一杯酒之类的小刺激，都可能把这种作用放大，让你睡得特别沉。<page>\n没有危险，不过你的身体会比大多数人更容易犯困。你可能会发现晚上累得快，小睡也睡得更沉，酒精或者让人嗜睡的药，甚至能让你一下就睡过去。<page>咖啡因之类的兴奋剂就能抵消这种作用，不过……"}
+{"id":"sharedassets0.assets:10802:dialogueText","source_sha256":"80f5e11f23faba7a7191b2296b0868b346eb590277feda911520160d2508bfd2","translation":"<call=ShowEmmaF>一个高挑健美的年轻女子走了过来。她是<i>人类</i>，慢悠悠的，脸色不怎么好看。"}
+{"id":"sharedassets0.assets:1517:dialogueText","source_sha256":"0476dfb11fd4ab774df8f9ab61483a7c458282e13b6ebe7aaef6311608d3b8f3","translation":"很高兴认识你。这儿还有别的人类，真好，我总算没那么格格不入了。"}

@@ -1,0 +1,46 @@
+{"id":"sharedassets0.assets:2744:dialogueText","source_sha256":"4e899e81900c7ae9d0d58aebb9cf455ec371799e48c1f6ec6ac926c06db2a067","translation":"写着「储藏室」的门后传来一个声音。"}
+{"id":"sharedassets0.assets:5535:dialogueText","source_sha256":"60d01b5b70de767b1134cea84da5f3d00f99e00481868b5a5ad4fa38ade668a2","translation":"<position=left,2,sine>是我，还给你带了份礼物。出来看看。"}
+{"id":"sharedassets0.assets:2995:dialogueText","source_sha256":"7dc2acbd1c329c4ed37cc5488b14024094ff463c7c8b781be9f304c0d246194a","translation":"<call=ShowSammyF>哦，是那台新离心机吗！？……哦。"}
+{"id":"sharedassets0.assets:2960:dialogueText","source_sha256":"dd73ea0c6c62531d516168cf9410e89f365bec5067296dd11691240605061628","translation":"萨曼莎，这是我们新来的同事，以后会跟你和艾玛一起工作。 "}
+{"id":"sharedassets0.assets:10474:dialogueText","source_sha256":"3e752bf9c9d6c6074d00e5d92238daecdb9938db15d8fd0118ae524c0595d4d6","translation":"啊，对！听说过你了。叫我萨米就好。"}
+{"id":"sharedassets0.assets:5181:dialogueText","source_sha256":"172c9a3c54b3ee1690984836d55f04d92fbedf4bb98686fb077f255cec65751f","translation":"很高兴认识你。抱歉，我不是离心机。"}
+{"id":"sharedassets0.assets:4805:dialogueText","source_sha256":"9755e70100131747c7a63982915b82772582f875061512f9870dbdd6b9ce2e58","translation":"啊、啊，别理我，我一看见新玩具就特别兴奋……"}
+{"id":"sharedassets0.assets:3323:dialogueText","source_sha256":"060d4fd8c54f0e70f16abf32c7733d150b09139d89ac649153bd2a6502fcce9a","translation":"<sfx=phonevibe>嗡——嗡——嗡——布里奇特身上传来响亮的震动声。她叹了口气，掏出手机。"}
+{"id":"sharedassets0.assets:10147:dialogueText","source_sha256":"4aeb3d0a1583216bddf476c853828b10fd0cd5bffc1b93943b766d84e049fbc7","translation":"抱歉，各位，稍等……我得接个电话。萨米，麻烦你带他参观一下。"}
+{"id":"sharedassets0.assets:7739:choices[0].choiceText","source_sha256":"da63a4eb184db153cb8bb74c2ce5efd3f89405974d8e719e3dfef389be3ae5eb","translation":"问问实验室"}
+{"id":"sharedassets0.assets:7739:choices[1].choiceText","source_sha256":"2fbe5826ad57334c6129cf213be108d3dcc8b6b9981289dd883d9ae11f4501dd","translation":"夸她两句"}
+{"id":"sharedassets0.assets:7739:choices[2].choiceText","source_sha256":"b8ce21814550ab90da0aa6748444914e2b45d085b3a8e5a2b5e5e30e5e311788","translation":"问问她的爱好"}
+{"id":"sharedassets0.assets:7739:choices[3].choiceText","source_sha256":"3ef2e82aa02e32e4926fd6d792b985fc23b996e6855746297e295bb266364b98","translation":"讲个笑话"}
+{"id":"sharedassets0.assets:7739:dialogueText","source_sha256":"0066d8f2ab68ad517d3ef35d70220025c6184dc54a114ca070ac9cefbef341f4","translation":"她看起来紧张极了，也许你该说点什么缓和一下气氛。"}
+{"id":"sharedassets0.assets:9078:dialogueText","source_sha256":"c0a8968cc25d31e951aa9ef3eee4dbc7661c021381f11d7e14ff4d08c562fbf5","translation":"那，呃，我们这儿都有些什么设备？ "}
+{"id":"sharedassets0.assets:8558:dialogueText","source_sha256":"a826a4def40ebcd953ce7d2c43fd49ec5a28b67434670977c4377e804574e558","translation":"哎，你的眼镜框挺好看的，在哪儿配的？ "}
+{"id":"sharedassets0.assets:9517:dialogueText","source_sha256":"6a50be2c40c09d38baf5d4977b7ea92295dbdb674f548a09dd15b9c3bf462c12","translation":"那你平时喜欢做什么？ "}
+{"id":"sharedassets0.assets:7099:dialogueText","source_sha256":"6139befd25f7e66aa5c018458a8a32a057d2496753d3a993ca9fbbeeb04532d6","translation":"酶和激素有什么区别？<page>\n……你可听不见酶叫床！"}
+{"id":"sharedassets0.assets:7047:dialogueText","source_sha256":"5634149410ac26ba6f53276a6fb3be0b86ed04b1cbbd3f400889cf38451a902d","translation":"嗯，我们有一台……"}
+{"id":"sharedassets0.assets:4628:choices[0].choiceText","source_sha256":"76929cf49194061651e334e1c475f9bdaa66fe5c33728636ac625668c20026fd","translation":"真不错。"}
+{"id":"sharedassets0.assets:4628:choices[1].choiceText","source_sha256":"28c5a39b9ff1ccabd0ecbd00bd0e1e2f6590c96c9eef1fa9490089b3b62a6e56","translation":"提议一起去"}
+{"id":"sharedassets0.assets:4628:dialogueText","source_sha256":"24387519195f5593b9dd7f730f6a1f7f50157db54d7e019e3942eac7b013f0bd","translation":"啊、啊！谢谢！沿街下去有家小店，可以定做镜框。他们手艺挺好的。<page>\n隔壁还有家很棒的意大利餐厅。要是修眼镜或者调镜架等太久，我有时就去那儿坐坐。"}
+{"id":"sharedassets0.assets:5090:dialogueText","source_sha256":"d15c902cdb7204cd3d8e36a5a25b13824537d4a25c184e40574bc0ad52609faa","translation":"我平时……喜欢什么？看基因序列，算吗？"}
+{"id":"sharedassets0.assets:1428:dialogueText","source_sha256":"63d51d100ea417e0d60ad4d004f3d63d17acb5c14076e9d2ce22eb08b4ed8c71","translation":"听不见酶……叫……哦、哦！激素叫 hormone，moan……哈哈！好坏啊！看来得盯紧你了。"}
+{"id":"sharedassets0.assets:9480:dialogueText","source_sha256":"60a7e6553d45d5545f961b111e8b6803ce57829a81bb05d448c410ab4efac1d4","translation":"她似乎有点放不开，还是相当紧张。也许让她一下成了话题的焦点，不是什么好主意……"}
+{"id":"sharedassets0.assets:5289:dialogueText","source_sha256":"c473a876261c62f3be170bfcf339a6cd2b72aa9eb135c916181c5dd9ed708bbc","translation":"那你哪天能带我去看看吗？"}
+{"id":"sharedassets0.assets:4252:dialogueText","source_sha256":"91b34cc1c8b5de1be5070d748d07d85bcbf9ffbd3a1a9785ebe1c0b4c52c1a73","translation":"好、好啊，那挺好的。 "}
+{"id":"sharedassets0.assets:10129:dialogueText","source_sha256":"7c98825216101bafa79719ee0593bbee86707abe6f0542638f577adcea189006","translation":"<advancetime=1>萨米又给你介绍了几台设备。这时布里奇特回来了，似乎正为什么事烦心。"}
+{"id":"sharedassets0.assets:7425:dialogueText","source_sha256":"514fbff60bad0dc931b9cce7cc2e3961d4b89f02151069fbbc4f55e3f5f34aec","translation":"萨米一开口，就把每一台仪器、能用的工作区、安全设施，还有别的东西全介绍了一遍。<page>\n听到最后，你都有点累了。她倒是兴高采烈，把团队能用的东西说了个遍。"}
+{"id":"sharedassets0.assets:2647:dialogueText","source_sha256":"dc62761aa7e79d0bace835e2cdd75039b90dcb73a66ccb0666d1b689ff792cfe","translation":"<position=left,1,sine>哦！艾玛来了！艾玛！新同事到了！ "}
+{"id":"sharedassets0.assets:2118:dialogueText","source_sha256":"aa7037a7a1bf4d442a83ff41ad9afc39870d2a8a43736aabc67ea779bd32d221","translation":"嗨。"}
+{"id":"sharedassets0.assets:6222:dialogueText","source_sha256":"988c931ee3e614b40850325c155cfcb9ceda2050b0fefb2c898000d7dce1140f","translation":"艾玛是我们的分子生物学家。她话不多，可她特别厉害（而且超好看）！"}
+{"id":"sharedassets0.assets:3940:dialogueText","source_sha256":"9ae526014cc0569b952816e1fab80cfff08e500778ab54c7d196ac55ca08e07f","translation":"<emotion=talking>听着，我这会儿挺忙的，一组测试序列马上就要做完了，别来打扰我……<page>\n<emotion=faceaway>……很高兴认识你……"}
+{"id":"sharedassets0.assets:10951:dialogueText","source_sha256":"b56463e62d1f454e49d30a5bfb65b313452c0254dd2af00820deda2157a39e6e","translation":"说不上为什么，好像你光是站在那儿就让她心烦。"}
+{"id":"sharedassets0.assets:8148:choices[0].choiceText","source_sha256":"7ce845b513bfdb24304d4e1332ca15146377668ffc3a985b3fdd81682fb61830","translation":"她好像不太高兴。"}
+{"id":"sharedassets0.assets:8148:choices[1].choiceText","source_sha256":"f61212ee28c7b1319206194c7d8089714c3b3e92360a8b15fad88dfd81897503","translation":"她肯定在忙。"}
+{"id":"sharedassets0.assets:8148:choices[2].choiceText","source_sha256":"7ada53fb87d549aba3eac32b1470d19379167181884a8077c6507f5efde71e09","translation":"刚才是松鼠笑话吗？"}
+{"id":"sharedassets0.assets:8148:dialogueText","source_sha256":"975e368a8b0101860ab60574e243dbf078803b292470e72c6cb5f80a23048c7a","translation":"<hide=emma><position=center,1,sine><emotion=talking>呃……对不住啊。等她跟你熟了，你就知道她人很好，就是颗不太好啃的硬壳果。 "}
+{"id":"sharedassets0.assets:9451:dialogueText","source_sha256":"1aeca6434ea76410e8ec7482283f3655cac729dd3ebd429c008945fe4139ed3e","translation":"我是不是说错什么了？是因为我提到人类吗？ "}
+{"id":"sharedassets0.assets:9843:dialogueText","source_sha256":"17a4a31a38f915070541c9cae3fbf8bf8b5beed39aadc3b12a8782d5f6aab3e5","translation":"新序列？应该挺重要吧？"}
+{"id":"sharedassets0.assets:7969:dialogueText","source_sha256":"617dfd85be4d1a092f5c046dafa3e83d3772dd7c93c973a0a1e46d575bed2f83","translation":"……刚才那个是松鼠笑话？"}
+{"id":"sharedassets0.assets:5179:dialogueText","source_sha256":"53e221149c78439e13aaa110102503242689e79b61c77b875dfe7a316aabea2f","translation":"嗯？哦，应该不是。她见生人一般都这样。没事的。她刚来那会儿，差不多一星期都没跟我说过话。"}
+{"id":"sharedassets0.assets:10541:dialogueText","source_sha256":"8b55089de0f5c4d2810e5b5915c29dbb34fcf6103a45d4cd391466e409bd180e","translation":"对呀。我们现在的方法是针对特定的 DNA 链，让能实现杂交繁殖的性状表达出来。艾玛最近一直特别拼。我们其实都很拼，不过她有点把这事当成自己的事了。"}
+{"id":"sharedassets0.assets:2670:dialogueText","source_sha256":"9a0bc66452143c8edfaef257b9180bd9549d0edb3d54961fb2d93f99cfcb9c59","translation":"松鼠笑话……？哦！哈！硬壳果！懂了！我完全不是故意的！"}
+{"id":"sharedassets0.assets:3914:dialogueText","source_sha256":"24c12a470e0cc964c5c97fd6fdff2633662e8453d6cf51d8a4b53f5f0208256b","translation":"我才不信。"}
+{"id":"sharedassets0.assets:5211:dialogueText","source_sha256":"81e7410f15fc26f9986feb70453639916a5f9e5edcabf400f3850b96e231c319","translation":"<advancetime=1>你俩又斗了几句嘴，布里奇特就回来了，看起来有点烦躁。"}

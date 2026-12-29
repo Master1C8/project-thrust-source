@@ -1,0 +1,62 @@
+{"id":"sharedassets0.assets:4225:dialogueText","source_sha256":"8d9ffe714b6bbd5f0c31de736ca9c395ee57e15795620fa9970db820de9e01b2","translation":"<music=none>브리짓이 짐을 챙기고 나자 둘이 가까운 식당으로 향한다. "}
+{"id":"sharedassets0.assets:5708:dialogueText","source_sha256":"0890fbacdac221a45451d93574ca4aef4cfcff340a644bc4c5f1bf6ad5d8d88e","translation":"<music=CrinolineDreams><position=right><show=bridgette>갓 만든 파스타와 스테이크 향이 훅 끼쳐 와 순식간에 입에 침이 고인다."}
+{"id":"sharedassets0.assets:8253:dialogueText","source_sha256":"2058cd58bae9ed1eae9cfd2c879f316cf7bcc5178685d772dcdca4a56745153d","translation":"안녕, 서머, 잘 지냈어?"}
+{"id":"sharedassets0.assets:9706:dialogueText","source_sha256":"abd767ea169436b7a351cd76f8db6f042f9be0632b495a06e69028cde75f9898","translation":"안녕하세요, 오로 로소에 오신 걸 환영합니다. 저는 오늘 두 분을 모실 서머예요. 두 분 자리 드릴까요?"}
+{"id":"sharedassets0.assets:10363:dialogueText","source_sha256":"9e50a161f4e929b442c60ac55c028627b5884fb8275681935e1d6886ac988fab","translation":"두 사람 자리 부탁해요."}
+{"id":"sharedassets0.assets:6378:dialogueText","source_sha256":"2c9abd51781360a5834bb80ef81249f09ca6825018ddfc56a476936e1169ecff","translation":"잘 지냈지. 너는 어때?"}
+{"id":"sharedassets0.assets:4025:dialogueText","source_sha256":"21e71dc22d3323f166c1398cbc402bbef2aa6c1766ba1ebc1e5981f1661697ff","translation":"<position=left><ov=none><emotion=standing><show=summer>서머가 가벼운 발걸음으로 다가와 너희를 맞는다.\n"}
+{"id":"sharedassets0.assets:8958:dialogueText","source_sha256":"7442b54c39610b2d8702bdfee6316adaa905209b84d6b99385c0646061bfca24","translation":"<ov=none><emotion=standing><show=summer>종업원이 손님을 맞으러 다가온다."}
+{"id":"sharedassets0.assets:7372:dialogueText","source_sha256":"c7e4d935386dd45cb661abacb531071ee3e48f6dfd729c4e9db68178ff41d3cb","translation":"이번에는 윗도리 벗고 돌아다니지 않네."}
+{"id":"sharedassets0.assets:7576:dialogueText","source_sha256":"a5a967e9c693e651872450240c2525678abc0b38426d179856bf0ed8149a8eb1","translation":"<emotion=worry>윗도리를 벗어요??"}
+{"id":"sharedassets0.assets:2820:dialogueText","source_sha256":"a52f9cf3746f37794638219fdef13cb92ab56c1ae0b299d4b924f0d3affdcfd4","translation":"어, 설명하자면 길어요, 하하.<page>\n이번엔 벗지 않을게요. 새끼손가락 걸고 약속."}
+{"id":"sharedassets0.assets:1644:dialogueText","source_sha256":"3ad03952b7c5cf8c2f17dfe676ae9ba6925e98d7227c057638d44a21df1adbb4","translation":"그랬어요!<page>\n하지만 꼭 그것 때문에 온 것만은 아니고요.<page>\n하루 종일 포터하우스 스테이크가 당겼거든요."}
+{"id":"sharedassets0.assets:4009:dialogueText","source_sha256":"e069275ab7d26a644457114aea9757a46d8bbeb29033501445f561ce345f0f7b","translation":"아, 아쉽네.<page>\n그럼 뭘 도와줄까?"}
+{"id":"sharedassets0.assets:9857:dialogueText","source_sha256":"c962129508d7a1ad961bc376ac40162863d4681b2ad60be85445c6329d083280","translation":"네, 고마워요."}
+{"id":"sharedassets0.assets:10355:dialogueText","source_sha256":"497f53ba84c9cd079bcc26640a03cde065cb79b114c9cd68dd2b39fba58f57ff","translation":"뭐, 불평할 건 없지. 팀장님이 밥 사 주시거든."}
+{"id":"sharedassets0.assets:6375:dialogueText","source_sha256":"c973638518e994a1136cc5b10b692046c55f0e69933f37a1d4a21e8a2a9086fd","translation":"브리짓을 가리키며 소개한다. "}
+{"id":"sharedassets0.assets:3439:dialogueText","source_sha256":"4a9f35e23a0a2a5233ba27daf6e21945a2a810f846e40bfc23bc0c70218cd134","translation":"쩐다, 친구! 네가 그럴 만한 일을 했겠지."}
+{"id":"sharedassets0.assets:4074:dialogueText","source_sha256":"40d6faffe149c75b8d184e1e437c3738aa3baf65d4aa0839163aa28fa56ddf53","translation":"적어 둘게. 두 분 자리 안내해 드릴게요."}
+{"id":"sharedassets0.assets:4823:dialogueText","source_sha256":"20243df78c5dd9f5080c64f3e3690b1740cb4b7a7976f910f4c086b80ec6b233","translation":"<hide=summer><position=center>서머가 좋은 자리로 안내하고 주문을 넣으러 간다."}
+{"id":"sharedassets0.assets:2698:dialogueText","source_sha256":"de17512414b9661728b0cc9e155555042cd62ef04eec747c64f61d9dbe29c39f","translation":"기다리면서 혹시 브리짓한테 더 사 달라고 할 게 있나 메뉴를 살펴보는데, 브리짓이 계속 네 쪽을 흘끗거리는 게 눈에 띈다."}
+{"id":"sharedassets0.assets:2698:choices[0].choiceText","source_sha256":"b043bc132eb01b8d26d993e41226a4f4e55a40a6845aef0c7d604555917d7784","translation":"물어보기"}
+{"id":"sharedassets0.assets:2698:choices[1].choiceText","source_sha256":"07940131062e5c85a8a80d9ff1ea0706deb8a6b79121a93907f68ea3abaaeb86","translation":"모른 척하기"}
+{"id":"sharedassets0.assets:8725:dialogueText","source_sha256":"51fe045df3a83bd6676cfe13a853b98d5192a55308bb30855fea7cd656e93518","translation":"괜찮아요? "}
+{"id":"sharedassets0.assets:3088:dialogueText","source_sha256":"9bd04c1a2cc5bc1654a470bea21032b3b9932b4156073da09aba4858d7fe0dd2","translation":"음?<page>\n아…<emotion=worry>네, 괜찮아요."}
+{"id":"sharedassets0.assets:2546:dialogueText","source_sha256":"9a871b860df864d688099a629d2c1acf85b9843b91aab5d2a39f3338c48b822f","translation":"가격 때문에 그러시면 비싼 건 그만 볼게요."}
+{"id":"sharedassets0.assets:4352:dialogueText","source_sha256":"00791c0d1a50a4d3af7f9833e500cb7cefd80467d48aabe66bb3b2df22204c73","translation":"하! 그런 거 아니에요.<page>\n최근에 참 많은 일이 있었다는 생각을 했어요.<page>\n제네시스 연구소도, 프로젝트도 정말 큰 도움을 받았어요."}
+{"id":"sharedassets0.assets:9035:dialogueText","source_sha256":"3d0c62135aaa2eba524c28edd7d53695dc17b5726bb80e7a1b23e45f8fcd6d0b","translation":"<position=left>브리짓은 몸을 앞으로 기울여 네 손에 살며시 손을 포갠다.<page>\n<show=summer>바로 그때 서머가 음식을 가져오자 브리짓이 재빨리 손을 뗀다. \n\n"}
+{"id":"sharedassets0.assets:4280:dialogueText","source_sha256":"647ab3c5cd783c241f9a706489017811acd2755d97c2b42e6faa7fc58814ae03","translation":"두 분 주문 나왔습니다, bon appétit!"}
+{"id":"sharedassets0.assets:10029:dialogueText","source_sha256":"804c9255246f1155d3c15fa88e36220b99faaa273959318ce24a614a04595db0","translation":"<hide=summer>브리짓은 바로 먹기 시작한다."}
+{"id":"sharedassets0.assets:1094:dialogueText","source_sha256":"cb3c30b8285d0fb8b239f5b35a444e05c1730d416a7a9135d89a543e800a3850","translation":"<position=left>잠시 후 서머가 음식을 가져온다."}
+{"id":"sharedassets0.assets:6500:dialogueText","source_sha256":"193095e83057000d54cceb3078498004bb46341fd182df3c6dbc8830eeed6b80","translation":"아아, 드디어!<page>\n"}
+{"id":"sharedassets0.assets:7175:dialogueText","source_sha256":"bfa317a097e90f302600c3dad7e622c14ca13787ba5344a9f96c00132c9afe24","translation":"브리짓은 맛있게 씹으면서 가볍게 춤을 춘다.<page>\n가슴까지 덩달아 흔들리지만 않았다면 마냥 귀엽기만 했겠지.<page>\n"}
+{"id":"sharedassets0.assets:7175:choices[0].choiceText","source_sha256":"664ad3a5ba2c0f140bbfc92cbf5b806ebf2856f7eb7115ad026615189c297466","translation":"계속 보기"}
+{"id":"sharedassets0.assets:7175:choices[1].choiceText","source_sha256":"10fbc0adc03f9aba7524bdb0cc04b5e6d9afb984c8a2c752dbeef44225d70e06","translation":"업무적인 태도 유지하기"}
+{"id":"sharedassets0.assets:9486:dialogueText","source_sha256":"9fdf9a88ec970a717afeab7726539a30542ccda1b066abe62f8539231f5b9cbb","translation":"결국 네 눈길을 알아차린 브리짓은 뜻밖에도 가볍게 추던 춤을 멈추지 않는다.<page>\n다만 움직임이 조금 느려지고 뺨이 붉어진다.<page>\n나이프를 대고 한 점 더 썰면서 동작을 크게 하는 바람에 가슴이 함께 출렁거린다."}
+{"id":"sharedassets0.assets:3704:dialogueText","source_sha256":"c2992df4d7f6441eaf91a0a7e4c4ea75e324d56ebf5baf95afb61c2e26343c48","translation":"스테이크를 정말 좋아하시나 봐요?"}
+{"id":"sharedassets0.assets:10991:dialogueText","source_sha256":"9673afa117c34337a7e206b37fec083042e4c52e37428c138b6c30ba22eaf37a","translation":"<slow>…한입 맛보고 싶으면…</slow><page>\n<slow><i>그쪽도 스테이크를 시켰어야죠.</i></slow>"}
+{"id":"sharedassets0.assets:2860:dialogueText","source_sha256":"017a0e94cfff70007f81a4159a472390dfdf65fc1b392e69331db316719ceb2e","translation":"브리짓은 스테이크를 한 점 더 입에 가져가며 살짝 윙크한다.<page>\n<i>완전히</i> 의도한 것인지는 몰라도 우연일 리가 없다.<page>\n널 잔뜩 애타게 만들고 있다."}
+{"id":"sharedassets0.assets:2860:choices[0].choiceText","source_sha256":"23a27e1f697f781c06b865012ce1a9e612313f220f9fdc7caad4597cc6375717","translation":"추파 던지기"}
+{"id":"sharedassets0.assets:2860:choices[1].choiceText","source_sha256":"5baf666c00858f9c4e7acf7507b7b5e3738afd606467b397d2eca1f4b5ae6572","translation":"음식에 집중하기"}
+{"id":"sharedassets0.assets:3900:dialogueText","source_sha256":"e78d9038f32632fc721bc369979a80f4a6854f6542a3964b7e96dc6ea2a44802","translation":"지금 제 입맛을 다시게 하는 게 음식만은 아닌데요."}
+{"id":"sharedassets0.assets:7708:dialogueText","source_sha256":"0853239b1814319e4f271f85d5a1adfbdbd1a579dd0de456618026487cdd13ee","translation":"브리짓은 깜짝 놀라 눈을 크게 떴다가 천천히 감는다.<page>\n<music=none>뭔가 말하려고 뜸을 들이는 것 같은데… 어어… 망했다.<page>\n<vfast>완전히 망했어, 아, 씨발, 아</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:8377:dialogueText","source_sha256":"de8166afbad9c05a5d670cfcccaa9084f0c062eefd5873afd997850bd5cc3572","translation":"<vslow><i>*흠흠*</i>…</vslow><page>\n<music=keepingthepace>하, 한입 먹게 해 줄 수도 있죠."}
+{"id":"sharedassets0.assets:3747:dialogueText","source_sha256":"941ed62d7a07f0c706c1e3470fd739b7fd27887c403d9b95d32ccbb6d2173e4c","translation":"브리짓은 말을 더듬으며 얼굴을 새빨갛게 붉힌다.<page>\n이런 식으로 추파를 던지는 건 영 서툰 티가 난다."}
+{"id":"sharedassets0.assets:9557:dialogueText","source_sha256":"a239e3f2f0344887f373892f16098aaf812584c3ec65850de3dd73f292d30287","translation":"<music=none>어, 스, 스테이크요."}
+{"id":"sharedassets0.assets:4967:dialogueText","source_sha256":"1a967c3f8586165378d15ef7f4505aaf632801a44b7b0e6be284fd0baa6f4093","translation":"<music=CrinolineDreams>브리짓은 자기가 만든 상황을 수습하려고 힘없이 스테이크 한 점을 내민다."}
+{"id":"sharedassets0.assets:4967:choices[0].choiceText","source_sha256":"509a06402492643a7d5db7af9d02db97325bf50bb14c09cf790011ba69229f4b","translation":"진정시키기"}
+{"id":"sharedassets0.assets:4967:choices[1].choiceText","source_sha256":"046877921a5c18087a5de0752aea219f6c641eca48c0908baf9c02e4821037b4","translation":"받아먹기"}
+{"id":"sharedassets0.assets:10524:dialogueText","source_sha256":"2ef49e758ca43d08dc3b1fb99f0d714d34aa102410401cda357f7fe920bba5f0","translation":"눈을 맞춘 채 몸을 기울이는데, 기회가 오기도 전에 브리짓이 거둬들여 자기가 먹고 어색하게 눈을 돌린다. 이제 엄청 긴장한 모습이다."}
+{"id":"sharedassets0.assets:1079:dialogueText","source_sha256":"e51d5c49fc8cdad6945cc1440cadf3fa39da3babd9c803d7e82f87a6707ffda1","translation":"미안해요, 그건 어… 직장 동료한테 할 짓이 아니었네요… "}
+{"id":"sharedassets0.assets:2355:dialogueText","source_sha256":"9b5ff4907229f82dfaccfa3f5c64d3a8cb07b5c8e4ec8aa3cae15429ec471fbc","translation":"저기, 괜찮아요.<page>\n엄밀히 말하면 전 이제 브리짓 부하 직원도 아니잖아요. 그냥 동료 둘이 식사하는 거예요."}
+{"id":"sharedassets0.assets:3667:dialogueText","source_sha256":"df799fde5543990461525da9d9f292f56a3bd0dabb21966716f7132f24a09a11","translation":"어깨의 짐을 내려놓은 듯 브리짓은 긴 한숨을 내쉬며 긴장을 푼다. "}
+{"id":"sharedassets0.assets:1628:dialogueText","source_sha256":"41424becbeae82a1b1464b3344edf5b160874c0af1aa0d0242bb5b2941c80e5c","translation":"<position=center>맞아요, 제가 왜 이렇게 흥분하는지 모르겠네요. 그냥… 동료끼리 즐겁게 밥 먹는 거잖아요."}
+{"id":"sharedassets0.assets:8239:dialogueText","source_sha256":"8c8039a2597b135e09931ceaf70239fbdad1362d8a20af8f31da8f743ea62fcb","translation":"둘은 음식 얘기를 두고 말을 주고받는다.<page>\n육식 종족이 어떻게 적응해 왔는지, 지난 몇 세기 동안 수많은 종이 얼마나 안전해졌는지.<page>\n진짜 고기를 먹어야 한다며 암시장에서 구해 오는 정신 나간 사람들은 또 어떤지.<page>\n다행히 너무 속상한 얘기로 번지기 전에 식사를 다 마친다. 대체로 둘의 생각이 비슷한 듯하다."}
+{"id":"sharedassets0.assets:2717:dialogueText","source_sha256":"c5efbeab3c2d7eb27777b7eb9b21faee0324b9d51e0380614d44b26027092e8d","translation":"브리짓은 속상한지 네 눈을 마주치지 못한다. 네게 화가 난 게 아니라 자신한테 화가 난 듯하다."}
+{"id":"sharedassets0.assets:1310:dialogueText","source_sha256":"d210987d5c0edadede5fee94170f13ef1ad9436ec072ef0b8085dd9e7c04cc67","translation":"<music=none>남은 시간은 제법 편안하게 흘러간다. 브리짓이 계산하고 둘은 밖으로 나간다. 영리하게도 쿠폰을 가져왔다!"}
+{"id":"sharedassets0.assets:8577:dialogueText","source_sha256":"6c015a2eab20cf3c2136a5dbf49fdb8d0323b499627464795b4ef626539322a8","translation":"아직도 조금 슬퍼 보인다… 뭔가 더… 원했던 걸까?"}
+{"id":"sharedassets0.assets:3393:dialogueText","source_sha256":"de528489590f2afe2bf0437fa6c8b13cdfe945a2ba137063646200a8f2a7369b","translation":"저기, 같이 와 줘서 고마워요.<page>\n즐거웠어요."}
+{"id":"sharedassets0.assets:2483:dialogueText","source_sha256":"1ab362b86f781e24948f0b6c791da230572f6ae61b6e6cb565c2b41a5485c61d","translation":"뭐, 공짜 밥을 마다하는 타입은 아니라서요… 보통은요."}
+{"id":"sharedassets0.assets:6535:dialogueText","source_sha256":"be67a3840d6f211944ffd0e22a5ac9f2b6a401b3356817eefb32e6ff61b5fb44","translation":"둘이 함께 웃고 브리짓은 전화기를 확인한다."}
+{"id":"sharedassets0.assets:2207:dialogueText","source_sha256":"f450285c025e811e941a23d3173550cd479ee3467b1036b48363787440e63e8e","translation":"아, 젠장!<page>\n중요한 전화를 놓쳤네요.<page>\n미안해요, (you) 씨. 전 이제 일하러 가야 해요.<page>\n남은 하루 잘 보내요!"}
+{"id":"sharedassets0.assets:5281:dialogueText","source_sha256":"3744dff0e3659f1d6245494aaf9858ae8a8daf3f197ab5947b13272b78060f1b","translation":"<hide=bridgette>\"브리짓도요\"라고 뒷모습에 대고 말한다. 브리짓은 서류 절차의 악마와 싸우러 제네시스 연구소 사무실로 돌아간다.<page>\n겉으로는 짜증이 나 보이지만 걸어가는 동안 꼬리가 신 나게 좌우로 흔들리는 게 보인다."}

@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:10638:dialogueText","source_sha256":"5b1bd228cca06fd09f64d3ac80386322ac60f7b92324a3e263caf53e8e5ea932","translation":"这是机密。"}
+{"id":"sharedassets0.assets:2065:dialogueText","source_sha256":"cc21756e36f0e354419fc6ef085459ec28ed5e9c7c4042270673f3500ec6b854","translation":"<i>我就知道！</i><page>\n我查过了，知道你在 TGI 工作！<page>\n你是想看看能不能把我们的生意搅黄，对吧？"}
+{"id":"sharedassets0.assets:1964:dialogueText","source_sha256":"c361c73fc81847dc01d572fc372d7bfd1720c91d6797fdfa252f4510e2ef5bfa","translation":"什么？怎么搅！？<page>\n你们的条款明明说 TheraSci 不对任何妊娠负责，有什么问题？"}
+{"id":"sharedassets0.assets:9525:dialogueText","source_sha256":"a38e49cbf6792d583be925a44f71fb475ef3467c636769f0dac08a1f82ed3755","translation":"你<i>傻吗？</i><page><page>\n你没看到进隔间的时候会放广告？<page>\n怀孕的女人不会发情。<page>\n不发情就不会来用隔间。<page>\n不用隔间，TheraSci 就没广告收入！"}
+{"id":"sharedassets0.assets:1886:dialogueText","source_sha256":"987d10f1711d64eef42ba30d7d9317f127a31852bfe9f7380e00b13a0352e0da","translation":"哦，我真服了……<page>\n到头来又是钱，对吧？<page>\n我在帮忙解决人口危机，你应该高兴才对吧？<page>\n让这个世界延续下去，总比利润率重要吧。"}
+{"id":"sharedassets0.assets:2012:dialogueText","source_sha256":"034e3ca0197acca83b245baaa2a9fe685599806a48705433c56926683f241c90","translation":"<ov=shocked>！！！<page>\n这、这……<page>\n<ov=none>可恶……"}
+{"id":"sharedassets0.assets:8465:dialogueText","source_sha256":"4b3ce2576f86b9590a4190cf7e31325438041ef40b662a007d8f112e2cf77394","translation":"我说得对，不是吗？"}
+{"id":"sharedassets0.assets:3766:choices[0].choiceText","source_sha256":"728e84d69f56819fc62ec3326100e0a0e855431acf163972508f7c01c4233754","translation":"答应停用"}
+{"id":"sharedassets0.assets:3766:choices[1].choiceText","source_sha256":"e79c0f624ad1890df92385c61cf99eaa5a48ee93df7f6612eaff8cb80adeec3b","translation":"反驳她"}
+{"id":"sharedassets0.assets:3766:dialogueText","source_sha256":"199b30a064488ec6cd58cb3852a963d9346092cc63f47c73632445e850937a79","translation":"你说得对……<page>\n可我还是得挨骂。<page>\n我<i>不能</i>因为没「管好」这个隔间就被炒了。<page>\n所以你能不能别再用了？"}
+{"id":"sharedassets0.assets:9699:dialogueText","source_sha256":"b4d6f83d7a6db90065c0f79ddd39c7e3dc3f10b3684e352056db877ec16b3f8b","translation":"可以，可是……<page>\n你真要站在钱那边？"}
+{"id":"sharedassets0.assets:5207:dialogueText","source_sha256":"d3c37dfd4bb6fddf66dffebd0322a1096fdccba84be415b56683607197ce8c1b","translation":"不行。为了以后好，我可不会为了公司一句话就低头。"}
+{"id":"sharedassets0.assets:8864:dialogueText","source_sha256":"b541726eb325cc66d8fb6955a282606164b26d5dbb2a8ab8f317fbe3ae366129","translation":"*<i>唉</i>*……不会。<page>\n就是……能不能尽量少用几次？"}
+{"id":"sharedassets0.assets:7694:dialogueText","source_sha256":"9ddb62c79a41de3be59bc402c4d67c32f47a98a494fff80ebb87daa2c90b4d04","translation":"我可不保证。"}
+{"id":"sharedassets0.assets:3615:dialogueText","source_sha256":"e99407569fabac1cc8e69ed0038a6b561300e6ffb50af043cf747749bfcf21b6","translation":"*<i>唉</i>*……<page>\n就是……能不能尽量少用几次？"}
+{"id":"sharedassets0.assets:6810:dialogueText","source_sha256":"ccab2598bccc418b65814d7f17ea8b8ddc84973c4f7aa6d34220bf0cfef6ca9c","translation":"<hide=francine>你走开了，留她自己在心里挣扎。"}
+{"id":"sharedassets0.assets:3009:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"关于隔间"}
+{"id":"sharedassets0.assets:3009:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"关于弗朗辛"}
+{"id":"sharedassets0.assets:3009:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"没事了"}
+{"id":"sharedassets0.assets:3009:dialogueText","source_sha256":"1f830cf45b132a886384a8b358a14a20e2de07687aa2acc0f17357927ebbfd41","translation":"啧……又是你。<page>\n你想干什么？"}
+{"id":"sharedassets0.assets:7763:dialogueText","source_sha256":"3583692e42e9fc2246967daa20ed3c02343e0f228b1ffbc5d3b264e142ef3a84","translation":"随便……"}
+{"id":"sharedassets0.assets:8935:dialogueText","source_sha256":"1c8d251739116e0a021c52fddbb8ce8d9d23812356ec2de3b1fe4b2a8e44892b","translation":"……我不想跟你谈这个。<page>\n祝您今天愉快。"}
+{"id":"sharedassets0.assets:10616:dialogueText","source_sha256":"84e332583d04f67620ba75bcb6ba5c5642ba7f44dbfce438e3d24ddc3716884e","translation":"<hide=francine>她转过身去，不再理你。"}
+{"id":"sharedassets0.assets:3382:dialogueText","source_sha256":"774556a1392096389803097a975ffcaa7dda48ebbd3ae4b8183bf3787e56cc03","translation":"你把写字板还给她，她冲你翻了个白眼。"}
+{"id":"sharedassets0.assets:7195:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"关于隔间"}
+{"id":"sharedassets0.assets:7195:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"关于弗朗辛"}
+{"id":"sharedassets0.assets:7195:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"没事了"}
+{"id":"sharedassets0.assets:7195:dialogueText","source_sha256":"76c9486182d546633de70023001a175e2e07a70d18ef700207be23e437d43b8f","translation":"<ov=none><emotion=talking>哦……您好，(you)。<page>\n有什么可以为您效劳的吗？"}

@@ -1,0 +1,20 @@
+{"id":"sharedassets0.assets:3785:dialogueText","source_sha256":"439edc67dc61cd84b9eb8d3574904f1eac2f6ff8f94597e7a69e37ee63500ee5","translation":"<show=gigi>Nem tudom, pontosan mi kell hozzá, de gondoltam, ennyi bőven elég lesz."}
+{"id":"sharedassets0.assets:8243:dialogueText","source_sha256":"12e5adee9022b009854df17b08ee198035dff550bdfccfb84b10dfbfd8f76cdd","translation":"Ennek elégnek kell lennie. Köszi!"}
+{"id":"sharedassets0.assets:3526:dialogueText","source_sha256":"95835c80b2e67019b420e9b78a77e3e9a21630b5e3472eb723ee138fb48d107c","translation":"Jól van, édesem. Csak kiálts, ha bármiben segítség kell. A másik szobában leszek."}
+{"id":"sharedassets0.assets:1815:dialogueText","source_sha256":"1414bc97f31b67f50fa353e3e3cc1978b3d3e0cd977d4ed6e2e6be2f069018a1","translation":"<hide=gigi>Magadra hagy a munkával."}
+{"id":"sharedassets0.assets:2732:choices[0].choiceText","source_sha256":"682d339cf6d2252a617aa271436a7eec6ed24fbae479ccc195e09a2e3ba2b48a","translation":"Vizsgáld meg a csap csövét"}
+{"id":"sharedassets0.assets:2732:choices[1].choiceText","source_sha256":"ea93d6a262ecb87a9fa4d09edbd7654c046597936a8e235fc3949eb01775ff99","translation":"Szerszámok"}
+{"id":"sharedassets0.assets:2732:dialogueText","source_sha256":"7a94a03d67f81cc790adacd653d4289f899bf8c3a0f97007cc623e666644b741","translation":"Mit teszel most?"}
+{"id":"sharedassets0.assets:7460:dialogueText","source_sha256":"281787ca93e064ad380355bd4a92730b90b7a7555c0f882cbbadf7df4e18a51d","translation":"Észreveszed, hogy nincs teflonszalag a meneten.<page>\nValószínűleg emiatt szivárog."}
+{"id":"sharedassets0.assets:6392:dialogueText","source_sha256":"a413a0b6097c2496c2b0355daafee7acf5867e0b11ff822eb8c91f2e78a269da","translation":"A menet körül teflonszalag van. Ennek meg kell akadályoznia a szivárgást."}
+{"id":"sharedassets0.assets:10757:dialogueText","source_sha256":"b9166d0d337d61156a32863f6b9d7eb1e7c22545f847d6d3b9ccffc9a0bb6202","translation":"Felveszed a kesztyűt."}
+{"id":"sharedassets0.assets:5322:dialogueText","source_sha256":"717f7e7fdea8c27792fafd3fcb5e6b9867537dec99cb7e024e25af7b9be586a3","translation":"Leveszed a kesztyűt."}
+{"id":"sharedassets0.assets:8006:dialogueText","source_sha256":"a42e4d0a5564819c333e2f318c5c3a8650aba0dd5594ac012cbdcd3a4a795855","translation":"Előbb talán fel kellene vennem a kesztyűt."}
+{"id":"sharedassets0.assets:7662:dialogueText","source_sha256":"5ca4555901d91e31108aaee1d1290d0567406a8eddf1d3bf0aae1d56d3b1f004","translation":"Felveszed a teflonszalagot."}
+{"id":"sharedassets0.assets:3589:dialogueText","source_sha256":"54688c52bba1eedb5cf9b22563ea369e26ef0143872c3fdb95fefa3d240e3910","translation":"Felveszed a kalapácsot."}
+{"id":"sharedassets0.assets:1946:dialogueText","source_sha256":"739599ab23049e5acf7369b268202f99364e6e3cf5e46361a8320ee3a2ce10ac","translation":"Felveszed a csavarkulcsot."}
+{"id":"sharedassets0.assets:4619:choices[0].choiceText","source_sha256":"525d221cbf57778dbcbc70c309631c63f8b773e1b68c501ee6c8bbe3dff92dcc","translation":"Használd a szerszámokat"}
+{"id":"sharedassets0.assets:4619:choices[1].choiceText","source_sha256":"ea93d6a262ecb87a9fa4d09edbd7654c046597936a8e235fc3949eb01775ff99","translation":"Szerszámok"}
+{"id":"sharedassets0.assets:4619:choices[2].choiceText","source_sha256":"76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769","translation":"Vissza"}
+{"id":"sharedassets0.assets:4619:dialogueText","source_sha256":"6a629fe795ac84d70f09c08acf95ffcc1005f3ea2c0c224efe00ed56100c9cb2","translation":"Mi legyen most?"}
+{"id":"sharedassets0.assets:3514:dialogueText","source_sha256":"de2aa2c226ac06cebe0d009366245fa5e52ae350a4bd488926100b6152ebf467","translation":"Leteszed a csavarkulcsot."}

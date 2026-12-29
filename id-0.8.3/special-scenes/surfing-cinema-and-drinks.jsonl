@@ -1,0 +1,35 @@
+{"id":"sharedassets0.assets:1238:dialogueText","source_sha256":"3c418889218a9098a6be2079213758054db4f9ad43697bf8ce998ed1aaeccc6c","translation":"Mau ke mana?"}
+{"id":"sharedassets0.assets:1238:choices[0].choiceText","source_sha256":"5d34bf62178146a5d3b06e230018a25e72fd6983425d19d5d0b66e1a95eef279","translation":"Tanjung Cooper (Mudah)"}
+{"id":"sharedassets0.assets:1238:choices[1].choiceText","source_sha256":"b7ab818c316c1857c9fe86bf42e5092e472abc13b29cdf5dff7d4be4da337022","translation":"Pantai Fiesta (Normal)"}
+{"id":"sharedassets0.assets:1238:choices[2].choiceText","source_sha256":"6302b7730794825a7b372bf4250ecc74f3be8cd01a538a8e83c26e5f6dfd013a","translation":"Teluk Patah Hati (Sulit)"}
+{"id":"sharedassets0.assets:9804:dialogueText","source_sha256":"e096ed5b85620c9769b1c3f182ed98c4b616bfea61ac5aefd96a14b2c2481145","translation":"Mau nonton apa?"}
+{"id":"sharedassets0.assets:9804:choices[0].choiceText","source_sha256":"afbbe181fbc06bf6f5bf6a03d0a68aa130951cdbe8133e42fc522806626301c9","translation":"Liminus (Horor)"}
+{"id":"sharedassets0.assets:9804:choices[1].choiceText","source_sha256":"10e04fd56fee1091ba8d56d2ef5d6995c429115f76618bbda1be021bac6aa24a","translation":"Hati Membara (Romansa)"}
+{"id":"sharedassets0.assets:9804:choices[2].choiceText","source_sha256":"e527d55b55c4e98a6d6f1088f1d9bcc3ff4aa1b5867318afdfc8c607dd483d65","translation":"Stapler! (Komedi)"}
+{"id":"sharedassets0.assets:3545:dialogueText","source_sha256":"7738bfd81a3ba26f6f73cafa8cc1b8998cd3a817b18edb104156758a4f09eb31","translation":"Coba yang seram, deh. Dua tiket Liminus, ya."}
+{"id":"sharedassets0.assets:4565:dialogueText","source_sha256":"91547dcb6de43e7b1629a8c0ae7787496fd50b302dd888346634740045888b63","translation":"Hmm, mungkin yang romantis... Dua tiket Hati Membara."}
+{"id":"sharedassets0.assets:4328:dialogueText","source_sha256":"f47ad1335e86c30de4cd602bc06537a77cd8bb143a500bd6e1f9c1e63669fefc","translation":"Stapler...? Itu acara lawak tunggalnya Bob Neider, kan? Dua tiket buat yang itu."}
+{"id":"sharedassets0.assets:2810:dialogueText","source_sha256":"ef5bab6aaff224474416371031f97c7fd6cdca65cbe10c65be085d75f1876d15","translation":"Wah, asyik!<page>\nKalau begitu, aku pesan... anu..."}
+{"id":"sharedassets0.assets:2810:choices[0].choiceText","source_sha256":"6a05c2847b9a5bf7e39415b0827cdbc7314a0cfa2add6b521cb1261eab3312cf","translation":"Shirley Temple"}
+{"id":"sharedassets0.assets:2810:choices[1].choiceText","source_sha256":"9077c0eac77fa2e64f5d86f46e82a5637712880784f11e5223dca9c1ab31e3ea","translation":"Scotch dengan Es"}
+{"id":"sharedassets0.assets:2810:choices[2].choiceText","source_sha256":"5c58e90e151a654fd00c55a536480603c20502571d44cef53a4a4ff76fbb67de","translation":"White Russian"}
+{"id":"sharedassets0.assets:7895:dialogueText","source_sha256":"36b7d3df2effc432f7f8e9dcfa026364c0498942ed5ebcf87f762628026973da","translation":"Shirley Temple!"}
+{"id":"sharedassets0.assets:8322:dialogueText","source_sha256":"01373640b91b49ec246f4b93f5f1e84dd54f2fe62a61639f4c3475a00e7b999a","translation":"Scotch dengan Es!"}
+{"id":"sharedassets0.assets:9298:dialogueText","source_sha256":"167be7ca77c82e8aee0715e4f91423dec02dd3e49113b7c44c95f62aad833767","translation":"White Russian!"}
+{"id":"sharedassets0.assets:1322:dialogueText","source_sha256":"f76a703d4b26e79e4e04020a003873d1788136608ee03ec5d5bf9fcbfc525bed","translation":"Yah, aku tinggal di tanjung ini, jadi anggap saja kamu baru nyelonong ke kamarku...<page>\n...atau ke lemari pakaianku, sih.<page>\nKamu nggak kenal banyak cewek ikan, ya?"}
+{"id":"sharedassets0.assets:2966:dialogueText","source_sha256":"76d2318a065ba6a0dea0de440a6167f0053afad97e7b2cdcb8f9b420a2e754b4","translation":"Okeee...<page>\nMau camilan?"}
+{"id":"sharedassets0.assets:2966:choices[0].choiceText","source_sha256":"adef320c40d0c9efbeb1f8cc2fd0e0bdc2b16be6ef583c50bdd81010d0b700a4","translation":"Permen Kenyal"}
+{"id":"sharedassets0.assets:2966:choices[1].choiceText","source_sha256":"c1313a7f31dc4bdfefc01c13a2a17514914b37bd9dccbc673d34b85d0b705d11","translation":"Butiran Cokelat"}
+{"id":"sharedassets0.assets:2966:choices[2].choiceText","source_sha256":"951e689364c979cc3aa17e6b0022ce6e4d0e3200d1c22dd68492c172241e0623","translation":"Popcorn"}
+{"id":"sharedassets0.assets:9469:dialogueText","source_sha256":"f2563734615555595b432538bae93a374ca81539b7f97d50c7133df408c0398c","translation":"Saat pasang lautnya pas, kamu bisa menyelinap melewati bebatuan menuju tanjung tersembunyi di ujung pantai."}
+{"id":"sharedassets0.assets:9596:dialogueText","source_sha256":"4010c34b1e43536837967815d19b9153af3394ea780fbc74ddf2e48086041be6","translation":"Siap!"}
+{"id":"sharedassets0.assets:2623:label","source_sha256":"4f646b9c50e71c307b4e88ac05fb5137757219c3f1f663e123cf60997c2cd6c2","translation":"Tanjung"}
+{"id":"sharedassets0.assets:3059:label","source_sha256":"babbf29cf81580f1b5bb4684ddeef22302feaed8bad499da7173929c418ecd0d","translation":"Pantai Fiesta"}
+{"id":"sharedassets0.assets:6333:label","source_sha256":"8f8548a8c6415fb1ff03f9b75ed5b184f29a134522d7220b6440e3a228bdae8f","translation":"Berselancar"}
+{"id":"sharedassets0.assets:6779:label","source_sha256":"4eb5eab8e211687f479b19b0d46062e1088b36065ac6dbaccae2425cc69a4d04","translation":"Pantai Fiesta (Tutup)"}
+{"id":"sharedassets0.assets:10576:label","source_sha256":"423c1b223848629e8deb6149f513274e8986eac8b480cff8119e56a00ba2a8a9","translation":"Bioskop Cosmos"}
+{"id":"sharedassets0.assets:6116:displayName","source_sha256":"423c1b223848629e8deb6149f513274e8986eac8b480cff8119e56a00ba2a8a9","translation":"Bioskop Cosmos"}
+{"id":"sharedassets0.assets:6126:displayName","source_sha256":"babbf29cf81580f1b5bb4684ddeef22302feaed8bad499da7173929c418ecd0d","translation":"Pantai Fiesta"}
+{"id":"sharedassets0.assets:6128:displayName","source_sha256":"4f646b9c50e71c307b4e88ac05fb5137757219c3f1f663e123cf60997c2cd6c2","translation":"Tanjung"}
+{"id":"sharedassets0.assets:6139:displayName","source_sha256":"3a45db6e862fa866da163d1e9a71693ff9ae74cb24982a4f271dc7bf2c0f8e22","translation":"Bioskop Cosmos - Jalan ke-68"}
+{"id":"sharedassets0.assets:6140:displayName","source_sha256":"ae043498212d933cc8b7d7df98c2870fa1cbd903b116b3f7e12e28a46b2f5384","translation":"Jalan Dogan"}

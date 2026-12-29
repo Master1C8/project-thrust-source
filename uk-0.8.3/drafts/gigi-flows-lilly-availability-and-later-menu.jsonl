@@ -1,0 +1,18 @@
+{"id": "sharedassets0.assets:9653:dialogueText", "source_sha256": "ef0a7c7808a5fe06cbc8c1fbe50ec75a06881336a0ffc576fc759eea091cc710", "translation": "Вибач, любий, її зараз немає.<page>\nМоже, на заняттях, а може, пішла по магазинах. Останнім часом я вже й не згадаю, що в неї коли."}
+{"id": "sharedassets0.assets:8291:dialogueText", "source_sha256": "6805b3363a99009bb5a66c37f46b5ec542a32439fc9faf8293954ec47dbe5042", "translation": "Може, тобі ще щось потрібно, любий?"}
+{"id": "sharedassets0.assets:8291:choices[0].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:8291:choices[1].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:9316:dialogueText", "source_sha256": "412ff67fee5ead8251224da5b0dd9c2b4c44ed50911650d87570795c5c0e27f8", "translation": "Та ні, поки нічого. Все одно дякую."}
+{"id": "sharedassets0.assets:7384:dialogueText", "source_sha256": "51a6da5513563180381f77a822bef9ed32eefdbb0096b27144bfcde9b4c1ea2a", "translation": "Ну й добре. Заходь, якщо знадобиться щось."}
+{"id": "sharedassets0.assets:1148:dialogueText", "source_sha256": "a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84", "translation": "О?"}
+{"id": "sharedassets0.assets:2009:dialogueText", "source_sha256": "8299a691427636988798d9041dab7262634b8af38a7599afe5d8b418419cd53d", "translation": "О, так, вона вдома!<page>\nХвильку, любий, зараз покличу."}
+{"id": "sharedassets0.assets:9903:dialogueText", "source_sha256": "decffdad4975cf3adad93cd4f25ef9f6e24b3536210b1e16059f5dbe67957073", "translation": "<hide=gigi>Джіджі зникає у квартирі шукати Ліллі.<page>\n<show=lilly><emotion=annoyed,lilly>Ліллі підходить до дверей і, схоже, сердиться, що її зараз потурбували."}
+{"id": "sharedassets0.assets:8483:dialogueText", "source_sha256": "0ef0e1ac81ea7f29cd19670a40ae93b05da78624316bbad4556fa57e29e0f1ce", "translation": "(you)..."}
+{"id": "sharedassets0.assets:3744:dialogueText", "source_sha256": "3e17dbf90bd4ae6beacf2beb43dbec4bed66870bf0c2feebdda2a40eae3d5be4", "translation": "Чого хочеш?"}
+{"id": "sharedassets0.assets:3744:choices[0].choiceText", "source_sha256": "ce786ad1e3f5dbed710a6bf4f6d65f09f1eedf2cce13ed8b6ede06bbb49a15ee", "translation": "Просто привітатися"}
+{"id": "sharedassets0.assets:3744:choices[1].choiceText", "source_sha256": "3963c921166af8118df5fbd04487520ca0ea205f3d344671a9c43c2ba3da2288", "translation": "Спитати, чи Джіджі вдома"}
+{"id": "sharedassets0.assets:3744:choices[2].choiceText", "source_sha256": "f127e0c0b45a4c42e1cfc5812cf889b75080d9e6c5add86e0a43b8cea37b9c67", "translation": "Розпитати про Ліллі"}
+{"id": "sharedassets0.assets:3744:choices[3].choiceText", "source_sha256": "a10ae0dc93c5c8547a6a4aeed964c74fc0972d870fa42a9bc254c10603612d69", "translation": "Спитати про модельну роботу"}
+{"id": "sharedassets0.assets:3744:choices[4].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "Подарувати квіти"}
+{"id": "sharedassets0.assets:3744:choices[5].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "Подарувати свічки"}
+{"id": "sharedassets0.assets:3744:choices[6].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "Подарувати печиво"}

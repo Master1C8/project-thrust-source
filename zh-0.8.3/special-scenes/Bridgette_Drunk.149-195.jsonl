@@ -1,0 +1,51 @@
+{"id":"sharedassets0.assets:7056:dialogueText","source_sha256":"3d397d669210a7afaa62a4c2fdf4d87df3a8ebbade607243f86af49aca684a23","translation":"你看见布里奇特正坐着，神情有些哀伤。"}
+{"id":"sharedassets0.assets:2183:dialogueText","source_sha256":"d3afcfc975317672170b5734aea13bfb3188bf0cf48af9879f9e87d5e26db0d1","translation":"布里奇？<page>\n怎么了？"}
+{"id":"sharedassets0.assets:5354:dialogueText","source_sha256":"6cd8ae54d6bf65712ee579b1d826184dadf84e257f5c12e266b4997d770464fc","translation":"<music=despairandtriumph>我还以为自己会好受一点……"}
+{"id":"sharedassets0.assets:4947:dialogueText","source_sha256":"41b51b6b2318d4c2c38b21cca3aaf3a2a9897131f3eb38bd7c80bb4b01bde0d2","translation":"啊？<page>\n你……难道你其实不喜欢刚才那样？"}
+{"id":"sharedassets0.assets:1793:dialogueText","source_sha256":"4e5c4c2fc44687c862092ab182d1fe59cb658a65a90b37db071d89598a214354","translation":"我喜欢……只是……<page>\n你说愿意留下的时候，我高兴极了。<page>\n心都快炸开了！<page>\n可……我还是难受得要死。"}
+{"id":"sharedassets0.assets:9588:dialogueText","source_sha256":"910f2a34ed3ef2de3c363ad0243f7fbf950b0632bd0291879fb9d333c2efe2ea","translation":"我……我不明白——<autoadvance>"}
+{"id":"sharedassets0.assets:10583:dialogueText","source_sha256":"6d20f7d5dc929bf507fa2f56cd471ed5683f932d6ad7bba04e556990b2cf4022","translation":"我把什么都搞砸了，(you)。<page>\n血清、喝酒，现在又是这件事。<page>\n……我想，我心里大概还觉得……只要能让你开心，自己就不会那么难受了吧？"}
+{"id":"sharedassets0.assets:10156:dialogueText","source_sha256":"71ee4dfd881090611e763d58056e347f1e5e2a30877e84acaac6e949cf27643c","translation":"布里奇，那些……都没什么，我又不是你的员工，这又不是——<autoadvance>"}
+{"id":"sharedassets0.assets:6243:dialogueText","source_sha256":"730eb2c391f35d81e22d819ce87232dd1050299949ad144234ea1ba223cb7dfd","translation":"(you)，操。对不起。事情比那更严重。<page>\n我一心爱你……<i>想要</i>你，想得脑子都不清醒了。<page>\n你的确已经不是员工了。<page>\n可你接触过血清，现在<i>确实是</i>受试者。<page>\n这事比老板睡员工还严重……(you)，我们可能连<i>经费</i>都保不住。<page>\n(You)，我全搞砸了。我开口留你过夜，把<i>所有人</i>的饭碗都搭上了。<page>\n我他妈怎么什么都能搞砸！"}
+{"id":"sharedassets0.assets:8898:dialogueText","source_sha256":"01a7baf8c456ac4ea484b87dec6503a02cbbe74aa9d020f5f697106cf7bb0efa","translation":"哎，先别着急，我们只要……把这事瞒下来就行。<page>\n……你<i>才不</>是什么废物，好吗？<page>\n你已经尽力了。"}
+{"id":"sharedassets0.assets:4036:dialogueText","source_sha256":"0a1b39ed6b7dd5d5ae80fd2a367a56c348c7ff7d8a321098d0b15d2ee1b8b98e","translation":"怎么……你是可怜我才跟我上床的？"}
+{"id":"sharedassets0.assets:10001:dialogueText","source_sha256":"e1baef1cd42ebf621d4a461978201fd546bb4a31fd1a74febf70614d509861d4","translation":"不是……天哪，当然不是。我想跟你做，也希望你想要我。<page>\n可偏偏是你，我就又把事情搞砸了。"}
+{"id":"sharedassets0.assets:6163:choices[0].choiceText","source_sha256":"84990b2e38564bac650d8a4fc6559ef5046e0c685bcd9a2266d2fd37b8256e20","translation":"想办法"}
+{"id":"sharedassets0.assets:6163:choices[1].choiceText","source_sha256":"ffb7db95a46190c03aee529b552a843366057b38e2486c085eaa9fdf73e166dc","translation":"安慰她"}
+{"id":"sharedassets0.assets:6163:dialogueText","source_sha256":"9feefcffdd38c4a4a5de4f0e144fbce88e58f9af9890df3d6d85f7abbc46d65a","translation":"我尽力了也没用。<page>\n我就是忍不住把事情搞得一团糟！"}
+{"id":"sharedassets0.assets:6653:dialogueText","source_sha256":"a29842aa80f0a5878b6729cfcddc2a5b82c3af5ce9fdcc39f371e40c372558c6","translation":"布里奇……别这样折磨自己。<page>\n我看得出来，你、萨米、梅尔……还有艾玛…… <page>\n局面再糟，你们也一路撑了下来。<page>\n我们遇事都指望你撑腰、拿主意……指望你<i>带着大家往前走</i>。<page>\n这<i>哪有</i>那么容易。<page>\n……扛了这么多，你已经很了不起了。"}
+{"id":"sharedassets0.assets:8907:dialogueText","source_sha256":"fce556400d3739081d015947f7bd4b98c6c3a019eceed26c336e77a8a4a22a86","translation":"总能想出办法的…… <page>\n我们可以把这事保密，你知道的。"}
+{"id":"sharedassets0.assets:2570:choices[0].choiceText","source_sha256":"e3f3006f95739697b125125922ea323f392e7db482bdba94993c148d750f8c93","translation":"一起担责"}
+{"id":"sharedassets0.assets:2570:choices[1].choiceText","source_sha256":"ffb7db95a46190c03aee529b552a843366057b38e2486c085eaa9fdf73e166dc","translation":"安慰她"}
+{"id":"sharedassets0.assets:2570:dialogueText","source_sha256":"3667e588489048ac57d783ab70d2e2d64bb80a0a0675766360c06c7cb1afb2f6","translation":"能瞒多久……？<page>\n警察天天在你家和 TGI 附近转悠。<page>\n你觉得今晚你没回家，会没人注意到吗？<page>\n面对现实吧，我们完蛋了。<page>\n……全是我的错……"}
+{"id":"sharedassets0.assets:10813:dialogueText","source_sha256":"dd467eca9cbb3b31a84e54bb2ead782bd623ce5fcb58e6135147540f402b720c","translation":"嘿，这事我也有份。<page>\n我本来可以拒绝参与计划。<page>\n也可以撒手不管。"}
+{"id":"sharedassets0.assets:10283:dialogueText","source_sha256":"b74a9019c26bc67f25c22d80690f794d1ab82b6bc6c286a15992160ecf0b42ec","translation":"(you)，让我们保持工作关系是<i>我</i>的责任。<page>\n先是作为你的上司，后来又是作为项目的负责人。"}
+{"id":"sharedassets0.assets:1449:dialogueText","source_sha256":"a2433bdaaff8f971d49019586815ad7cc1afd7f36386dbaa1f081d40eeac79a2","translation":"我只是……不想什么事都这么复杂了！<page>\n妈的！我天天躲进酒瓶里，这是我唯一知道的应付办法。<page>\n总有一天我会喝出事的……今天就差点出事了。<page>\n事情就不能……简单点吗？我就不能<i>有一次</i>别把一切搞砸吗？"}
+{"id":"sharedassets0.assets:8375:dialogueText","source_sha256":"6dbde8bcc68990541487560691f3e180094c2fab32da7de0807bb366fe125983","translation":"你把手覆在她手上，她转过头来。"}
+{"id":"sharedassets0.assets:2298:dialogueText","source_sha256":"bc412a98f4287506b044ec7566f88b4a20b3afc47432572be5ab89a2dc1dc9a7","translation":"谁都会搞砸，而且还经常搞砸，布里奇。<page>\n谁也不可能十全十美……<page>\n……但你摔跤的时候，我可以扶你一把……<page>\n……我跌倒的时候，你也可以扶我。<page>\n还有 TGI 的其他人，大家都可以互相扶持。<page>\n也许……只要我们还在一起，就算所有事都搞砸了也没关系。"}
+{"id":"sharedassets0.assets:6921:dialogueText","source_sha256":"32b5e54afae1216eccb2d710d0f1da7cf0a121b071b521bf7730c99c2f3ed831","translation":"她的神情柔和下来，眼泪顺着脸颊往下流。<page>\n她紧紧抱住你。"}
+{"id":"sharedassets0.assets:3491:dialogueText","source_sha256":"64ecd92ce17ae49def942f7071d8a3688d0f591ee39a0512a183b23bf92c1ea5","translation":"嘘……没事的。<page>\n先睡吧。<page>\n我们会想出办法的。"}
+{"id":"sharedassets0.assets:3508:dialogueText","source_sha256":"7a1ea91fa41c18bff4e99988c22236d162e62554e4b4f2affa9be9781b8092dd","translation":"<ov=none>哦，(you)，对不起……我最近觉得太孤单了，一时就……"}
+{"id":"sharedassets0.assets:9661:dialogueText","source_sha256":"89175e4011bbf91ce65aeb4354f3d17511b3d639d61d494a266feba763caf0bc","translation":"<music=none>她点点头，又在你身边躺下来。<page>\n你们相拥而眠，很快又睡着了。"}
+{"id":"sharedassets0.assets:2454:dialogueText","source_sha256":"cb2f02fbcabc9ed944b50f1b2cc2be9ca59da22cebafe5d5a7bc51edec224e78","translation":"<call=NextDay><music=LateNightRadio>第二天早上，你们醒来，各自收拾妥当。<page>\n你们商量好暂且低调行事。要是有人问起，就说你把布里奇特从酒吧送回家之后，留下来帮她赶工作。<page>\n她唯一不乐意的是得换乘好几趟公交，折腾上几个小时，才能去卡姆酒馆取车。"}
+{"id":"sharedassets0.assets:6773:dialogueText","source_sha256":"f8d114839e8f5403834d7809e4047626a8478dd246df412b78a625c1d1bbfde9","translation":"我先走了，十点前还有几件事要处理。<page>\n你想待在这儿也行，不过最好还是赶紧开溜。"}
+{"id":"sharedassets0.assets:4038:dialogueText","source_sha256":"bc5acf953a3a95ea7cb791fa33ec7afc9f2e5b1bce7b7e5ebfdfa32f2511d2a5","translation":"<hide=bridgette>她冲你眨眨眼，留下一把备用钥匙，出了门。"}
+{"id":"sharedassets0.assets:10187:dialogueText","source_sha256":"8b36fa9e3419f7d73bb544a880a78f4cc3b74cbf4606d09f0f7a77dea2a0b7e2","translation":"哦，太好了，又来这一出……"}
+{"id":"sharedassets0.assets:966:dialogueText","source_sha256":"d458af87eb0ec382a3f6b636dfa56a62bb17f497dc5011493852e26a31401290","translation":"这事我能交给你吗？"}
+{"id":"sharedassets0.assets:8499:dialogueText","source_sha256":"34253874166afbd7e08ce2372abe284be37b3961c8116ee5b8e4452488c6d0fb","translation":"当、当然能！"}
+{"id":"sharedassets0.assets:3981:dialogueText","source_sha256":"06ccd1c9c20836737e763890e9113e9bd50cf596799b41e470069e0fdc0864e0","translation":"她懒洋洋地指了指停车场。\n"}
+{"id":"sharedassets0.assets:7616:dialogueText","source_sha256":"eabc0c6f366b45003d70cf7867fee13ed5cb1b6ae4b0bbde9055c8ef8b6e5b4c","translation":"你找到她的车，扶她坐进去，再坐到驾驶座上。\n"}
+{"id":"sharedassets0.assets:2814:dialogueText","source_sha256":"55ab3e0cf33eddf62c7b5c080c2ec0dda096b959b745401262ac9b9781021f51","translation":"<music=latenightradio>你把车开到她的小区，扶她上楼回了公寓。 "}
+{"id":"sharedassets0.assets:10169:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"好"}
+{"id":"sharedassets0.assets:10169:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"不了"}
+{"id":"sharedassets0.assets:10169:dialogueText","source_sha256":"3d99dd64c73b3b438ff7723b4494b1f32dfd1faa712be1699f71d1465e564acc","translation":"你，呃……想留下来过夜吗？"}
+{"id":"sharedassets0.assets:3400:dialogueText","source_sha256":"3b3f7ec412b4bb3d0216a7799b605d0f64d8ab5ebdf6f0b6e5d119777e5aa85a","translation":"今天不行，不过谢谢你邀请我。 "}
+{"id":"sharedassets0.assets:10747:dialogueText","source_sha256":"6e78abe1d3df631922cd8080ff512fa0532c690d0c52e373da033ff50b4caa75","translation":"要是还能再快活一会儿，那当然好啊。"}
+{"id":"sharedassets0.assets:1133:dialogueText","source_sha256":"d4a186d0f96a9da70dc5635d6526d5e1b35c7b97ba69989710d0c8e68b941c2f","translation":"嗯……好吧，猛男，可别以后就不来了。"}
+{"id":"sharedassets0.assets:1721:dialogueText","source_sha256":"e4786e39def2029e691ae6ce85860c199682fd546452f91b1e18ea97cf07384f","translation":"嘿，不会的。"}
+{"id":"sharedassets0.assets:2754:dialogueText","source_sha256":"8fb9faa84138a06600953face64a7855fc4684ce381773f2618e78dd7807cf6e","translation":"我正式命令你好好享受，哈哈。"}
+{"id":"sharedassets0.assets:9741:dialogueText","source_sha256":"2b281f6fdb69fe7825249510e761b5790b7581a28b623f461c05e40640854bb7","translation":"她咯咯一笑，开始做准备。"}
+{"id":"sharedassets0.assets:2630:dialogueText","source_sha256":"9bd0ef206c4e769ab8515f3260c7a93aa0b712a0285875638c73cca7cd525bce","translation":"嘿，天哪……"}
+{"id":"sharedassets0.assets:2114:dialogueText","source_sha256":"934eb74fe29e0f60df6924841e28c864adc831460c4c2fd8b0db79610a39347d","translation":"过了一会儿，你渐渐睡去。"}
+{"id":"sharedassets0.assets:9823:dialogueText","source_sha256":"a95a7231ec0d451ee113d75254afa57439f11490e768b30b406bac8d3a937624","translation":"<call=NextDay><music=LateNightRadio>第二天早上，你们醒来，各自收拾妥当。<page>"}
+{"id":"sharedassets0.assets:8753:dialogueText","source_sha256":"89cc7bf507d1d256c343993cf49f2a6c6315a68bcfa42202726e590087273361","translation":"<motion=none><advancetime=2>路上堵得厉害，但还过得去。几个小时后，你们就到了她家。"}

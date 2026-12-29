@@ -1,0 +1,53 @@
+{"id":"sharedassets0.assets:8656:dialogueText","source_sha256":"8c9ebf548447455929960d9092a4ea0ef5146e183efe106abdb395d0bf1b09ad","translation":"그냥 들러서 인사하려고요."}
+{"id":"sharedassets0.assets:6510:dialogueText","source_sha256":"85e50080f21b01851f511f81423d2bc2b6cc0a4d25e3a69e0811f83c137265bf","translation":"좋아요!<page>\n운동 좀 하고 싶을 때 말해요."}
+{"id":"sharedassets0.assets:10225:dialogueText","source_sha256":"1527b4257797889bbefcf291e7dca9e3f563a30bacd7b93b741c0c6bc1ff2aec","translation":"그럴게요!"}
+{"id":"sharedassets0.assets:1856:dialogueText","source_sha256":"0af7568efb24f3be9bd82178323580563902a7f8f410520f321a8dab7fbaa62b","translation":"당연하죠. 다음은 뭐예요?"}
+{"id":"sharedassets0.assets:1998:dialogueText","source_sha256":"5becc2de246b3ac8721421cc94bad8094e4d97fd1ff7d7880f802a86d1566212","translation":"뭐, 별로 없어요, 챔피언. 이제 그만큼 전력 질주가 된다면 거의 회복된 거예요.<page>\n<i>그런데에</i> 러닝머신을 계속 타고 싶다면 저는 좋아요.<page>\n그 뒤에 사우나에 갈 거라면 더 좋고요. "}
+{"id":"sharedassets0.assets:6325:choices[0].choiceText","source_sha256":"ccfac97974178b0ec606e4cb4143fc7d64f40a67c983920da6797d9352890e36","translation":"러닝머신 타기"}
+{"id":"sharedassets0.assets:6325:choices[1].choiceText","source_sha256":"d9a18356e150a9df11be4144ede0bfd2e5dcaeb360f9256fcece2d036a97f8fd","translation":"건너뛰기"}
+{"id":"sharedassets0.assets:6325:dialogueText","source_sha256":"c2e9749dfbc71782f8df2aceba00b22e8406d31aae6d62d607f8ebdebf2a751c","translation":"늘 하던 대로 유산소 운동하고, 그다음에 사우나에서 좀 놀까요?"}
+{"id":"sharedassets0.assets:10963:dialogueText","source_sha256":"5b244937218be13a7a35fba9ba1af67e723684fc186a4621f6393846621f3872","translation":"좋죠."}
+{"id":"sharedassets0.assets:2650:dialogueText","source_sha256":"df4dccb8222764cbabd7b46e37f7610a92d86e203e5e804a8eed9dc00e5f4457","translation":"두 사람은 러닝머신으로 가서 전력 질주 모드로 맞춘다."}
+{"id":"sharedassets0.assets:7614:dialogueText","source_sha256":"0bf8f2b8cb41707a9bd79b01f673b0a8ebb2a63ddb8011e30b1524e73d24410c","translation":"음… 바로 진짜 재미있는 쪽으로 가고 싶은데요."}
+{"id":"sharedassets0.assets:2120:dialogueText","source_sha256":"45f55096c40b20222200c18ac98030b88aaaff47b5ead440484743877eb1c61e","translation":"좋아요… 다음에는 유산소 운동은 건너뛰면 안 될까요?"}
+{"id":"sharedassets0.assets:8770:dialogueText","source_sha256":"b9b8f3628e19d829300b5361c98fa6d01680433a85d912c2e7e6b69a4e55aed2","translation":"으음, 좋아요. <i>다음에는요.</i>"}
+{"id":"sharedassets0.assets:2307:dialogueText","source_sha256":"7bbdfb6bd1473bd63a9b24871d44ecb49e93d33b5666ee6bd772b71db462c500","translation":"네, 네, 알았어요.<page>\n해 봐요!"}
+{"id":"sharedassets0.assets:9389:dialogueText","source_sha256":"80154ce665c9ffc633a462577bafc7316b285dddb89210c7cbf712057de0cabb","translation":"좋아요, 아주 잘하고 있으니 다음은 조깅이에요.<page>\n몸을 더 많이 써요. 빠르게 걷기보다 위아래로 더 많이 움직이니까 아프기 시작하면 바로 정지 버튼을 눌러요."}
+{"id":"sharedassets0.assets:11005:dialogueText","source_sha256":"1ac0359cdd906f504c0c15c59a4619df351be70124077c6911b1b7a963b37c30","translation":"네, 알겠어요. 해 봐요. "}
+{"id":"sharedassets0.assets:8644:dialogueText","source_sha256":"39ff64ef8fcab0a8001b67c6b24019c525159fd72628a731d6c45043758f9da7","translation":"둘이 러닝머신으로 가자 네리나가 조깅 설정을 입력한다."}
+{"id":"sharedassets0.assets:9777:dialogueText","source_sha256":"8e0252d70ecd46839aad49274e003441bcd1b3de094d7aa3a9b1878cfbfe0b21","translation":"다음은 빠르게 걷기예요!"}
+{"id":"sharedassets0.assets:2341:dialogueText","source_sha256":"c8df3bd76bfd3ee533dad98d90b7f7fc8d39d12487b6dabe740267f068e75f95","translation":"다음은 보통 속도로 걷기예요."}
+{"id":"sharedassets0.assets:7867:dialogueText","source_sha256":"db05ee7030469dcd0a35a5c125ec1b9ab9d3cc1301d540a2771a33437ee2e80a","translation":"음, 전에는 트랙을 천천히 걸었는데 요즘 동네 마라톤 팀이 그 공간을 차지하고 있어서요…<page>\n러닝머신으로 옮길 거예요."}
+{"id":"sharedassets0.assets:4197:dialogueText","source_sha256":"5da7ad5f1406731971907020c780f3c834a266c78a425a5fdd1044b9905c9cc7","translation":"네? 정말요?"}
+{"id":"sharedassets0.assets:3520:dialogueText","source_sha256":"84d7084f1e6d33c9c27c84f1183a98b7ba334f0789b595e7eaf121bca1f615ad","translation":"당연하죠. <page>\n의외로 열량을 많이 소모해요. 이걸 해내면 조깅이나 전력 질주처럼 더 빠른 단계로 넘어갈 수 있어요. <page>\n그리고 끝날 때쯤에는 사우나가 간절할 만큼 뻐근할걸요. 고생한 보람은 있을 거예요, 약속해요."}
+{"id":"sharedassets0.assets:4630:dialogueText","source_sha256":"55491cab02a62d409f3d324828395be5d0944449db64e6bec8a7e285625f233d","translation":"으음… 뭐, 알겠어요. "}
+{"id":"sharedassets0.assets:1126:dialogueText","source_sha256":"e05d15a078d0d97e83bc0eaa52d63278b0ffea884a0e2174ec1385d60f5fbebe","translation":"둘이 러닝머신으로 가자 네리나가 빠르게 걷기 설정을 입력한다."}
+{"id":"sharedassets0.assets:7987:dialogueText","source_sha256":"8fd5d5d85733005bef03f257e48ce7db68e617c494cb2f0a0657bd24d6bee5b7","translation":"진도를 꽤 천천히 나가는 것 같은데요."}
+{"id":"sharedassets0.assets:3371:dialogueText","source_sha256":"d437c7dfb301f6deb4f59c2ab8db17d7ab8a09ca68f9224980484f6a24c7e2b3","translation":"맞아요!<page>\n아직은 너무 무리하면 안 돼요. 한계를 넘을 수 있을 것 같은 기분이 든다고 해서 다치게 놔둘 순 없죠.<page>\n내 일은 몸이 나아지게 하는 거고, 그러려면 우선 회복 중인 근육을 망치지 않게 해야 해요."}
+{"id":"sharedassets0.assets:3840:choices[0].choiceText","source_sha256":"32a83b18619a1e52758769959d5fe86d5680085cc12df649b4d458c4d007c150","translation":"진지하게 항의하기"}
+{"id":"sharedassets0.assets:3840:choices[1].choiceText","source_sha256":"26fa7f3501baad1462317001daa7e7ce8789563884766aa8286a2c4dddbcd022","translation":"장난스럽게 항의하기"}
+{"id":"sharedassets0.assets:3840:choices[2].choiceText","source_sha256":"1b60bd728f8a4b93f5577e6ebf12d98be31d88398c01d454e14782cac97f82a6","translation":"즐기기"}
+{"id":"sharedassets0.assets:3840:dialogueText","source_sha256":"a31a0b3df6d3606c792720f03af67cfdc21610ae650abf35cda2a961d2431f47","translation":"네리나는 손을 가볍게 네 머리에 얹고 머리카락을 헝클어뜨린다. "}
+{"id":"sharedassets0.assets:10901:dialogueText","source_sha256":"b1389f49b1398b6e4ca9ed8a99944a3354674d02698c7be3ec3c672f40a32b9f","translation":"눈을 감고 미소를 짓는다. 네리나는 그걸 보고 계속한다. "}
+{"id":"sharedassets0.assets:8048:dialogueText","source_sha256":"7961e65d976ef3b155fe86bd71f2dee461fc2752a303cc0ff47f91b49d0548d8","translation":"아, <i>정말 </i>착하네에~!<page>\n가요, 챔피언."}
+{"id":"sharedassets0.assets:7746:dialogueText","source_sha256":"1ec45cea61cf2a67211f252ff9a9ad8350aa35e5967d4deb3bdfced7bc617738","translation":"둘이 러닝머신으로 가자 네리나가 보통 속도로 걷기 설정을 입력한다."}
+{"id":"sharedassets0.assets:10328:dialogueText","source_sha256":"1612884625286860320efd3adde50af8d4a77fd36814baef3a51ac6e174257e3","translation":"네리나가 작게 웃으며 손을 멈춘다. "}
+{"id":"sharedassets0.assets:1061:dialogueText","source_sha256":"47341136e71e004b217402e47f201443ab70a2bae8a142a049a3bcf78286c42e","translation":"아, 그만해요!"}
+{"id":"sharedassets0.assets:4591:dialogueText","source_sha256":"0c63052537701eafaed5657a9c31751e2b98e507dfa25fedede0e25d29c1a3ae","translation":"미안, 챔피언. 내가 인간 머리카락을 <i>너무너무</i> 좋아해서요.<page>\n만지면 감촉이 좋은데 그쪽 머리카락은 특히 좋네요!"}
+{"id":"sharedassets0.assets:4865:dialogueText","source_sha256":"a83888fcaaf2ef5fd70bd257f962c009cfabf4425d8dcb7e9f17e4698d3d8c09","translation":"아, 고마워요… 아마도요. <page>\n어… 그럼 시작하죠."}
+{"id":"sharedassets0.assets:4550:dialogueText","source_sha256":"663428da43c555fa6e6710bd3b82151e22c55ffae3aa28a2124f36c2b03a2403","translation":"네리나의 손을 힘껏 밀어낸다. 체격 차이 때문에 그 정도로 해야 겨우 밀어낼 수 있다. "}
+{"id":"sharedassets0.assets:3415:dialogueText","source_sha256":"20929490180140c679238da5b5870dad42a0bcb7feac19f937187d7598f913ea","translation":"하지 말아 주세요."}
+{"id":"sharedassets0.assets:4441:dialogueText","source_sha256":"d26dc78d1c71dbfeeafdd774e0499bf1f1ecd8f53342e35c46f4235fd3d73232","translation":"어, 알았어요. 미안해요!<page>\n그러면 그냥 운동이나 시작하죠. "}
+{"id":"sharedassets0.assets:9251:dialogueText","source_sha256":"a8cc27370c951a2fada722172df942c546f943016f81330b4e4aba6dcaef218a","translation":"네. 그러죠."}
+{"id":"sharedassets0.assets:5236:dialogueText","source_sha256":"b6da38b02f77a13542314b1004a35bd09cb37476dcd44f6cb0157490a0984fa6","translation":"아, 알겠어요. 그럼 뭐, 가볍게 조깅하는 건가요?"}
+{"id":"sharedassets0.assets:975:dialogueText","source_sha256":"749d38366c9cb4dc3001bc9a293c1fad724b1e2e8f2abf9bc1c6cd408fcc90d7","translation":"아니이이, 절대 안 돼요!<page>\n<page>지금은 너무 과해요.<page>\n대신 전에 했던 것처럼 천천히 걷는 거예요.<page>\n기계 속도에 맞서 움직이는 셈이라 전보다는 한 단계 높지만 문제없이 해낼 수 있을 거예요.<page>\n힘들다 싶으면 기계 바로 앞에 정지 버튼이 있어요. 그걸 꾹 눌러요."}
+{"id":"sharedassets0.assets:4757:dialogueText","source_sha256":"ee277018b44e6fa0b6ba0585a5921c5aa5cf4aae9ff32d29b4c8832e604a3861","translation":"아, 뭐, 코치님 말대로 해야죠. "}
+{"id":"sharedassets0.assets:3265:dialogueText","source_sha256":"2ff35b46d7a94b4574da9f7dce12b756d371726ff3d33e7d0a93e864286913c7","translation":"하하, 네, 그럼요. <page>\n시작해요!"}
+{"id":"sharedassets0.assets:9395:dialogueText","source_sha256":"f5057e1dec7cbb9eb5ab3afd22843d125b1a3774ad2e47bc4d9c35c2474de8d0","translation":"둘이 러닝머신으로 가자 네리나가 천천히 걷기 설정을 입력한다."}
+{"id":"sharedassets0.assets:3973:choices[0].choiceText","source_sha256":"d2106b5113826faa9e5defaf80bd1a1eb22107db4e2248bdf1d32297ca0679e3","translation":"그냥 지나가던 길이에요"}
+{"id":"sharedassets0.assets:3973:choices[1].choiceText","source_sha256":"415276bb12df847157aa21cef9d1acd4c435eac9e8fe2ed7c53ad5ed3332bb28","translation":"유산소 운동 더 하기"}
+{"id":"sharedassets0.assets:3973:choices[2].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"좋아요"}
+{"id":"sharedassets0.assets:3973:choices[3].choiceText","source_sha256":"0a1d8143619af3e540b11850eb0bf75c6b4b34bad4e01a78a1384616d1600d4b","translation":"어설라 이야기"}
+{"id":"sharedassets0.assets:3973:choices[4].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"꽃 선물하기"}
+{"id":"sharedassets0.assets:3973:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"양초 선물하기"}
+{"id":"sharedassets0.assets:3973:choices[6].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"쿠키 선물하기"}

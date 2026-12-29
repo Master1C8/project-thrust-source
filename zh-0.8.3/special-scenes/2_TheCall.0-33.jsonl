@@ -1,0 +1,35 @@
+{"id":"sharedassets0.assets:5226:dialogueText","source_sha256":"70fedc8cefd7291c554216b600bc55fe12e586106fd4efa635139fd78d29e280","translation":"你正闲待着，想着差不多该睡了，电话就响了……"}
+{"id":"sharedassets0.assets:8794:dialogueText","source_sha256":"d0db2d58c5b92bcfc900fc310b40f564641417d0472e19b84d3eba6919ee007c","translation":"<settime=22><music=latenightradio>白天剩下的时间没什么事，一晃就到了晚上。 "}
+{"id":"sharedassets0.assets:4629:dialogueText","source_sha256":"38272e2d68c366ffa8b86f27668a8ee3a4fe9b9c25266b6cec33d0c6ae457f6e","translation":"你拿起电话，没想到打来的是布里奇特。"}
+{"id":"sharedassets0.assets:3677:dialogueText","source_sha256":"caa00963a9a7077813ea712cee8ee7755edb1ef961eac390f0917d80bfe51467","translation":"嗨，抱歉这么晚打给你。我知道你下班了，不过你住得离办公室近，我有件重要的事想请你帮忙。"}
+{"id":"sharedassets0.assets:7375:dialogueText","source_sha256":"251c6ae91ea2690b729144910f4b8c4998f55e6cb720166d08d86907288643a7","translation":"呃，好啊，怎么了？ "}
+{"id":"sharedassets0.assets:5794:dialogueText","source_sha256":"97b3077cd846ed4dcb04e29861363e871e32447785f75d19bf738755fc1f98ac","translation":"你怕她辞职？"}
+{"id":"sharedassets0.assets:10247:choices[0].choiceText","source_sha256":"bbaeb84aa553ad62fd930ce924b204cfcb62ca5aee294a2149aa4e16d048031f","translation":"问问艾玛的情况"}
+{"id":"sharedassets0.assets:10247:choices[1].choiceText","source_sha256":"8e9972b8cc3e05cee83e543d1be30f4e79e69b5e7c667fdb2e96231ed172230c","translation":"追问提前下班的原因"}
+{"id":"sharedassets0.assets:10247:choices[2].choiceText","source_sha256":"620b4bd03bc327b5fcf907c694c46e2b24aff2c6523cac0aa7b390137f61bb07","translation":"答应过去"}
+{"id":"sharedassets0.assets:10247:dialogueText","source_sha256":"e7fb64b500fc52013fc7f04be6faa957ca76ae2b358eb47b55c5b1468cee4a4b","translation":"就是……萨米觉得她快研制出有效的血清了，要是这时候打断她的进度……<page>\n也就是因为你离得最近，我才开这个口。萨米和我过去都要一个钟头，梅尔又联系不上。出了这么多事，我现在去找艾玛，她恐怕会当场辞职。"}
+{"id":"sharedassets0.assets:3849:dialogueText","source_sha256":"25f2cf6341a6aa6fad73eebdfafc3683efac5d7079ab5069dbe926fde461c9c5","translation":"你这么担心艾玛？听上去挺难伺候的。<page>\n我不是要说她坏话，我也不知道她经历过什么。可从见面到现在，她总是冷冰冰的，说话还带刺。现在又说她脾气差到可能当场辞职？"}
+{"id":"sharedassets0.assets:1840:dialogueText","source_sha256":"1814635309d32241a34b14c5ee1669ee46217a7bafdde96b3ace07cc0e13aca8","translation":"我不想在她背后说什么……可她有时候确实不好共事。<page>\n不过她极有才华。我相信有你、她和萨米一起，很快就能把血清研制出来。"}
+{"id":"sharedassets0.assets:10325:dialogueText","source_sha256":"25861b881c6889b305f74b8be5d0a0b84bd56cb72af903cad8c38bab539245bf","translation":"明白。不过你是说，手头那份样品就有可能已经有效了，对吧？"}
+{"id":"sharedassets0.assets:4381:dialogueText","source_sha256":"558c925d1f7b121eaeb455e88b1af7a91bbea790afa29f718dedd5651c33e2f0","translation":"有可能。就算还不行，艾玛也会继续做。她只是需要有人搭把手。<page>\n她跟萨米再厉害，这活儿也不是两个人能干完的。其实应该有五个人。你加入，就是为了把团队充实起来。"}
+{"id":"sharedassets0.assets:4245:dialogueText","source_sha256":"dd6e4a3fd65439e66558f601a67c7e9fdfd532238aa967940215521ad8677932","translation":"今天只上半天班……到底是怎么回事？ "}
+{"id":"sharedassets0.assets:8463:dialogueText","source_sha256":"5a84348e81e63a8513c07e7f86c79eaa1d2d577dfb15005a05966a41f9071cfd","translation":"我……现在不能细说，不过我保证，等你今晚办完事，我就告诉你。 "}
+{"id":"sharedassets0.assets:9819:dialogueText","source_sha256":"d4d7641d62db65ad527f9def587d84b7e4c7d975b83f69f7b68ccaf035b0211b","translation":"布里奇特吸了一口气，长长叹了一声才说下去。 "}
+{"id":"sharedassets0.assets:2560:dialogueText","source_sha256":"c67ee6705ee00c5ce776cebcce4bcd445238990be820e5fd283256fad4cc3bd6","translation":"好，要我做什么？"}
+{"id":"sharedassets0.assets:2373:dialogueText","source_sha256":"64b638179fe478c92e3a01378047f1e5790596cf282d6fd3db8c8d6c61a58cf5","translation":"<music=none>布里奇特跟你交代了细节，你便动身返回 TGI 办公楼。"}
+{"id":"sharedassets0.assets:1821:choices[0].choiceText","source_sha256":"8e9972b8cc3e05cee83e543d1be30f4e79e69b5e7c667fdb2e96231ed172230c","translation":"追问提前下班的原因"}
+{"id":"sharedassets0.assets:1821:choices[1].choiceText","source_sha256":"620b4bd03bc327b5fcf907c694c46e2b24aff2c6523cac0aa7b390137f61bb07","translation":"答应过去"}
+{"id":"sharedassets0.assets:1821:dialogueText","source_sha256":"a6333e38de980c65f9f2161f87200bd2b36bbd2ec453ec0918a7fdb5c974df35","translation":"我保证，她以后会好相处些的。她只是累坏了，又太想把事情做好。"}
+{"id":"sharedassets0.assets:2356:choices[0].choiceText","source_sha256":"bbaeb84aa553ad62fd930ce924b204cfcb62ca5aee294a2149aa4e16d048031f","translation":"问问艾玛的情况"}
+{"id":"sharedassets0.assets:2356:choices[1].choiceText","source_sha256":"620b4bd03bc327b5fcf907c694c46e2b24aff2c6523cac0aa7b390137f61bb07","translation":"答应过去"}
+{"id":"sharedassets0.assets:2356:dialogueText","source_sha256":"016135fcc0220e274212d73c613d8ea0b51bc5a0915a4699ab67824c3d52f9b1","translation":"……好。"}
+{"id":"sharedassets0.assets:3390:dialogueText","source_sha256":"4e226644e89485c1be0641397a15c628764424843f9223b0c22fb3b49e1c6de6","translation":"<advancetime>好在你到的时候大厅的灯还亮着，不过办公楼的其他地方好像都黑了。"}
+{"id":"sharedassets0.assets:4923:dialogueText","source_sha256":"1bf4e6671b1b7e42ef34e89848103fde44cdda4105cdd0a04c1b585abb3ae539","translation":"你走了进去。空调还在低低地嗡鸣，楼里比之前冷多了。 "}
+{"id":"sharedassets0.assets:1707:dialogueText","source_sha256":"f0df1d2aa9e62a4ba8692dde70640f689f602b717033d2e09ca64034134a5ae4","translation":"<advancetime>你找了半天，比预想的久多了，好在还是找到了。可就在你伸手要拿的时候……"}
+{"id":"sharedassets0.assets:10391:dialogueText","source_sha256":"8a462297379836579945aad7fc66280a25b1702ae639dc0e0387a0dfe4d8ef9f","translation":"<sfx=cutpower>……<page>\n我操？停电了？"}
+{"id":"sharedassets0.assets:1385:dialogueText","source_sha256":"d4e17e241132678110c62044698d92f9c9a35eed8f06000eccb5d6fb2bfb7034","translation":"等、等等……我，呃……我现在不太能——"}
+{"id":"sharedassets0.assets:3662:dialogueText","source_sha256":"48937edfa7a712a45557f13f75ba18927fb67c3c7729d53dd57a89e9c5cb3a59","translation":"你想照做，却吓得动不了。脑子在喊「松手！」，手愣是不听使唤。<page>\n你试着让对方别冲动，给你一点时间——"}
+{"id":"sharedassets0.assets:1277:dialogueText","source_sha256":"da8586fcfaa2e7c3e254fc7153942900b0a681477479cb34c01af340f748cf20","translation":"<sfx=gunshot><sfx=glassbreak><music=none>砰！"}
+{"id":"sharedassets0.assets:7406:dialogueText","source_sha256":"041c071c66789488ef6634bbb2c6f1a979d32124bc952735ecf7bff6d9643722","translation":"操……我就这么死了……？"}
+{"id":"sharedassets0.assets:2563:dialogueText","source_sha256":"0082c6b956b454eacb5b34461c354b5642c90724cd6b2165f24da385f8da82ee","translation":"<music=mysterybells>我们的事……你确定吗？"}
+{"id":"sharedassets0.assets:1202:dialogueText","source_sha256":"f871a7fa2b523fbe53f503888cc985dd227da6460febdd78b26945b88276865a","translation":"什……什么？"}

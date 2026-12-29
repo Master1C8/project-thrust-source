@@ -1,0 +1,17 @@
+{"id": "resources.assets:2627:dialogueText", "source_sha256": "d80ae0732cd44a55c87d2d9f92db3dbf3d78f647b537d7170d85a22b5529d353", "translation": "<advancetime>Ти ще трохи катаєшся на хвилях, а тоді повертаєшся на берег."}
+{"id": "resources.assets:2683:dialogueText", "source_sha256": "71b8ce9b08cb6b67cf33b6a36135f24a83c5d2c8f1ee7c3a1300e147e9d67cc3", "translation": "Ти робиш перепочинок. Від особливо бурхливих сьогодні хвиль ти трохи захекався. Озираєшся й бачиш, що до тебе пливе Саммер."}
+{"id": "resources.assets:2651:dialogueText", "source_sha256": "045573f716a38102e00896aff27ce3ea4fb39b2059466c28b7f869c5e5aa5a9b", "translation": "У-у-у!<page>\nОце було весело, га?"}
+{"id": "resources.assets:2614:dialogueText", "source_sha256": "055d252980cc65e928c4922fab95fddd6b6847c25c7271916b929dd3e9499b6d", "translation": "Можемо ще трохи розважитися в печері... якщо ти не проти."}
+{"id": "resources.assets:2614:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "resources.assets:2614:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "resources.assets:3144:dialogueText", "source_sha256": "d4bf0532b208d22be01aa12ce65f818ee7e3a113f542f423dee6b38953f363fe", "translation": "Ого! Ти ніби прочитала мої думки. Попливли!"}
+{"id": "resources.assets:3223:dialogueText", "source_sha256": "c9171b1fb421b66bab934d50a396fb67b30cdb72159645a78341eb5d4cf58c2d", "translation": "<music=none,2>Ви пливете до морської печери, де вже раз ховалися, і дістаєтеся туди саме тоді, коли починається приплив.<page>\nТи знаєш, що фактично застрягнеш тут на кілька годин, але тебе це не дуже турбує, особливо в такій гарній компанії."}
+{"id": "resources.assets:3272:dialogueText", "source_sha256": "214a6d801625e7d8a92bbf3ecc90b1393b59e132eabad97acf6ecd0b46bebfa5", "translation": "А, звучить весело, але мені вже пора на берег. На сьогодні ще купа справ."}
+{"id": "resources.assets:3187:dialogueText", "source_sha256": "1e05040097e05bc6de595d803494cd6ef4d38b90956a70e37fcf71bf6af618b1", "translation": "Усе гаразд, друже. Попливли до берега."}
+{"id": "resources.assets:2527:dialogueText", "source_sha256": "cdf12ccd0f5c20dd55da40e4050e040cedd5e3cd513bf1ec11178b969f570312", "translation": "Ви повертаєтеся на берег і ставите дошки на місце."}
+{"id": "resources.assets:3194:dialogueText", "source_sha256": "42203c53785e0cbd7cb31d83d64c6b0154e01f423b8028d3a62fdd7b19933845", "translation": "<outfit=casual><show=summer>Ну, побачимося, чувак. Дякую, що покатався зі мною."}
+{"id": "resources.assets:3154:dialogueText", "source_sha256": "05e0c77128ecbfdbcb6078f5c96c23525376268b3b6dde1acc510d94ef8d6cd2", "translation": "Коли завгодно, Саммер. Бувай!"}
+{"id": "resources.assets:3320:dialogueText", "source_sha256": "31038fe9af6746f2c50fcd9d9acce76c8a16e3b9793bb5801206e63280dd26d5", "translation": "Я трохи втомилася, але день ще довгий... Хочеш зазирнути в ту морську печеру, де ми застрягли?"}
+{"id": "resources.assets:3320:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "resources.assets:3320:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "resources.assets:2611:dialogueText", "source_sha256": "36210dcee3e80571f9f48dacb2a4b1be9710975c980cd2bf6b00d6a1230b7db8", "translation": "Е-е, ага, звісно. Попливли!"}

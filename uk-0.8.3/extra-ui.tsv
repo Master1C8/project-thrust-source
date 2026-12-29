@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	Залишилося пар: 
+ui	gene.required-stability	Required Stability: 	Потрібна стабільність: 
+ui	gene.sequence-stability	Sequence Stability: 	Стабільність послідовності: 
+ui	gene.bypassed	Bypassed	Пропущено
+ui	gene.bypassed	Success?	Успіх?
+ui	gene.success	Success!	Успіх!
+ui	gene.failed	Failed	Невдача
+ui	name.too-long	Name too long!	Ім’я задовге!
+ui	contact.height	{0} cm / {1}' {2}"	{0} см / {1}' {2}"
+ui	contact.weight	{0} kg / {1} lbs	{0} кг / {1} фунт.
+ui	save.new	New Save	Нове збереження
+ui	save.overwrite-prefix	Overwrite Save:\n	Перезаписати збереження:\n
+ui	save.load-prefix	Load Save:\n	Завантажити збереження:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\nНезбережений поступ буде втрачено.
+ui	save.notice-saved-prefix	Saved to 	Збережено до 
+ui	save.notice-loaded-prefix	Loaded from 	Завантажено з 
+ui	gallery.page	Page {0} of {1}	Сторінка {0} з {1}
+ui	gallery.unlocked	{0} of {1} Unlocked	Відкрито {0} з {1}
+ui	gallery.unlocks-version	Unlocks in v	Відкриється у версії v
+ui	cardio.target	Target: {0}	Ціль: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	Кроків/хв: {0}
+ui	log.you	You	Ти
+ui	clock.am	AM	дп
+ui	clock.pm	PM	пп
+ui	clock.day-prefix	Day {0}, 	День {0}, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	Увага! Цей мовний пакет створено для версії 
+ui	language.version-warning-current	.\nCurrent version is 	.\nПоточна версія — 
+ui	language.version-warning-end	. Some text may not be translated.	. Частина тексту може бути без перекладу.

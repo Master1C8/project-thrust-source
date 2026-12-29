@@ -1,0 +1,30 @@
+{"id":"sharedassets0.assets:9275:dialogueText","source_sha256":"d2c84bf9c6c462852de20bee9aaf391d3f6c1e37de3ba22347f61937f4aa2ff8","translation":"<show=penny>Uy, ikaw ulit! Kumusta ka?"}
+{"id":"sharedassets0.assets:9154:dialogueText","source_sha256":"08e5224b702c36a4a1c55f9a0f17d8c2de8c413400c46a7898da998d1b8ec387","translation":"Ayos naman, ikaw?"}
+{"id":"sharedassets0.assets:8837:dialogueText","source_sha256":"01cc471d953d0032ee8e3ace8d1b2a8b1f82af79d5a3f5d48c911f0db3e66eac","translation":"Ayos naman, <i>*hingal*</i>... kaya lang..."}
+{"id":"sharedassets0.assets:5091:dialogueText","source_sha256":"828c61a1733c191371c4fb821971685082295a40c108defc2d74b210f6816d71","translation":"Tumigil siya at nag-unat, lantad ang pawisan niyang katawan."}
+{"id":"sharedassets0.assets:9163:dialogueText","source_sha256":"28ae3f0fb20d2b6ab8bb25e338ff30bf7179709599ff1758c8c94fd081b53da3","translation":"Ahh- sana hindi nakakasawa ang pagtakbo.<page>\nWala na akong mahanap na magandang podcast ngayon."}
+{"id":"sharedassets0.assets:9330:dialogueText","source_sha256":"140dd3d496077f090ebe7743ebac98f636891cac43c284b7218bb6ab87662b4c","translation":"Ay, sayang naman."}
+{"id":"sharedassets0.assets:9714:dialogueText","source_sha256":"c0e9514e241ffaa9d8f3480c2b8b7d5408e4484f419223e9953155f8419e8d31","translation":"Parang nauubusan na kayo ng mapag-uusapan, pero huminga siya at pinigil ang hininga."}
+{"id":"sharedassets0.assets:8511:dialogueText","source_sha256":"43879980684c4791aad38b24ad50ea354ab0d53e0c0e262c9481f7e1a50c04bb","translation":"Ano, um, hindi ko ’to karaniwang ginagawa, pero uh...<page>\nMay dini-date ka ba?"}
+{"id":"sharedassets0.assets:8511:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Oo"}
+{"id":"sharedassets0.assets:8511:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hindi"}
+{"id":"sharedassets0.assets:10564:dialogueText","source_sha256":"c3837243e5869c2fe346a968a2329a5eb40f32ceca67adecb93c75ed0847716a","translation":"Oo, parang gano’n... "}
+{"id":"sharedassets0.assets:8902:dialogueText","source_sha256":"507e6ac2671c34e3a369601082fdf7c91c06cab9af325740f50956c3c1944d0c","translation":"Ah, wala, hindi... hindi <i>talaga?</i>"}
+{"id":"sharedassets0.assets:7527:dialogueText","source_sha256":"c507ce811bdf576d34284bf12f2d07192d9734e28c612677e7a60e7ff1da940a","translation":"Medyo komplikado kasi... "}
+{"id":"sharedassets0.assets:10015:dialogueText","source_sha256":"35a6c7323e10502d82671e929ef12d2584864440aeb526857ce7c8e4b239d3cc","translation":"Ayos lang sa ’kin ’yang komplikado."}
+{"id":"sharedassets0.assets:7305:dialogueText","source_sha256":"b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748","translation":"Ha?"}
+{"id":"sharedassets0.assets:10710:dialogueText","source_sha256":"c142d46e6360cb1b9c5d0fee98886d9d57ee590ffdfbffb94700583b4bfe3384","translation":"Sabi ko nga, medyo nababagot ako...<page>\nPero may alam akong <i>magandang</i> paraan para makapag-cardio nang matagal-tagal. "}
+{"id":"sharedassets0.assets:1778:dialogueText","source_sha256":"7ba1fb7d2aa58b87ddd8ec9cb4ba8bcc8e728032302a96450305cc1263231e1b","translation":"<i>Ah...</i><page>\nNasa, uh, nasa pampublikong lugar tayo."}
+{"id":"sharedassets0.assets:6350:dialogueText","source_sha256":"6f4224a5899526b6f887996d0e3d2db104dcfa164ff9a148613868ac962a8c39","translation":"May mga palumpong dito sa malapit. <i>Medyo</i> tago tayo ro’n sa mga usisero.."}
+{"id":"sharedassets0.assets:9467:dialogueText","source_sha256":"4a29735d5b44c75e5e668a0fd26ef546dcb182c2822709f8985a37b383b773c7","translation":"Paano mo nalaman?"}
+{"id":"sharedassets0.assets:9281:dialogueText","source_sha256":"c2219a54ba7502809e1b30cbcf4b8af5198ce66615aed10a1cb3c65649441470","translation":"May ex ako na dati... \"nakikipagkita\" sa ’kin para magsaya kapag lumalabas ako para tumakbo."}
+{"id":"sharedassets0.assets:6498:dialogueText","source_sha256":"4601ddc0c3c1dc7909af092c6e50333d69b5dc7a16702fa4a02875a00d51750f","translation":"Ah, ex mo na siya, kaya siguro hindi na kayo, uh... madalas magsaya?"}
+{"id":"sharedassets0.assets:3123:dialogueText","source_sha256":"d9af073ef766a28484d524c0de959e6ecf65a608b7070a93b06a6b0388f49b57","translation":"Kaya gets mo na kung bakit ako nagtanong?<page>\nInteresado ka?"}
+{"id":"sharedassets0.assets:3123:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Oo"}
+{"id":"sharedassets0.assets:3123:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hindi"}
+{"id":"sharedassets0.assets:5180:dialogueText","source_sha256":"b53790b91b2f2d340f4978b33710fe640c8a9e6fc3fee5ed21c0744978ec69e0","translation":"Ayos naman, pero gusto ko pa rin ng dagdag na <i>\"cardio\"</i>, kung interesado ka."}
+{"id":"sharedassets0.assets:5180:choices[0].choiceText","source_sha256":"aa4265287ef6fe02433622cd052cb203e8b58570dce859c064bae4bda2868b9b","translation":"Makipagtalik kay Penny"}
+{"id":"sharedassets0.assets:5180:choices[1].choiceText","source_sha256":"ccb4c324f516c63335c648ee08a66b8cc78737d26156f0c84707cd0ee4235492","translation":"Huwag muna"}
+{"id":"sharedassets0.assets:3322:dialogueText","source_sha256":"6b50dc13989496071d578a307fdb0d3857c2cdfd89f553e9b2620170bad39a4b","translation":"Ah... sa susunod na lang kaya?"}
+{"id":"sharedassets0.assets:3365:dialogueText","source_sha256":"baa4e5457edc5bc61304856c51032fd83e3d0d60fa798d3de16143d378a059d5","translation":"Hmmm... sige pero huwag mo ’kong paghintayin. Baka umalis ako at humanap ng iba!"}
+{"id":"sharedassets0.assets:1913:dialogueText","source_sha256":"220ea9999bbcdcc05788cb66b9ba8a01a398ae4abcaf7549e7422cd6fa58960f","translation":"Yehey! Tara!"}

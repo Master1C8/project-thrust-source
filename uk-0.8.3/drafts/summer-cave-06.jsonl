@@ -1,0 +1,20 @@
+{"id": "resources.assets:3281:dialogueText", "source_sha256": "6e8198ef6a3924ff8005fc15fd062293e39d64730b27518622dec2011d7ab436", "translation": "Бва-а! Оце те, що треба.<page>\nДобряча порція, чувак. Дякую за частування, ха-ха."}
+{"id": "resources.assets:2505:dialogueText", "source_sha256": "a6b269d77059f68f864e912a4f8c674f28420d715b7e17b748f0ac784ad76127", "translation": "От... бляха..."}
+{"id": "resources.assets:2634:dialogueText", "source_sha256": "585bd04a47f39cbc0ef7a8aed73420d0ae56858b5c5f5a1cfc93f9e234e4f2ad", "translation": "<music=none,2>Саммер відсувається від тебе й підбирає купальник."}
+{"id": "resources.assets:2518:dialogueText", "source_sha256": "0f1dab2485611cfe3fa86eda58aa519a99dfc97c8ada9c4daa73e6ef0f4314cd", "translation": "Вона вдягається й сідає поруч.<page>\nТи зі стогоном робиш те саме й теж сідаєш."}
+{"id": "resources.assets:3165:dialogueText", "source_sha256": "e570aa3a6406876d00f5e115f0d2f377df79cf4f13e4cb538fb582137fc80548", "translation": "Що зробиш?"}
+{"id": "resources.assets:3165:choices[0].choiceText", "source_sha256": "34f75eb13834df50657153a026636ca5b73d1208763fd6df9d0b7418355573f2", "translation": "Кінчити в неї"}
+{"id": "resources.assets:3165:choices[1].choiceText", "source_sha256": "087d6e824f9e64c1db0798e3fb5a118725f04a9477fb8bb6dcc350eea8a15c2d", "translation": "Дати їй довести тебе до кінця"}
+{"id": "resources.assets:2492:dialogueText", "source_sha256": "8df2b0bcf15459a142dd96c5e2aeca21a0d161c1445c07805e078851b60a96d1", "translation": "Я зараз кінчу!"}
+{"id": "resources.assets:2678:dialogueText", "source_sha256": "1352a837affd2e7ed4d4c47b8a0cd2ec4c66576fb493519a709f2089a2f2fbc4", "translation": "Поки ніхто не скаржився."}
+{"id": "resources.assets:3273:dialogueText", "source_sha256": "7f9f4f218edf66f044faed8c0e5dbae8ec54670a13eff0ebe775967ac9193525", "translation": "О, бля, оце так, чувак.<page>\nДо речі, в тебе яйця просто класні. Здоровенні, чорт забирай."}
+{"id": "resources.assets:2602:dialogueText", "source_sha256": "124da94d433a1bc5e965e7792ac57c2c5e793c5a271b0d58212fe2407dbfcc0f", "translation": "Хех... дякую."}
+{"id": "resources.assets:2548:dialogueText", "source_sha256": "78aa9fcc54871eaeb49e542d7bafe15821de05ed755571ed5d06f602edb8af58", "translation": "Гляньмо, чим ти там озброєний."}
+{"id": "resources.assets:3145:dialogueText", "source_sha256": "97d1a7c68de560bf674cb3e9c3e779482175b8080be8145f10d50c6bf595a8e5", "translation": "Я розумію, до чого ти ведеш, але... е-е... я не в настрої.<page>\nМоже, іншим разом?"}
+{"id": "resources.assets:3346:dialogueText", "source_sha256": "58f7c2571f46a88215b669f057d8d28c70303e98d9e12ab62149def3d3f53af7", "translation": "О. Гаразд, як скажеш, друже.<page>\nТільки не скаржся мені, якщо занудьгуєш."}
+{"id": "resources.assets:2588:dialogueText", "source_sha256": "941f3a1b2deac89f58dd439618bdc88872aa359fea658e3df1e77cdfa2011b5b", "translation": "<settime=19>Після деякого часу ви обоє вже певні, що настав відплив."}
+{"id": "resources.assets:3334:dialogueText", "source_sha256": "285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe", "translation": "То..."}
+{"id": "resources.assets:3236:dialogueText", "source_sha256": "b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228", "translation": "Хм?"}
+{"id": "resources.assets:2594:dialogueText", "source_sha256": "045b06ff9751eb50a5aff19f1d867ec1835c931d83a1cef8dfeec62e09e306c0", "translation": "Та ні, я просто, е-е... гадаю, як би згаяти час..."}
+{"id": "resources.assets:2568:dialogueText", "source_sha256": "bc90cf5f1ccce7b305854f69ef976e9dde55052137910b8c21cfd2b4a3f89c70", "translation": "<music=none,2>А, ну, завжди можна потрахатися.<page>\nЦе доволі весело."}
+{"id": "resources.assets:2513:dialogueText", "source_sha256": "1c1cea0e45b53b92f46f5d7b92f7f91275988f4b5164a71424fb38bb404ac177", "translation": "О, точно, ми завжди можемо-<autoadvance><page>\nСтривай, <i>що???</i>"}

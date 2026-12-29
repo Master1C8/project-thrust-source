@@ -1,0 +1,10 @@
+{"id": "sharedassets0.assets:4867:dialogueText", "source_sha256": "7335312c73e2bd8c376a4e267578a221a1fad4edc031b3c52d56e4f3d5ad1af9", "translation": "Мелоні така вродлива, що треба бути дурнем, аби їй відмовити."}
+{"id": "sharedassets0.assets:2976:dialogueText", "source_sha256": "66de6d77030de46db2353ea7ff052a2f3d88ffd5a571e932276a94dfbdbd5ecf", "translation": "А, е-е... так. Так! Я залюбки допоможу. "}
+{"id": "sharedassets0.assets:7508:dialogueText", "source_sha256": "d2482bf83613ba6600b9cdccc52a477333db656fcbde6506eaf67e82256bee2c", "translation": "<ov=none><emotion=talking>Чудово!<page>\nМабуть, у тебе безліч запитань і про те, як усе відбуватиметься, і про саму Мелоні."}
+{"id": "sharedassets0.assets:4643:dialogueText", "source_sha256": "a566b5c31340d3af8085b6e1d52672cee2a419ad62370e4cf85a6ba5b8d3342d", "translation": "<ov=none><emotion=talking>Запитуй про що завгодно."}
+{"id": "sharedassets0.assets:4643:choices[0].choiceText", "source_sha256": "b1a58d2e3752b9f32db77204e75ab17b11c0dd308ecf77f15ed65b74ebb01551", "translation": "Ситуація Мелоні"}
+{"id": "sharedassets0.assets:4643:choices[1].choiceText", "source_sha256": "e9517dcbbce0d96449b07f7af5c42bcd709ea34a86aa5db3c5ba02656ff9023f", "translation": "Що відбуватиметься"}
+{"id": "sharedassets0.assets:4643:choices[2].choiceText", "source_sha256": "55485287e523f06dc000442257805e64ff8b147a2969a0935571e36a7d4251d3", "translation": "Що буде потім"}
+{"id": "sharedassets0.assets:4643:choices[3].choiceText", "source_sha256": "35a3e2e122d31fd9730b10ac4ba1024f7f1a1c785251cb0aefcce532e8e616fb", "translation": "Нічого не питати"}
+{"id": "sharedassets0.assets:1516:dialogueText", "source_sha256": "baf4234895c4ee7c30d06a31c0eca8429079761afb22cd6431a41ff0d4a0d6dc", "translation": "Ох... Бріджетт, не знаю, якось це..."}
+{"id": "sharedassets0.assets:3656:dialogueText", "source_sha256": "5df4ee86d9975b65cc476a5fff1f77151d9b8c1ffeed729796e0a88a297baf7a", "translation": "Ну, зачекай, (you), ти ж обіцяв брати участь у програмі.<page>\nХіба ти не хочеш допомогти?"}

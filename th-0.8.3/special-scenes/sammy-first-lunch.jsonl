@@ -1,0 +1,99 @@
+{"id":"sharedassets0.assets:2524:dialogueText","source_sha256":"bfc617f3e41d96e5d225383bc37c6da8615bf26bb09da72461e8a27f4203940b","translation":"<position=center,0><outfit=green>คุณรออยู่แค่ไม่กี่นาที แซมมีก็เดินมาถึง ดูหอบนิดหน่อย"}
+{"id":"sharedassets0.assets:3846:dialogueText","source_sha256":"3437df1764ae82be365c1365b5ffdd6f8847fd1a6c5ec995e14a3c95173cc9ff","translation":"<show=sammy,center><emotion=talking>*แฮ่ก* มาแล้วค่ะ!<page>\n<emotion=talking>ขอโทษที่ให้รอนะคะ พอดีต้องเปลี่ยนชุด"}
+{"id":"sharedassets0.assets:7148:dialogueText","source_sha256":"79418aca391ea8a93a43b7a101172297d2f9ff8baa35083f0b86951dcfd29ce1","translation":"ไม่เป็นไรครับ ว่าแต่ทำไมต้องเปลี่ยนล่ะ? "}
+{"id":"sharedassets0.assets:10742:dialogueText","source_sha256":"0a755013cc7bad333876ea8bb85f099e60becbfeefc60b5dd202154d2869ed3d","translation":"ก็ฉันไม่อยากใส่เสื้อกาวน์ออกมากินข้าวนี่คะ"}
+{"id":"sharedassets0.assets:7516:dialogueText","source_sha256":"b0fd798e7f7224c058bf01aec2fa4bec92b88288cfa39975578431b0c6021176","translation":"อ้อ จริงด้วยครับ"}
+{"id":"sharedassets0.assets:4965:dialogueText","source_sha256":"2745ec465e10a4c1634438ffd1d713772944592cf1ab0a1b9cd6dbbcd6f25852","translation":"<i>แล้วก็</i>ถอดเสื้อกันหนาวออกด้วยค่ะ ในแล็บหนาวจะตาย แต่ข้างนอกนี่ไม่ต้องใส่หรอก!"}
+{"id":"sharedassets0.assets:3023:dialogueText","source_sha256":"9899f9e57f97f5ab624b1bb5955309d1385914050d693ad53541320e1edce3db","translation":"คุณยกแขนขึ้นแล้วส่งสัญญาณให้เธอคล้องแขน "}
+{"id":"sharedassets0.assets:8220:dialogueText","source_sha256":"f50daff7d07f875ab49d7f8b0e76d279648d510b7a3ec8e6707503b361d47ec0","translation":"<position=right,2>ไปกันเลยค่ะ!"}
+{"id":"sharedassets0.assets:5788:dialogueText","source_sha256":"9dc99309b3078062dc172771256d365d550b4f07971f0e183e119ada75ba19d0","translation":"ตายจริง สุภาพบุรุษจังเลยนะคะ!"}
+{"id":"sharedassets0.assets:10929:dialogueText","source_sha256":"ca7cbe95040b440bb1634c739c378584c60fc1ff3339f275e5ff656f23d22885","translation":"<position=right,1,sammy><outfit=none><position=left><override=faceaway><emotion=faceaway><music=crinolinedreams>คุณเดินเข้าไปในร้าน กลิ่นขนมปัง ชีส ซอส และพาสต้าหอมอบอวลไปทั่ว"}
+{"id":"sharedassets0.assets:9950:dialogueText","source_sha256":"237669c7af38364a681f192331f153c3eca8bb855c2472857fdfc0f82b78999c","translation":"เธอหัวเราะคิกคักแล้วคล้องแขนคุณ ให้คุณพาเดินเข้าไปในร้าน"}
+{"id":"sharedassets0.assets:9396:dialogueText","source_sha256":"d5a7ce1c8cd932d58c112e874588587b972725e94cb52dae919085cde2f364f4","translation":"<show=summer>คุณเห็นพนักงานเสิร์ฟอยู่ใกล้ ๆ เลยเอ่ยเรียก"}
+{"id":"sharedassets0.assets:1267:dialogueText","source_sha256":"47b3fb906c99f83f59277c5359b320ecbd8b7b204e07953a0e7bd02ecfca5874","translation":"ขอโทษนะครับคุณผู้ชาย ขอที่นั่งสองที่ครับ "}
+{"id":"sharedassets0.assets:3109:dialogueText","source_sha256":"200ff7c444af65a0b93cda3e43cacccfad98e9ca67a5d0699f69eb5d7a1ee23b","translation":"<override=none><emotion=standing>หืม?"}
+{"id":"sharedassets0.assets:7100:dialogueText","source_sha256":"2c901379f22c9b606530f9dfd253548b5dbd0359e87a35582a09272d14142510","translation":"อ๊ะ อ้อ ขอโทษครับ... ขอโต๊ะสำหรับสองคนครับ คุณผู้หญิง "}
+{"id":"sharedassets0.assets:8326:dialogueText","source_sha256":"28f72800c82abd5052da0cb8958982e0663ad48f315110d6687db1af9a9aebf4","translation":"ได้เลยจ้ะคนดี ทางนี้เลย"}
+{"id":"sharedassets0.assets:965:dialogueText","source_sha256":"98208fcd5bea6e11a9703a6fdfff787ba8bce0f29da3146a00c9518bf6a29c32","translation":"แซมมียิ้มหน้าบานจนคุณอดสังเกตไม่ได้"}
+{"id":"sharedassets0.assets:7685:dialogueText","source_sha256":"078f928de5045336d181749770e7a232161a3a3b6dd3afe1ef74ac0e577bac61","translation":"<call=HideAllChars>พนักงานพาคุณไปนั่งที่โต๊ะ สั่งอาหารได้ไม่นาน อาหารก็มาเสิร์ฟ"}
+{"id":"sharedassets0.assets:8759:dialogueText","source_sha256":"6bb177127b6ebea91734abbe633d106d0849fe70e7fef37931f374357c9b3eb2","translation":"อร่อยขนาดนั้นเลยเหรอครับ? "}
+{"id":"sharedassets0.assets:8928:dialogueText","source_sha256":"11a23bb25c88cebcfd2d6ca44d10d3a305099d5dcb40e63f45dd907df1a179fe","translation":"โอ๊ย ใช่เลยค่ะ! จานโปรดของฉันเลย!"}
+{"id":"sharedassets0.assets:7065:choices[0].choiceText","source_sha256":"45c7f64a1042d7114f6467465f8034bd5d11e613a78a38dc172e263d2fabe582","translation":"บอกเธอ"}
+{"id":"sharedassets0.assets:7065:choices[1].choiceText","source_sha256":"2bb2cf1466cca82328a82f65988fdaa2a53357d973560cc1b9a33571b32e97f9","translation":"เงียบไว้"}
+{"id":"sharedassets0.assets:7065:dialogueText","source_sha256":"19699bd79d903d1649dfeb0d4eb9f2417e87f715808b56a8abd1b47f886418c7","translation":"เธอดูดีใจจนออกนอกหน้า แต่คุณอดสังเกตไม่ได้ว่าเธออาจจะตื่นเต้น... มากไปหน่อยหรือเปล่า?<page>\n<music=marchofthespoons>หัวนมเธอตั้งจนเห็นได้ชัด... "}
+{"id":"sharedassets0.assets:8062:dialogueText","source_sha256":"ff0c77cecf3f3094b38b34e55ee7fcbd16a5592967f3e27a172168c864c088d6","translation":"เอ่อ... ขอโทษนะครับ คือว่า... เสื้อคุณน่ะ"}
+{"id":"sharedassets0.assets:5710:dialogueText","source_sha256":"03cbee28182aac289e6058929d4d7cc96252c13b1bb7e35e828fc7bdfa904588","translation":"คุณไม่พูดอะไร แต่ก็อดเหลือบมองหน้าอกอึ๋ม ๆ ของเธอเป็นพัก ๆ ไม่ได้"}
+{"id":"sharedassets0.assets:6753:dialogueText","source_sha256":"b4868104e97d25a2f525a306ee4fe463fad2ee09973a4dbd83025e55ef030dca","translation":"อ๊ะ!<delay=0.5> ตายแล้ว!"}
+{"id":"sharedassets0.assets:8706:dialogueText","source_sha256":"8d4abfd30d9a2ff6577a4bc6f3c9a3febb2297bece954d631716a5f5136bf9ae","translation":"...ก็เพราะแบบนี้แหละค่ะ ฉันถึงใส่เสื้อกันหนาวตอนทำงาน ไม่ได้กลัวหนาวหรอก... แต่..."}
+{"id":"sharedassets0.assets:7924:dialogueText","source_sha256":"76b5fd889f070b458d46d4329bd8d32e85bf5b8aa27f18b431689168b8fedb70","translation":"ปกติฉันมาร้านนี้ทุกสองสามอาทิตย์ค่ะ ส่วนใหญ่จะห่อข้าวไป... อะไรเหรอคะ? มีอะไรติดเสื้อฉันเหรอ? "}
+{"id":"sharedassets0.assets:3868:dialogueText","source_sha256":"dc8e1af7764583cdf49d8d1a38d787223d6b3323327fb9746246d713c643c97f","translation":"ปิดไม่อยู่แล้ว เธอรู้แล้วว่าคุณจ้องอะไรอยู่"}
+{"id":"sharedassets0.assets:8227:choices[0].choiceText","source_sha256":"2066c1ce5f73e4b4c9dda014efb098ff54607a38f052408adcb5633cf6e8d0fe","translation":"โกหกว่าไม่ได้สังเกต"}
+{"id":"sharedassets0.assets:8227:choices[1].choiceText","source_sha256":"13e9212a532e5957c808a2bab8d1b69dc2ba28647aa8cf74a47c8f0c2324c116","translation":"บอกตรง ๆ ว่าชอบ"}
+{"id":"sharedassets0.assets:8227:dialogueText","source_sha256":"1bc0cccf52a4e8846c1335fd5bb205195564dc84372d0db9f7d39479dc87203c","translation":"ตายแล้ว! ก็เพราะแบบนี้แหละฉันถึงพกเสื้อกันหนาว!<page>\nทำไมคุณไม่บอกฉันเลยล่ะคะ?!"}
+{"id":"sharedassets0.assets:5403:dialogueText","source_sha256":"2d8fc9e214be1f4479b5beae3201f26f65d433ce9d38e82f6953e7b733455c83","translation":"ผมเพิ่งสังเกตเมื่อกี้เองครับ!"}
+{"id":"sharedassets0.assets:3324:dialogueText","source_sha256":"3e27cd1ec6889d27d6240974c6164c358d02de7dcd9f85827836bc6146cbfeaf","translation":"คือผม... เอ่อ มองแล้วก็เพลินดีครับ"}
+{"id":"sharedassets0.assets:4106:dialogueText","source_sha256":"6752e3be780425338f9e138369af411c6f4d7aa6a0ddac83dc0d0bf46d1346f8","translation":"เฮ้ย อะไรของคุณเนี่ย?!"}
+{"id":"sharedassets0.assets:1525:choices[0].choiceText","source_sha256":"4f6b7e45145cff5b609493d84eeff40bbd05a15cbcfdbd5c4a5aaca6a871b185","translation":"ให้เธอยืมเสื้อ"}
+{"id":"sharedassets0.assets:1525:choices[1].choiceText","source_sha256":"bb9d2d9bb7f0371941ffbe5363c663a0aa4809f99a1fcbed5d54c2c85e429a57","translation":"ชวนออกจากร้าน"}
+{"id":"sharedassets0.assets:1525:dialogueText","source_sha256":"12c3769978f5d44cd3c64b9948737f004bbeb6d1464f56c5a8c9953a0934de34","translation":"<call=ShowSammy>โอ๊ย อายจะแย่อยู่แล้ว!"}
+{"id":"sharedassets0.assets:9019:dialogueText","source_sha256":"67253a53cc5d6eee804215032a1b7b9d0d69819fafc290a7c88fea1255405848","translation":"นี่ครับ เอาเสื้อผมไปใส่สิ"}
+{"id":"sharedassets0.assets:6335:choices[0].choiceText","source_sha256":"82d6a0688cc7ad56503c0c5fe4695e4ffbb3545c14480712a1a6da87526a839c","translation":"ยืนยันให้เธอใส่"}
+{"id":"sharedassets0.assets:6335:choices[1].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"ยอมตามที่เธอว่า"}
+{"id":"sharedassets0.assets:6335:dialogueText","source_sha256":"6ff144ceab22f575b64ffe16c9bcb62b42aecf1fefcf35cabf5c0adfd54f8017","translation":"หา? แต่คุณก็ต้องเปลือยท่อนบนสิ! เขาไล่เราออกจากร้านแน่ ๆ!!"}
+{"id":"sharedassets0.assets:2885:dialogueText","source_sha256":"5dda84c9c6c57d7fad734eab559d350179a53b2cde6966b26311f5cd07308cc1","translation":"งั้นไปกินที่อื่นกันก็ได้ครับ ผมไม่อยากให้คุณต้องฝืน "}
+{"id":"sharedassets0.assets:8874:dialogueText","source_sha256":"0ed5f71ad3452b4038f165e7a80111e4cfa9374f2277aa5b566b67ac7aee3eec","translation":"ออกไปจากร้านกันไหมครับ? "}
+{"id":"sharedassets0.assets:4713:dialogueText","source_sha256":"1211a509cec259082aec74e2aa14a87533015a9774e8093f6e71b8de537c6eb9","translation":"<position=center,0>ค่ะ... ไปกันเถอะ"}
+{"id":"sharedassets0.assets:7838:dialogueText","source_sha256":"cda47c89fccf107402d1ddbce7072f38385dc559f0458e0e4ec28e42c73f1e27","translation":"เออ... จริงด้วยครับ"}
+{"id":"sharedassets0.assets:1849:dialogueText","source_sha256":"6a5ae7dd0865eba3068ddbb9993d86e04d61794fbcf2baee70423561d400fa12","translation":"...ก็ได้ค่ะ"}
+{"id":"sharedassets0.assets:1515:dialogueText","source_sha256":"9c83d2068d1e799e8fb284181ab45b7cd80929dc50623da08fb64ab8ad1db35c","translation":"<show=summer>คุณถอดเสื้อให้เธอเอาไปคลุมตัว เธอยังอายอยู่ แต่เห็นได้ชัดว่าประทับใจในความเป็นสุภาพบุรุษของคุณ"}
+{"id":"sharedassets0.assets:10960:dialogueText","source_sha256":"7b96df684f5f0a33aa0a8c5a2add844c1735ecb300b93129c5c2ac67db51472f","translation":"<call=ShowSammy>ขอบคุณนะคะ... ที่คุณทำแบบนี้มีความหมายกับฉันมากเลย "}
+{"id":"sharedassets0.assets:10758:dialogueText","source_sha256":"9aef7b90aa121b22abe53a4cef6783270aa767ebc6af71e54a5ffa81e8677dbf","translation":"ซัมเมอร์เดินกลับมาหาคุณที่ตอนนี้เปลือยท่อนบนอยู่"}
+{"id":"sharedassets0.assets:2028:dialogueText","source_sha256":"ab78ab9d393f1ef2fe3af34e8fbae942eb9bf2aa1f470c656c52c5f7dd165237","translation":"นี่ ฉันก็ชอบดูนะ แต่เจ้านายฉันจะสติแตกแล้วเนี่ย<page>\nช่วยออกจากร้านหน่อยได้ไหม?<page>\nเดี๋ยวฉันคุยให้เอง ไม่อยากให้เธอถูกห้ามเข้าร้านน่ะ "}
+{"id":"sharedassets0.assets:3494:dialogueText","source_sha256":"0bde25d0dcfe36450fca268f4369ef0638a31e21294654125c26111da3ea0721","translation":"ฮะ ๆ ครับ เข้าใจแล้ว แซมมี กินให้อร่อยนะครับ ขอโทษที่ทำให้วุ่นวาย"}
+{"id":"sharedassets0.assets:8015:choices[0].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"บอกว่าไม่ต้องตามมา"}
+{"id":"sharedassets0.assets:8015:choices[1].choiceText","source_sha256":"89713b9c9c1b8f659c9f49db25e4a47886dd673fee248c3f650391f09a759cef","translation":"ให้เธอมาด้วย"}
+{"id":"sharedassets0.assets:8015:dialogueText","source_sha256":"935b4669b7c7e6c2b7d6aef84f5b4637c7c1422b9cc78d3f4049fff72464789c","translation":"เดี๋ยวค่ะ ฉันไปด้วย!"}
+{"id":"sharedassets0.assets:10571:dialogueText","source_sha256":"8d5534bc291e4d5153bba152b777c71ca107085332406af677b5cc950cf07617","translation":"...ขอบคุณนะแซมมี ผมซึ้งใจจริง ๆ ครับ"}
+{"id":"sharedassets0.assets:8095:dialogueText","source_sha256":"ae9ad312a42a0113d2fa453db54ce70f86cb83fbc507b34389f2c163c6874c42","translation":"ไม่ต้องหรอกครับแซมมี ผมรู้ว่าคุณชอบร้านนี้มาก"}
+{"id":"sharedassets0.assets:10687:dialogueText","source_sha256":"a75b16391fef7bb46710020d697f60dedc7def45a26d8a35397b4fab1ae74b11","translation":"ไม่เป็นไรค่ะ แค่มื้อเที่ยงเอง คราวหน้าฉันจะจำไว้ว่าต้องเอาเสื้อคลุมมาด้วย"}
+{"id":"sharedassets0.assets:9602:dialogueText","source_sha256":"9f6b4429a40b60585c3e0317a628ac005f5f1ddc369b25cd76026cacdd29d41e","translation":"<call=HideSummer><position=center,1><advancetime><music=none>คุณจ่ายค่าอาหารแล้วเดินออกมาข้างนอก "}
+{"id":"sharedassets0.assets:7226:dialogueText","source_sha256":"ba2656733431e8d0c7788f9260ff4f67558971708455184d4ce933766bfdadca","translation":"ขอโทษนะครับที่ต้องเลิกกินข้าวกันกลางคัน "}
+{"id":"sharedassets0.assets:6951:dialogueText","source_sha256":"7aa6142de8d5952294d695b93e7786e4081df894c4bd583f7a7c7a0ed3e58176","translation":"<music=daybreeze>ไม่เป็นไรค่ะ พรุ่งนี้ก็ยังมี"}
+{"id":"sharedassets0.assets:4754:dialogueText","source_sha256":"ff8538633c2fe1aacec5b16a0c06751822fa6fc754b25ae0e1d84b076603c1b1","translation":"<sfx=phonevibe>-BZZT- -BZZT- -BZZT- คุณได้ยินเสียงโทรศัพท์ดัง แซมมีหยิบโทรศัพท์ของเธอขึ้นมารับ"}
+{"id":"sharedassets0.assets:10702:dialogueText","source_sha256":"b7a1258682d461d72e1304c520abf544a735ad91cd440d99809b221b368757e0","translation":"พอออกมาเจออากาศอุ่นข้างนอก แซมมีก็ถอดเสื้อของคุณคืนให้ "}
+{"id":"sharedassets0.assets:9481:dialogueText","source_sha256":"ea0147170f9a845503c90e6a4dda48d28fe88335d7a22e115975fa7207bec6b9","translation":"ขอบคุณที่ให้ยืมเสื้อนะคะ ตอนนี้น่าจะไม่เป็นไรแล้ว"}
+{"id":"sharedassets0.assets:7109:dialogueText","source_sha256":"252347039a3433ba2c368cd7899c2c3dcaf804f5748b747333fba2873edabde4","translation":"ฮัลโหล? ... อ้าว บริดเจ็ตต์ มีอะไรเหรอคะ?<page>\nหืม? วันนี้ทำงานครึ่งวันเหรอคะ? แน่ใจนะ?<page>\n...ค่ะ... ได้ค่ะ เดี๋ยวฉันบอกเขาให้"}
+{"id":"sharedassets0.assets:3189:dialogueText","source_sha256":"bbe494d220c15bfd294941fd879147098cd05dee659f40c349a1884c3615f035","translation":"เธอวางสายด้วยสีหน้างุนงง"}
+{"id":"sharedassets0.assets:9663:dialogueText","source_sha256":"94bd67bebdc1acca593b85ea190e6155e2d55e2fa0086dabed9b8192b42a8a1f","translation":"มีอะไรหรือเปล่าครับ?"}
+{"id":"sharedassets0.assets:1746:dialogueText","source_sha256":"764aab6b6974ab163919dc7e8559e9d06faa58a36e7bfc8f89b5adde8cbd9153","translation":"ไม่น่ามีอะไรนะคะ เธอบอกว่าวันนี้เรากลับบ้านก่อนเวลาได้เลย ฉันไม่แน่ใจเหมือนกันว่าทำไม แต่เธอดูจะยืนยันให้เรากลับนะคะ"}
+{"id":"sharedassets0.assets:1296:dialogueText","source_sha256":"0551fc28637e293c883355c68a6d7f66695422c89f0769374027987b44770d68","translation":"เอาละครับ ถ้าเธอยืนยันอย่างนั้น ให้ผมเดินไปส่งที่บ้านไหม? "}
+{"id":"sharedassets0.assets:9815:dialogueText","source_sha256":"1c7baf4cadcac882c5bbb6ba3eef0d204588ab215f3326cf92285cad4210c392","translation":"อ้อ ไม่เป็นไรค่ะ บ้านฉันอยู่ไกล เดี๋ยวจะกลับไปเอารถ แต่ก็ขอบคุณที่อาสานะคะ!"}
+{"id":"sharedassets0.assets:2941:dialogueText","source_sha256":"e7a9768a499efa0086b064b27433438c3455de5bb40e37ec5cd6aa6bc7caf29c","translation":"อ้อ เข้าใจแล้วครับ ขอให้วันนี้เป็นวันที่ดีนะ "}
+{"id":"sharedassets0.assets:10997:dialogueText","source_sha256":"9da6410ab76b849ee97c18e2d665f3f2f67e9e120466ad6e10c24502e02dbe02","translation":"วันนี้ฉันมีความสุขแล้วล่ะค่ะ!"}
+{"id":"sharedassets0.assets:3332:dialogueText","source_sha256":"8e19638c91eadd365b0b9a210e9a8b427f965f4026f87a9bf6487a18e16a8f1c","translation":"ฮะ ๆ จะพยายามค่ะ!"}
+{"id":"sharedassets0.assets:7199:dialogueText","source_sha256":"d3aabbd643cf6f757b69e7c010cf60eb09b048c0557802f5f8a608498534af8f","translation":"<call=HideAllChars><music=none>คุณกับแซมมีแยกย้ายกันไป ระหว่างทางกลับบ้านคุณอดสงสัยไม่ได้ว่าเกิดอะไรขึ้น บริดเจ็ตต์ถึงให้ทุกคนเลิกงานเร็วกว่าปกติ"}
+{"id":"sharedassets0.assets:7233:dialogueText","source_sha256":"c9e8e407d2a3431ed7c5957b4fae5a61f9ee5ab0e280285646d6a06fbdb877b6","translation":"<show=summer>คุณเห็นซัมเมอร์แล้วส่งเสียงเรียกเธอ"}
+{"id":"sharedassets0.assets:10822:dialogueText","source_sha256":"62953c8ea1a8eb25c307fc12e931b68b23ee2b7b54cf0b7fce160cadbee759b9","translation":"<ov=none><emotion=talking>อ้าว หวัดดี (you)... แซมมีก็มาด้วย หวัดดี!"}
+{"id":"sharedassets0.assets:9054:dialogueText","source_sha256":"5b0ce8db8a86f7bfae901cfbf98c4769dc0b80f1ff65d2f051ca850ee175a513","translation":"หวัดดีค่ะ ซัมเมอร์!"}
+{"id":"sharedassets0.assets:5256:dialogueText","source_sha256":"7768d25c12cb929937907e448e33f18f10eee1f5deccfdc5f28c7a5e8e6d34cd","translation":"อ้าว พวกคุณรู้จักกันเหรอครับ?"}
+{"id":"sharedassets0.assets:9244:dialogueText","source_sha256":"cf4abea6280dbce4b52be2cba72f806c4bd9814a0ed1dbb92f3f13dbc165b1d7","translation":"อ้าว หวัดดีแซมมี<page>\nวันนี้มาเดตเหรอ?"}
+{"id":"sharedassets0.assets:7964:choices[0].choiceText","source_sha256":"d3c731fb9b835845bc39f496a7803559c9f8b2ce9f851beda5458d060bcd1438","translation":"บอกว่ามาเดต"}
+{"id":"sharedassets0.assets:7964:choices[1].choiceText","source_sha256":"8879726ae679156aba8913c79820e4091c6f4e4b99014a4244b74e9e5280ccba","translation":"บอกว่าแค่มากินข้าว"}
+{"id":"sharedassets0.assets:7964:dialogueText","source_sha256":"54a882ce12fd726bdea2098876f563686c4e239bf62cb9e4dee5273942936d4b","translation":"อะฮะ ๆ... คือว่า เอ่อ..."}
+{"id":"sharedassets0.assets:3402:dialogueText","source_sha256":"5f42510811ae4e4f2197a183643a8c81ce9ee976691a89bd0ae688f44da6944c","translation":"ค่ะ ฉันมากินมื้อเที่ยงที่นี่บ่อย ๆ"}
+{"id":"sharedassets0.assets:6419:dialogueText","source_sha256":"1dec713e8b05f13c894b67de8ff47c0fe90319766c3dac7a8bdbb72b1e4356db","translation":"สองคนนี้มาเดตกันเหรอ?"}
+{"id":"sharedassets0.assets:8432:dialogueText","source_sha256":"d37ea9c6c6330be88808976477bcee98353d66c09e24a0e696c72de8f2f5c360","translation":"อ้อ ใช่ครับ จะเรียกว่าเดตก็ได้"}
+{"id":"sharedassets0.assets:10083:dialogueText","source_sha256":"ce41f8b797df69d822021fd943442184dde5194c0c22f8e775c30e21314b8902","translation":"เอ่อ... แค่มากินข้าวเที่ยงกับเพื่อนร่วมงานน่ะครับ"}
+{"id":"sharedassets0.assets:6292:dialogueText","source_sha256":"7214586dbc4cd83c2084366e4f114e77b2b314f451a663aafb37718af3f88c12","translation":"อ้อ โอเค ดีเลย"}
+{"id":"sharedassets0.assets:4791:dialogueText","source_sha256":"24590217cda0ea5c411dc16e0148a59ee3bf65cedb36b486ec5927444899f202","translation":"ฮะ ๆ ... เอ้อ โต๊ะประจำของฉันว่างไหมคะ? ขอเป็นโต๊ะนั้นนะ!"}
+{"id":"sharedassets0.assets:9848:dialogueText","source_sha256":"fbc2af9ccae0571972f31aa241becf3d411a32bed6ccb22390a53c58da9ed225","translation":"อ้อ เกือบลืมไปว่าต้องแวะร้านขายยาค่ะ<page>\nเจอกันที่ทำงานนะคะ?"}
+{"id":"sharedassets0.assets:7214:dialogueText","source_sha256":"0915342d409f1d1778ab12230b19444af081d705eabacac1f532816f41ee9263","translation":"ได้ครับ แล้วเจอกัน!"}
+{"id":"sharedassets0.assets:3789:dialogueText","source_sha256":"eb40a56d314e60e1fee19536870aa33df56cf95d62cc613efbbaf3c9b2fbc903","translation":"<hide=sammy>แซมมีสาวเท้าออกไปอย่างร่าเริง"}
+{"id":"sharedassets0.assets:9756:dialogueText","source_sha256":"4961e3625b5855a6f512f2bad6840da0b9ed00e0aaa9587716df1f1bee62625f","translation":"คุณนี่<i>ร้าย</i>จริง ๆ"}
+{"id":"sharedassets0.assets:4200:dialogueText","source_sha256":"0ef0e1ac81ea7f29cd19670a40ae93b05da78624316bbad4556fa57e29e0f1ce","translation":"(you)..."}
+{"id":"sharedassets0.assets:5697:dialogueText","source_sha256":"281b8878bd9b373537cdae6eebec54773e932e3566755a3fff7fffcf12c659ad","translation":"พอเธอมองคุณ ความโกรธก็ค่อย ๆ คลายลง รอยยิ้มเริ่มผุดขึ้นที่มุมปาก"}
+{"id":"sharedassets0.assets:10016:dialogueText","source_sha256":"798d4fb070c1023ecba74123c6f767b24ad9c866bb8c463853b2a805c471a2b6","translation":"ฮะ ๆ ไม่เป็นไรครับ!"}
+{"id":"sharedassets0.assets:5313:dialogueText","source_sha256":"ab274eded17ada1a00ee0dfd77efe801f1a9259f837d8dad887668a0e633cf74","translation":"อ้อ อย่างนี้นี่เองครับ"}
+{"id":"sharedassets0.assets:2782:choices[0].choiceText","source_sha256":"dfb9e19c0d8b0e29a796167dfe9b0a8e2b96849dd4cac7f8a947e02ac9a26c3c","translation":"ชวนแบบสุภาพบุรุษ"}
+{"id":"sharedassets0.assets:2782:choices[1].choiceText","source_sha256":"2e96e760da4390d82cd18f53c2a0d90b8acd918368d24ac3b19f3e292dfaaee8","translation":"ชวนไปตามปกติ"}
+{"id":"sharedassets0.assets:2782:dialogueText","source_sha256":"fc26737c836b5b1727178489b08db414d44cdfa03f7322f3a7a97547c207f169","translation":"งั้น... ไปกันเลยไหมครับ?"}

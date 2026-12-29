@@ -1,0 +1,14 @@
+{"id": "sharedassets0.assets:1716:dialogueText", "source_sha256": "9fe9759a0b86809d3f0286bb1e865d3fb69282b0b372372ddccff3af6e1db318", "translation": "Привіт, Джіджі. Як ти?"}
+{"id": "sharedassets0.assets:3106:dialogueText", "source_sha256": "5969197f7920ced5d646760e4d1fb7a366e0de959b74034397d880921af9af24", "translation": "Вона виглядає трохи напруженою. "}
+{"id": "sharedassets0.assets:998:dialogueText", "source_sha256": "4e82bcc030f3f7cfec15a5d1a97c14dd2f3307f19b85d5add709214b24c4344c", "translation": "Ой, та... після того, як ти пішов тієї ночі, клятий кран геть сказився.<page>\nТи, бува, не вмієш орудувати інструментами?<page>\nСхоже, мені треба допомога з трубами."}
+{"id": "sharedassets0.assets:998:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:998:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:10377:dialogueText", "source_sha256": "52f3235f96d3d58943950dfa9ba98ba1580aded50c67675968644e8420b8bf59", "translation": "Хе, е-е... так, узагалі-то вмію.<page>\nЯ міг би... полагодити твої труби."}
+{"id": "sharedassets0.assets:9315:dialogueText", "source_sha256": "9e6611c13173004873bd5bc4842030c07998d38a451733ffa63fd292c30eec50", "translation": "Ой, ти золото!<page>\nМожеш допомогти зараз?"}
+{"id": "sharedassets0.assets:9315:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:9315:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:4001:dialogueText", "source_sha256": "65e2ad49da3c000400f4f34de918eca20db0ac1e204596b8e81550cf5ee8cc03", "translation": "Так, звісно. Полагодьмо!"}
+{"id": "sharedassets0.assets:1847:dialogueText", "source_sha256": "37ec887f158791742fb93017ec6f22d615d1b38cf2bcc0956cd92def11094f2e", "translation": "Гм, узагалі-то мені спершу треба владнати кілька справ."}
+{"id": "sharedassets0.assets:6608:dialogueText", "source_sha256": "95dcbf980df83db46f8355e9ce88270ed1bd68c562f8c2fdaa86b7f6e4a29a9f", "translation": "От халепа! Ну гаразд, красеню.<page>\nА тим часом..."}
+{"id": "sharedassets0.assets:10228:dialogueText", "source_sha256": "8ac5b980bafb7a6d403338d0c31e7188877a70130c0c66b9135c057f4418e068", "translation": "Е-е-е... ні, вибач. Я на цьому не дуже знаюся.<page>\nАле матиму на увазі."}
+{"id": "sharedassets0.assets:2867:dialogueText", "source_sha256": "faafaf490dfe3c71d8119cc82ecf54c4d7d5afe4e814c0dfc9abca4c44d959ad", "translation": "Ну гаразд, любий.<page>\nА крім цього..."}

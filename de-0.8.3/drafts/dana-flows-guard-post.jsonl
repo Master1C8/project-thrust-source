@@ -1,0 +1,39 @@
+{"id":"sharedassets0.assets:4679:dialogueText","source_sha256":"3c1afde4463a37fcb0d1ea4d76e30e763774db580ce010c913e6b698cc709547","translation":"<show=dana>Hey."}
+{"id":"sharedassets0.assets:1254:dialogueText","source_sha256":"6a3bb2818c21623a106b841e74f8daf4623dba1343f5d9a81ed5b6cd0717de0c","translation":"Alles gut?"}
+{"id":"sharedassets0.assets:5097:dialogueText","source_sha256":"176abfb540fd71aa5f6edb16fc509fece4c5153dfe52402cd6b1bf46e822414c","translation":"Schönes Wetter heute."}
+{"id":"sharedassets0.assets:4863:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"Nur kurz vorbei"}
+{"id":"sharedassets0.assets:4863:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Über deinen Posten"}
+{"id":"sharedassets0.assets:4863:dialogueText","source_sha256":"c7e26ad3b851ff7c8d44ff626ce88ac3dbb293f2f947d38b32650db02270b425","translation":"Was gibt’s, du Verbrecher?"}
+{"id":"sharedassets0.assets:4715:dialogueText","source_sha256":"6c0af1bf558297e2775b69d72778a77ea6ba68985bd1dc05170104554639034f","translation":"Ich wollte darüber reden, wo du Wache hältst."}
+{"id":"sharedassets0.assets:8690:choices[0].choiceText","source_sha256":"632fe0aa9b9c3bf29dc62dc06b6d0910d78b626c6851b45599e992bf839a67d9","translation":"Draußen bleiben"}
+{"id":"sharedassets0.assets:8690:choices[1].choiceText","source_sha256":"ab68a5b84cb20cfc37fcfcfcb6ff0115379a49920f3341416cfdc0214c2913e1","translation":"Reinkommen"}
+{"id":"sharedassets0.assets:8690:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"Ach ja?"}
+{"id":"sharedassets0.assets:3130:dialogueText","source_sha256":"1777592eed9122af67dcd2fd64a8d2c61c22256244c29d36bbb7f0849ccd1f0d","translation":"Ach, vergiss es. Nichts weiter."}
+{"id":"sharedassets0.assets:8955:dialogueText","source_sha256":"08f5da51b48b505e2a864087900fb3a2f847a3893f4f2f3cabafa20a70f06d7a","translation":"Wie auch immer. Halt dich von Ärger fern."}
+{"id":"sharedassets0.assets:4419:dialogueText","source_sha256":"cef7da3ad0614194471a4218d3d4e191f50d668ff43af039f4f10228481afad2","translation":"Ich finde, du solltest reinkommen. Du musst hier nicht in der Kälte stehen."}
+{"id":"sharedassets0.assets:5240:dialogueText","source_sha256":"5be5f37c148465050faf794eb0e413fc22d213dae52e15b43dbae8fcab663a27","translation":"Perfekt. Dann kann ich dich besser im Auge behalten."}
+{"id":"sharedassets0.assets:1325:dialogueText","source_sha256":"3b46a2a6b6c2ea60e00b0d75f4527ee8ae309f1e213f226a403cf9f93befa3c3","translation":"Ich wollte nur wissen, ob dir irgendwas Verdächtiges aufgefallen ist."}
+{"id":"sharedassets0.assets:10908:dialogueText","source_sha256":"edb3ee5324e0d77f6b51c012625bd9f077637caab00dddaae771dc1192eef9f0","translation":"Außer dir?<page>Nein."}
+{"id":"sharedassets0.assets:4384:dialogueText","source_sha256":"695ed2e19b8972178ea5d49683ec7e30a332cf841d60f4723e0fc74c1c2dbd6f","translation":"Hab ich mir gedacht. Na dann, schönes Gespräch."}
+{"id":"sharedassets0.assets:9705:dialogueText","source_sha256":"c0ee663faca1a3ae4b64c4b7d99983e53620f8766971f8ee484deb6bd5c36e84","translation":"Mhm. Halt dich einfach von Ärger fern."}
+{"id":"sharedassets0.assets:6202:dialogueText","source_sha256":"831a475aa4679784b83df364064d6d6da61b1c95ee048ab157ca5c9d87e0f98b","translation":"So gut es eben geht, wenn man bei einem Straftäter Wache schiebt."}
+{"id":"sharedassets0.assets:8510:dialogueText","source_sha256":"56b7ffdb520adadcc356bc3798e9825d2c22f9b7b9146a753ae70c4d4b4ef4f0","translation":"Bei ihren eigenen Worten muss sie ein bisschen schmunzeln.<page>\nVielleicht ist sie doch nicht so knallhart, wie du gedacht hast."}
+{"id":"sharedassets0.assets:8055:choices[0].choiceText","source_sha256":"785c2b5068bac1c1baa43725743bd4a2d47f2f24fcf634a8506f343004760a2c","translation":"Nur kurz nach Hause"}
+{"id":"sharedassets0.assets:8055:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Über deinen Posten"}
+{"id":"sharedassets0.assets:8055:dialogueText","source_sha256":"3e17dbf90bd4ae6beacf2beb43dbec4bed66870bf0c2feebdda2a40eae3d5be4","translation":"Was willst du?"}
+{"id":"sharedassets0.assets:3575:dialogueText","source_sha256":"a71525cd8aabbfc30492bcc2ad0a139afcb22f926219c36a1ae92838469dfc5b","translation":"Ich wollte nur kurz nach Hause. "}
+{"id":"sharedassets0.assets:3956:dialogueText","source_sha256":"5058db5547fd5f62bd686c9fe6f299b1bdb73ba2c059a2b2a055689c8cffe417","translation":"Du spinnst doch."}
+{"id":"sharedassets0.assets:7322:dialogueText","source_sha256":"5557dc931833243015bc68ab605716b887531ef48c3a70b1498f1992c54509fd","translation":"<i>Wer’s glaubt.</i>"}
+{"id":"sharedassets0.assets:8527:dialogueText","source_sha256":"a994fab94389a1559d6895a3db6422099ca0ad9cfd8ba84772b07facf7d5b59a","translation":"Sie lächelt kurz, und du merkst, dass sie dich inzwischen wohl nur noch aufzieht. "}
+{"id":"sharedassets0.assets:3943:dialogueText","source_sha256":"fcb34fa1a0e2efb6af4f62dc86d91b02f6de48a71b6f42da0c766dfee7daf9b2","translation":"Halt dich von Ärger fern."}
+{"id":"sharedassets0.assets:6656:choices[0].choiceText","source_sha256":"2ab16f6c57ef22481b248b90f8325471f7ce753073e9956dff419d0662325f98","translation":"Drinnen bleiben"}
+{"id":"sharedassets0.assets:6656:choices[1].choiceText","source_sha256":"080563acaaff435a6a866012e7194db61d735759d95dc89151fdf14cbdf4e547","translation":"Rausgehen"}
+{"id":"sharedassets0.assets:6656:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"Ach ja?"}
+{"id":"sharedassets0.assets:8488:dialogueText","source_sha256":"6c0af1bf558297e2775b69d72778a77ea6ba68985bd1dc05170104554639034f","translation":"Ich wollte darüber reden, wo du Wache hältst."}
+{"id":"sharedassets0.assets:3107:dialogueText","source_sha256":"3e9094a765e939bbc8f4dfbbd1e9d02d125f06d969c2049c26abb65f2f4845fd","translation":"Ach, vergiss es. Du kannst bleiben, wo du bist. "}
+{"id":"sharedassets0.assets:9286:dialogueText","source_sha256":"29a5d100989d60620da36b555bda6f66104f665670f726bbd4a3a89842c4e089","translation":"Na klar.<page>\n... Und jetzt lenk mich nicht weiter ab.<page>\nIch hab dich im Auge."}
+{"id":"sharedassets0.assets:10109:dialogueText","source_sha256":"0b125f7feb345a03793df020ef80848537de7f8d0b70f1fa27d477977d665d18","translation":"Du musst raus."}
+{"id":"sharedassets0.assets:9450:dialogueText","source_sha256":"cba970688b91f44f8cdf909e750dd7297f1a640ef4cff5c1000905d940e6c799","translation":"Dann bewache ich wieder die Tür?<page>\nNa gut, aber glaub bloß nicht, dass ich dann weniger aufpasse."}
+{"id":"sharedassets0.assets:2553:dialogueText","source_sha256":"c1390f9141c64b0f8ea9ad8a33045dc51a9bb14049b53e907b93577430a80859","translation":"Ist zur Kenntnis genommen."}
+{"id":"sharedassets0.assets:7367:dialogueText","source_sha256":"0ea206e7a1feb044ba011dc3272eff14f42096b063ab2e5427231fcb7f5c26a0","translation":"<hide=dana>Sie geht rein und bezieht drinnen ihren Posten."}
+{"id":"sharedassets0.assets:10563:dialogueText","source_sha256":"09148a5d9472d23cbdc3d30be8ae4f44c5a7b1e017ae2c486ffb88c9f0c25372","translation":"<hide=dana>Sie geht raus und bezieht vor deiner Tür ihren Posten."}

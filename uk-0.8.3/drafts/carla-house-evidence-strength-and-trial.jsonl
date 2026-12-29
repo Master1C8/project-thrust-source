@@ -1,0 +1,17 @@
+{"id": "sharedassets0.assets:8526:dialogueText", "source_sha256": "18949c30bbad917d961e669ba7013b28cdc3800c00d0037f354db99880331cb4", "translation": "Гадаю, докази в нас переконливі. Треба діяти."}
+{"id": "sharedassets0.assets:9178:dialogueText", "source_sha256": "4cebe6feb32f4daeb2a03a225c7385ced52a792269f02353eaed56c170c72072", "translation": "Я повідомлю Єйтса. Можемо переходити до судового розгляду, якщо ти готовий.<page>\nЯк гадаєш, у нас переконливі аргументи для захисту?"}
+{"id": "sharedassets0.assets:9178:choices[0].choiceText", "source_sha256": "5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f", "translation": "Готовий"}
+{"id": "sharedassets0.assets:9178:choices[1].choiceText", "source_sha256": "3f1b3e9b0c0254073f21fbdffae447274e8346f0e995a5ff18ce1ecb4c7d06a6", "translation": "Не готовий"}
+{"id": "sharedassets0.assets:7591:dialogueText", "source_sha256": "c4c52c350bf736c672906437b627fc6d7cbcd1afa11ca810fdfe9f0581e896a4", "translation": "Гадаю, я готовий."}
+{"id": "sharedassets0.assets:8627:dialogueText", "source_sha256": "d785f05ebb66cd5c96604ed3139325c1f4a3f58dda5fb2070b19439f388fccc0", "translation": "Гаразд... Подзвоню захисникові за призначенням, а ти хвилинку побудь тут..."}
+{"id": "sharedassets0.assets:4541:dialogueText", "source_sha256": "eb5e629fde65c8d2a1603ce1902a0854116737f7ed6728ba6d17f1429a7d66dc", "translation": "<hide=carla>Вона заходить у будинок, і невдовзі ти чуєш, як вона з кимось розмовляє.<page>\n<show=carla>Незабаром Карла повертається."}
+{"id": "sharedassets0.assets:2431:dialogueText", "source_sha256": "603f95265a402ebe1dc4c689efb9f41d1bc63df8bbc5145320623cd0578aba97", "translation": "Гарна новина, судовий розгляд може початися вже завтра."}
+{"id": "sharedassets0.assets:3821:dialogueText", "source_sha256": "0421480154f41646046ae483d9c9f5b02ceee215196c06fa5532b599bbeab46e", "translation": "Ого, як швидко!"}
+{"id": "sharedassets0.assets:10513:dialogueText", "source_sha256": "b6e7d613549b4812c0d2c345c8a465d74f3e83b950f1bf718e3aea113bcb9d08", "translation": "Схоже, останнім часом справ небагато.<page>\n(you)... Не знаю, як і дякувати тобі за допомогу...<page>\nХм... Я трохи на нервах. Можеш допомогти мені ще з дечим?"}
+{"id": "sharedassets0.assets:10276:dialogueText", "source_sha256": "c1928e23e7ff7c52f82c133a7a2eece12080c21d0d127e3e3439b73dd64687e2", "translation": "Е-е, звісно!"}
+{"id": "sharedassets0.assets:6962:dialogueText", "source_sha256": "9f75d4929fea1378a0b66e53e3cc2dcdbc60f5ddf4361df596d950d291274b99", "translation": "Заходь."}
+{"id": "sharedassets0.assets:3829:dialogueText", "source_sha256": "370de358d7473f7439616fd96c7fe63fcd00d51c4ab0545313093d054cd0f7e8", "translation": "Хочу ще трохи пошукати. Дам знати."}
+{"id": "sharedassets0.assets:8624:dialogueText", "source_sha256": "4b3ebf589153e20150b5076ed78601cf54b3f1509220cc15abad9a8706563724", "translation": "Добре."}
+{"id": "sharedassets0.assets:4287:dialogueText", "source_sha256": "de8360e3a2a5cce32d310e585c4d5063998dc9e4f805cb4ee7a9da510f1a5548", "translation": "Аргумент непоганий, але, гадаю, для певності треба ще щось знайти."}
+{"id": "sharedassets0.assets:5879:dialogueText", "source_sha256": "9354724cc3ad8bde4ecf4420426cfca6dd43cdb21e04b25ca63dd0c244657178", "translation": "Хм, гаразд. Я ще трохи пошукаю."}
+{"id": "sharedassets0.assets:4204:dialogueText", "source_sha256": "78829ec6639598d5337116acd4804a30d7c5ac4a589d60f66e7701086742942d", "translation": "Цього замало... Думаю, треба ще пошукати."}

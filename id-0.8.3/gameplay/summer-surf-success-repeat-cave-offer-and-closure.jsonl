@@ -1,0 +1,16 @@
+{"id":"resources.assets:2683:dialogueText","source_sha256":"71b8ce9b08cb6b67cf33b6a36135f24a83c5d2c8f1ee7c3a1300e147e9d67cc3","translation":"Kamu istirahat sebentar, agak ngos-ngosan karena ombak hari ini ganas banget. Saat menoleh, kamu lihat Summer berenang ke arahmu."}
+{"id":"resources.assets:2651:dialogueText","source_sha256":"045573f716a38102e00896aff27ce3ea4fb39b2059466c28b7f869c5e5aa5a9b","translation":"Wuhuu!<page>\nSeru banget, kan?"}
+{"id":"resources.assets:2614:dialogueText","source_sha256":"055d252980cc65e928c4922fab95fddd6b6847c25c7271916b929dd3e9499b6d","translation":"Kayaknya kita masih bisa seru-seruan di gua... kalau kamu mau."}
+{"id":"resources.assets:2614:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"resources.assets:2614:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"resources.assets:3320:dialogueText","source_sha256":"31038fe9af6746f2c50fcd9d9acce76c8a16e3b9793bb5801206e63280dd26d5","translation":"Aku agak capek, tapi rasanya hari masih panjang... mau lihat-lihat gua laut tempat kita terjebak waktu itu?"}
+{"id":"resources.assets:3320:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"resources.assets:3320:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"resources.assets:3144:dialogueText","source_sha256":"d4bf0532b208d22be01aa12ce65f818ee7e3a113f542f423dee6b38953f363fe","translation":"Wah! Kamu bisa baca pikiranku, ya. Ayo!"}
+{"id":"resources.assets:2611:dialogueText","source_sha256":"36210dcee3e80571f9f48dacb2a4b1be9710975c980cd2bf6b00d6a1230b7db8","translation":"Eh, iya, boleh. Ayo!"}
+{"id":"resources.assets:3223:dialogueText","source_sha256":"c9171b1fb421b66bab934d50a396fb67b30cdb72159645a78341eb5d4cf58c2d","translation":"<music=none,2>Kalian berenang ke gua laut tempat kalian berlindung sebelumnya dan masuk tepat saat air mulai pasang.<page>\nKamu tahu kalian bakal terjebak di sini beberapa jam, tapi kamu nggak begitu keberatan, apalagi dengan teman seasik dia."}
+{"id":"resources.assets:3272:dialogueText","source_sha256":"214a6d801625e7d8a92bbf3ecc90b1393b59e132eabad97acf6ecd0b46bebfa5","translation":"Ah, kayaknya seru, tapi aku harus balik ke pantai. Hari ini masih banyak urusan."}
+{"id":"resources.assets:3187:dialogueText","source_sha256":"1e05040097e05bc6de595d803494cd6ef4d38b90956a70e37fcf71bf6af618b1","translation":"Santai, Sob. Ayo kita balik."}
+{"id":"resources.assets:2527:dialogueText","source_sha256":"cdf12ccd0f5c20dd55da40e4050e040cedd5e3cd513bf1ec11178b969f570312","translation":"Kalian berdua kembali ke pantai dan menyimpan papan selancar."}
+{"id":"resources.assets:3194:dialogueText","source_sha256":"42203c53785e0cbd7cb31d83d64c6b0154e01f423b8028d3a62fdd7b19933845","translation":"<outfit=casual><show=summer>Sampai nanti, Sob. Makasih udah selancar bareng aku."}
+{"id":"resources.assets:3154:dialogueText","source_sha256":"05e0c77128ecbfdbcb6078f5c96c23525376268b3b6dde1acc510d94ef8d6cd2","translation":"Kapan aja, Summer. Dadah!"}

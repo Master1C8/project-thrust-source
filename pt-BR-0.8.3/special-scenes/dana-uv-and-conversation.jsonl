@@ -1,0 +1,68 @@
+{"id":"sharedassets0.assets:9791:dialogueText","source_sha256":"7d17a83f66455436323636a6d659cd3be11f158ea8ed31290b598f7abfbf0571","translation":"É estranho mesmo.<page>\nQue mais?"}
+{"id":"sharedassets0.assets:5441:dialogueText","source_sha256":"457a0dd5794f54d180870ce66e549720b34fe286c56bd542c3b66c9417a7ebe1","translation":"Então, o que a gente faz?"}
+{"id":"sharedassets0.assets:10306:dialogueText","source_sha256":"08e6bdbc428c6530c11487d4921b09167dd266eb3ed949652e6a4c78c3a6950a","translation":"A gente não. <i>Você</i>."}
+{"id":"sharedassets0.assets:10306:choices[0].choiceText","source_sha256":"e9b0c34f435782de5f72f8f998f6356fa05d275413a167147867faf449b672ab","translation":"Animado"}
+{"id":"sharedassets0.assets:10306:choices[1].choiceText","source_sha256":"fce40201765d5a21a9f79daf1dd33e8eb5427413da1d97b830a0f8a11199ce7f","translation":"Relutante"}
+{"id":"sharedassets0.assets:7059:dialogueText","source_sha256":"506eb2ed00ecb77c3c8c8cf6af5ea11ef7384107f98b72d2d95fcbf64659e612","translation":"Eu?? Sério??"}
+{"id":"sharedassets0.assets:10580:dialogueText","source_sha256":"0f8b0307d319a74d6260ec8cbf0643ffa65721cd9874e3c68772dfe4189820c0","translation":"Me dá um distintivo temporário, policial."}
+{"id":"sharedassets0.assets:7995:dialogueText","source_sha256":"84448ee2b59f87dbdc0e4af2dcde98a6d6a866870287001182f9bdc3ffa988b3","translation":"Relaxa, seu bobo."}
+{"id":"sharedassets0.assets:7408:dialogueText","source_sha256":"38194566bfe122b5a7a126592d3f4f7509a25a9aa488ee31cfef7dca1379079a","translation":"Para de choramingar. Eu tô presa aqui, lembra?"}
+{"id":"sharedassets0.assets:5726:dialogueText","source_sha256":"c0f460bb1b5ca24014f1c14cc34515f607e46d57bb80bbc64c6747c1445263f3","translation":"Aqui, me dá seu celular."}
+{"id":"sharedassets0.assets:5726:choices[0].choiceText","source_sha256":"c6402106c8212060a327a1f37524a814dd135a068ae74ac965f20aa69b9f1a6c","translation":"Entregar"}
+{"id":"sharedassets0.assets:5726:choices[1].choiceText","source_sha256":"3aef55314d67c48fa707263909244aa4a2273125dd7f1372e184dc06282ce4ae","translation":"Não entregar"}
+{"id":"sharedassets0.assets:9621:dialogueText","source_sha256":"949e0922c62bc03f1dbf9a3af875f851d3f2ac3ca1ca6a230856a171d580d852","translation":"Você entrega o celular, e Dana tira um acessório que encaixa por cima da câmera e se conecta à entrada do carregador.<page>\nEla vira o celular e configura um aplicativo, escondendo a tela de você enquanto digita uma espécie de senha.<page>\nUm instante depois, ela devolve o aparelho, e uma luz roxa sai do acessório."}
+{"id":"sharedassets0.assets:1328:dialogueText","source_sha256":"3dcf0fd037d3e449f0dd6631e0ee4d11051752565ca4f4f757c8c8cd4200c447","translation":"É uma <i>lanterna UV forense,</i> com o aplicativo que controla a luz.<page>\nNormalmente é de uso exclusivo do departamento, mas liberei o acesso pra você.<page>\nCom isso, dá pra procurar marcas, fluidos, coisas assim.<page>\nCoisas que estão... <i>fora do lugar</i>.\n"}
+{"id":"sharedassets0.assets:4088:dialogueText","source_sha256":"ffe2b73fb3db60176986d42fc5bb7474d80eb93a4b1b3876136bd7abc8e53a3e","translation":"Isso é uma luz negra?"}
+{"id":"sharedassets0.assets:10756:dialogueText","source_sha256":"fd29c67250f0f92a26fdf0a0291b9a23ff1ed04a572b9296f47bfca3ffd7d2ea","translation":"Ah, tá colocando seu número no meu celular, entendi."}
+{"id":"sharedassets0.assets:3237:dialogueText","source_sha256":"5d8a995a6fa7cf7c577cc9d49ca9e00d4aee4d0bcd5e2ad5caff27e2a8097276","translation":"Por quê?"}
+{"id":"sharedassets0.assets:5823:dialogueText","source_sha256":"a20cc0a3637eb7963974fc02fe38b3cbaf6c2cc399964f77d7dad803ee779b09","translation":"Porque eu mandei. <page>\nOu quer que eu prenda você por obstrução?"}
+{"id":"sharedassets0.assets:5652:dialogueText","source_sha256":"156087f3163e32694520b0c66ed71fda1153daaef55e674b01d45aba46d2785d","translation":"Meu Deus, <i>para.</i>"}
+{"id":"sharedassets0.assets:2477:dialogueText","source_sha256":"7bbf9059cb7222c2031c95c1237d53df6dd15773ff624e21d00b43a2613565fc","translation":"Nossa. Tá bom, tá bom."}
+{"id":"sharedassets0.assets:1829:dialogueText","source_sha256":"ca6c836e2a39642e5fb50544e118189a8b0be85a481f45f67cbe55a4b677786a","translation":"Fluidos, é?"}
+{"id":"sharedassets0.assets:10745:dialogueText","source_sha256":"d0edff84ab244a4d6de965a30672d6f6633103eb3c270b7d4193bd91ceb5d633","translation":"Eu <i>vou</i> te dar uma coronhada."}
+{"id":"sharedassets0.assets:10407:dialogueText","source_sha256":"39aace26478b925acfe32a42cfe0089aa01c22754e98612b2df40a46b1c34177","translation":"Tem que ter algum vestígio no escritório. Uma prova de que alguém esteve onde não devia ou mexeu no que não devia.<page>\nDá uma olhada fora do expediente e me conta o que achar."}
+{"id":"sharedassets0.assets:4542:dialogueText","source_sha256":"ad4ff18237de2737a3880356f160908cf5d52760183f9b905804bce707f70307","translation":"Tá bom, entendi.<page>\nEntão você quer que eu use isso pra dar uma fuçada?<page>\nPor onde eu começo?"}
+{"id":"sharedassets0.assets:10184:dialogueText","source_sha256":"72e7f07c52b4cc35cf9fa5e5dea6d32cd8a13b3f36cd1e02f87d33aa27e6cb2a","translation":"Tá bom, eu vou dar uma olhada e te conto o que achar."}
+{"id":"sharedassets0.assets:4433:dialogueText","source_sha256":"46d51b25f416faa6930cdd479b7c2a5a263b48ab9eaa8d78986aba7177a0da5d","translation":"<show=dana><emtion=talking>Como vai a investigação?"}
+{"id":"sharedassets0.assets:4346:dialogueText","source_sha256":"7adb7ccac65d28cb9578f455ad91d22c8dcead8cb821ff8780c30f4ded735929","translation":"Mais alguma coisa?"}
+{"id":"sharedassets0.assets:4346:choices[0].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Não"}
+{"id":"sharedassets0.assets:4346:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Sobre seu posto"}
+{"id":"sharedassets0.assets:2768:dialogueText","source_sha256":"dfdb5f04aa092104c0aeda4108dd15a0b2a0c53a8edf236c690bb6e26155e989","translation":"Certo, então, boa caçada."}
+{"id":"sharedassets0.assets:3506:dialogueText","source_sha256":"1a2285b4ee2c621da15ed7973bafaf0b5b8a42beebab4de8937004d528b855ed","translation":"Não, é só isso."}
+{"id":"sharedassets0.assets:10693:dialogueText","source_sha256":"cf3505a04205cedad90ca69bb0bd8b77ad8613f415f797d6c4112a09da59beff","translation":"Isso é... "}
+{"id":"sharedassets0.assets:5798:dialogueText","source_sha256":"5fecc67f5fda6c847a1c079901dd65b7ce7c7c83ad7b9177a986eb89641d1510","translation":"Você entrega as fotos que tirou."}
+{"id":"sharedassets0.assets:9896:dialogueText","source_sha256":"857a06dca2d73be14c8a98a15206371a0aa845f4068cf9d0c924e8d26e05c5ba","translation":"...um trabalho muito bom!<page>\nEu subestimei você."}
+{"id":"sharedassets0.assets:6463:dialogueText","source_sha256":"fc0d0f5e137d38fbea73d196e3a7a1b66a3f1f66ecb3432c45a80ec575b6f897","translation":"Talvez eu devesse virar policial."}
+{"id":"sharedassets0.assets:4091:dialogueText","source_sha256":"314ac0f5412b2ce109f2542d375efe0e4a72588c89ec6c608a0b197505902ab1","translation":"Não estraga o momento.<page>\nVou arriscar levar isso pra delegacia.<page>\nVou pedir a uns amigos pra analisarem as marcas."}
+{"id":"sharedassets0.assets:1571:dialogueText","source_sha256":"050ca15977803e2c4312402cc7be3b0f6e6e34e8737727964966c58b934190c8","translation":"Dá pra fazer isso só com as fotos?"}
+{"id":"sharedassets0.assets:1788:dialogueText","source_sha256":"9784102a6d0fbdca0b56f96f37dd4fc614c4f07e5f0462eb99dfb90441e83c4c","translation":"Tem cicatrizes bem visíveis na mão. É um começo.<page>\nVou mandar pra eles.<page>\nE... ei..."}
+{"id":"sharedassets0.assets:7409:dialogueText","source_sha256":"91b059c41d93459fa5f5210c8fae0088c3901e2eaa4f8f35505b194575288251","translation":"Ela põe o braço no seu ombro, com um olhar estranhamente afetuoso."}
+{"id":"sharedassets0.assets:4942:dialogueText","source_sha256":"997c47f30ad6be53977cc7c1f486bd4d8159d548b02b5b2c5fbfdb8e017e623d","translation":"A gente vai pegar quem fez isso. Tá bom?"}
+{"id":"sharedassets0.assets:7718:dialogueText","source_sha256":"c5ea78a4c8d52fbd4c0b49e4bd864c77afe36601572ccc96356dd39f06530066","translation":"Tá. Sim.<page>\nValeu."}
+{"id":"sharedassets0.assets:3179:dialogueText","source_sha256":"d86e465b1deb9274b0d56fdf3c0e9558f24f30dc053a3429e5e0b8bb99309c0a","translation":"Ela solta você e deixa que você siga com o seu dia."}
+{"id":"sharedassets0.assets:8478:dialogueText","source_sha256":"42e67e52710601ab6fc9e9b81ab90d969209fbaa766fa627e80e0683279f4ccf","translation":"<show=dana><emotion=talking>Oi, (you). <page>\nAinda tô esperando resposta dos meus amigos da delegacia."}
+{"id":"sharedassets0.assets:2826:dialogueText","source_sha256":"0fb15fc5ce93252510a566f235ae00f5ae18e3219d320b27f82cc9d5cbc4bf83","translation":"Valeu por isso."}
+{"id":"sharedassets0.assets:9587:dialogueText","source_sha256":"d548d62edd2fd901de72155ba6cb11caf0abefcbada7f3295bbef117f3720cc2","translation":"Você deixa Dana no posto dela."}
+{"id":"sharedassets0.assets:4659:dialogueText","source_sha256":"65631c50a14a2fadcec6c80d325a8fd53456f46805a1d15d2bd09128df6f388e","translation":"Ah, só dando um oi."}
+{"id":"sharedassets0.assets:7783:dialogueText","source_sha256":"f485d94046297c1b357f56a641b74f8964cd3b29d6cc2784b8c01224c7b60d59","translation":"Heh, valeu, (you). Às vezes dá um tédio ficar por aqui.<page>\nVem conversar comigo quando quiser."}
+{"id":"sharedassets0.assets:6515:dialogueText","source_sha256":"e187b83de1c865ddf55d61cd06b1b86c08123255cc4c17d7627e080fe3b2b172","translation":"<show=dana><emotion=talking>Oi, (you). <page>\nComo cê tá?"}
+{"id":"sharedassets0.assets:1504:dialogueText","source_sha256":"66d562a33ec6a5f9cbd321ec0f0c379e557635c9e5852be12d43cb14ff6fd926","translation":"Tô bem. E você?"}
+{"id":"sharedassets0.assets:10467:dialogueText","source_sha256":"9235e51e94e4b6c6b82d532ac935b453e7eafb31a515a7ec2c5893e2eb6f4f48","translation":"Não posso reclamar."}
+{"id":"sharedassets0.assets:6905:dialogueText","source_sha256":"f53d50b5f65870cd95a7878e3bfe60ef5e6d2308498491a7dee2bc51c5f4229b","translation":"Ela dá uma piscadinha."}
+{"id":"sharedassets0.assets:9193:dialogueText","source_sha256":"a8fae095d607a8a22028b1a1f3eb90fba472c912ec72c52f8dbb769415bf7806","translation":"<show=dana>Oi, Dana."}
+{"id":"sharedassets0.assets:6459:dialogueText","source_sha256":"b659f0bcb379a900fe7f6abc65877f6c8e9b79eecb579542ece88f781c2fb493","translation":"Bem, bem. Só dando um oi."}
+{"id":"sharedassets0.assets:2596:dialogueText","source_sha256":"3e1935dc17659fc4a80a3a064a39b7e419beb35369bc05b36e59c5d66b869948","translation":"Você, ah... quer se divertir um pouco?"}
+{"id":"sharedassets0.assets:7777:dialogueText","source_sha256":"0c32bf3d9980a4d60463c319ab70ea040a0c70008c55203b126103a33f5b7292","translation":"Heh, tá bom, seu bobo.<page>\nNão se mete em encrenca demais. "}
+{"id":"sharedassets0.assets:10215:dialogueText","source_sha256":"9ddb62c79a41de3be59bc402c4d67c32f47a98a494fff80ebb87daa2c90b4d04","translation":"Não prometo nada."}
+{"id":"sharedassets0.assets:3378:dialogueText","source_sha256":"431c84699d6542ee8dfe661327e92fdb068a9261b54125399ce80571185d772d","translation":"Ah, é?<page>\nClaro, tô a fim de uns amassos. "}
+{"id":"sharedassets0.assets:2961:dialogueText","source_sha256":"0b0d50c7e888a1a4d0cfadfd493d16bd69537248e5ccecfd7f78f35c6c395bf7","translation":"<hide=dana>Ela dá um beijo rápido em você, vai pro sofá e tira a roupa."}
+{"id":"sharedassets0.assets:8948:dialogueText","source_sha256":"4f15c7c428ecbf23f127a2bccee59da28ecb108ef2b9d88e512e6f8f444cd611","translation":"<hide=dana>Ela dá um beijo rápido em você, e vocês entram no seu apartamento. Ela vai direto pro sofá e tira a roupa."}
+{"id":"sharedassets0.assets:4994:dialogueText","source_sha256":"6f812e8c88ff1bcfa38cdb5f38b7b0c413952d6b745cde0df33d9e353cf755c5","translation":"Precisa de mais alguma coisa?"}
+{"id":"sharedassets0.assets:4994:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"Só de visita"}
+{"id":"sharedassets0.assets:4994:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Sobre seu posto"}
+{"id":"sharedassets0.assets:1142:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"Hm?"}
+{"id":"sharedassets0.assets:3982:dialogueText","source_sha256":"04b44d3520ce2ae5156b9c05b7a4e0ebfa115a9e028d81d2f567e4fd0375826a","translation":"...Ahhh... percebi que você tá um pouco..."}
+{"id":"sharedassets0.assets:5029:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"Hm?"}
+{"id":"sharedassets0.assets:6788:dialogueText","source_sha256":"0f98bf82781b71332d5243c170790f3faa57a1b3f166a4db4379f061af4e79bd","translation":"Dana parece não se abalar. Fica sem entender do que você tá falando, até seguir seu olhar."}
+{"id":"sharedassets0.assets:2172:dialogueText","source_sha256":"7d3ad3b50c10806a562654fbc5e8ffce35337b94353453a4c8c72090f293f411","translation":"Ah, sim.<page>\nTô grávida e nem vou agradecer a você."}
+{"id":"sharedassets0.assets:6777:dialogueText","source_sha256":"2c7e7b61b24f4d1dff99d0e2c48af4a198d2123eb596e7f760ad520742a68165","translation":"Ela revira um pouco os olhos quando vê você encarando."}

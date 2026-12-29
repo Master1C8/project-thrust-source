@@ -1,0 +1,9 @@
+{"id":"sharedassets0.assets:4718:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>Hai, (you). <page>\nAda apa?"}
+{"id":"sharedassets0.assets:4718:choices[0].choiceText","source_sha256":"bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42","translation":"Cuma menyapa"}
+{"id":"sharedassets0.assets:4718:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"Ngobrol"}
+{"id":"sharedassets0.assets:4718:choices[2].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Beri bunga"}
+{"id":"sharedassets0.assets:4718:choices[3].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Beri kue kering"}
+{"id":"sharedassets0.assets:4718:choices[4].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Beri lilin"}
+{"id":"sharedassets0.assets:4718:choices[5].choiceText","source_sha256":"49002043d291182536e9a1ad0f78fb129af140c5f6c13b7ae2f9f0d14effb473","translation":"Beri jepit rambut"}
+{"id":"sharedassets0.assets:4718:choices[6].choiceText","source_sha256":"ee2e561111b39268d824b6d3bc76623a80ab700915aef91562d120ad14052c0f","translation":"Matanya"}
+{"id":"sharedassets0.assets:4718:choices[7].choiceText","source_sha256":"ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de","translation":"Jepit Rambut"}

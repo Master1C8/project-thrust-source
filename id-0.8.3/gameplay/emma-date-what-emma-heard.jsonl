@@ -1,0 +1,4 @@
+{"id":"sharedassets0.assets:10208:dialogueText","source_sha256":"586831800c70c8efcd4e02ba65228a11d0dc3d7d932a03d878b85da32fddddac","translation":"<music=smoothlovin><position=center><show=emma><emotion=talking>Hei.<page>\nTadi aku dengar kalian ngomong soal kutu, ya?"}
+{"id":"sharedassets0.assets:10123:dialogueText","source_sha256":"ae63a4b9940b374ec231b3aa3dee4de78b257fd36ffe90624fda535c90c24268","translation":"Oh, eh, iya, anu... Ada..."}
+{"id":"sharedassets0.assets:10123:choices[0].choiceText","source_sha256":"e982256a8757352e0ecad24f75858230ba09ccb73473480f6893561fe1cf1b01","translation":"Bohong"}
+{"id":"sharedassets0.assets:10123:choices[1].choiceText","source_sha256":"cc3a062a97bf2935e0e12e1aee3bed944a81e1f4e4ca21eaa03b07be38628686","translation":"Jujur"}

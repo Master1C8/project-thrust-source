@@ -1,0 +1,55 @@
+{"id":"sharedassets0.assets:968:dialogueText","source_sha256":"0c9098258b24c73c90253054e6ec6951db6264db03a3858d161d886e99a5e017","translation":"Va bene, ci vediamo dentro!"}
+{"id":"sharedassets0.assets:971:dialogueText","source_sha256":"3aa1e3bcd1611ac73a0502240c3ce9a1f6e6519501c628ae9648dd8b2055b3d2","translation":"Pronto per il nostro appuntamento?"}
+{"id":"sharedassets0.assets:1214:dialogueText","source_sha256":"a17fe8e04deed53ee50622c950971e57a33afee800c52100b1dbcad2e3d0f133","translation":"Certo, di che tipo?"}
+{"id":"sharedassets0.assets:1220:dialogueText","source_sha256":"8193a5e3ae1dd0a2b4821e4d259695787d6557d17f0f3512215235371c9f5b22","translation":"Non ancora, devo sbrigare un paio di cose."}
+{"id":"sharedassets0.assets:1269:dialogueText","source_sha256":"a58c9c5762b941cd52ae214b03acc27e2b509ad63bf28a7db2906ea56836545d","translation":"<hide=gigi>Ti dà un bacetto sulla guancia e rientra in casa. "}
+{"id":"sharedassets0.assets:1426:dialogueText","source_sha256":"361cc68a7541e7804729b942888259c70798e73965d78bd54fffd0bb05de767c","translation":"Oh, mi dispiace, cara. Spero che vada meglio."}
+{"id":"sharedassets0.assets:1635:dialogueText","source_sha256":"feb23374df61488dd39cc2204588e8e06e17a2fe183742a3af7e74b15032bb4d","translation":"Il cioccolato piace a tutti... vero?"}
+{"id":"sharedassets0.assets:2007:dialogueText","source_sha256":"cf86f53226fb7693142533bcb58da2bead4c8eb396ab0c2ea663bb9ef043c647","translation":"Assolutamente. "}
+{"id":"sharedassets0.assets:2412:dialogueText","source_sha256":"5087bb6673382e6d1991ce01ca7af09c1c330dd0a8ee0b48384ef292e3dcfdeb","translation":"A dire il vero, (you), io entro e faccio un salto alla toilette delle signore. Mi prendi anche qualcosa da sgranocchiare?"}
+{"id":"sharedassets0.assets:2728:dialogueText","source_sha256":"ce679925513ca0073000dccb5304df6664c14aa1486977577c137780661dce71","translation":"Si passa la lingua sui denti mentre ci pensa. Il movimento della sua lingua e l'idea di qualcosa di appiccicoso nella sua bocca ti assalgono la mente, distraendoti per un attimo."}
+{"id":"sharedassets0.assets:2952:dialogueText","source_sha256":"8672da5026f2992d9741b9a672385b6de84b73c67d783596e3b7ebf1fbc600ee","translation":"Arrossisce per il complimento, ma cerca di darsi un contegno."}
+{"id":"sharedassets0.assets:2966:dialogueText","source_sha256":"76d2318a065ba6a0dea0de440a6167f0053afad97e7b2cdcb8f9b420a2e754b4","translation":"Mmm, va bene...<page>\nQualcosa da sgranocchiare?"}
+{"id":"sharedassets0.assets:3284:dialogueText","source_sha256":"2ce062167361d61cf01c6a04a426be0c92432d0848444260252cbf9c8e7ba787","translation":"<hide=gigi>Tu e Gigi uscite e vi dirigete al cinema, a poca distanza in auto."}
+{"id":"sharedassets0.assets:3678:dialogueText","source_sha256":"8bcb1c53737667913c23ed8c3b6eaa64faab7107cc572e633a66e96191b5aa78","translation":"Tranquilla, signora Folger, non esco molto.<page>\nLei la vedo solo perché non permette a nessun altro sul nostro piano di ignorare la sua esistenza."}
+{"id":"sharedassets0.assets:3825:dialogueText","source_sha256":"7f4297ed19882f794aee44d8dbaf5e8ccea84735b8fa2df5a6d0156e2d5a9290","translation":"Ci pensi mentre entri.<page>\nDentro trovi Betty, in attesa di servirti, con un'aria stanca."}
+{"id":"sharedassets0.assets:3952:dialogueText","source_sha256":"43a56d45166a2c9772602e8c4c1fb0ecd5a2245ff484a8fb068fb6ed3ac3c407","translation":"Oh, <i>davvero?</i>"}
+{"id":"sharedassets0.assets:4101:dialogueText","source_sha256":"4264d04c03fefed589fa3b569fbe80634fc9be3d52596e9cfdb55ec766ef9862","translation":"<show=gigi>Preferenze?"}
+{"id":"sharedassets0.assets:4125:dialogueText","source_sha256":"e631dbbc9d305f57c31366faf4301adc1a1da45c976886c1f18e0ff73114e795","translation":"Mh... i popcorn sono dolci? Prendo quelli."}
+{"id":"sharedassets0.assets:4145:dialogueText","source_sha256":"482bcf05193021c383ce6b9d057f2f428b6a28d9994e12a6500818a70bc3ddbf","translation":"Betty ti dà i biglietti e quello che hai ordinato, poi ti fa un cenno con la mano e un debole sorriso."}
+{"id":"sharedassets0.assets:4664:dialogueText","source_sha256":"73198152a89a033e60c675eb1c301bdac6a9415794aee98e3e887b301f7c8032","translation":"Ah... s-sì, va bene, certo. "}
+{"id":"sharedassets0.assets:4727:dialogueText","source_sha256":"2a0b4496cbce806c048f35ac697ba52d2b37ca67723909d28e648daac2461ed2","translation":"Buona visione..."}
+{"id":"sharedassets0.assets:4862:dialogueText","source_sha256":"80d1a87e2248ba005bc780a88108b8f305b2bfd4fa1a10d3d027db08ad25b587","translation":"Ehilà, bello!"}
+{"id":"sharedassets0.assets:4952:dialogueText","source_sha256":"6e0d68f043646b17790c5fb70a9c1ee957d1195d526e90cdcc8a2b3a81c86376","translation":"<position=right,betty><show=betty><position=left,gigi,1>Benvenuti al Cinema Cosmos, dove le stelle sono a portata di mano. Come posso aiutarvi?"}
+{"id":"sharedassets0.assets:5182:dialogueText","source_sha256":"581d400bfc9899aa75fd366ae03d98cb295a2c941326b90e2325e38e705a32d0","translation":"Ci pensi mentre entri per comprare i biglietti, sorpreso di trovare una persona invece del solito chiosco automatico."}
+{"id":"sharedassets0.assets:5319:dialogueText","source_sha256":"d18422109f226886d663316cc4ae83c2df7629504e8b9ae084206ad8f004eb90","translation":"Ehi, cerco solo di fare la buona vicina..."}
+{"id":"sharedassets0.assets:5514:dialogueText","source_sha256":"5f505f7bb35686dbf009e0632473daa300417154fb30b1f2d16e97cb7ab3e77c","translation":"Davvero? Io, ehm... non credo di averla mai vista."}
+{"id":"sharedassets0.assets:6552:dialogueText","source_sha256":"e6cb2d9e7619627b0c91db0a5e06b4f49730447881c10e617537e65e22f78004","translation":"Oh, io? Una meraviglia.<page>\nSei qui per un film, giusto?"}
+{"id":"sharedassets0.assets:6584:dialogueText","source_sha256":"a69869e96175b0b042f46506a96678d9f58a247f755a53c960a5f14d13b4bb58","translation":"Oh... va bene, be', fammi sapere quando sei pronto."}
+{"id":"sharedassets0.assets:6657:dialogueText","source_sha256":"d59579f9b5c081f10e37963fb39eb18782f6d1b89c148dd06281d923659f8af4","translation":"<outfit=date,gigi><show=gigi>Gigi viene alla porta con addosso uno splendido vestito estivo rosso. "}
+{"id":"sharedassets0.assets:6717:dialogueText","source_sha256":"a11e5cf504a2e8ed57e779c25a4dd9180256986a4b836eba0030fd8f504c9bef","translation":"Non è niente, è che ho avuto una brutta giornata. Scusa se faccio la stronza."}
+{"id":"sharedassets0.assets:6845:dialogueText","source_sha256":"e50712c375ed726132eefcb23976761d4afd3487a167ec0e889f35dc708c5c3e","translation":"Ottimo, guido io."}
+{"id":"sharedassets0.assets:6897:dialogueText","source_sha256":"a649e67b40a101bbbfa12507f9131c0167b9e7b99a8a7e8701111e4c1cc883e6","translation":"Sì, sì..."}
+{"id":"sharedassets0.assets:7335:dialogueText","source_sha256":"5547859572dc704f6f9072595bae4671e380dca2e715f4840faed428b79a9e45","translation":"<position=center,betty,1><i>Ugh.</i>"}
+{"id":"sharedassets0.assets:7520:dialogueText","source_sha256":"1c8010ef8de6688db999ae011741057d3f1c7ad9af8f664ee24f478c28981231","translation":"(You)... abita due porte più in là!"}
+{"id":"sharedassets0.assets:8154:dialogueText","source_sha256":"8693cc3a696f184c01e9232aa422e0e036d49d9250c699b43631a1e6d900ace5","translation":"Ciao, Betty, benissimo! E tu come stai?"}
+{"id":"sharedassets0.assets:8230:dialogueText","source_sha256":"746610aacadc882c0a710a040873097046c4a0c01562dade36d3ba6441eaa2bd","translation":"Mh... un po' meglio adesso."}
+{"id":"sharedassets0.assets:8366:dialogueText","source_sha256":"26d518df5821ca8a0de27588d79affcb669084811c7a11391f294ff16f5bda6f","translation":"Mmm... direi qualcosa di dolce, ma niente di troppo appiccicoso."}
+{"id":"sharedassets0.assets:8556:dialogueText","source_sha256":"c2879297e051568b54785abf2f60398a8abea5404d350fcfa394b01d63a8aba6","translation":"La sorprendi a guardarti sognante."}
+{"id":"sharedassets0.assets:8603:dialogueText","source_sha256":"0644ef73200d71d16ee4b487dd936cf847d43c91faeeef00a7a789d5953556af","translation":"Voi due vi conoscete?"}
+{"id":"sharedassets0.assets:8653:dialogueText","source_sha256":"e57879d635f8877ee80d2219f614c3159c4736c07a5247b97ca9d4af4f066db3","translation":"Noti che si ravviva un po' quando vi vede insieme."}
+{"id":"sharedassets0.assets:8825:dialogueText","source_sha256":"4c94160b9384c1a9dd39c6271c8f4d3519e07a2600d74023c3f85418168ac730","translation":"Lo farò. Grazie della pazienza."}
+{"id":"sharedassets0.assets:9105:dialogueText","source_sha256":"fae6ff6acd1f24456c922befab7448366543d529b4117a6ac563e06089e5afb3","translation":"Mmm, sì, prendiamo delle caramelle gommose. Quelle sono dolci!"}
+{"id":"sharedassets0.assets:9502:dialogueText","source_sha256":"36b37b0d53d118554a520e1247524c9024ed363e02408b179dd3ec45e8d84621","translation":"Mmm... magari qualcosa di avvincente?\n"}
+{"id":"sharedassets0.assets:9608:dialogueText","source_sha256":"9983181e41c74bba5da8b8195d81bd1ff33d85dbe34a95b203c3e6022238ec9a","translation":"<position=right,betty><show=betty><position=left,gigi,1>Benvenuti al... oh!<page>\nEhi, ragazzi, come va?"}
+{"id":"sharedassets0.assets:9769:dialogueText","source_sha256":"6a94818b56641cba49bbed2ab60f4c4cf32493c078a0f3256aefc0cfaeb2ac91","translation":"Ehilà a te, splendore. "}
+{"id":"sharedassets0.assets:9778:dialogueText","source_sha256":"24ec1175f7160db6b04461f6d6f41723170777a22180fd60de9647f0c36bb456","translation":"<hide=gigi>Ti dà un bacio sulla guancia ed entra."}
+{"id":"sharedassets0.assets:10253:dialogueText","source_sha256":"bee547f781d9f1782c5f875f3dcacdc1f5d52bb8c17f3ebe0e83608f2b515874","translation":"Ciao Betty! Io e (you) siamo qui per un film!"}
+{"id":"sharedassets0.assets:10410:dialogueText","source_sha256":"4786d82549c9037ba3177d0d24992f0b8e1d8a769d9e128308d45affd1608716","translation":"... Tutto bene?"}
+{"id":"sharedassets0.assets:10415:dialogueText","source_sha256":"7f0d236b77002e1ea830e426f54f6be75a8ed71a0678c0fa82efc0cf3bb43fe2","translation":"Arrivate e andate alla biglietteria a vedere che film danno e a che ora."}
+{"id":"sharedassets0.assets:10689:dialogueText","source_sha256":"1c30532f84826dc4540f3d7f2643b1849a7a1ada8581bc7d88a743c15a5077f0","translation":"Per te questo e altro, tesoro."}
+{"id":"sharedassets0.assets:971:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Sì"}
+{"id":"sharedassets0.assets:971:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"No"}
+{"id":"sharedassets0.assets:2966:choices[0].choiceText","source_sha256":"adef320c40d0c9efbeb1f8cc2fd0e0bdc2b16be6ef583c50bdd81010d0b700a4","translation":"Caramelle gommose"}
+{"id":"sharedassets0.assets:2966:choices[1].choiceText","source_sha256":"c1313a7f31dc4bdfefc01c13a2a17514914b37bd9dccbc673d34b85d0b705d11","translation":"Confetti al cioccolato"}
+{"id":"sharedassets0.assets:2966:choices[2].choiceText","source_sha256":"951e689364c979cc3aa17e6b0022ce6e4d0e3200d1c22dd68492c172241e0623","translation":"Popcorn"}

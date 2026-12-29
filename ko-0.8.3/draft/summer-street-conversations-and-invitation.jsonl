@@ -1,0 +1,60 @@
+{"id":"sharedassets0.assets:5153:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>안녕, (you). <page>\n무슨 일이야?"}
+{"id":"sharedassets0.assets:7877:dialogueText","source_sha256":"ba691d089fbfd38f85c67c5067e3db0828c9a8fbed372bd19c7c915c38ae0ac3","translation":"지나가는 길에 인사라도 하려고."}
+{"id":"sharedassets0.assets:5665:dialogueText","source_sha256":"66ff6b1f8855491ca26d23bf7a2c33b1a7eaf5a01467213e0f5f60d9df025f80","translation":"아, 좋아, 친구.<page>\n들러 줘서 고마워."}
+{"id":"sharedassets0.assets:4718:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>안녕, (you). <page>\n무슨 일이야?"}
+{"id":"sharedassets0.assets:4718:choices[0].choiceText","source_sha256":"bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42","translation":"그냥 인사하기"}
+{"id":"sharedassets0.assets:4718:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"이야기하기"}
+{"id":"sharedassets0.assets:4718:choices[2].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"꽃 주기"}
+{"id":"sharedassets0.assets:4718:choices[3].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"쿠키 주기"}
+{"id":"sharedassets0.assets:4718:choices[4].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"양초 주기"}
+{"id":"sharedassets0.assets:4718:choices[5].choiceText","source_sha256":"49002043d291182536e9a1ad0f78fb129af140c5f6c13b7ae2f9f0d14effb473","translation":"머리핀 주기"}
+{"id":"sharedassets0.assets:4718:choices[6].choiceText","source_sha256":"ee2e561111b39268d824b6d3bc76623a80ab700915aef91562d120ad14052c0f","translation":"서머의 눈"}
+{"id":"sharedassets0.assets:4718:choices[7].choiceText","source_sha256":"ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de","translation":"머리핀"}
+{"id":"sharedassets0.assets:2721:dialogueText","source_sha256":"84d3e709c05d2be265003f88d275dd7f66a50d6895266c11235c80232c089274","translation":"어, 안녕… 서머 맞지?<page>\n밖에서 뭐 해?"}
+{"id":"sharedassets0.assets:4650:dialogueText","source_sha256":"ea0069cfb45efa290f29f41124f7df7784355d037fda99e75d1054e82f3f32bc","translation":"쉴 수 있을 때 쉬는 중이야.<page>\n같이 있을래?"}
+{"id":"sharedassets0.assets:4650:choices[0].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"떠나기"}
+{"id":"sharedassets0.assets:4650:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"이야기하기"}
+{"id":"sharedassets0.assets:2589:dialogueText","source_sha256":"65212c1e6eb1319b403df73e60fcae95e32ae5c57523293b9cbc310a9268baeb","translation":"시간 좀 남는데, 얘기하자."}
+{"id":"sharedassets0.assets:7589:dialogueText","source_sha256":"cdd753179aeec82e02e433af6dd555d68b45a1b967ed6d5077c47dedffd45906","translation":"좋지. 그래서, 무슨 생각 하는데?"}
+{"id":"sharedassets0.assets:7589:choices[0].choiceText","source_sha256":"67bd8f7c3fcb96d427465b4f9f6477ec543c63e643054e1e9d4f9fda3091fbb9","translation":"서머에 관해 묻기"}
+{"id":"sharedassets0.assets:7589:choices[1].choiceText","source_sha256":"fb16fe4709f32c9e0e4736cb271d7e7ebd9ce4aa37482f29bb1370fdf7021b50","translation":"섹스하자고 묻기"}
+{"id":"sharedassets0.assets:7589:choices[2].choiceText","source_sha256":"1898ed4c7b42722fdc5e146431c3030bc9d6eea8180a86f4e4fac4960ff866af","translation":"같이 나가자고 하기"}
+{"id":"sharedassets0.assets:2069:dialogueText","source_sha256":"60a5add3135ffef71bc4c6a4c6b006567655ee5bce6303cb47cc3ad4e98083ca","translation":"좀 더 재미있는 데 입술 대 볼래?"}
+{"id":"sharedassets0.assets:2909:dialogueText","source_sha256":"8e82452640971a94e928c848b4eb7e11dfe039e75eca4ebd90e247ab219968e4","translation":"이봐, 언제 너랑 나랑 둘이 놀래?"}
+{"id":"sharedassets0.assets:5876:dialogueText","source_sha256":"f4c29706e835831c8639a6fb320c9cce90acf1292783eb11fcb92337ea54f13f","translation":"있잖아, 그러니까… 이탈리아 식당에서 일 안 할 땐 뭐 하는 걸 좋아해?"}
+{"id":"sharedassets0.assets:6822:dialogueText","source_sha256":"49418ca8caea45e1c873c5fd26613a3b6c212e22dc04c4cd735bc3be9d92120d","translation":"서머 손에 든 담배를 턱짓으로 가리킨다."}
+{"id":"sharedassets0.assets:3346:dialogueText","source_sha256":"b703c322bf9bda956583a86d9daab4b7ae142b40d1b23f5b9895d30e3a39f36c","translation":"하하, 알았어. 다음에."}
+{"id":"sharedassets0.assets:1244:dialogueText","source_sha256":"c046b1d280da13b8621cb2ea962cf807d0e1fb2ee39d2ca3290054bda6c0a81e","translation":"하하, 그러고 싶긴 한데 유니폼을 더럽히고 싶지 않아서…<page>\n나중에 하자."}
+{"id":"sharedassets0.assets:8889:dialogueText","source_sha256":"2b0cfdbe6d6d0959f6ef4f328ac30bee71467950ab49450d63a5e4560e2b652e","translation":"어, 친구… 아니야.<page>\n너 섹시하긴 한데 내가 아무하고나 자는 사람은 아냐."}
+{"id":"sharedassets0.assets:8228:dialogueText","source_sha256":"9a04e0dee008645b408c1207e9b3a300c39c0a340ea33e4021a07d3fb446848a","translation":"물어볼 만하잖아, 그렇지?"}
+{"id":"sharedassets0.assets:7973:dialogueText","source_sha256":"a083f1ff1a069eefba846bdf2b1faa70e66d6d35b378f8a274999e1649e6302f","translation":"흥, 아냐, 친구… <i>싫어</i>.<page>\n뭐, 일하러 돌아가 봐야겠다… 안녕."}
+{"id":"sharedassets0.assets:10686:dialogueText","source_sha256":"63925ba4b3d394164223e25632aa47e4fd8010c59cb6b1421e611628f20410e7","translation":"<hide=summer>서머가 일터로 쏜살같이 돌아간다. "}
+{"id":"sharedassets0.assets:8869:dialogueText","source_sha256":"0f1e39e9fcf13621532e8e3b7a3ee0c46a4cb1145d58f717d9a049b88f0b9090","translation":"헤, 어… 지금 그러고 있는 거 아냐?"}
+{"id":"sharedassets0.assets:10584:dialogueText","source_sha256":"a212adf686d9bcc4974b32b3dad064d13590af0b1e53d3bd8ceb15a2890d62a0","translation":"뭐, 데이트 같은 거?<page>\n흐음, 난 아직 널 그렇게 잘 <i>아는</i> 사이가 아니라서 그렇게 만나긴 좀 그래.<page>\n넌 괜찮은데, 만난 지 얼마 안 된 사람이랑 \"단둘이\" 놀러 다니진 않거든."}
+{"id":"sharedassets0.assets:10933:dialogueText","source_sha256":"9a471bdf9781ba0c1a03d93bfc1e612f2dfcaf0451bd1d29d4134a4304908400","translation":"아니, 그러니까 둘이 어디 나가서 좀 느긋하게, 더… 편하게 노는 거."}
+{"id":"sharedassets0.assets:1871:dialogueText","source_sha256":"b088be8a0ceadb08ac09faa8c14dd0386de734b5fcaaa4d9d8285806246ad21d","translation":"좋네. 귀엽다.<page>\n뭐, 그래, 친구. 괜찮을 것 같아. <page>\n해변 쪽에 버거 가게가 하나 있는데, 거기서 놀자. <page>\n나 화요일이랑 수요일에 시간 돼."}
+{"id":"sharedassets0.assets:6863:dialogueText","source_sha256":"b0be16a95882b5696eb6fd0b91912f88d3b09b2264789faa8eb60ced740256d4","translation":"하하, 너 이런 거 좀 못하네…"}
+{"id":"sharedassets0.assets:6260:dialogueText","source_sha256":"be0ac65579d07d689f132672d9436443bf750b70aa8fa5d33f3321e2b987de5d","translation":"어, 그래, 친구. 아까 그러자고 했잖아.<page>\n무슨 기억력에 문제라도 있어…?<page>\n괜찮아, 자기 생일도 못 외우는 삼촌이 나한테도 있었거든.<page>\n해변, 버거 가게, 화요일이나 수요일. 되도록 낮에.<page>\n내가 자주 노는 데니까 못 찾을 리 없어."}
+{"id":"sharedassets0.assets:4783:dialogueText","source_sha256":"2778e1a72ec5ee9b17806c090710e15697249e3e0fb128d4032bc5cc283ea4d8","translation":"그래, 친구. 나 화요일이랑 수요일에 시간 되는 거 알지? 해변에 있는 버거 가게에서 시간 보내면 되겠네.<page>\n날씨 좋으면 서핑도 좀 할 수 있고."}
+{"id":"sharedassets0.assets:1438:dialogueText","source_sha256":"bc0587d0f00095d6bd781831fa073aa2571bffea5f87c87b017b32b0f86cd26b","translation":"좋은 생각이다. 거기서 봐."}
+{"id":"sharedassets0.assets:10440:dialogueText","source_sha256":"876719d06d7f14699f26aa01332824d30152f4aedfdf34cc2a506724dd4cc92b","translation":"좋아, 그럼 난 다시 일하러 가야겠다. 잘 지내, 친구."}
+{"id":"sharedassets0.assets:7387:dialogueText","source_sha256":"fbd17e73062082d41dfeae172d7798cc5470b4858ff4ed254108a4e8e05a45ed","translation":"너도!"}
+{"id":"sharedassets0.assets:4013:dialogueText","source_sha256":"d1cb23c99e6985915420c499ec55430b405dd51b560a4ce20bd704b9fb8c4e65","translation":"그럴 만도 하지.<page>\n그래도 얘기는 할 수 있잖아, 그렇지?"}
+{"id":"sharedassets0.assets:3336:dialogueText","source_sha256":"7374ebda632de6111d1fa68cb4eb667b2bf8b9219a8cc9f7e5d0b896c82124fb","translation":"당연하지, 그래. 너 더 좋은 일이라도 있는 게 아니라면."}
+{"id":"sharedassets0.assets:3689:dialogueText","source_sha256":"1dea406b54094f5defbebea22f032e25012b29c6dd106c1a96724b3b19f3930f","translation":"아니, 그냥 재밌는 얘기나 하고 싶어서."}
+{"id":"sharedassets0.assets:2532:dialogueText","source_sha256":"8fe07851fe279a3c473ba4c41b4807c833587b55cfd3b2b7d2dfc9c4a7225029","translation":"하하, 뭐, 별로 하는 건 없어.<page>\n그래도 쉬는 날엔 파도 타는 걸 좋아해.<page>\n너도 서핑해? "}
+{"id":"sharedassets0.assets:7281:dialogueText","source_sha256":"8445d6eb05a3c003dc2f1a9883de472e275e8b213247dac5e9a5b2f908f550be","translation":"서핑 말고도 너에 관해 더 알고 싶어. "}
+{"id":"sharedassets0.assets:3080:dialogueText","source_sha256":"4dd76d4ca2748a822f744fafa2c4c38ec383c26037c726229548613cb0352219","translation":"음… 솔직히 나한테 대단한 건 별로 없어. <page>\n그냥 느긋하게 그 위대한 수수께끼를 떠다니는 게 좋거든."}
+{"id":"sharedassets0.assets:7668:dialogueText","source_sha256":"5aa3c1f13ec7c99c045bc9192bc24630a3fc0c55151dea906e08ce31178af2f7","translation":"위대한 수수께끼?"}
+{"id":"sharedassets0.assets:10093:dialogueText","source_sha256":"925b22db424066a33d77917221cb61b5029a2670e15f860e6e66ebc8b0f35741","translation":"인생이지, 친구. <i>인생</i>."}
+{"id":"sharedassets0.assets:10520:dialogueText","source_sha256":"b85888bf373ae8e069cd779b48292d0bb01342df760b32e417d9e498814d018e","translation":"더는 아무 말도 하지 않는다. 자기 이야기를 별로 하고 싶지 않은 느낌이다."}
+{"id":"sharedassets0.assets:7578:dialogueText","source_sha256":"e0204b9acd9e59b5c45c161e33a53f547d5810865d573462f0bf8864b4fd95ff","translation":"그럼 난 다시 일하러 갈게. <page>\n좋은 하루 보내, 친구."}
+{"id":"sharedassets0.assets:10484:dialogueText","source_sha256":"6dddbb7544791c0e7156e2b77bf0c597cf0ebd937edac8cd33ecb08c70860c55","translation":"몇 년 전에는 했지."}
+{"id":"sharedassets0.assets:5690:dialogueText","source_sha256":"50f05c41bfe204d8051ee28922c9f0ecd34a87cfd92d55113626ec56386e742b","translation":"멋지네, 친구.<page>\n바다랑 나 사이엔 오랜 사연이 있거든, 알지?<page>\n아무도 없는 날에도 가끔 해변에 가서 그냥 물 위에 띄운 보드에 드러누워 있어.<page>\n아주… <i>영적인</i> 경험이야.\n"}
+{"id":"sharedassets0.assets:7989:dialogueText","source_sha256":"ef5d3d09dc29638407b23fb76782c007767dc424eca6cd729262c72110f2e4ca","translation":"어, 응, 좋아. 좋은 하루 보내!"}
+{"id":"sharedassets0.assets:7814:dialogueText","source_sha256":"66071caa3cb215d0f292af0327670c9489ff633e940f15da9d0d92bbc0793c46","translation":"멋지네.<page>\n이봐, 생각만큼 꽉 막힌 애는 아니었구나. 기분 나빠하지는 말고."}
+{"id":"sharedassets0.assets:8279:dialogueText","source_sha256":"e008d75e640696356087fd67f7a86a58407782b4aa643844fdb13aa5034df738","translation":"아, 젠장! 미안, 친구. 돌아가야 하는데 재밌었어.<page>\n시간 나면 또 말 걸어.\n"}
+{"id":"sharedassets0.assets:963:dialogueText","source_sha256":"5179436f87a23af02198cc31f90b948bbca49366e595bbe94bbaadfc20256555","translation":"괜찮아. 고지식해 보이나 봐도 그냥 얼굴이 그렇게 생긴 거야."}
+{"id":"sharedassets0.assets:4345:dialogueText","source_sha256":"7681e2131769edc6221fa33d99b73a94e5a36c8d9c318e99fcf9bcf3867f63bc","translation":"아니, 그런 건 아닌데.<page>\n딱 \"섹시한 대학 교수\" 분위기가 나거든."}
+{"id":"sharedassets0.assets:10101:dialogueText","source_sha256":"b61fce666d7847a698b97ff30dcba4726da470f7f9a280c5f5b30be3ecb47d1a","translation":"그 말에 대꾸하기 전에 서머가 휴대폰을 확인한다."}
+{"id":"sharedassets0.assets:10023:dialogueText","source_sha256":"5815df61eabe46f3f510ba5b1512cf3a30d387a5bce39749356488af24dab247","translation":"음, 이거."}

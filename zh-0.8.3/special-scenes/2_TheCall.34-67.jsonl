@@ -1,0 +1,31 @@
+{"id":"sharedassets0.assets:5459:dialogueText","source_sha256":"e7ce78c6add45b21b8e034529c07668ebe751218a84c375608e51316bd28014b","translation":"可是我……跟你不一样……"}
+{"id":"sharedassets0.assets:1046:dialogueText","source_sha256":"108fbbb79fe2b26dc44892f98371270d9ecba755d734d42d8e8f031ab88f4a18","translation":"塔……塔尼娅……？"}
+{"id":"sharedassets0.assets:7350:dialogueText","source_sha256":"b60ecb41ce6f5cd8c41a9f54368632e93980532568eeee5851e09aac637c3e9a","translation":"<settime=10><sfx=hospitalbeeps><sfx=ventilator>视线渐渐清晰，医疗仪器的哔哔声和嗡鸣围着你。你仿佛从一场漫长得吓人的沉睡中醒来。<page>\n你还活着……虽然难受得要命，但确确实实还活着。"}
+{"id":"sharedassets0.assets:9271:dialogueText","source_sha256":"86621885ce24f92c07c280eef431da4133b0d59e50fda5aee5f1294e9beb7881","translation":"<position=left,0>护——"}
+{"id":"sharedassets0.assets:3246:dialogueText","source_sha256":"b1d08b0126abf197a2efdfc66313562a3178cac4acc72e13b85c5e11fddafa66","translation":"<settime=10>你想喊人，起初还以为喉咙里卡了一口痰，呛得说不出话。<page>\n可低头一看，才发现自己插着气管导管……<page>\n旁边发出声音的机器里，有一台是呼吸机，正在帮你呼吸……<page>\n难道子弹打中了横膈膜？<page>\n肚子难受成这副鬼样，你觉得很有可能。<page>\n你四下看了看，找到呼叫按钮。光是伸手就让你筋疲力尽，好不容易才按下去。<page>\n——咔哒——<page>\n但愿很快就有人来。 "}
+{"id":"sharedassets0.assets:2074:dialogueText","source_sha256":"777f7732048234248624af50c120790a51c776e0f212cc4987896af9b0c7f4b8","translation":"<settime=10><call=ShowMercedes>没过多久，一位护士进了病房。"}
+{"id":"sharedassets0.assets:4072:dialogueText","source_sha256":"72ac83b9fabc43bc2a5352525a30c3035d72232204b54a686716a528f0367809","translation":"早上好，先生。很高兴看到您醒了。<page>\n别紧张，您现在在医院。我叫梅塞德斯，是负责照顾您的护士。您现在很安全，没事了。<page>\n您现在说话会很困难，这是插管后正常的情况。暂时先轻轻点头或者摇头就好，可以吗？"}
+{"id":"sharedassets0.assets:1622:dialogueText","source_sha256":"93d02a4d8961b953bd725c676b740a8fafa64db99960dd836a215ff179137978","translation":"你点头回应。 "}
+{"id":"sharedassets0.assets:4758:dialogueText","source_sha256":"b7a1e4edea499e34abda3170081d0d161e8e43738909c6b6a17d0de3127f51d4","translation":"好的，医生说您醒了以后，就让我给您拔掉气管导管。<page>\n接下来感觉会有点怪，也不太舒服。拔管之后，请您深吸一口气，咳一下，把嗓子清一清，好吗？<page>"}
+{"id":"sharedassets0.assets:5337:dialogueText","source_sha256":"b425e3b3b41321a097458cfcbe83040f2d0eb6a442dfc163bcd6d0c02a8fd73e","translation":"你又点了点头。她开始拔管，还给你拿来一个氧气面罩，以防你依然呼吸困难。<page>\n你照她说的深吸一口气，腹部隐隐作痛，可自己能喘气的感觉从来没这么好过。<page>\n你咳了一声，接着又咳了好几下。护士伸手扶稳你，你靠在她身上…… <page>\n她的怀抱温暖得像母亲一样，让人安心。"}
+{"id":"sharedassets0.assets:1995:dialogueText","source_sha256":"89667b161fda044bcb45f9ccf097afb11bcd4afa7a79ecaa8be57f4fbf0e731b","translation":"Ay, pobrecito. Tranquilo mi amor."}
+{"id":"sharedassets0.assets:9210:dialogueText","source_sha256":"e060b8b5cb199c4073986b6c78838a91a788b38ee1eac9e544534b716276ec3e","translation":"什、什么？ "}
+{"id":"sharedassets0.assets:3760:dialogueText","source_sha256":"28143515ef4e468c0dabb492fab5d2cbdff79a27db667f6bde200bae2f7feb6c","translation":"没事，你做得很好。尽量放松。先别急着说话，嗓子还得恢复一阵。"}
+{"id":"sharedassets0.assets:3438:dialogueText","source_sha256":"3efdca2001006b3b04763d7dd12253c94bcc478b2131b46761075c7ad0ea6489","translation":"她把氧气面罩递给你。你接过来戴好，呼吸顺畅多了。"}
+{"id":"sharedassets0.assets:1268:dialogueText","source_sha256":"b8bf067d5852d1b3ad565e852d05875a849966f9a1e08eb10ec1b59b560429c9","translation":"Bueno，很好！你就在这儿休息，我去联系你的医生和亲友。过几个小时，想见见来看你的人吗？ "}
+{"id":"sharedassets0.assets:2398:dialogueText","source_sha256":"0c1619bb435d8196ec247f056c1625106d01d6a7caaff3a50a3377c1276e78ce","translation":"你一边继续吸氧，一边使劲点头。"}
+{"id":"sharedassets0.assets:9889:dialogueText","source_sha256":"d54c6ac768ecac9e418861c0df838294a3c9d2321b148ddd38a7d09772572bd9","translation":"Perfecto，我晚点回来。有事的话就请按呼叫按钮。  "}
+{"id":"sharedassets0.assets:4493:dialogueText","source_sha256":"923f6a6270c4184208b94675b9e3d6820f77846bb2c7e33bc0289f6f00963f75","translation":"<call=HideMercedes><position=left,0><advancetime>接下来大约一小时，你试着清嗓子、练着发声，除此之外都在休息。"}
+{"id":"sharedassets0.assets:4569:dialogueText","source_sha256":"b3ec69d091c7640714fddafb952d50dca694991af9a9aa636ba1eead44d49393","translation":"<position=right,0><outfit=green>没过多久，你感觉自己连论文答辩都能再扯着嗓子讲一遍。"}
+{"id":"sharedassets0.assets:4176:dialogueText","source_sha256":"fea2b36b9e470464652fecb761ecc2d777ef481413cca80995358c27b930309f","translation":"<call=ShowBridgetteAndSammy>刚觉得嗓子已经没问题，萨米和布里奇特就走进了房间。 "}
+{"id":"sharedassets0.assets:5868:dialogueText","source_sha256":"02d7ca0a6c636149b5d81e478f99a9afd45438aa773ee03bee7502e267ce703f","translation":"天哪！你没事吧？！"}
+{"id":"sharedassets0.assets:6649:dialogueText","source_sha256":"3e50e3c811a89193bba36ab6954d97e5fc5bab768d9811da479af395e67bc495","translation":"我还，*咳咳*，其实还挺好的……出了什么事？ "}
+{"id":"sharedassets0.assets:6841:dialogueText","source_sha256":"7d4eade0af9bbffc8d2e09ec465814de28a2adac4cfde887eafa5ff6c4fe033f","translation":"<override=worry>真的对不起，都是我的错。我不该派你过去。<page>\n有个贼……或者是……恐怖分子？那人想毁掉血清。"}
+{"id":"sharedassets0.assets:9398:dialogueText","source_sha256":"6c422bb04a8c633e78287b108f07b4d9290cc13cbd8b29efd915abc344ebfff9","translation":"可为什么？"}
+{"id":"sharedassets0.assets:4593:dialogueText","source_sha256":"8762d38d9a649b5313e9890da6e37418af06f7ef31edc48cd692d28946c30020","translation":"那天晚些时候，我们跟艾玛确认了，血清已经有效了。<page>\n艾玛找到了实现杂交繁殖的办法。 "}
+{"id":"sharedassets0.assets:1131:dialogueText","source_sha256":"421df6fa3e12530b053e4a37630c6d2d9eff183395a0098a22f405dd4324eb53","translation":"哦……不过艾玛能重新做出来吧？现在我也能帮上忙了！"}
+{"id":"sharedassets0.assets:10409:dialogueText","source_sha256":"356a2b7c57380050d53b405a92d6e3af3f907d2c2010a9c5e5462eef4d8ba134","translation":"呃……不行。<page>\n配方太复杂，她得大量参照自己整理过的记录。其中绝大部分都存在她电脑上。<page>电脑里的资料被清空，纸质记录也烧光了。"}
+{"id":"sharedassets0.assets:8134:dialogueText","source_sha256":"3ddae3c4421094785935285913ef3857042d83111521981300cfd103349db095","translation":"天哪……那……我们怎么办？"}
+{"id":"sharedassets0.assets:4612:dialogueText","source_sha256":"51a15992f802cb9f4a85dac983a288a04f8899686ef41c33973e75f1884a5530","translation":"所以我们需要你。"}
+{"id":"sharedassets0.assets:9850:dialogueText","source_sha256":"9c828654b6b03e96627e13a818c00760054c63273a7051146d1ae6e6ca425340","translation":"其他……形式？"}
+{"id":"sharedassets0.assets:2861:dialogueText","source_sha256":"59c2546699204ad31624b2ce6a3d2e4fa8b99bdee7cf226b6704b66db6e1ed31","translation":"UC 政府把计划的时间表提前了。简单来说……你会跟自愿参与的人一起测试，看血清实际用起来，是否跟理论上一样有效。 "}

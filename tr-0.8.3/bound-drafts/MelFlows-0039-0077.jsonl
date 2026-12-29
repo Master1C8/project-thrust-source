@@ -1,0 +1,39 @@
+{"id":"sharedassets0.assets:6474:dialogueText","source_sha256":"8ba68aabf8cd4f9970abdc31c06a1b29965e8539a931fb92d0a752921740aea1","translation":"Ne çalışkan adamsın sen. Belki bir mola vermelisin..."}
+{"id":"sharedassets0.assets:7665:dialogueText","source_sha256":"74b146e56ec912db7975ad3692b63b447c8419d53a7e317a1d1658c5fb48473a","translation":"Ehh... belki başka zaman. Yine de sağ ol. "}
+{"id":"sharedassets0.assets:10381:dialogueText","source_sha256":"fce46b6a174ce3b18cc88d2f2e1821aae9dcf3110631a073a750b7eabbc008df","translation":"Lafı mı olur. Biraz «stres atmak» istediğinde haber ver yeter. "}
+{"id":"sharedassets0.assets:8497:dialogueText","source_sha256":"b9ea6e167db8bc1a2302abac3dbc299a578b8d54c75b60ad0831db4de62eb17c","translation":"Hem de nasıl, hadi gidelim."}
+{"id":"sharedassets0.assets:7569:dialogueText","source_sha256":"c40a9a71942173dd65b08e47f2faeb2bc169e847b4d98b078cd05d11941fd35c","translation":"...Bu konuyu konuşurken pek rahat hissetmiyorum. Görüşürüz."}
+{"id":"sharedassets0.assets:3234:dialogueText","source_sha256":"d6b200295bb5c45ddf7ba56cc9b398d83c904fb3febb7083e1a62f8d8921fdcd","translation":"<emotion=nervous>Ha. Tamam, şey. Kusura bakma. Evet, iyi günler. "}
+{"id":"sharedassets0.assets:3097:dialogueText","source_sha256":"e9c295ca871e749e3aa0af6f20ad94b394ea5a165cefc2d8bf063313b3eda8d9","translation":"Vay, bu nereden çıktı şimdi?"}
+{"id":"sharedassets0.assets:2702:dialogueText","source_sha256":"b79492a7898ac68dcb58a1ebf187eb42d5a59fb1592bd25c9c770d727e2d8991","translation":"Buna itirazım yok, nereye gidiyoruz?"}
+{"id":"sharedassets0.assets:5469:dialogueText","source_sha256":"9e2a8b2299a47a6e4f0a3fa7c4c0579fc5da888f69500026190d78f71caaf5e5","translation":"<ov=hungry>...Biraz eğlenmek ister misin?"}
+{"id":"sharedassets0.assets:5469:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Kabul et"}
+{"id":"sharedassets0.assets:5469:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Kabul et"}
+{"id":"sharedassets0.assets:5469:choices[2].choiceText","source_sha256":"2ac741e6203af759f29fdc95ae7a83ed1aa88fc199ee30fdf11e88e1446c7882","translation":"Belki sonra"}
+{"id":"sharedassets0.assets:5469:choices[3].choiceText","source_sha256":"7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d","translation":"Nazikçe reddet"}
+{"id":"sharedassets0.assets:5469:choices[4].choiceText","source_sha256":"25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472","translation":"Kesin bir dille reddet"}
+{"id":"sharedassets0.assets:5469:choices[5].choiceText","source_sha256":"289aff12b04274cb04b8f7dbf486ba8b3528c6fd16b60b9a31d31ce23b339236","translation":"Nedenini sor"}
+{"id":"sharedassets0.assets:10720:dialogueText","source_sha256":"d995afdfbca2ec3f55af32c10846d3db60098d809dd25b86db214f35a69091fc","translation":"<ov=hungry>Sana muzip bir bakış atıp tuvaletleri işaret ediyor."}
+{"id":"sharedassets0.assets:9032:dialogueText","source_sha256":"651e50e6c19b27cdd68b2e9327e3d3558ff462090752f9961cd08b17cbd15e18","translation":"Şey, dürüst olayım, kapıdan ilk girdiğinden beri gözüm sendeydi.<page>\n... bir de burada genelde insanın canı fena sıkılıyor.<page>\nVakit geçirip biraz eğlensek ne olur ki dedim. Buna... «öğle yemeği» diyelim mi?"}
+{"id":"sharedassets0.assets:9032:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Kabul et"}
+{"id":"sharedassets0.assets:9032:choices[1].choiceText","source_sha256":"7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d","translation":"Nazikçe reddet"}
+{"id":"sharedassets0.assets:9032:choices[2].choiceText","source_sha256":"25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472","translation":"Kesin bir dille reddet"}
+{"id":"sharedassets0.assets:3799:dialogueText","source_sha256":"8f18e9eb0522238c6beecd968469ac112460a48527c5f603f82f9b2edf575671","translation":"Her gün «öğle yemeğinde» bu tatlı tavşan kızla oynaşma fikrini tartıyorsun. Aklına hiçbir sakıncası gelmiyor.<page>\nHem taşakların artık ağrımaya başladı. Her türlü yardıma seve seve razısın."}
+{"id":"sharedassets0.assets:2474:dialogueText","source_sha256":"5a68a6e024b685c0eddb7c9110536466de813d89c72e4666f5f7425643eb1ad0","translation":" Geçerken uğradım, selam vereyim dedim."}
+{"id":"sharedassets0.assets:2579:dialogueText","source_sha256":"25204b588c5bbcea3b7f2ea30724762e0f8f489cc732c5b4ddef423d39033d0b","translation":"Ha, tamam o zaman. Bir şeye ihtiyacın olursa haber ver.<page>\n<emotion=hungry>... ama <i>herhangi bir şeye</i> diyorum."}
+{"id":"sharedassets0.assets:2290:dialogueText","source_sha256":"69b52e840989fb6ddb9657ba85afa6b212efc15f3d686e2a29b8a5b1953d0a7e","translation":"Ha, şimdi anladım."}
+{"id":"sharedassets0.assets:8002:dialogueText","source_sha256":"0858448c5452e5b9c377f7ea9a7fe83869774a4e8d025ba9a86c04eaf62dd3b0","translation":"Bridgette'i arıyordum. Gördün mü?"}
+{"id":"sharedassets0.assets:6153:dialogueText","source_sha256":"581d939cfa9be48bb3c32f9fdd2529e6a8447f6a9fdd6a8444b1d4344d36f35e","translation":"Nereye gittiğini söyledi mi?"}
+{"id":"sharedassets0.assets:1878:dialogueText","source_sha256":"0fec81470c2329ac7c64a6d8ca18ad804bb49b54926127d0bcad5bba64966257","translation":"Ha evet, biraz önce çıktı, bir süre dışarıda olabilirim dedi."}
+{"id":"sharedassets0.assets:8800:dialogueText","source_sha256":"181bae5989acfcfadc5f968dce16081097ae2d3b4326562eff704ea3da506a93","translation":"Yok, kusura bakma. Belki Sammy'ye sorabilirsin?"}
+{"id":"sharedassets0.assets:3503:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"Sorarım."}
+{"id":"sharedassets0.assets:3241:dialogueText","source_sha256":"b8308054535bfac840c64aa16c21bc9c56841257182327e9ac61be715c11f4d5","translation":"Bir tur daha atalım derdim ama... "}
+{"id":"sharedassets0.assets:5194:dialogueText","source_sha256":"105286b0eaaacccca59150a4277895d668e64fa0c37803f44bd70c24afc2c87d","translation":"Şakacı bir tavırla karnına hafifçe vuruyor."}
+{"id":"sharedassets0.assets:3307:dialogueText","source_sha256":"e00902f7bc055e4367bcb495c6c49da7ed40fcd19a02108e2bc003c00b69dcd6","translation":"<ov=hungry>Ben şimdiden tıka basa doydum.<page>\nBiraz daha oynaşmak istersen yarın uğra."}
+{"id":"sharedassets0.assets:5604:dialogueText","source_sha256":"f608bd2a0906bbb864cfa81dc08ce0b80b2f9f717592ed80d21be762508657fb","translation":"Sana muzipçe göz kırpıp seni kendi hâline bırakıyor."}
+{"id":"sharedassets0.assets:6266:dialogueText","source_sha256":"8565c9810c321931315766dab2971fdeed9d9ccce31efb30ad8618e288a425dd","translation":"Seni bununla uğraştırdığım için kusura bakma ama...<page>\nVurulduğum gece neredeydin?"}
+{"id":"sharedassets0.assets:3486:dialogueText","source_sha256":"a1bdcbcbf1380c12ba5c3d85706144a1574a16def220ace84b7ad6e5223b1403","translation":"<ov=nervous>Aa... şey...<page>\nBen... evde değildim... işte de değildim."}
+{"id":"sharedassets0.assets:6199:dialogueText","source_sha256":"7190ccd1d7f300f9309f640f8ba7bf18aef12b2c889b4d94493d654427d8ead2","translation":"Ee... neredeydin?"}
+{"id":"sharedassets0.assets:2054:dialogueText","source_sha256":"8067009b47bfce8d1aee808fe77bd67adee772cce7ae5b1a52bf1436fc9b4de5","translation":"Bir adamın evindeydim."}
+{"id":"sharedassets0.assets:8423:dialogueText","source_sha256":"2ffbb91a552c20bfc827813b3fec80e6bebb0cf8925089a0f93f4c6eae632324","translation":"Umarım... bu seni rahatsız etmiyordur."}
+{"id":"sharedassets0.assets:8423:choices[0].choiceText","source_sha256":"9033de0b20eeffa980388ab4eb3f54116f6a4c6271b7bf111bf8ea67ce9b4051","translation":"Etmiyor"}

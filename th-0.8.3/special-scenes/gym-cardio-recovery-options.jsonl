@@ -1,0 +1,29 @@
+{"id":"resources.assets:3318:dialogueText","source_sha256":"6189c848726140b1d28ed4960fadb93f9e61c7e6189741aed6fb5d3be0115818","translation":"อะ-อะไร... เอ่อ... อะไรเหรอครับ?"}
+{"id":"resources.assets:3333:dialogueText","source_sha256":"39203db05cd5cf807cd29726b915c633095c2bb2cdcdc1b8f3b985be257d71c9","translation":"เธอชี้ไปทางโถงอีกฝั่งของยิม ติดกับซาวน่า"}
+{"id":"resources.assets:2585:dialogueText","source_sha256":"9093ce074dc2cb89785e7a86cdb8ecc2f7aae24495e4bac5e1ea3504edea55ca","translation":"เรามีห้องนวดที่ไม่ค่อยมีใครใช้ด้วยนะ<page>\nนายอาจยังไม่รู้ แต่ฉันเรียนมาด้านการนวดโดยตรงเลย <page>\nหนุ่มน้อยคนพิเศษอย่างนายควรได้... นวดกล้ามเนื้อแบบ<i>ลึก ๆ</i> สักหน่อย"}
+{"id":"resources.assets:2644:choices[0].choiceText","source_sha256":"a9b2c01fe25fd606e57be10234e4f580d1021b26d7833398b6917db153fe24cd","translation":"ให้ \"นวด\""}
+{"id":"resources.assets:2644:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"ออกไป"}
+{"id":"resources.assets:2644:dialogueText","source_sha256":"3d952ece43641066aa1f1d6bf2c3d851496a5408265470312a5e76da5d5d77f3","translation":"เธอเอื้อมมาจับท่อนของคุณพลางเน้นคำพูด<page>\nคุณแทบจะห้ามตัวเองไม่ให้แข็งเต็มที่ขึ้นมาตรงนั้น กลางยิมเลย"}
+{"id":"resources.assets:2542:dialogueText","source_sha256":"e764fbde87b27a5cf22c42980322b562c12f64ef1a07ed84c425faf98b336b2b","translation":"อา... เอา... เอาไว้วันอื่นดีกว่าครับ "}
+{"id":"resources.assets:3274:dialogueText","source_sha256":"a664dbaa73ae1a817f8cb1a75e86d9b1f44bcf5bd6b1f0abe87714fd168c5d9d","translation":"ผมฝากตัวกับผู้เชี่ยวชาญอย่างคุณเลย เนรินา จัดมาได้เลยครับ"}
+{"id":"resources.assets:3352:dialogueText","source_sha256":"474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a","translation":"อ้อ..."}
+{"id":"resources.assets:2525:dialogueText","source_sha256":"a7823225b938d1e44d2680a0f09cf1ba2dbbd4a97463376565850893152806cf","translation":"คุณดูออกว่าเธอผิดหวังตอนที่ปล่อยมือแล้วถอยไปก้าวหนึ่ง<page>\nแต่ถึงอย่างนั้นเธอก็ยังยิ้มกว้างอยู่"}
+{"id":"resources.assets:2676:dialogueText","source_sha256":"b17bf97a2ffbfd3ee0cf12ca2f6ef631880540cb702ca448bac0a9076df6b597","translation":"งั้นไว้คราวหน้าแล้วกัน เจ้าตัวเล็ก<page>\nตอนนี้ไปพักเถอะ นายสมควรได้พักแล้ว"}
+{"id":"resources.assets:3254:dialogueText","source_sha256":"b2fcca9265fce8a45daacdcecc9ca67b84af57bd18b761d61367915ddab4a543","translation":"ได้เลยครับ"}
+{"id":"resources.assets:3179:dialogueText","source_sha256":"96a54ac15f253d9e0e7b7d9691ab94c6d6d0bb1d1bc47c1eaf76fcdabadb33ff","translation":"เธอหัวเราะคิกแล้วจูบกระหม่อมคุณขณะพาไปที่ห้องนวด"}
+{"id":"resources.assets:3192:dialogueText","source_sha256":"f295587fa238015fb2fe1249661d31cb9cd1450963957133e7b4258df622ffee","translation":"ก็ฉันเก่งที่สุดในเมืองนี่นา<page>\nแล้วตอนนี้คนที่เก่งที่สุดขอแนะนำให้นายไปผ่อนคลายในซาวน่า <page>\nคราวนี้ห้ามเถียงนะ! ถ้าไม่ช่วยให้กล้ามเนื้อได้พัก มันก็จะฟื้นตัวได้ไม่เต็มที่"}
+{"id":"resources.assets:2660:dialogueText","source_sha256":"6286fb5ad4349c741e93e4216fc4ffce99595780e00b0e32e8c4535ce4e71266","translation":"โอเค ๆ เข้าใจแล้วครับ<page>\nผมจะไปซาวน่า "}
+{"id":"resources.assets:2468:dialogueText","source_sha256":"7b268e914e0b43f36a4287f28d03d2bc29f5193dea5daa1728f5fda59d256510","translation":"เด็กดี!"}
+{"id":"resources.assets:2536:dialogueText","source_sha256":"cd99ce7c752c14831b6e5de982cf921eb60966c71e77741f530aebac1977ec7c","translation":"ฮะ ขอบคุณครับ ได้วิ่งเต็มที่สักที รู้สึกดีจริง ๆ"}
+{"id":"resources.assets:3199:dialogueText","source_sha256":"ee24a8ee3e6612176d0c86fefdf7aabaae126dc5f3c901a6e099ba05005653de","translation":"ผมขอบคุณจริง ๆ นะครับที่ช่วยมาตลอด"}
+{"id":"resources.assets:2616:dialogueText","source_sha256":"4faa7e40b1e631202e47953556775ea4497e5ae34f67c883243708ce55750b1f","translation":"อืมฮึ รู้ไหมว่าอะไรอีกที่รู้สึกดีสุด ๆ?"}
+{"id":"resources.assets:2508:dialogueText","source_sha256":"77b065703f7d82ee1ab632d969b1957ce2692ef3961f7e84b73af278efb9959b","translation":"นวดกล้ามเนื้อแบบลึก ๆ ให้เคลิ้มกันอีกสักรอบ"}
+{"id":"resources.assets:3235:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"ตกลง"}
+{"id":"resources.assets:3235:choices[1].choiceText","source_sha256":"59ce526bdfd13815004abe12b80854f0dfdb40ffdede986a9b866d2406514dcc","translation":"เลือกเข้าซาวน่า"}
+{"id":"resources.assets:3235:choices[2].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"ออกไป"}
+{"id":"resources.assets:3235:dialogueText","source_sha256":"30e51d2b9ace7c0424289734211df34e31e1e676ec0fbff9a81fe8c3127f646e","translation":"เธอนวดไหล่ให้คุณนิดหน่อยพลางพยักพเยิดไปทางห้องนวด "}
+{"id":"resources.assets:3280:dialogueText","source_sha256":"43ea91c87695f01674c85d0fdf87c4a9adecd38b107216b07ad31fab33b5736d","translation":"อืม ไปซาวน่าแทนดีไหมครับ "}
+{"id":"resources.assets:2514:dialogueText","source_sha256":"0121e09939567e9e6dff70a3140c030d54c9dc9ed0c60fa65abc2547c234012f","translation":"เป็นอีกทางเลือกที่ดีนะ แชมป์ ไปกันเลย!"}
+{"id":"resources.assets:3270:choices[0].choiceText","source_sha256":"a9b2c01fe25fd606e57be10234e4f580d1021b26d7833398b6917db153fe24cd","translation":"ให้ \"นวด\""}
+{"id":"resources.assets:3270:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"ออกไป"}
+{"id":"resources.assets:3270:dialogueText","source_sha256":"49729cfb30b0244b876fae0f0e2a980d93c7b016071f396c1abb5c6c96363486","translation":"ฉันอาจเคยบอกไปแล้วว่าเรามีห้องนวดอยู่แถวซาวน่า<page>\nแล้วถ้ายังไม่ได้บอก... ฉัน<i>เรียนมา</i>ด้านการนวดโดยตรงเลย<page>\nหนุ่มน้อยคนพิเศษอย่างนายควรได้... นวดกล้ามเนื้อแบบ<i>ลึก ๆ</i> สักหน่อย"}

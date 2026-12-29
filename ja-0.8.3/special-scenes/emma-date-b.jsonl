@@ -1,0 +1,66 @@
+{"id":"sharedassets0.assets:3032:dialogueText","source_sha256":"3e24ee85f847bfeefe37302b7822b0aacfea099d5849dadbaeba541550c2928c","translation":"<i>はあ？？</i>"}
+{"id":"sharedassets0.assets:10062:dialogueText","source_sha256":"aad39d9ac428ab56f8927d217456c25e5ab47ec05cc85b61ab02b99654801ffc","translation":"声が大きい！"}
+{"id":"sharedassets0.assets:1117:dialogueText","source_sha256":"ed2df1edab0c2f079ae31f7a03c44efb254cefac7e5febdca03a552d24c9222a","translation":"ごめん、彼女と出かけろって？ なんで？"}
+{"id":"sharedassets0.assets:3961:dialogueText","source_sha256":"d457639d9fbdff5d56adaec0a6ed91981d74b455746b1b38c33d0e120e76acdb","translation":"署の知り合いから返事が来たの。<page>\n今のところは勘でしかないけど…… <page>\nあなたの同僚の中で、彼女が一番怪しい。<page>\n一緒に過ごして情報を集めて。心を開いてもらえるようにね。"}
+{"id":"sharedassets0.assets:8225:dialogueText","source_sha256":"ea5bcade45c369cee0ae9d696ae8f4fe444af2d592d12245128989e43c502ab6","translation":"「心を開いてもらう」、ねえ？"}
+{"id":"sharedassets0.assets:4827:dialogueText","source_sha256":"23e02800a976f82e35476320164d7a934f3cf9caebd20f38e8c37a8a7c8debc2","translation":"<hide=dana>デイナは部屋に入り、あなたとエマが廊下に残る。"}
+{"id":"sharedassets0.assets:10208:dialogueText","source_sha256":"586831800c70c8efcd4e02ba65228a11d0dc3d7d932a03d878b85da32fddddac","translation":"<music=smoothlovin><position=center><show=emma><emotion=talking>ねえ。<page>\n今、虫がどうとか聞こえたけど？"}
+{"id":"sharedassets0.assets:10123:dialogueText","source_sha256":"ae63a4b9940b374ec231b3aa3dee4de78b257fd36ffe90624fda535c90c24268","translation":"あ、うん、ええと……その……"}
+{"id":"sharedassets0.assets:10123:choices[0].choiceText","source_sha256":"e982256a8757352e0ecad24f75858230ba09ccb73473480f6893561fe1cf1b01","translation":"嘘をつく"}
+{"id":"sharedassets0.assets:10123:choices[1].choiceText","source_sha256":"cc3a062a97bf2935e0e12e1aee3bed944a81e1f4e4ca21eaa03b07be38628686","translation":"本当のことを言う"}
+{"id":"sharedassets0.assets:9637:dialogueText","source_sha256":"de6ab89e870d2869eaecdb630673a5bd57c290d5c12c91ab73020f5426145324","translation":"<hide=emma>二人で階段を下り、大通りへ出てバス停に着く。"}
+{"id":"sharedassets0.assets:7442:dialogueText","source_sha256":"3c5f49ea83677282e5f2162386e9cdf0fb3f1f44351a613dde9ab8c7b8cae06e","translation":"<show=emma><emotion=talking>ねえ、(you)。どうしてTGIに入ったの？"}
+{"id":"sharedassets0.assets:7442:choices[0].choiceText","source_sha256":"69420422cf58e62480aec40a88f44ea9f3e07b461daff65b0f70d9af231a5cf0","translation":"率直に話す"}
+{"id":"sharedassets0.assets:7442:choices[1].choiceText","source_sha256":"c85362185bd99d0bfb37ace6205a43f657080a627790505b3d42bcaa9c53143a","translation":"はぐらかす"}
+{"id":"sharedassets0.assets:1877:dialogueText","source_sha256":"0b006d624fa7ef1f4bfe676e89bd2b34e59bbd75e9db5ec7a54565335e5d5712","translation":"ああ、まあ、なんとなくやってたら試験でいい点が取れて。気づいたらここにいたって感じ。"}
+{"id":"sharedassets0.assets:4960:dialogueText","source_sha256":"9f616b3a0e09731a903dd3fb4216bab57a796f142bf0ea2c5f7bdeb171b92957","translation":"ああ、高校を出てすぐに、学部と修士を五年で修める課程に入ったんだ。化学反応、特に有機化合物の反応を理解するのが得意だってよく言われてて。<page>\n化学のワイス先生はいつも応援してくれた。卒業のちょっと前に亡くなって、それからずっと、先生の期待に応えたいと思ってたんだ。<page>\nそれで、わき目も振らずに打ち込んだ。"}
+{"id":"sharedassets0.assets:6187:dialogueText","source_sha256":"387e2e97085039753c3f54f6bff65b076b5ae87e5b7e0b7b07af2c410e821ce9","translation":"へえ、それは…… <page>\nすごいね！<page>\n今のあなたを先生に見てもらえないのは残念ね。"}
+{"id":"sharedassets0.assets:5572:dialogueText","source_sha256":"92bc849046e071e4469ceb1cb60f8bcd6290dc47ae329d6f64266183796c57b1","translation":"ふうん……そう。"}
+{"id":"sharedassets0.assets:2726:dialogueText","source_sha256":"dff6d1959eacd5d40880646a1fc96d9f0cd494179793f0f3fbbf7328929bf330","translation":"エマは？"}
+{"id":"sharedassets0.assets:8044:dialogueText","source_sha256":"dff6d1959eacd5d40880646a1fc96d9f0cd494179793f0f3fbbf7328929bf330","translation":"エマは？"}
+{"id":"sharedassets0.assets:3441:dialogueText","source_sha256":"fd0403c563ced41303247284d4a07166101368d816b366c858b2e5d5054c93e8","translation":"小さい頃、いろんなものを混ぜるのが好きだった。最初は食べ物だったけど、そのうち歯磨き粉とかマウスウォッシュも混ぜるようになってね。<page>\n得体の知れないものを作っては、試してみてって父さんのところに走っていったのを覚えてる。"}
+{"id":"sharedassets0.assets:3815:dialogueText","source_sha256":"3c20628aa307c545deb2b61283e3c84c3c0c6ac64d18610c2291f1b300f91067","translation":"私もできる限り曖昧に答えていい？"}
+{"id":"sharedassets0.assets:3815:choices[0].choiceText","source_sha256":"d51afbe2170ab0d54652b17b302f5f1bbd23e98c2c7f6cce8fd4b5c73f24bdbe","translation":"聞かせてほしいと頼む"}
+{"id":"sharedassets0.assets:3815:choices[1].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"引き下がる"}
+{"id":"sharedassets0.assets:5849:dialogueText","source_sha256":"afccd2879f20651e7b9bfe9bfc40116f9fff795ed060ca3e3e0935925003d9b3","translation":"あ……うん。"}
+{"id":"sharedassets0.assets:7680:dialogueText","source_sha256":"e54fd7ec13382ef7508f68ed86ada86dadd493ca59f15586e6288970a64e6e6b","translation":"ああ、それが公平だよね。"}
+{"id":"sharedassets0.assets:5052:dialogueText","source_sha256":"8256bdfe399bc3c8d2daeec6008c7abae6b8aa954d54819e72d074d8e1aa7655","translation":"そんなこと言わないでよ。自分の話が苦手なだけなんだ。 "}
+{"id":"sharedassets0.assets:9379:dialogueText","source_sha256":"c89287cfacee495c0ff289580f02e50feac2e276c1d6a1b6c34c4dae89f1932b","translation":"あーもう、分かった。"}
+{"id":"sharedassets0.assets:3398:dialogueText","source_sha256":"a1d9bfd5217720fe947b2779a85c11178d98506ae151c1dc867b964376ec9c59","translation":"父さんは一度も断らなかった。<page>\n<ov=none><emotion=smile>何度も後悔しただろうけどね。<page>\nうちのちびっこ錬金術師って呼んでくれたの。"}
+{"id":"sharedassets0.assets:3936:dialogueText","source_sha256":"4995b3474dd9ea1ee029b82b76b6f48adac85bc534667e7aac6f5b08d6202443","translation":"<ov=nervous>彼女がふっと目をそらす。急に照れくさくなったのか、それとも……何かつらいのか？"}
+{"id":"sharedassets0.assets:7489:dialogueText","source_sha256":"e77f97270c8c4a393bc62eb439a88838333b44b3042838678e42aee515858e45","translation":"きっと今のエマを誇りに思ってるだろうね。"}
+{"id":"sharedassets0.assets:3595:dialogueText","source_sha256":"1bb8582f8115588fb1bd3e94ba3d20668df7c970ad8381e89f756a19c07ff46a","translation":"<music=none>あのね……父さんはもういないの。"}
+{"id":"sharedassets0.assets:3595:choices[0].choiceText","source_sha256":"07442bf5d90940f86ecf5cad3d736aba09f6ec33e09723620eba298e92519852","translation":"踏み込んで聞く"}
+{"id":"sharedassets0.assets:3595:choices[1].choiceText","source_sha256":"77096d0263e97483f083ffa3894f4620ba9b9110cfab30b0224f25707e7519ef","translation":"それ以上聞かない"}
+{"id":"sharedassets0.assets:10911:dialogueText","source_sha256":"0b9d108de6ca478f3d87c9ec84e8929e1167bc13fd949bbb80d3f91972120951","translation":"<ov=nervous>彼女は身をこわばらせ、また目をそらす。"}
+{"id":"sharedassets0.assets:6279:dialogueText","source_sha256":"a6fa2223c38ffa122b44a4a99290211c0ed43ab86df493017de8b9a2c460d8c1","translation":"お父さんに何があったの？"}
+{"id":"sharedassets0.assets:10310:dialogueText","source_sha256":"6b9dfb149dca2ef7d49a8cf41190a6d691c60f483ae7f5fe5b78f4b1caa5f468","translation":"そう……気の毒に。"}
+{"id":"sharedassets0.assets:9568:dialogueText","source_sha256":"4d2b9e5ce6eb4a94669f89abf7703ef086a08d2a0c5dace35709afb69e9b5a4f","translation":"<hide=emma>話は自然に途切れ、二人はそのまま先へ進む。"}
+{"id":"sharedassets0.assets:10939:dialogueText","source_sha256":"b5cec7150883df7e17fabcf82d30f95fcddc94612a50c25f0360058ea277f2f7","translation":"私……<page>\nその話はしたくない。"}
+{"id":"sharedassets0.assets:9800:dialogueText","source_sha256":"5979c78dd7d9557f8a7bd58dd3c4297936040fb33b42b220ee0c9000d7105db5","translation":"ううん、大丈夫。その……<page>\n人類擁護戦線との戦争で殺されたの。"}
+{"id":"sharedassets0.assets:9800:choices[0].choiceText","source_sha256":"6df9a5cbb36ad256ffeba928335a46f514f199841d517973ae6d130ff398d256","translation":"詳しく聞き出す"}
+{"id":"sharedassets0.assets:9800:choices[1].choiceText","source_sha256":"8f309550c642315a86902b44f4a7c28267185480c093598820d48819840f61e5","translation":"気持ちを尊重する"}
+{"id":"sharedassets0.assets:9323:dialogueText","source_sha256":"7d3fc5ca620107f787ce3251ae1b01e348d8e40ed62222c6b75f863a64d507fa","translation":"どっちの側にいたの？"}
+{"id":"sharedassets0.assets:7942:dialogueText","source_sha256":"29d9dce205baf0ab577b7cf5ca418b7f76fa26c6c3d187a6429ace09872062d4","translation":"そっか……無理して話さなくていいよ。<page>\n僕も、あの戦争で……大切な人を亡くしたんだ。"}
+{"id":"sharedassets0.assets:1124:dialogueText","source_sha256":"2770196fafb0f4179695089c8a209032c164d4b4f38c5e9be98da93ad43da14f","translation":"誰だったか、聞いてもいい？"}
+{"id":"sharedassets0.assets:4997:dialogueText","source_sha256":"fdede1dd41c5de2a3f2632a6b1277840503ebee60d03587ee98f1a8f20e74f48","translation":"れ、連合諸国の側……あのね、この話はもうしたくない。"}
+{"id":"sharedassets0.assets:8434:dialogueText","source_sha256":"6344923965664e2639d83e224350805d0b8e3804f7bae2892295e3307d6926e8","translation":"友達だよ……すごく親しい友達。<page>\nターニャっていうんだけど……<page>\n付き合ってるみたいな関係だったんだ。<page>\nでも彼女は人間じゃなくて…… "}
+{"id":"sharedassets0.assets:1432:dialogueText","source_sha256":"43beda8f584ac50bb988a3abc8469e36bfca7f0067866248af83256023b76e59","translation":"彼女の住んでいたアパートから聞こえた叫び声を思い出す。炎の中で叫んでいたのが彼女だったのか、別の女の子だったのか、分からないままだ。<page>\nその記憶を振り払い、エマの前では平気な顔をする。それでも、言葉に詰まったあなたを見て彼女が心配しているのが分かる。"}
+{"id":"sharedassets0.assets:7465:dialogueText","source_sha256":"d6ac4ffedc0478f36c382021a43b2903b4696b6ef1619a239887d256f06848fe","translation":"父さんは連合諸国のために戦ったの。<page>\nあなたたちみたいな人のために。<page>\n「誰を愛したっていい」って。<page>\nふふ…… "}
+{"id":"sharedassets0.assets:9735:dialogueText","source_sha256":"5ebe35b9cb3efc8453f266ce8ebda1eff9f908fbf52953c080d493fd35c43a93","translation":"待って……そうじゃ——<autoadvance>"}
+{"id":"sharedassets0.assets:4477:dialogueText","source_sha256":"dcfad40129aedb584110a2e4e3928b00c4f3420a25651cc72b4b4320f54f1c17","translation":"彼女が立ち止まり、あなたも足を止めようとしてつまずきかける。 "}
+{"id":"sharedassets0.assets:7426:dialogueText","source_sha256":"ff0869536d99381956078c951cd18bdc9bab95c1a8690c95624ec99d9aed3451","translation":"愛を貫いた結果がこれだよ？<page>\nみんな自分と同じ種族だけを相手にしてたほうが……よかったんじゃないかって、たまに思うの。"}
+{"id":"sharedassets0.assets:3300:dialogueText","source_sha256":"71e565aaba7e28432cf46fca6145687467e198449b62d1b3d108bbe73e997759","translation":"分かってる。うん、私…… <page>\nごめん。ただ……<page>\n父さんに会いたい。<page>\n人類擁護戦線が負けたのはよかったけど…… <page>\n今の問題も、私たちがこの仕事をしてる理由も、ほかの人間から向けられる反感も……<page>\n……失った人たちも。<page>\n避けられたことだったのかもしれない。"}
+{"id":"sharedassets0.assets:3300:choices[0].choiceText","source_sha256":"6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795","translation":"理解を示す"}
+{"id":"sharedassets0.assets:3300:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"たしなめる"}
+{"id":"sharedassets0.assets:3144:dialogueText","source_sha256":"e69143176385d64ef341639fd347af82f89b9db0b7725a182ec5026a152d2214","translation":"うん……<page>\nでもそれは、前に進むために、互いを受け入れるために払う代償なんだ。<page>\nターニャなら今の僕を見て、きっと喜んでくれる…… <page>\n進学した理由は別にあるけど、TGIで働いてるのは……彼女のためなんだ。<page>\n感傷的に聞こえたら悪いけど……<page>\nエマのお父さんも、君の仕事を<i>きっと</i>誇りに思ってくれるよ。<page>\n僕にはそういうことがすごく大切なんだ。そのせいで苦労をするからって避けるよりもね。"}
+{"id":"sharedassets0.assets:4301:dialogueText","source_sha256":"90788f5719e519fbdfdeaab3e6fc096edb19f94c116260b23c668eb7c315bd96","translation":"そういう考え方をしてると、種族の枠に閉じこもることになるよ。 <page>\n進歩も、考え方も……互いを受け入れることも、みんな遅れる。<page>\n感情で物を言って、昔に戻ろうとしてるだけだ。 <page>\n大事なのはこれからだよ。"}
+{"id":"sharedassets0.assets:2683:dialogueText","source_sha256":"0950fb4d87d8c7e0733ae3ff54026824e64ff4e38a41b0fe38b9328da2f3cf13","translation":"そうね…… "}
+{"id":"sharedassets0.assets:3006:dialogueText","source_sha256":"88a45ab0a6b6bb222ad907e2fa8626a371cea43a5763bf684d3e21d9d4fdd9fb","translation":"<ov=none><emotion=shocked>私……"}
+{"id":"sharedassets0.assets:4878:dialogueText","source_sha256":"c761b69e31e0e1af8adca8b319392688e63ab656d73a1e5cd96b51c9febe64da","translation":"彼女はあなたの言葉に面食らい、なんと答えるか考えている。"}
+{"id":"sharedassets0.assets:3833:dialogueText","source_sha256":"fbf0e4f31b8ba6af7f702c5340dda0d1539060aebc3f87e80f6476c16ff4b851","translation":"<emotion=nervous>そのとおりね。 <page>\nごめん、少し後ろ向きになってたかも。"}
+{"id":"sharedassets0.assets:3054:dialogueText","source_sha256":"d6729bbe75dcf2ead7e1b0f227136414c5625f2bab85346f7f3be979da0af808","translation":"いいんだよ。誰にだって傷はある。<page>\nでも、今日はこれ以上その話を持ち出さないようにしようか。"}
+{"id":"sharedassets0.assets:4930:dialogueText","source_sha256":"2d59b78d1e7324518e5d17a93a6c6f92812ca058df0692ddb40641fe258d423c","translation":"そうしよう！"}
+{"id":"sharedassets0.assets:3451:dialogueText","source_sha256":"109c7f1c5a0510a085fcd923289d585eaeaf0f7ebff45ad985f62810a4d2f5f4","translation":"お互いにその話には踏み込まないと分かって、彼女は少し元気を取り戻したようだ。"}
+{"id":"sharedassets0.assets:9708:dialogueText","source_sha256":"35556d849b6ca4c070dd4ef8c68803d8faf322907e58ba8bc7a1da7db941a117","translation":"バスに乗って、当たり障りのない話をする。さっきの会話のあとだし、疑ってかかったり探りを入れたりするのは、なるべく控えた。"}
+{"id":"sharedassets0.assets:7816:dialogueText","source_sha256":"80abdd6ea332dd170b3ca0d1ec5ed939c0cb81d26d54ae4084ef5e88712efe83","translation":"<show=emma><music=crinolinedreams>ほどなくレストランに着き、店員を探す。"}

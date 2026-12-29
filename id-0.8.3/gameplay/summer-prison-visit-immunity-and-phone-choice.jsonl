@@ -1,0 +1,13 @@
+{"id":"sharedassets0.assets:10593:dialogueText","source_sha256":"38ec81d26c4beaa09e5815e7ce64d900edbfe8d0232be59161b66dd902730aca","translation":"Eh... Aku paham kamu nggak mau dia punya anak, tapi..."}
+{"id":"sharedassets0.assets:8202:dialogueText","source_sha256":"2486cfca7822187764e3f1de5138311f9d976ee380ff2edc56e6ed42c8bc21d1","translation":"...Kamu baik-baik saja? Aku nggak tahu kamu pikir apa yang sedang terjadi, tapi..."}
+{"id":"sharedassets0.assets:10106:dialogueText","source_sha256":"2b5f13fb5e90d353ccd714f2dcf8c1d52039e897aa44c750a41069ac54d738bd","translation":"Nggak?"}
+{"id":"sharedassets0.assets:5716:dialogueText","source_sha256":"51a195e4f20a63a93615826bed9a5e91c43c8d87e2e6b9fe223bd85833001e04","translation":"Matanya seakan berkilau saat dia mencondongkan tubuh dan menatap langsung ke matamu."}
+{"id":"sharedassets0.assets:4462:dialogueText","source_sha256":"4b26c92279d38336b567e1d795909feeca7983a320184fc3b348f313267a4a26","translation":"<i>Kau mengerti?</i>"}
+{"id":"sharedassets0.assets:8008:dialogueText","source_sha256":"5394012f1ac72fd0e9eaff1d0a878d004c59d701b75f9f85d4e0547e7262511a","translation":"...<page>\nAku lagi dikerjain, ya?"}
+{"id":"sharedassets0.assets:8659:dialogueText","source_sha256":"14f72cf6bd7baf104d35dbf802270fcc2760db9cc85767900bdc11fbf261a037","translation":"Kau..."}
+{"id":"sharedassets0.assets:3409:dialogueText","source_sha256":"acd70c2b52c50ac83003fd46d99be54f304b7ce96f2e451aa93d510939b773cf","translation":"Dia menatapmu tajam."}
+{"id":"sharedassets0.assets:7079:dialogueText","source_sha256":"876e2821bd6e95bdfbefcf666fcb7f6437668114351892e8257e9585501de3c5","translation":"Kau tidak terpengaruh, ya?"}
+{"id":"sharedassets0.assets:7026:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"Hah?"}
+{"id":"sharedassets0.assets:4853:dialogueText","source_sha256":"620d868f9cf957e1691db869e94727ab59ffb935840dfe8d4cb09e62384d9a62","translation":"Keluarkan ponselmu, lalu buka kuncinya."}
+{"id":"sharedassets0.assets:4853:choices[0].choiceText","source_sha256":"bd00fc929b46fd2dc668931da026c5b98e82ac47417262a039173b43ddcd1133","translation":"Turuti perintahnya"}
+{"id":"sharedassets0.assets:4853:choices[1].choiceText","source_sha256":"2631349bff4daf19b287ab6001f42bd858f85fd7869e9731bd12cc19893e6a3a","translation":"Tolak"}

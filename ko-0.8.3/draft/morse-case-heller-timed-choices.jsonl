@@ -1,0 +1,50 @@
+{"id":"sharedassets0.assets:10504:dialogueText","source_sha256":"4b5e4c7452f0b558ba9a231247cd2b69265ec5afb5a841fc6afb931d6d65fcbb","translation":"무슨 생각인데요?"}
+{"id":"sharedassets0.assets:10521:dialogueText","source_sha256":"7c1f3dc838f99c4600104f0b04750e4381713f3d230c5eec39d2d014e752e3b1","translation":"경찰은 집에 들이기 싫다는 것부터 \"숨기는 게 있다\"는 소리로 들리는데요… 영장은 있어요?"}
+{"id":"sharedassets0.assets:3367:dialogueText","source_sha256":"249bf0fda0fd379f57bc5be33aac66a05681c2d225d261c41dea10a9ea474ece","translation":"만약에…<page>\n마틴이 모르게 집 안에 들어갈 수 있게 해 드리면요?"}
+{"id":"sharedassets0.assets:8266:dialogueText","source_sha256":"39a1743c70a4b5416f9e818bb4085eed583ca75ae9f8f0eb375d105b8ff43654","translation":"<emotion=standing>…<page>\n<emotion=talking>절대 안 됩니다."}
+{"id":"sharedassets0.assets:8254:dialogueText","source_sha256":"4a85019fa44ab0bc57d7da405241724787ea0c4937d23ef50c354134fc68c387","translation":"절 안 도와주시면 데이나가 어떻게 할지 다시 말씀드려야겠어요?"}
+{"id":"sharedassets0.assets:8660:dialogueText","source_sha256":"0573ff3e1b0e0759c400f0ba14ca2bf03a65547666f5351579b93d7d6733496d","translation":"<ov=nervous><i>*꿀꺽*</i>"}
+{"id":"sharedassets0.assets:9939:dialogueText","source_sha256":"b82db50c1261fa0c9d6375e055902822887d8196275aed5c46acbd0def9db6e0","translation":"게다가 마틴은 재수 없는 사람이고, 진실을 정말로 알고 싶다면 협조적으로 나왔겠죠."}
+{"id":"sharedassets0.assets:10623:dialogueText","source_sha256":"e1edc40cd1d8420e7af1e912c84f3c874d711f43fa1593b7d5147fec5cdd3697","translation":"<ov=none><emotion=talking>좋아요, 좋아요… 어떻게 하려고요?"}
+{"id":"sharedassets0.assets:10177:dialogueText","source_sha256":"efd3633c97cde00bb218a88abae0aeb93f3ad99960a7ed52a495b37455aa63cc","translation":"흠… 제가 주의를 끌 테니까 경관님이 안으로 들어가요.<page>\n쓸 만한 게 있나 잘 살펴봐요…"}
+{"id":"sharedassets0.assets:8132:dialogueText","source_sha256":"2fb4d8b2de700b9543fcf4ada85ea98fec64cdd47b7aaa127a59e9fd13a9ef23","translation":"네… 알았어요, 좋아요.<page>\n언제 할 건데요?"}
+{"id":"sharedassets0.assets:8132:choices[0].choiceText","source_sha256":"fe18013d93d22f4f2a70344d30c00fe62d2ef29189ae5d25ccbda81fbd9c92b0","translation":"지금"}
+{"id":"sharedassets0.assets:8132:choices[1].choiceText","source_sha256":"73b6e48a1b552d112502d37a7b7870436efc5ea1de0bca58ccf12d6ae15d3a0c","translation":"나중에"}
+{"id":"sharedassets0.assets:10173:dialogueText","source_sha256":"04ecebed4994ca34e7222f3675d0fde7014b9b24c7253b65a77c2001e893d7e9","translation":"지금 가죠."}
+{"id":"sharedassets0.assets:1889:dialogueText","source_sha256":"b522cbb6463e117a4af9b9eb85d717f4f39fb1393e1900d6572896598622e0fc","translation":"흠… 나중에요. 먼저 처리할 일이 좀 있어요."}
+{"id":"sharedassets0.assets:4211:dialogueText","source_sha256":"778b7aa1208a5322ccd06f3ed96668a16671e9548c59b7503b0d035a4b83e452","translation":"저기요, 이제 모스 씨를 조사할 준비가 된 것 같아요. 괜찮으세요?"}
+{"id":"sharedassets0.assets:2915:dialogueText","source_sha256":"1e2925306438250a8d891b06d674033b1a813e7099e30b20300ce90556301465","translation":"아… 네, 아마도요?"}
+{"id":"sharedassets0.assets:8241:dialogueText","source_sha256":"2c33dcef91e066247cc05cc403f99dcf572e5bb8f45656fec462270e689916b6","translation":"좋아요."}
+{"id":"sharedassets0.assets:2648:dialogueText","source_sha256":"1fa2ec27cdc7429c032d2632712027d2e3fd7037f4dc31e19840348b6d28ac42","translation":"<i>*후우!*</i>"}
+{"id":"sharedassets0.assets:9890:dialogueText","source_sha256":"c69d153193d05d0abf690139670260ec72a245199efe29540e0145220837787a","translation":"나중에 다시 얘기하죠."}
+{"id":"sharedassets0.assets:7776:dialogueText","source_sha256":"e7339f3c112ba698a3a784b8a123489922a664a2d04d594c2a0cfdc49de26bdd","translation":"알겠습니다."}
+{"id":"sharedassets0.assets:4079:dialogueText","source_sha256":"d472c1c759cf9e7a46be061a2e622a0c495eff67bdf1c18e077b37e6a90451f0","translation":"아, 젠장… 시작이군…"}
+{"id":"sharedassets0.assets:9987:dialogueText","source_sha256":"0d20135c4d43412379b418870cb8c155a210b2a69025856c45b5f3897d6f2b8c","translation":"여기서 기다리세요. 기회가 왔다 싶으면 들어가요."}
+{"id":"sharedassets0.assets:3557:dialogueText","source_sha256":"b630349dee78c836385a7dfc57d3ffb816c7ebf42b956a4e02f6dcdbdf3ec253","translation":"<hide=heller>헬러를 두고 마틴의 현관으로 가서 문을 두드린다. 툭하면 성을 내는 그 남자가 나오기를 기다린다.<page>\n<show=martin>잠시 뒤 마틴이 문을 연다. 여느 때처럼 기분이 안 좋아 보인다."}
+{"id":"sharedassets0.assets:10715:dialogueText","source_sha256":"0d2c84bff8ce6c04277b5a71c112fc5fd7e86fe6224cb3aa9805e19f6e0aea24","translation":"누구요?<page>\n아… 또 <i>당신</i>이네. 뭡니까? "}
+{"id":"sharedassets0.assets:7946:dialogueText","source_sha256":"1f3c7522ae8e81943ad854a37ddc194cf31167c77b36f5fb19541851dea363cb","translation":"…젠장!<page>\n내 시간 좀 그만 뺏으시오!"}
+{"id":"sharedassets0.assets:6338:dialogueText","source_sha256":"fa9e1c6e7ea51321ffd296810d2c79fb2f46178f2ce78723b6713b42b5acc524","translation":"<hide=martin>마틴이 집으로 들어가면서 문을 쾅 닫는다."}
+{"id":"sharedassets0.assets:3974:dialogueText","source_sha256":"e5f35f056759da274930bdddcdaa3810a8cb39775d7a877e44c52ae71ef77e8a","translation":"안녕하세요, 어… 선생님… 혹시 그…"}
+{"id":"sharedassets0.assets:7138:dialogueText","source_sha256":"854191edab9e8069e40239475889b66fafd8bb4bcd4dd02b8613d81da39ace48","translation":"안녕하세요, 마틴 씨. 며칠 전에 발견한 끝내주는 밈 좀 보세요."}
+{"id":"sharedassets0.assets:1693:dialogueText","source_sha256":"45c0c73d7752ade09e23e2de8f92613461e77f5e2d1266d88e424bba93190d9d","translation":"저기, 마틴 씨… <i>스카</i> 음악 좋아하세요?"}
+{"id":"sharedassets0.assets:4706:dialogueText","source_sha256":"b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748","translation":"뭐요?"}
+{"id":"sharedassets0.assets:8925:dialogueText","source_sha256":"ce4ba55b0f1363273316551326be28aa3404c207d0c2e5dd357b908badba00f1","translation":"혹시…"}
+{"id":"sharedassets0.assets:8925:choices[0].choiceText","source_sha256":"9d7fd0e0bd0ac15500730fda0e9103d7e4c7dbcdadff9a2db43f262ff1e24d38","translation":"계속 이야기하기"}
+{"id":"sharedassets0.assets:8925:choices[1].choiceText","source_sha256":"9b74a7699a6b1f3965e97cfd38d9c10ba68af049493b49a84010a00ce08fa317","translation":"다른 방법으로 관심 돌리기"}
+{"id":"sharedassets0.assets:2444:dialogueText","source_sha256":"c94ecb6b5dd6295245b2025061dde8d1eb6b9066068b819cd3ad8f797439075b","translation":"우리의 주님이자 구원자이신 공중에 뜬 토르텔리니 고블린에 관해 들어 보셨습니까?"}
+{"id":"sharedassets0.assets:8361:dialogueText","source_sha256":"1fab7955b51014c07aad54a2cbbd94953ad1d050a1f142e095e8bf3f0284bb4f","translation":"공, 공중에 뜬 <i>뭐요?</i>"}
+{"id":"sharedassets0.assets:6704:dialogueText","source_sha256":"6c794525afc943bb33901e6995ff58c1d8f23e962016d657b8104264bc1e3fe8","translation":"네, 그, 위대하신 분인데, 그분 몸의 주름이… 어… 밤마다 저희를 따뜻하게 해 주십니다…<page>\n그… 파스타 차원에서요."}
+{"id":"sharedassets0.assets:7916:dialogueText","source_sha256":"7ba4f1eae22d43f3447f8b12e65469c4857e79519acd2ac44e94526b2062d17d","translation":"마틴은 정말로 어리둥절하고 잠깐 걱정까지 되는 눈치다.<page>\n입을 열려는 순간 귀가 움찔하더니 집 쪽으로 몸을 돌리기 시작한다.<page>\n헬러가 안에서 움직이는 소리를 들었나 보다."}
+{"id":"sharedassets0.assets:8557:dialogueText","source_sha256":"63ce0b6586a4725f755045767427f7062288c131fe459bae6ca90bf7a012b4f9","translation":"그래서… 말씀드렸듯, 그 위대한… 알프레도 사제들이… 어… 그, 그들이…<autoadvance>"}
+{"id":"sharedassets0.assets:9404:dialogueText","source_sha256":"85b62ce0e6e2d5e2d1ad51cbdb91e91d685222817e96bc78dd47fd94520e773c","translation":"쉿!<page>\n<ov=shocked>우리 집에 누가 들어온 것 같소!"}
+{"id":"sharedassets0.assets:7004:dialogueText","source_sha256":"e34f4dcbd504b4a63f9925f972063b59b1ae28b374b405790ea6c450113b415e","translation":"<hide=martin>마틴이 집 안으로 들어간다."}
+{"id":"sharedassets0.assets:2194:dialogueText","source_sha256":"a4b18579cb5e31512c0d1d8fb1c82d5135b1d099c5ac44d3bf9f4b85ee512daf","translation":"무… 뭐요?"}
+{"id":"sharedassets0.assets:6512:dialogueText","source_sha256":"20c0b0086e87db10b0241a55f7d2cb85f8f6e3d344b8a1192ad26554196a929f","translation":"밈이요. 보세요, 영상이에요."}
+{"id":"sharedassets0.assets:2835:dialogueText","source_sha256":"cefbacf8510475cd48761ba741c6b8084355281332cbb91001da2eda0b62c2c6","translation":"휴대폰을 들어 치어리더 복장을 하고 춤추는 거미를 보여 준다."}
+{"id":"sharedassets0.assets:9679:dialogueText","source_sha256":"d6b56a6e73f35aa81a753f3c295132d8c8800b61e52c703593ce0a85e5f64f8e","translation":"엄청 웃기죠?"}
+{"id":"sharedassets0.assets:8363:dialogueText","source_sha256":"162a05e7615f85fe850f769e396e555aa6f657f7e7a43a1d84c203f043076c75","translation":"젊은이… 지금 뭐 하는…<autoadvance>"}
+{"id":"sharedassets0.assets:9925:dialogueText","source_sha256":"3fa840d954bd1b89b3740e8894500964848abdf97d6d527b3db832247799a52c","translation":"집 안에서 달그락거리는 소리가 나자 마틴이 그게 뭔지 보려고 홱 돌아선다."}
+{"id":"sharedassets0.assets:4581:dialogueText","source_sha256":"1936c1f71f476cc096158452e57c2d09048a1102073d86abb6da36a662c3206b","translation":"집에서 뒷걸음질쳐 물러나 헬러가 있나 주위를 두리번거린다. 안에 아직 남아 있지 않았으면 좋겠다."}
+{"id":"sharedassets0.assets:2353:dialogueText","source_sha256":"45a6f4f13add4fd0675cc6922cc5b0982998a131bdc539d799e11241cd546162","translation":"들었소?<page>\n누, 누가 있는 소리 같은데… "}
+{"id":"sharedassets0.assets:2179:dialogueText","source_sha256":"03c12953674bffc3a5f41a9f71689c5bc1e8109d6e454fdb958d7e09a4d92012","translation":"아, 잠깐만요. 다음 게 진짜 웃겨요. 어떤 남자가 얼굴에 매운 소스를 발라요!"}
+{"id":"sharedassets0.assets:3313:dialogueText","source_sha256":"eb2e815b2d6fb4ee6d5025f712875f2626972c4db8e494e5df7d5d25132050f8","translation":"저… 어…<autoadvance>"}

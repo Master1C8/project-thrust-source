@@ -1,0 +1,11 @@
+{"id": "sharedassets0.assets:10572:dialogueText", "source_sha256": "30509e92964d7ff75634d4144ed23bde1bdae7771e72f72800d4123cc3eb76c8", "translation": "О, у тебе нарешті з’явилися яйця й ти погодився знятися зі мною?"}
+{"id": "sharedassets0.assets:10572:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:10572:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:1452:dialogueText", "source_sha256": "b5d2e95a3d9e66c7d59726159d873b2e7570bb5d23cd4738cfaf75b03098c08f", "translation": "Так, думаю, тепер я можу допомогти тобі зі зйомками."}
+{"id": "sharedassets0.assets:5493:dialogueText", "source_sha256": "5af35db6f8fe39ad7419a02803f002172cf4eb9530b21188e2c81497136783d2", "translation": "Ну..."}
+{"id": "sharedassets0.assets:1561:dialogueText", "source_sha256": "b96c01f5c027d86a14415760b17149f86be95feb69c00fa58a05e9bf4fcd1a02", "translation": "<emotion=angry>Трясця! Досить, бля, марнувати мій час!"}
+{"id": "sharedassets0.assets:2407:dialogueText", "source_sha256": "34a44a9f825b56a77f25080e2d8e0510ecd263b1d2dea20bdc11066771ccc17b", "translation": "<emotion=angry><hide=Lilly>Ліллі грюкає дверима в тебе перед носом."}
+{"id": "sharedassets0.assets:4924:dialogueText", "source_sha256": "3c9b7fb051fc32feda8a16da887ca8bc36314948b72460a7999f7c12d6dca0be", "translation": "Просто приходь за тією адресою вранці. Будь-якого ранку. Роботи небагато, тож ми там майже щодня.<page>\nЧи це для тебе заскладно?"}
+{"id": "sharedassets0.assets:3426:dialogueText", "source_sha256": "ea640bee87314bf7a2755366f207fa898e011c2f12b24d9c4c552c86f88c769f", "translation": "Ні, е-е, усе гаразд. Тоді побачимося."}
+{"id": "sharedassets0.assets:6829:dialogueText", "source_sha256": "725f025a19e942134a9c4592207641af1fa9eeee4781dd0f0cdd08dfa034a651", "translation": "<emotion=annoyed,lilly><hide=lilly>Зачиняючи двері, вона ледь закочує очі."}
+{"id": "sharedassets0.assets:10458:dialogueText", "source_sha256": "8828b5e31fb8fc4162f8cc4f3dcf7363862494d0234dcfc87e910ea8250d8833", "translation": "Привіт, Ліллі."}

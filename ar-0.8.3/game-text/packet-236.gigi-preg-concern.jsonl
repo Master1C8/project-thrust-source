@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:1162:dialogueText","source_sha256":"a9cc838206140e099590fe02f41828581cb25558354b731f189257b913d5b2b5","translation":"ستجد حلًّا؟"}
+{"id":"sharedassets0.assets:1730:dialogueText","source_sha256":"3d3eb3effbc07fcdc4fa3559633e3b4fc76467203d76884d3a1609c78280c5ee","translation":"يا حبيبي، ليس هناك ما يُصلَح. أنا فقط لا أستطيع أن أنجب- <autoadvance>"}
+{"id":"sharedassets0.assets:1762:dialogueText","source_sha256":"85acbb943fa9a424de1c9170bf135a847829d151107cf9fb749b0421f736437d","translation":"شكرًا لمرورك يا حبيبي. كنت بحاجة إلى البوح بما في صدري."}
+{"id":"sharedassets0.assets:2397:dialogueText","source_sha256":"004600994e7a7e3f2d1fd311f501469bc51ba882e70629c5673e7e4242812cf7","translation":"تفلت منها الكلمات الأخيرة همسًا، فتجرؤ هذه المرّة على الأمل حقًّا بعد أن لم يكن الأمر سوى خيالات عابرة."}
+{"id":"sharedassets0.assets:2625:dialogueText","source_sha256":"0f1e1a77b26b1b57d87980f35affe2509770c5246a819e56e85d784c38a24181","translation":"تلتقي شفتاكما من جديد، وتبدو القبلة نقيّة وصادقة هذه المرّة أيضًا."}
+{"id":"sharedassets0.assets:3058:dialogueText","source_sha256":"43b866e904110908849babf90bd878ec96caa5e66f82c1e60928f6da659ad22b","translation":"دعيني أتحقّق من الأمر.<page>\nوفي الوقت الحالي... حاولي ألا تحزني. حتى لو استغرق الأمر بعض الوقت، سأبقى بجانبك."}
+{"id":"sharedassets0.assets:4085:dialogueText","source_sha256":"f127d4b1fac6dea7044ed0fa90f82826885f296de44e3092949ad75dcd93e73d","translation":"ستفعل... ذلك من أجلي؟ لكي نستطيع...<page>\n<i>...أن ننجب طفلًا معًا؟</i>"}
+{"id":"sharedassets0.assets:5880:dialogueText","source_sha256":"c805344906426555db35e66f9851ef7e43cfc075a350a560769960280cac479d","translation":"همم...<page>\n<ov=none><emotion=talking>حسنًا يا حبيبي... سأحاول.<page>\nلكن أظنّ أنني بحاجة إلى استراحة قصيرة بعد كل هذا، إن لم تمانع."}
+{"id":"sharedassets0.assets:6171:dialogueText","source_sha256":"c3ddc1d89808a239a9b5f34eb5029c9708200a5b0ef2364fa84fc5fcb8b3bf38","translation":"في أيّ وقت يا جيجي. سأخبرك حين أعرف المزيد."}
+{"id":"sharedassets0.assets:6823:dialogueText","source_sha256":"9461daf6183b5af586d3160c5db9ce0229a3733a25ce1081e240a84f5761d810","translation":"نعم، هناك طريقة. أعرف شخصًا آخر واجه صعوبة في الإنجاب... قد تنجح معك أيضًا.<page>\nدعيني أتحدّث إلى من أعرفهم."}
+{"id":"sharedassets0.assets:7392:dialogueText","source_sha256":"a5e4b261c4eacb22ac3bfb838a12b244494c5d9a8e6ff2dc9531be5feaa16da5","translation":"تبتعد عنك في حيرة."}
+{"id":"sharedassets0.assets:7439:dialogueText","source_sha256":"af3fbda8e6222d9cf0c66c05538060bcfd7bd6267a38810831ee649e8379527d","translation":"اسمعي، أنا اختصاصي وراثة <i>بالفعل</i>.<page>\nلا بدّ أنني أستطيع العثور على مرجع لمعزّز خصوبة فعّال، ربما في بحث علمي أو لدى أحد في TGI."}
+{"id":"sharedassets0.assets:7997:dialogueText","source_sha256":"1d50960a067b8c8f9132ea5d07f6141305c9c4f884d8cb432fb77c58150c95dc","translation":"... وأنا أحبّك."}
+{"id":"sharedassets0.assets:8071:dialogueText","source_sha256":"a4ef0f2cb184600ff02f8a37d439a571dc699c03f058596f51a2b893e20931f1","translation":"طبعًا..."}
+{"id":"sharedassets0.assets:8071:choices[0].choiceText","source_sha256":"dda54f33b61b041e2a6559ab11d55474dc5d59e806cdf63bed5ce0ada6d0e8bc","translation":"قُلها"}
+{"id":"sharedassets0.assets:8071:choices[1].choiceText","source_sha256":"265ae69f63cf80c1f02447a2792dd355450a259f7d3c6ae8d0c14d315743f015","translation":"لا تقلها"}
+{"id":"sharedassets0.assets:8172:dialogueText","source_sha256":"387945ca2b69c0478a689ab3673b57b46753ae6cfbe962b6b6a2e3af3d2dd876","translation":"أحبّك."}
+{"id":"sharedassets0.assets:9483:dialogueText","source_sha256":"473ccde280195d098057b902cfc6ffce9175c23b21e7a8e7b92cb975ce7f9509","translation":"تهزّ رأسك إشارةً إلى أنك لا تمانع، فتمسك بيدك وتقودك إلى الخارج."}
+{"id":"sharedassets0.assets:9852:dialogueText","source_sha256":"9271d0f90cb7c4764076227ab8d8d500ed7fa81ee3eb4be2568395cb698a8744","translation":"ليس هناك ما يستدعي اعتذارك...<page>\nسأجد حلًّا."}
+{"id":"sharedassets0.assets:10076:dialogueText","source_sha256":"45b2aa828273c94be31b37b961436f80bb9cba94268547b065c69952cd7e3387","translation":"بل تستطيعين... أعرف أن هناك طريقة.<page>\nدعيني أتحدّث إلى بعض من أعرفهم."}
+{"id":"sharedassets0.assets:10186:dialogueText","source_sha256":"559793c999ad73561804cfb3c061d5b6199e7f1085f5682c032fb941b60d172d","translation":"<hide=gigi>تومئ وتغلق الباب، وترسل إليك ابتسامة صغيرة فيها شيء من الأمل."}
+{"id":"sharedassets0.assets:10202:dialogueText","source_sha256":"bcfb7d406cf54c603ef4c39b06c7728057a7ef464bb439a29093e82a8dc55f19","translation":"...أنا آسفة على كلّ ذلك."}
+{"id":"sharedassets0.assets:10618:dialogueText","source_sha256":"8017dccdb1fb3b5dd729586986897a1652d0b0b6cf1849f7c283d0106070035f","translation":"لا يمكن أن تكون جادًّا يا حبيبي... <i>هل</i> أنت جادّ؟"}

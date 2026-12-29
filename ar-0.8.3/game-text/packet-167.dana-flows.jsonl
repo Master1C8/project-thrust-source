@@ -1,0 +1,17 @@
+{"id":"sharedassets0.assets:1083:dialogueText","source_sha256":"f13c0634b1c9c5d734388313361139627316b83f2f03586ffaff3860bdd6082a","translation":"نعم، كان ذلك <i>غريبًا فعلًا</i>. ماذا قالت لكم؟"}
+{"id":"sharedassets0.assets:1318:dialogueText","source_sha256":"e17409f4f65f890fab3e77ab73703b15aa8b142df436421a8bfc271a6f822342","translation":"حسنًا، سألت الجميع كما اقترحتِ. "}
+{"id":"sharedassets0.assets:2416:dialogueText","source_sha256":"346ec2d792f11d5ecf5ff57946443a382c993ddfcce1ff74b77cd124bf1d03c9","translation":"هل هذا واضح؟"}
+{"id":"sharedassets0.assets:2671:dialogueText","source_sha256":"507d407d89c2d93e3e0e260e4f1477339c0155ce9233c7b965b178ad84576ca0","translation":"<show=dana>كيف يسير التحقيق؟"}
+{"id":"sharedassets0.assets:4210:dialogueText","source_sha256":"69c0bd5adac736f3961a3ff054ac4326486daa67404ac412f0d955edc39e4197","translation":"أظنّ ذلك."}
+{"id":"sharedassets0.assets:4844:dialogueText","source_sha256":"76cc845a86a4577a4db94e7f7d3ae5af354ac983cdad6444d8b1c1115f28402b","translation":"جيّد. لِنراجع ما توصّلت إليه."}
+{"id":"sharedassets0.assets:5084:dialogueText","source_sha256":"8af38762423ee23ddfa6060f6d4daaafd47314f21740d17837bcb265ebcc4925","translation":"احصل على إفادات من زملائك في العمل. <page>\nلديّ بعض التفاصيل التي ذكروها من قبل، لكنني أريد أن أعرف إن تغيّرت روايتهم.<page>\nعندما تتحدّث إليهم جميعًا، أحضر لي ما قالوه."}
+{"id":"sharedassets0.assets:5441:dialogueText","source_sha256":"457a0dd5794f54d180870ce66e549720b34fe286c56bd542c3b66c9417a7ebe1","translation":"إذن، ماذا نفعل؟"}
+{"id":"sharedassets0.assets:5775:dialogueText","source_sha256":"45f925e326d1c4924b42266a6d8db2e444341b65602a1746c3dea3e09ae888ee","translation":"تراجعان تفاصيل حجج غياب زملائك في العمل."}
+{"id":"sharedassets0.assets:7059:dialogueText","source_sha256":"506eb2ed00ecb77c3c8c8cf6af5ea11ef7384107f98b72d2d95fcbf64659e612","translation":"أنا؟؟ حقًّا؟؟"}
+{"id":"sharedassets0.assets:7719:dialogueText","source_sha256":"93acf708325a163d586f1e24deb1dcbee0691360a261c3a6f2d465f28dd6d3b8","translation":"لديها صديقات؟"}
+{"id":"sharedassets0.assets:8626:dialogueText","source_sha256":"a197f04ff1c47d4e1b5857ecb592de2cb13a1215723f283555993a4db0951142","translation":"ركّز يا (you).<page>\nتواصلنا مع إحداهنّ وأكّدت كلام إيما.<page>\nومع ذلك من الغريب أنها لم تذكره لك. كأنها...<page>\n<i>تخفي شيئًا</i>."}
+{"id":"sharedassets0.assets:9129:dialogueText","source_sha256":"efa07196b665d713b4de6ee8d91693c57a146560be485e3b5dcc848a632d7d72","translation":"قالت إنها كانت عائدة من سهرة قضتها مع بعض صديقاتها من الجامعة."}
+{"id":"sharedassets0.assets:9791:dialogueText","source_sha256":"7d17a83f66455436323636a6d659cd3be11f158ea8ed31290b598f7abfbf0571","translation":"غريب فعلًا.<page>\nوماذا أيضًا؟"}
+{"id":"sharedassets0.assets:10306:dialogueText","source_sha256":"08e6bdbc428c6530c11487d4921b09167dd266eb3ed949652e6a4c78c3a6950a","translation":"ليس نحن، بل <i>أنت</i>."}
+{"id":"sharedassets0.assets:10306:choices[0].choiceText","source_sha256":"e9b0c34f435782de5f72f8f998f6356fa05d275413a167147867faf449b672ab","translation":"تحمّس للمهمّة"}
+{"id":"sharedassets0.assets:10306:choices[1].choiceText","source_sha256":"fce40201765d5a21a9f79daf1dd33e8eb5427413da1d97b830a0f8a11199ce7f","translation":"حاول التهرّب"}

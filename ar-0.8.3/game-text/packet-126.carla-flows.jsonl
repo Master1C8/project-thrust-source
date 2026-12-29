@@ -1,0 +1,29 @@
+{"id":"sharedassets0.assets:976:dialogueText","source_sha256":"e24c32a9800917cee1a28c6311ed4aae0d032d792e2dcde34d624f3ae3e4c1e5","translation":"تقصدين صالة الرياضة في الشارع 68؟"}
+{"id":"sharedassets0.assets:1155:dialogueText","source_sha256":"7e79b34f009e97b13940866e2110b3294c299ebc27c40f6e88e0a4c1bdac4be9","translation":"شكرًا. هو كذلك فعلًا."}
+{"id":"sharedassets0.assets:1711:dialogueText","source_sha256":"442a9a9ad4df10b199303d152862c7759083a94352bfe11a326d1f2559a5701a","translation":"يعمل متعاقدًا مع شركة كهرباء بندلتون. غالبًا ما يخرج لتلبية طلبات الصيانة وإصلاح الشبكة وتركيب معدات جديدة وأشياء من هذا القبيل."}
+{"id":"sharedassets0.assets:1711:choices[0].choiceText","source_sha256":"e0dad0623c7d2d1683d9e99acfa5d0c0e27538e41de5f6ee6dd416a093f5ff1b","translation":"يبدو عملًا ممتعًا"}
+{"id":"sharedassets0.assets:1711:choices[1].choiceText","source_sha256":"a077262dfb0dd6e417f0260fe32d6a6691b01150eece38c2020264139a10b6b3","translation":"يبدو عملًا محفوفًا بالمخاطر"}
+{"id":"sharedassets0.assets:1758:dialogueText","source_sha256":"c150f0ea65884a1fb023fba76c1541084beb198fc95a9fbb15ba79fac35d8aca","translation":"حسنًا، بعد أن أنتهي من المحاضرات النهارية آكل شيئًا وأذاكر قليلًا، ثم أعود فورًا للمحاضرات المسائية.<page>\nيأخذني أبي بالسيارة إلى البيت بعد المحاضرات. ينهي عمله بعد معظم الناس، وهذا يناسبنا إلى حدّ ما.<page>\nفي عطلة نهاية الأسبوع أحاول تعويض ما فاتني من النوم أو أذهب إلى صالة الرياضة."}
+{"id":"sharedassets0.assets:1758:choices[0].choiceText","source_sha256":"ce4d7895bd6f50b79620ea6bedef12308904690759957a834054ea389d925eb7","translation":"اسألها عن أبيها"}
+{"id":"sharedassets0.assets:1758:choices[1].choiceText","source_sha256":"35aee4ab2cd5609de95c42f71d6f55e02fff7f81b2828e667a6a37879acdc063","translation":"اسألها عن صالة الرياضة"}
+{"id":"sharedassets0.assets:3198:dialogueText","source_sha256":"d8330e7db5a0fdac5771f66b378627a994d0e73e901a0ae770a2706f8f90a411","translation":"آه، صحيح. كيف يسير تعافيك؟"}
+{"id":"sharedassets0.assets:3198:choices[0].choiceText","source_sha256":"c939327ca16dcf97ca32521d8b834bf1de16573d21deda3bb2a337cf403787a6","translation":"على ما يرام"}
+{"id":"sharedassets0.assets:3198:choices[1].choiceText","source_sha256":"6fe7d7112caaba1b1bc7bfa656974ac4016cc525a7286117494f5b29dfec1f77","translation":"لا يسير جيدًا"}
+{"id":"sharedassets0.assets:3543:dialogueText","source_sha256":"9aacdae3a0ad7159e90118de8ab4a650b60d01fa32a39b6e186a0034d406ede5","translation":"يبدو رجلًا طيّبًا."}
+{"id":"sharedassets0.assets:4220:dialogueText","source_sha256":"aed97059ab3c888a0dea32aa8edec32235fecff05e6addc6dada3769a1a2c4fb","translation":"لا عليك، لا أمانع أن نستعيد شيئًا من الماضي من وقت إلى آخر.<page>\nما المسلسل؟"}
+{"id":"sharedassets0.assets:5132:dialogueText","source_sha256":"6fbb619172c041545aba063b26e4a21958f58321a1536e42993e1b001c731422","translation":"لا مشكلة، أنا كالإسفنجة أمتصّ كل شيء."}
+{"id":"sharedassets0.assets:5575:dialogueText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"ماذا؟"}
+{"id":"sharedassets0.assets:6476:dialogueText","source_sha256":"a4501d81d498402135b39121e25dcdac4349ccff581605db0271b5dd77019e26","translation":"أنا لا أحبّه... عمله خطير، ويبدو منهكًا دائمًا حين يأتي ليأخذني بعد المحاضرات المسائية."}
+{"id":"sharedassets0.assets:6534:dialogueText","source_sha256":"6da8321163b46666c7c117331f5fb2abf157b7cb9ff013dbcce0b6cda0143620","translation":"<i>حسنًا</i>..."}
+{"id":"sharedassets0.assets:6580:dialogueText","source_sha256":"fffbfe8e707b97d33c6d73f67193cd4d0a2689a1ad0368fee12489640c3f845d","translation":"حسنًا، اهدأ يا سروال مربّع.<page>\nعلى أي حال، كنت سأدعوك إلى بيتي الليلة لكنني سأكون مشغولة.<page>\nذكّرني بذلك المرة المقبلة."}
+{"id":"sharedassets0.assets:6890:dialogueText","source_sha256":"0fb9b6b710e77a430d13c98e23470e85dd881e2149c916262baee477e431ac1b","translation":"ما عمل أبيكِ؟"}
+{"id":"sharedassets0.assets:7027:dialogueText","source_sha256":"4ad8c5e046da5e1dc35f10ebcf86359c0d011c3012440298ad5a69e1773649cc","translation":"يبدو أن كلامك جرحها، لكنها تتماسك أكثر مما توقعت ولا يبدو عليها الاضطراب."}
+{"id":"sharedassets0.assets:7217:dialogueText","source_sha256":"f17ba1e96998bbefa1794b3756efeb12c9e3748c1370e6cc21982397b6e2766f","translation":"أجل، أذهب إلى هناك للعلاج الطبيعي. "}
+{"id":"sharedassets0.assets:7462:dialogueText","source_sha256":"66c1f90e2f02f0ff09dfff4e5658f4991f943743b52812cba722c2267507706d","translation":"هو مسلسل كوميدي اسمه..."}
+{"id":"sharedassets0.assets:7659:dialogueText","source_sha256":"b21349bf86e2564c38bce1e00fd02955d7868c0165b24d2732778826dac31c84","translation":"تبدأ بسرد معاناتك في التعافي فيتعكّر وجهها قليلًا.<page>\nويبدو بعد حين أنها لم تعد تصغي إليك حقًّا."}
+{"id":"sharedassets0.assets:7775:dialogueText","source_sha256":"3c7f495d304c519822dfe890ecb7746bfc0d279dc9df102bb21dc80b67c60ff0","translation":"بخير في الحقيقة. كان الأمر صعبًا لكنني أتجاوزه، وقد أخرج منه بلياقة أفضل من ذي قبل، لولا بعض الندوب. "}
+{"id":"sharedassets0.assets:7920:dialogueText","source_sha256":"3c5a752f9b58a8b21ee619193596db4f113bee97296057efcbc79c68a7c4a658","translation":"آه، هذه جملة من مسلسل قديم. آسف."}
+{"id":"sharedassets0.assets:8509:dialogueText","source_sha256":"889ed5e2aaa7f0657dfd34f948e75e899c379d8064e14711bda812991116e595","translation":"أجل... أن يعمل على خطوط قد تودي بحياته في لحظة أمر..."}
+{"id":"sharedassets0.assets:9185:dialogueText","source_sha256":"476155eb4b032533e4669e3ad87e8d09af85b23aef05eadfe894a625628e9093","translation":"أجل، أتعرفها؟ "}
+{"id":"sharedassets0.assets:9821:dialogueText","source_sha256":"4c8a601dec48d05cc98d358362b5a31739cf8e86434188fabcfd095ef1f3c614","translation":"...لكنه يقول إنه يحب عمله، وأجره يكفي لندبّر أمورنا. "}
+{"id":"sharedassets0.assets:10912:dialogueText","source_sha256":"81f4c098bd00d82ba3a45aeb7dee365f70d23ae044f4bd04b08b9e07a9a2d970","translation":"...ويشتدّ الألم عليّ كثيرًا حين أستيقظ صباحًا."}

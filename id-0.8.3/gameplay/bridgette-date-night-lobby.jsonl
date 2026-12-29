@@ -1,0 +1,10 @@
+{"id":"sharedassets0.assets:7551:dialogueText","source_sha256":"4d8c46f1cd7d126e983aa1929b8b2a75bff1a9117d61debd0049dd855f83c784","translation":"Begitu kamu masuk lobi, Mel melambaikan tangan memanggilmu."}
+{"id":"sharedassets0.assets:8309:dialogueText","source_sha256":"6aadbf61067f84a68deba04db673b58b699119a5b2da7f014728c253ee017cb0","translation":"<show=mel>Hei, (you)!"}
+{"id":"sharedassets0.assets:8550:dialogueText","source_sha256":"8ffaa436e8a627ed299a9c13648c97cd0b9c3d527c304538198376ac79467a1a","translation":"Coba keluar ke tempat parkir."}
+{"id":"sharedassets0.assets:9508:dialogueText","source_sha256":"4e1c05219e29c84eb77b081e8dfb23cc3c2a3724cc75578b968c945a95b2403a","translation":"Hah? Ke tempat parkir?"}
+{"id":"sharedassets0.assets:4117:dialogueText","source_sha256":"79cec24da7dc28e66bbdee4a2ff660d8aa1a681ec1ce21f58f78c817c7415823","translation":"Kurang jelas, ya?"}
+{"id":"sharedassets0.assets:4117:choices[0].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"Masih heran"}
+{"id":"sharedassets0.assets:4117:choices[1].choiceText","source_sha256":"b0518596223fe09b4f2ca8d47371140730d4cb3bcb02c390f4f3cad21c3146fc","translation":"Ikuti sarannya"}
+{"id":"sharedassets0.assets:8101:dialogueText","source_sha256":"06e4e48d8b4b23faf6e570baa1324ea5958fdf51e22be225fa19d7cc47993cb3","translation":"Bridgette nyariin kamu. Katanya temui dia di tempat parkir."}
+{"id":"sharedassets0.assets:7311:dialogueText","source_sha256":"d6294a78dd1ba33ec1eec6217266a674f66a48a7b2067c7d8df88d7986d64643","translation":"Ah, oke. Makasih, Mel!"}
+{"id":"sharedassets0.assets:7730:dialogueText","source_sha256":"ce2b4b9fc409060aa8e2f63b53483889680b252fcb13306b52538965352a56a6","translation":"<emotion=hungry>Selamat <i>senang-senaaang~!</i>"}

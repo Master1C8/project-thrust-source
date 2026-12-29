@@ -1,0 +1,58 @@
+{"id": "sharedassets0.assets:4312:dialogueText", "source_sha256": "d226ed91a4c0c2a115c0b875a4620206dce873c0b2b4627c39bd6d63257f0c28", "translation": "ああ、また今度でいいかな。"}
+{"id": "sharedassets0.assets:9875:dialogueText", "source_sha256": "45a3372b3e0e570923ac540cbb2e0ee48c093b23f7069fd491a693cb421ec693", "translation": "うん、喜んで。"}
+{"id": "sharedassets0.assets:1095:dialogueText", "source_sha256": "7cc32ba16a179f31ad058a313d196fa8ee529f29c2a44ef1228a20e5df548888", "translation": "あ……そっか。まあ、大したことじゃないし。<page>\nとにかく、ここからは自分でやれそう……ありがと。"}
+{"id": "sharedassets0.assets:5072:dialogueText", "source_sha256": "5184d31cc84ea3d0aeae1d5fef8a7065305ba4b1e1267be34a0f77905c14f0d4", "translation": "わ、ありがとう！"}
+{"id": "sharedassets0.assets:7186:dialogueText", "source_sha256": "fb9d0244649fb9f9808d3107f19ce9a917563f05afa788f1dcee5530019773ec", "translation": "彼女は処方箋と一緒にメモを渡す。 "}
+{"id": "sharedassets0.assets:6145:dialogueText", "source_sha256": "2eacbb424ec537d6cf25085b0f5b2d5789756ba0f2f0781e549f3ed517f2fad5", "translation": "本当に、時間ができたときでいいよ。<page>\n私一人じゃどうせ忘れちゃうと思うし、時間がかかっても大丈夫。<page>\nお店はこの通りを少し行ったところ、レストランの近く。すぐ分かるよ！"}
+{"id": "sharedassets0.assets:5222:dialogueText", "source_sha256": "27ac27db8575a594ac19095a4383ca2d08cbe5da6bb8abe20cb0b1043ea29f6b", "translation": "なるべく早く済ませるよ。"}
+{"id": "sharedassets0.assets:1023:dialogueText", "source_sha256": "1aa3e33a091b71efb9a63aa6875d498fae13324ea8656fc45823f0d80aff86cd", "translation": "サミーは笑顔で鼻歌を口ずさみながら仕事に戻る。あとはあなたに任せるつもりらしい。"}
+{"id": "sharedassets0.assets:4560:dialogueText", "source_sha256": "f4a61c998824b572031523a03ab48bd921393c3374d127e7a09e0239db38a5bb", "translation": "やあ、サミー。いいもの持ってきたぞ！"}
+{"id": "sharedassets0.assets:3056:dialogueText", "source_sha256": "15ee1e30884e1a548538dcc2f5b5185838ef77e54b59121d7f510fa6fadbcc64", "translation": "ん？<page>\nあっ！"}
+{"id": "sharedassets0.assets:9448:dialogueText", "source_sha256": "9b3cb14049805739ae693d70b061134a4b577d075ecca6e2ffe85aae0165fa54", "translation": "新しいメガネを手渡す。フレームはほとんど同じだが、レンズはぴかぴかだ。手に取ったときも、かけたあとも、彼女の目が輝く。"}
+{"id": "sharedassets0.assets:8772:dialogueText", "source_sha256": "ffa984a6ce01e77e69623180c7f16f4af1a57c41ab2bd4a862fa002e9d1360a8", "translation": "本当にありがとう！<page>\nすっごくよく見える！<page>\n壁も、書類の文字も、君の目まで……<page>\nえっと……よく見えるようになったよ！<page>"}
+{"id": "sharedassets0.assets:6558:dialogueText", "source_sha256": "a728ba0ee5eb3e79607484d23bb163fb1862cdfad3fec730122af82801648f1e", "translation": "彼女は少しうろたえ、あなたの目をじっと見ないようにしながら、ちらちらと表情をうかがう。"}
+{"id": "sharedassets0.assets:6558:choices[0].choiceText", "source_sha256": "d52fd17bc5fb4b8f8d0a02a5df092e64ac3f3530f0aa250888166ddb467563cc", "translation": "メモについて聞く"}
+{"id": "sharedassets0.assets:6558:choices[1].choiceText", "source_sha256": "86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b", "translation": "触れずにおく"}
+{"id": "sharedassets0.assets:5299:dialogueText", "source_sha256": "6e2c78386d183eab52b391b3b2678fc1dda0170b457d8a244585c38f0c6ca248", "translation": "それで、えっと……あのメモだけど。<page>\n「夫に処方箋を渡してください」って？"}
+{"id": "sharedassets0.assets:10000:dialogueText", "source_sha256": "fd35ff09acd885d8923ecd100a59fa38b97f392fd1ed3c3f1e6e02e6a1f57632", "translation": "まあ、気に入ってくれてよかったよ。"}
+{"id": "sharedassets0.assets:4355:dialogueText", "source_sha256": "eb157c7b649c31709e718884d9ae2ff660cb7869df185ab01804875ba6398c4b", "translation": "う、うん、すごくいいよ。改めてありがと！<page>\nさっそくこの子で配列の報告書を確認するね。"}
+{"id": "sharedassets0.assets:2725:dialogueText", "source_sha256": "4b9c80d178d049413651551a44e590fae6bbc3b497bcd9b8fcb3c405c5d2387a", "translation": "彼女は小さく笑い、仕事に目を戻す。気になる数値を見つけたようで、真剣な顔で見入っている。 <page>\nそっとしておくことにする。 "}
+{"id": "sharedassets0.assets:4496:dialogueText", "source_sha256": "38c4e0a9f8d61b3cfee8f0977678e488bc14bc87c8f0ce1ad3f41e3cd96bb757", "translation": "あ、え、えっと……あ、あれは、その……普通、配偶者とかじゃないと、処方箋を渡してもらえないから、その…… "}
+{"id": "sharedassets0.assets:4496:choices[0].choiceText", "source_sha256": "be91940b79f469101df9a50544b6873aa5509a12f1f93f1cb5e3be3990d344b3", "translation": "理解を示す"}
+{"id": "sharedassets0.assets:4496:choices[1].choiceText", "source_sha256": "a9c0b4d28042a51ad874e0207b5f1f17d9ff599e4f55d2cfbe160ae9dd789ce6", "translation": "否定する"}
+{"id": "sharedassets0.assets:8277:dialogueText", "source_sha256": "033f3d918ad032d4496af4232f36b11e9db370c28fa9a3f599035e018972fcd5", "translation": "サミーは恥ずかしさで真っ赤になる。"}
+{"id": "sharedassets0.assets:1678:dialogueText", "source_sha256": "7dec7cd2a6da9239ef6dd3642fc92220fd2366bed6ada56ca7ea2d64b2870d9b", "translation": "それはまずいと思うな。嘘だと分かったら、君が困るかもしれない。<page>\n次からは先に電話して、俺は届けに来ただけだとか、本当のことを伝えて話を通しておけばいいよ。"}
+{"id": "sharedassets0.assets:7703:dialogueText", "source_sha256": "083ed82c6adb99c2d379a312eb12c285a54fbc98ec3ce5cf5e31ee345b94ab1f", "translation": "まあ落ち着いて。大丈夫、事情は分かるよ。<page>\nそれに……君の夫だと思われても、悪い気はしないし。"}
+{"id": "sharedassets0.assets:1076:dialogueText", "source_sha256": "6eb538e82e4d2f3ad396805fe7f62b5d7f02788f0395356a19a3f3664c4cfc14", "translation": "あなたが思わせぶりに笑うと、サミーはますます赤くなる。毛の下まで真っ赤だ。"}
+{"id": "sharedassets0.assets:9242:dialogueText", "source_sha256": "25a2e308c706942cf31668d415924a0ea4a0349d9ffbf371cbe5a1ad663b8e10", "translation": "わ、わ、私……この報告書に戻らなくちゃ！"}
+{"id": "sharedassets0.assets:6287:dialogueText", "source_sha256": "1fca56f86c1bc3dedb227a467beba892111904da18e0716a83e38fec36e849fc", "translation": "サミーはさっと背を向け、書類を顔まで持ち上げて文字を見つめる。真っ赤な顔を隠し、あなたと目を合わせまいとしている。<page>\n少しそっとしておいたほうがよさそうだ。"}
+{"id": "sharedassets0.assets:1779:dialogueText", "source_sha256": "72a4025b1396f1c38917af03ca125e6c56cd558c6e5c8a53fb7f03c4974868bc", "translation": "赤みは引いていくが、気まずさは残ったままだ。"}
+{"id": "sharedassets0.assets:7046:dialogueText", "source_sha256": "01598dc3be172c82bad2621daf9e4d8cc3dd3a37e66eb6187c791a96ba31d348", "translation": "う、うん……ごめん……もう……しないから。"}
+{"id": "sharedassets0.assets:10537:dialogueText", "source_sha256": "a25dc0f4d986cf438fe1000f0d6576a30ec2537df512b4d07a3ca4097cd7405b", "translation": "彼女は背を向け、仕事に集中する。<page>\n少しそっとしておいたほうがよさそうだ。"}
+{"id": "sharedassets0.assets:7847:dialogueText", "source_sha256": "e4e5c1e727cce5d4d5b02f41689d06a0e39258330cd0f4f5cb5a98949b651002", "translation": "サミーは前に話したときのことで、まだ少し落ち着かない様子だ。今はそっとしておいたほうがよさそうだ。 "}
+{"id": "sharedassets0.assets:5526:dialogueText", "source_sha256": "a3db2a81dfbc94c637d9bfa9bb91ce5b7d5c835a9c918e347c05d4910b6c37a8", "translation": "ふぅ！<page>\n新しいメガネがあっても、これは大変だなぁ。<page>\nあの……遅くまで残って、これを片づけるの手伝ってもらえない？<page>\nその……実を言うと、締め切りが明日で…… "}
+{"id": "sharedassets0.assets:10874:dialogueText", "source_sha256": "6c8eb3a7ab80128cf87bc5732f1f4a5f47c89e345e73ba8a74da0b78dc3e3e18", "translation": "こんなに溜め込んでと叱られるのを覚悟したように、サミーは顔をしかめる。"}
+{"id": "sharedassets0.assets:10874:choices[0].choiceText", "source_sha256": "ac9e2cacfba09524c9ce8f3c7ed4a567ddf99881b99e412423ed7d38a2dfc181", "translation": "手伝う"}
+{"id": "sharedassets0.assets:10874:choices[1].choiceText", "source_sha256": "3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32", "translation": "たしなめる"}
+{"id": "sharedassets0.assets:10874:choices[2].choiceText", "source_sha256": "f3a8473b517d425a952a65c64ca3273a4397d776bdd442eed0fb9ed6a22be0a9", "translation": "申し訳ないが断る"}
+{"id": "sharedassets0.assets:5139:dialogueText", "source_sha256": "0f57920666de68a822a50caac9ded79adede02f9761a94638e009634901194c6", "translation": "彼女は少し考えてうなずく。"}
+{"id": "sharedassets0.assets:8194:dialogueText", "source_sha256": "0c402f48ddb605027fbffc43813f9cbfd546e48abdcd170706abdb5b7e034b9f", "translation": "うーん……悪いけど、無理だ。仕事はちゃんと計画的に進めないと。<page>\nそれに今夜は用事がある。"}
+{"id": "sharedassets0.assets:5419:dialogueText", "source_sha256": "9a9e58854cba631bcdd76e9ab9be761e1ca323b59b23bb6158b3ba98b8de8816", "translation": "ああ、参ったな……今夜は無理なんだ。<page>\nでも今のうちに、二人で一気に進められないかな？"}
+{"id": "sharedassets0.assets:3208:dialogueText", "source_sha256": "c55c5c00b199cf3d8ca3f4a1bcd577a04deeb1f48ec6631d1a8dc5be7bdb653d", "translation": "うん、いいよ。ただその……みんなが帰ったら、冷房を弱めてもいい？<page>\n寒さには強いほうだけど、さすがにこれはきつい！"}
+{"id": "sharedassets0.assets:10397:dialogueText", "source_sha256": "b26b004df0453a1febd2d966e8043fed003865c2febee2dca08c55c707fd1cc9", "translation": "君が遺伝子の要因分析をやってくれて…… <page>\n私が曖昧な部分を整理して……<page>\nうん、いける！<page>\n仕上げには残らなきゃいけないけど、手伝ってくれたら今夜中には絶対終わるよ！"}
+{"id": "sharedassets0.assets:2723:dialogueText", "source_sha256": "57ab4a0d68d8ddeb1062b3009f12ed4e83641023a98043aa86daceb57bbd761b", "translation": "あ……うん、ごめん。<page>\nちょっと無理なお願いだったよね。<page>\nでも、聞いてくれてありがと。 "}
+{"id": "sharedassets0.assets:7795:dialogueText", "source_sha256": "43a4f7243c93f30758dc2cffb4c42b61476093e452f938a2c803b7780b1d8704", "translation": "あ、うん！<page>\n時間外は温度管理が必要なものを全部冷蔵庫にしまえるから、快適に仕事できるよ！"}
+{"id": "sharedassets0.assets:2741:dialogueText", "source_sha256": "36a3927226e6b5c7928e217bf88ba0549fbf66a79263f9732988ab064486c601", "translation": "サミーはむっとした顔で背を向け、報告書に取りかかる。"}
+{"id": "sharedassets0.assets:10102:dialogueText", "source_sha256": "25a5d9bc1971042c209fd072f768142512f4b09197425d8fc5a7704928f75dea", "translation": "よし、やろう！"}
+{"id": "sharedassets0.assets:7301:dialogueText", "source_sha256": "18a5a1d3372a9bac08f9ad08da76cf037183d86e37378ab7fd103fb45c800b66", "translation": "<advancetime=2>二人で報告書に取りかかり、それほど苦労せずに片づける。"}
+{"id": "sharedassets0.assets:2001:dialogueText", "source_sha256": "81a7abda6c8e51232902f188f5a85a99974a29285cdba6604dd04f498a76b7d0", "translation": "よし！　始めよう！"}
+{"id": "sharedassets0.assets:6583:dialogueText", "source_sha256": "6f60423272d9b4467c3049bd95b0abc74117abd6a9d8d30cdf0064729a4277fb", "translation": "二人はまず、観察を何件か終わらせる。"}
+{"id": "sharedassets0.assets:6162:dialogueText", "source_sha256": "90d6c21f2888cda12665ccb380d1cc553786e70fc42f7fcd7da2c41706365c52", "translation": "よし、予想どおり、ここは反応なし。<page>\nこれなら血流に入っても安定してるはず。<page>\n次はpHを測って、安全な範囲に収まってるか確かめるね。"}
+{"id": "sharedassets0.assets:6162:choices[0].choiceText", "source_sha256": "cb7663af40c42dc032d0ad061573435f505ec2e5316383b9ea8a3d9f5d27ea46", "translation": "サミーを褒める"}
+{"id": "sharedassets0.assets:6162:choices[1].choiceText", "source_sha256": "3eef872af4fbd32c2299628b8129723fa1b0184997fe98072ecfe106a7c6019b", "translation": "仕事に集中する"}
+{"id": "sharedassets0.assets:3216:dialogueText", "source_sha256": "017e61500234d80e7ac2190750633afe7f0e043b9573b6ae073aa94b0f4a5968", "translation": "君、本当にこういうの上手だよな。"}
+{"id": "sharedassets0.assets:3074:dialogueText", "source_sha256": "117b5bae8559353203ba61818ec87df324321d709efed4ff6c2fc095826d5465", "translation": "それが済んだら、次は何をするんだ？"}
+{"id": "sharedassets0.assets:2896:dialogueText", "source_sha256": "b05278672e24fbfe9b386f75a9eefccc801c33d5832cf4b802f9a1d52a90bdd6", "translation": "彼女がくすっと笑う。その声がとてもかわいい。"}
+{"id": "sharedassets0.assets:10116:dialogueText", "source_sha256": "321e3b7ba0f99e60ad4b6c29ae3134781e06a6f378a9d9076f9733d20ed22f48", "translation": "ん？<page>\nこれでも得意なつもりだよ！"}
+{"id": "sharedassets0.assets:4116:dialogueText", "source_sha256": "a5ad1c81c5bbe4c8e9f12f449e2a4609008cb8eac67fac5d850baaff33fbbde7", "translation": "ん？<page>\nああ、その次はシミュレーションかな。長期的な影響とか、そういうの。<page>\nでも今夜は、現実的に言って報告書を仕上げるまでだね。"}
+{"id": "sharedassets0.assets:7208:dialogueText", "source_sha256": "96bfca6bcf7f55fdb4bedef6c33c8e223211f2509a5710168d74f6acbfd9e7c0", "translation": "よし、分かった。始めよう。"}

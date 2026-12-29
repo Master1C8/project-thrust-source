@@ -1,0 +1,21 @@
+{"id": "sharedassets0.assets:10930:dialogueText", "source_sha256": "2eb2080985650102eabadaeed9952438b1eebafb8a255c847f329e8071f9fa87", "translation": "Бля-я-я... голова болить."}
+{"id": "sharedassets0.assets:2321:dialogueText", "source_sha256": "62badc5b2eeb2e4b863ed3eb7ea17496c47758419fcb4ae1be9ead5c7b1502d4", "translation": "Ну так, таке буває, коли перебрати."}
+{"id": "sharedassets0.assets:4213:dialogueText", "source_sha256": "1d1af7a44c72cd94c6b888819ed81b3cb119d388ce992bb9f19a6c5cc6143a58", "translation": "Вибач за весь цей клопіт...<page>\nЯ таки ходяча катастрофа, еге ж?"}
+{"id": "sharedassets0.assets:4213:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:4213:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:2512:dialogueText", "source_sha256": "f9ceb6d4b4c1ea290da5f4bbeaff3e90f0c8fe5fea44f60343cf3f955381fa2c", "translation": "Ну... трохи, мабуть? "}
+{"id": "sharedassets0.assets:7340:dialogueText", "source_sha256": "308940284ce4d5a84674cf960abb1b49866eb3d31d143978722573c2afe7c619", "translation": "Хех, дякую за чесність."}
+{"id": "sharedassets0.assets:5203:dialogueText", "source_sha256": "c27f65ea248e62d1acc57c378bd3ae4ab0631ba6d9c62fe1e7aa42b543754a3d", "translation": "Що-о-о? Та ні-і-і."}
+{"id": "sharedassets0.assets:4573:dialogueText", "source_sha256": "91665f84f9c999e05f6b30a350f050329125290dafa6e87c7a51f06a89a29208", "translation": "Хех, мило з твого боку, але ми ж обоє знаємо, що це не так."}
+{"id": "sharedassets0.assets:6898:dialogueText", "source_sha256": "e7f6295283c534def205642d51bde77d3b1694f6355ba7eebeb33b0db3317bc1", "translation": "Між вами западає ніякова тиша. Вона знімає взуття й іде вглиб квартири, раз у раз заточуючись і шморгаючи носом. "}
+{"id": "sharedassets0.assets:10502:dialogueText", "source_sha256": "67a03615262916f1d711e6cad25b8c564d8de670a3af802ea8c29ebd779f8ac4", "translation": "Ну, е-е... я, мабуть, піду.<page>\nСпробуйте відіспатися, добре?"}
+{"id": "sharedassets0.assets:9091:dialogueText", "source_sha256": "20b3b4f721cfb280435c7c473cb778bb0dc9b808b705c02ef92419491c23626d", "translation": "<ov=worry>Ти куди?"}
+{"id": "sharedassets0.assets:6645:dialogueText", "source_sha256": "b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748", "translation": "Га?"}
+{"id": "sharedassets0.assets:8906:dialogueText", "source_sha256": "ba03f85157a8057b4a199146bf670f6bb2de18e98dfda354f079c876c33e3cfa", "translation": "Ти не відповів на моє запитання.<page>\n...Я тобі подобаюся?"}
+{"id": "sharedassets0.assets:3117:dialogueText", "source_sha256": "cb8a150f7773b37f6ed720c00743bc27e3eaed297507d15e97d0eb4ef9851f17", "translation": "Послухайте... Бріджетт... ви ж іще...<autoadvance>"}
+{"id": "sharedassets0.assets:5445:dialogueText", "source_sha256": "45255e628e20ff8078a171249fc95f6bf0dc19037cad522274a388cc6f65e29d", "translation": "Я не п’яна, (you).<page>\n...Не п’яна.<page>\nДорогою я мала вдосталь часу, щоб протверезіти.<page>\n...Бути так близько до тебе в автобусі... це було неймовірно.<page>\nНіби тоді мене ніщо не турбувало...<page>\nМені треба знати, що ти до мене відчуваєш.\n"}
+{"id": "sharedassets0.assets:5445:choices[0].choiceText", "source_sha256": "769a585f8c7c0185d835b97aa72c9503e27b6b590be402e4a149eefdcb55fc52", "translation": "Ти мені подобаєшся"}
+{"id": "sharedassets0.assets:5445:choices[1].choiceText", "source_sha256": "23f06c78ead45378a4af64394c8c9882185bdd8a005a5dcd7c59f1ee78042f24", "translation": "Залишитися друзями"}
+{"id": "sharedassets0.assets:10169:dialogueText", "source_sha256": "3d99dd64c73b3b438ff7723b4494b1f32dfd1faa712be1699f71d1465e564acc", "translation": "Ти, е-е... хочеш залишитися на ніч?"}
+{"id": "sharedassets0.assets:10169:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:10169:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}

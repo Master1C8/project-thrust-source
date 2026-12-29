@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:8465:dialogueText","source_sha256":"4b3ce2576f86b9590a4190cf7e31325438041ef40b662a007d8f112e2cf77394","translation":"Mam rację, prawda?"}
+{"id":"sharedassets0.assets:3766:dialogueText","source_sha256":"199b30a064488ec6cd58cb3852a963d9346092cc63f47c73632445e850937a79","translation":"Ma pan...<page>\nAle i tak mi się za to oberwie.<page>\nA <i>nie mogę</i> wylecieć za niewłaściwe „pilnowanie” kabiny.<page>\nWięc czy może pan, proszę, przestać z niej korzystać?"}
+{"id":"sharedassets0.assets:3766:choices[0].choiceText","source_sha256":"728e84d69f56819fc62ec3326100e0a0e855431acf163972508f7c01c4233754","translation":"Zgódź się przestać"}
+{"id":"sharedassets0.assets:3766:choices[1].choiceText","source_sha256":"e79c0f624ad1890df92385c61cf99eaa5a48ee93df7f6612eaff8cb80adeec3b","translation":"Sprzeciw się"}
+{"id":"sharedassets0.assets:9699:dialogueText","source_sha256":"b4d6f83d7a6db90065c0f79ddd39c7e3dc3f10b3684e352056db877ec16b3f8b","translation":"Jasne, ale...<page>\nNaprawdę staniesz po stronie pieniędzy?"}
+{"id":"sharedassets0.assets:5207:dialogueText","source_sha256":"d3c37dfd4bb6fddf66dffebd0322a1096fdccba84be415b56683607197ce8c1b","translation":"Nie mogę. Nie podporządkuję się korporacji kosztem naszej przyszłości."}
+{"id":"sharedassets0.assets:8864:dialogueText","source_sha256":"b541726eb325cc66d8fb6955a282606164b26d5dbb2a8ab8f317fbe3ae366129","translation":"*<i>Wzdycha</i>*... nie.<page>\nTylko... może spróbuje pan nie korzystać z niej aż tak często?"}
+{"id":"sharedassets0.assets:7694:dialogueText","source_sha256":"9ddb62c79a41de3be59bc402c4d67c32f47a98a494fff80ebb87daa2c90b4d04","translation":"Nic nie obiecuję."}
+{"id":"sharedassets0.assets:3615:dialogueText","source_sha256":"e99407569fabac1cc8e69ed0038a6b561300e6ffb50af043cf747749bfcf21b6","translation":"*<i>Wzdycha</i>*...<page>\nTylko... może spróbuje pan nie korzystać z niej aż tak często?"}
+{"id":"sharedassets0.assets:6810:dialogueText","source_sha256":"ccab2598bccc418b65814d7f17ea8b8ddc84973c4f7aa6d34220bf0cfef6ca9c","translation":"<hide=francine>Zostawiasz ją samą z jej dylematem."}
+{"id":"sharedassets0.assets:3009:dialogueText","source_sha256":"1f830cf45b132a886384a8b358a14a20e2de07687aa2acc0f17357927ebbfd41","translation":"Uch... znowu pan.<page>\nCzego pan chce?"}
+{"id":"sharedassets0.assets:3009:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"O kabinie"}
+{"id":"sharedassets0.assets:3009:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"O Francine"}
+{"id":"sharedassets0.assets:3009:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Nieważne"}
+{"id":"sharedassets0.assets:7763:dialogueText","source_sha256":"3583692e42e9fc2246967daa20ed3c02343e0f228b1ffbc5d3b264e142ef3a84","translation":"Jak pan chce..."}
+{"id":"sharedassets0.assets:8935:dialogueText","source_sha256":"1c8d251739116e0a021c52fddbb8ce8d9d23812356ec2de3b1fe4b2a8e44892b","translation":"... nie chcę o tym z panem rozmawiać.<page>\nMiłego dnia."}
+{"id":"sharedassets0.assets:10616:dialogueText","source_sha256":"84e332583d04f67620ba75bcb6ba5c5642ba7f44dbfce438e3d24ddc3716884e","translation":"<hide=francine>Odwraca się od ciebie."}
+{"id":"sharedassets0.assets:3382:dialogueText","source_sha256":"774556a1392096389803097a975ffcaa7dda48ebbd3ae4b8183bf3787e56cc03","translation":"Oddajesz podkładkę, a ona w odpowiedzi przewraca oczami."}
+{"id":"sharedassets0.assets:7195:dialogueText","source_sha256":"76c9486182d546633de70023001a175e2e07a70d18ef700207be23e437d43b8f","translation":"<ov=none><emotion=talking>Och... witam, (you).<page>\nW czym mogę pomóc?"}
+{"id":"sharedassets0.assets:7195:choices[0].choiceText","source_sha256":"3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74","translation":"O kabinie"}
+{"id":"sharedassets0.assets:7195:choices[1].choiceText","source_sha256":"3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4","translation":"O Francine"}
+{"id":"sharedassets0.assets:7195:choices[2].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Nieważne"}

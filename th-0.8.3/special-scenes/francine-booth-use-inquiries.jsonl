@@ -1,0 +1,29 @@
+{"id":"sharedassets0.assets:1484:dialogueText","source_sha256":"6562ea1646b7ea17e53a36e78fff05bc08a9d9ab3a7126b46e70a6f29cc9878f","translation":"เธอยื่นบัตรที่มีหมายเลขประจำตัวกับบาร์โค้ดให้คุณ"}
+{"id":"sharedassets0.assets:6884:dialogueText","source_sha256":"82f1b7a0792b6b937bab8d90117a01189346fab5415453306089cf5e78401c56","translation":"นี่เป็นบัตรผ่านชั่วคราวของคุณค่ะ<page>\nดิฉันลงทะเบียนหมายเลขไว้แล้ว คุณจะใช้บูธเมื่อไหร่ก็ได้ แค่สแกนบาร์โค้ดค่ะ"}
+{"id":"sharedassets0.assets:6254:dialogueText","source_sha256":"55c679ec5fcc5a936a324a13ffb914dfdacdb693be3eed8069b7022050f3cf4e","translation":"เยี่ยมเลย ขอบคุณครับ เอ่อ แฟรนซีนใช่ไหมครับ?"}
+{"id":"sharedassets0.assets:1624:dialogueText","source_sha256":"5b9e9587d5ee93927bc056a330aba7bff1525751aa0da0646d5e9348c89f6b3e","translation":"<emotion=shocked,Francine>จู่ ๆ เธอก็เกร็งขึ้นมาครู่หนึ่งโดยไม่รู้ว่าทำไม"}
+{"id":"sharedassets0.assets:9095:dialogueText","source_sha256":"66fb53e8d66437273b09cabc79d7071d4c330c7a8e8606c38d65c6500f51266e","translation":"<emotion=shy>ช-ใช่ค่ะ ดิฉันชื่อแฟรนซีน<page>\nยินดีมากค่ะ"}
+{"id":"sharedassets0.assets:6978:dialogueText","source_sha256":"079c017e170b06794f5d0d34837145df8430227b01fea9b5219115d4743ea5ec","translation":"<hide=francine>เธอพยักหน้าให้คุณแล้วค่อย ๆ หลบไปหาคนอื่นที่อาจสนใจสมัคร "}
+{"id":"sharedassets0.assets:3934:dialogueText","source_sha256":"d493fc0b64d5b274189b4d21783b3e49d4be10e828283e303f07e7e5317c5423","translation":"สวัสดีครับ ผมอยากถามเรื่องบูธหน่อย..."}
+{"id":"sharedassets0.assets:1147:dialogueText","source_sha256":"757dd75dca1ed1d40043e47bed4e9c59233524c94de2c678bfda5df17ad34121","translation":"หวัดดีแฟรนซีน สบายดีไหมครับ?"}
+{"id":"sharedassets0.assets:5109:dialogueText","source_sha256":"c7934cef73af7f228f5b1c16172114a0cf30e9b3ebc6b492fea53fc11e51cc55","translation":"อ้อ ไม่มีอะไรครับ แค่มาเดินเล่น"}
+{"id":"sharedassets0.assets:10529:dialogueText","source_sha256":"8acd3d21a9bd854b1b6a2023b6796991ec0c31d9a77c0ce3089ebe156659f843","translation":"<emotion=shocked,francine>เธอตัวเกร็ง ดูจะตกใจที่คุณถามถึงตัวเธอตรง ๆ "}
+{"id":"sharedassets0.assets:1330:choices[0].choiceText","source_sha256":"23db860e293a4d6611a979ea24b4c4946b48628749ea5daff37f57d5924775a6","translation":"ใช่ (พูดทะลึ่ง)"}
+{"id":"sharedassets0.assets:1330:choices[1].choiceText","source_sha256":"908af9f65e435ff45f31320f2f56faccf3522e44f633764bf500f3f6f44be192","translation":"ใช่ (พูดสุภาพ)"}
+{"id":"sharedassets0.assets:1330:choices[2].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"ไม่"}
+{"id":"sharedassets0.assets:1330:dialogueText","source_sha256":"fd9bbcb99a6a83c58df8eb63dfa1d9c522b1db9918034feb920a21d700d16a9c","translation":"<ov=shy>อ้อ เอ่อ ดิฉัน... สบายดีค่ะ<page>\nเอ่อ... วันนี้คุณจะใช้บูธไหมคะ?"}
+{"id":"sharedassets0.assets:9200:dialogueText","source_sha256":"b07f620e6ec7fb6e1ef13bad5fdea3dddbb85485ac8bb980747d7764066f737a","translation":"แน่นอนครับ ต้องไปปล่อยของชุดใหญ่ซะหน่อย คงรู้นะว่าผมหมายถึงอะไร"}
+{"id":"sharedassets0.assets:5562:dialogueText","source_sha256":"3781e80d8ebfd0c6da02a8ddbfaeec935298f5d3d4a34398e71dbf10e681efc5","translation":"ใช่ครับ วันนี้เครียดเป็นพิเศษเลย ถ้าได้ช่วยคนที่กำลังต้องการความช่วยเหลือด้วยก็คงดี"}
+{"id":"sharedassets0.assets:1630:dialogueText","source_sha256":"fd3bf4961a637dd1ba0cfb4866228ceb4c47d6a820e23fd36bda65141bf148ad","translation":"อ้อ ไม่ครับ<page>\nวันนี้ไม่ใช้"}
+{"id":"sharedassets0.assets:2722:dialogueText","source_sha256":"82e4887bb188bd0f157572ce5d4c61d81ec46b2e3557c81e862a43868d96808e","translation":"<ov=none><emotion=angry>เฮ้อ...<page>\nช่างเถอะ <i>ไอ้คนลามก</i>..."}
+{"id":"sharedassets0.assets:8327:dialogueText","source_sha256":"ca5fe5bc3f89f6047e20c4a0f9efcfc0766a34b1a3e2fc8df9e0bace423ca342","translation":"ว่าอะไรนะครับ? "}
+{"id":"sharedassets0.assets:4623:dialogueText","source_sha256":"1f1cfd3a14f20a452d6471b78886b71d3afef7f458e92a4753bdeab1dc4d7124","translation":"<emotion=shocked,francine>เธอเพิ่งรู้ตัวว่าเผลอด่าคุณออกมาก็ตอนที่คุณทัก"}
+{"id":"sharedassets0.assets:5673:dialogueText","source_sha256":"2e9753b43ae735b1005c21a04148da7279428c85cf3bf253bdfd3247ec61a04e","translation":"เอ่อ ข-ขอให้สนุกกับการใช้บูธของ TheraSci นะคะ ข-ขอให้วันนี้เป็นวันที่ดีค่ะ!"}
+{"id":"sharedassets0.assets:8027:dialogueText","source_sha256":"0042f2d242f77cb37cbc6f30c43ea85cd2fdd15c5fa65ff54abfd0ab72961053","translation":"<ov=none><emotion=talking>อ้อ เข้าใจแล้วค่ะ ดีที่ TheraSci มีบูธไว้ช่วยนะคะ<page>\n<i>ถ้าเขายอมให้ใช้บ้างละก็ ดิฉันลองแน่ ๆ</i>"}
+{"id":"sharedassets0.assets:6690:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"หืม?"}
+{"id":"sharedassets0.assets:6974:dialogueText","source_sha256":"3499db5ff7508a008fa6cac6baf94e8dbb106f43ab5b5d1d153dbabdc9d4e6d3","translation":"<emotion=shocked,francine>เธอไม่รู้ตัวว่าเผลอพูดสิ่งที่แอบฝันออกมา"}
+{"id":"sharedassets0.assets:8649:dialogueText","source_sha256":"bd3a035cd859f6759ac3fa846319d6ccf5f6e4bde084ff298d0b2d94f949cffb","translation":"<emotion=shy>เอ่อ ข-ขอให้สนุกกับการใช้บูธของ TheraSci นะคะ ข-ขอให้วันนี้เป็นวันที่ดีค่ะ!"}
+{"id":"sharedassets0.assets:4405:dialogueText","source_sha256":"3414a221a6a4f95f085adc77d19abadafccfbfd8a0c4ec6ff0e8350ab51a7d22","translation":"ได้ค่ะ...<page>\nถ้าต้องการอะไรก็บอกนะคะ!"}
+{"id":"sharedassets0.assets:7936:choices[0].choiceText","source_sha256":"e0e75babf292fc126591534412c41a74558538af65ef17ecb84dd1657ed8962c","translation":"ขอดูเงื่อนไขอีกครั้ง"}
+{"id":"sharedassets0.assets:7936:choices[1].choiceText","source_sha256":"8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78","translation":"ช่างเถอะ"}
+{"id":"sharedassets0.assets:7936:dialogueText","source_sha256":"5863f09a958e630b034fb9528c89a7e85e3dadb9ce7b726c3152ab4d16a5efdd","translation":"คะ? สงสัยเรื่องไหนเหรอคะ?"}

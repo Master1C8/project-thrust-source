@@ -1,0 +1,31 @@
+{"id":"resources.assets:3296:dialogueText","source_sha256":"4c21a3a91390ddf242a40c8bcf7581dd32254526e7e731cc5483e59c37b6339c","translation":"<music=none,2>당신이 사정을 마치자 서머가 기분 좋은 한숨을 내쉬며 몸을 뗀다. 수영복 하의를 집어 올려 입는 동안에도 당신의 정액이 아직 흐른다."}
+{"id":"resources.assets:2557:dialogueText","source_sha256":"218dc6480622f40e7c98723c8be8a3b8a8fa0beab86d6363eea0050556f0ace7","translation":"서머가 상의도 걸치자 당신도 따라 수영복을 다시 입고 옆에 앉는다. 짜릿한 밀회를 마친 두 사람이 숨을 돌리며 쉰다. "}
+{"id":"resources.assets:2588:dialogueText","source_sha256":"941f3a1b2deac89f58dd439618bdc88872aa359fea658e3df1e77cdfa2011b5b","translation":"<settime=19>한참 지나 두 사람은 이제 틀림없이 썰물일 거라고 생각한다."}
+{"id":"resources.assets:3178:dialogueText","source_sha256":"f32c80d9427027e87364f4d9b35b02306950019467a278a8cef157d67d3ac389","translation":"아아, <i>너어어무</i> 지루해!"}
+{"id":"resources.assets:2643:dialogueText","source_sha256":"570cc9a47f773d04d8bb5ea186062b05a214f639759d489c5bf0e5d164872e35","translation":"한껏 과장하며 장난스럽게 말하는 걸 보니, 당신이 먼저 나서기를 기다리는 듯하다."}
+{"id":"resources.assets:2643:choices[0].choiceText","source_sha256":"0cf656dc4ef41e7af03e67eadf344664fb4ec94924d94777d76f7a60cfccebf8","translation":"섹스하자고 하기"}
+{"id":"resources.assets:2643:choices[1].choiceText","source_sha256":"ced89368422af36e9182143dd00715e0b67770c28865b00a14de92de5c023811","translation":"섹스 거절하기"}
+{"id":"resources.assets:2483:dialogueText","source_sha256":"84e1609371c6fff29920fd7749b2aac37dd1b16ab7d7d29a1462c4bee7045366","translation":"우리가… 시간을 때울 만한 방법을 하나 아는데."}
+{"id":"resources.assets:3145:dialogueText","source_sha256":"97d1a7c68de560bf674cb3e9c3e779482175b8080be8145f10d50c6bf595a8e5","translation":"무슨 말을 하고 싶은지 알겠는데… 음… 그런 기분이 아니야.<page>\n다음에 할까?"}
+{"id":"resources.assets:2477:dialogueText","source_sha256":"824ddfaf1e285656b0295411877435f5eff7d8fa000f0b36527b4babb959b549","translation":"혹시 이 바다 동굴에서 나한테 박겠다는 얘기는 아니겠지?"}
+{"id":"resources.assets:2597:dialogueText","source_sha256":"03fa225ebabe596ed5ac1da2c8bc1b886c97d3dd6d18b9a18b78775dc3918f19","translation":"바로 그 얘기야."}
+{"id":"resources.assets:2548:dialogueText","source_sha256":"78aa9fcc54871eaeb49e542d7bafe15821de05ed755571ed5d06f602edb8af58","translation":"뭘 들고 왔는지 한번 보자고."}
+{"id":"resources.assets:3273:dialogueText","source_sha256":"7f9f4f218edf66f044faed8c0e5dbae8ec54670a13eff0ebe775967ac9193525","translation":"와, 씨, 좋네, 친구.<page>\n그리고 네 불알 좋다. 존나 커."}
+{"id":"resources.assets:2602:dialogueText","source_sha256":"124da94d433a1bc5e965e7792ac57c2c5e793c5a271b0d58212fe2407dbfcc0f","translation":"헤… 고마워."}
+{"id":"resources.assets:2492:dialogueText","source_sha256":"8df2b0bcf15459a142dd96c5e2aeca21a0d161c1445c07805e078851b60a96d1","translation":"나 쌀 것 같아!"}
+{"id":"resources.assets:2612:dialogueText","source_sha256":"2a4a4b34b3a8eff5dc246affb018fca6a7f897603ace252e35b69239f66634c2","translation":"해가 지고, 두 사람은 보드에 올라 잔잔한 바다로 나아간다.<page>\n서머가 활짝 웃으며 당신을 돌아본다."}
+{"id":"resources.assets:2518:dialogueText","source_sha256":"0f1dab2485611cfe3fa86eda58aa519a99dfc97c8ada9c4daa73e6ef0f4314cd","translation":"서머가 옷을 입고 당신 옆에 앉는다.<page>\n당신도 앓는 소리를 내며 옷을 입고 다시 일어나 앉는다."}
+{"id":"resources.assets:3149:dialogueText","source_sha256":"16bfbf3acdcf041aea884d1ff98919defbab348b4acf85728f55c74a5871ab31","translation":"씨발… 그래, 그럼 지금 나온다!"}
+{"id":"resources.assets:2649:dialogueText","source_sha256":"6429e9d83615fd68a7b1b9ae8825f3082466aed814c2e791d6d6f2ebfbc37bed","translation":"아, 젠장, 네가 삼켜 줬으면 좋겠어."}
+{"id":"resources.assets:3256:dialogueText","source_sha256":"207826e417867b7cd36a609dfc7d282c8e0deebba174c929a2f47d39ad1d2b7f","translation":"좋지, 공짜 간식이다. 하하!"}
+{"id":"resources.assets:2450:dialogueText","source_sha256":"d252329d6a37dd05343033cac0d0716b38ad434451939537a5e9d93d06a79c2a","translation":"아, 그럼…"}
+{"id":"resources.assets:2532:dialogueText","source_sha256":"99e8e09fdd43927e6ff32c98fc80f2cb70317306be0aa2ffdd5ef7dcdac9aad2","translation":"당연히 존나 재밌었지."}
+{"id":"resources.assets:3348:dialogueText","source_sha256":"a87e708ba33f87f812b08ddf2a959f545244507e37073be1eaacfb4724d11035","translation":"하하, 끝내주네."}
+{"id":"resources.assets:3304:dialogueText","source_sha256":"46fdf08114f8539ff5861c379e4ce867a8b48ff7aeb4d44da2e16447f86e5876","translation":"서머 옆으로 몸을 미끄러뜨리고 손을 아랫도리로 가져간다.<page>\n서머가 팔에 손을 얹고 살짝 밀어낸다."}
+{"id":"resources.assets:3150:dialogueText","source_sha256":"6bf8634490f8452fab98665768c59695766219a0311256bdc921b058c547f644","translation":"아, 아냐, 친구. 괜찮아.<page>\n나는 절정까지 가기가 진짜 힘들어. 내가 거기 근처까지 가기도 전에 네 손부터 다칠걸."}
+{"id":"resources.assets:2628:dialogueText","source_sha256":"287ca309602b6dd40c85a0818d9e2afefcb1905e21727c44953f70a2c462b87f","translation":"아… 그냥 그게…"}
+{"id":"resources.assets:3312:dialogueText","source_sha256":"ee27d56d7f144a13ff469ed2964ab2cce2b0bf2ee93878f5d360699501721d77","translation":"이봐, 진정해. <i>정말</i> 기분 좋았어.<page>\n최고의 마사지를 받은 느낌이야… 보지 안쪽에다가, 하하!<page>\n진짜야, 지금 날아갈 것 같다고. 네가 더 증명할 건 없어."}
+{"id":"resources.assets:2553:dialogueText","source_sha256":"fb300eaa8021b85958dda46cda2057bc80267b89bf78957a12f244f5b7af2d93","translation":"헤… 그래, 네가 그렇다면."}
+{"id":"resources.assets:3240:dialogueText","source_sha256":"28bb947d02ece067522b8b63734b52fa4673b8718936f9e8dd651b28b46862a0","translation":"서머가 당신을 감싸며 허리를 돌리는 사이 안에서 꽉 조여 온다. 자기만의 절정에 이르러 온몸을 떤다."}
+{"id":"resources.assets:2641:dialogueText","source_sha256":"7a9a8bcfbf9a22baefdf988f1da2359060ad050d014d567bf218c67a259188fe","translation":"아으응… 해 줘, 나한테 애 만들어 줘… <i>씨발!</i>"}
+{"id":"resources.assets:2528:dialogueText","source_sha256":"eacb0d8c6a51a9065b3968a9d78f0cb551223908b5ffd9d378f1dc295bbf6070","translation":"서머의 보지가 조여 오던 힘이 스르르 풀리고 안도와 성취감에 찬 한숨이 새어 나온다. 하지만 당신의 성기는 아직도 맥동하며 임신시키려는 듯 끈질기게 움직인다.<page>\n서머는 이미 만족했지만 당신도 제대로 끝내게 해 주려고 계속 허리를 흔든다."}

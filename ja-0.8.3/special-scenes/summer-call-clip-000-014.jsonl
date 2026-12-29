@@ -1,0 +1,17 @@
+{"id": "sharedassets0.assets:2998:dialogueText", "source_sha256": "dfa17dde11d9899ee6222e9884e5b422da280c9428440ab552e20febceb7f14e", "translation": "<sfx=phonevibe>携帯が振動する。画面を見ると、発信者は「サマー・アキアク」だ。<page>\nいつ番号を教えたか、あなたには覚えがない。"}
+{"id": "sharedassets0.assets:7721:dialogueText", "source_sha256": "0da72197e898ebe1814471a76048ed137a089f595c1e7038f2b70e98645e7652", "translation": "もしもし？"}
+{"id": "sharedassets0.assets:5253:dialogueText", "source_sha256": "ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46", "translation": "……"}
+{"id": "sharedassets0.assets:3334:dialogueText", "source_sha256": "88ee44847457f6493d68110cfbb354a5aee1885c34cc37a06e6ecd81fcf16ca6", "translation": "……<i>もしもーし？</i>"}
+{"id": "sharedassets0.assets:4913:dialogueText", "source_sha256": "f4d1d81218eac6361d8c43105f397d4e598dcaf53f5ad5f5101a7b4f3e5b73de", "translation": "やあ……あのさ……"}
+{"id": "sharedassets0.assets:6680:dialogueText", "source_sha256": "46b0cda8537d104d44cb2a7bff31984b2865ddcbe3c4fc21cae0bdc4d1a0ca94", "translation": "ああ……大丈夫か？ "}
+{"id": "sharedassets0.assets:5802:dialogueText", "source_sha256": "c5ccbd37bd83f22c9ff64e6bd63203448dce574455f76bfaa10e6bca97ad7ccb", "translation": "うん、平気……"}
+{"id": "sharedassets0.assets:5802:choices[0].choiceText", "source_sha256": "5bcdcec7cfdab46c71ad1730d2938d4c88b022710a6e6aa546eaff5b57d68e14", "translation": "彼女が話すのを待つ"}
+{"id": "sharedassets0.assets:5802:choices[1].choiceText", "source_sha256": "79aa2389335472952ebf4b563b7367863879618f3cc4780a40a7ba98a5ecee27", "translation": "本音を聞く"}
+{"id": "sharedassets0.assets:2644:dialogueText", "source_sha256": "f21043cac32c6ee5f217cc9f1adf12d1807f01e69f845249fd1bb07b28f665fb", "translation": "本当か？　最近、職場の前を何度か通ったけど、いつもの場所にいなかったし……<page>\nまだ気持ちの整理がついてないように見える。"}
+{"id": "sharedassets0.assets:3700:dialogueText", "source_sha256": "d7d17c4346a6e7894ba3d92208d98d9efc3f371ceb29f1499c43c13b07966f23", "translation": "あなたは言葉を挟まず、彼女が話したいことを口にできるまで待つ。"}
+{"id": "sharedassets0.assets:4058:dialogueText", "source_sha256": "0f0f4cd39dcd6b8e0e4e6230b684d1e3afb139313912b47b290280f18dd32e8d", "translation": "……電話、切って<i>ほしい</i>わけ？"}
+{"id": "sharedassets0.assets:7189:dialogueText", "source_sha256": "5d7037038bf21278033daf88d253da98e3245e8ef4156ad312752988f9f8103c", "translation": "ちゃんと話してほしいんだ。<page>\n俺が踏み込みすぎて、面倒を起こしたのは分かってる……<page>\nでも、一方的に締め出すのはずるいよ。"}
+{"id": "sharedassets0.assets:5387:dialogueText", "source_sha256": "4115a6834c2b95896b72c637df0a53c0fe3bfdf3eb42d7961144d24e14d52037", "translation": "<i>はぁ……</i>ただ、その……<page>\nうち来る？　電話でこういう話するの変な感じだし、出かける気にもなれなくて。"}
+{"id": "sharedassets0.assets:5444:dialogueText", "source_sha256": "4b0b69d1308c849ff3ccaa68e46571f17f259d2a1fb645438b52699ab6199cae", "translation": "あ……うん、いいよ。住所送って。そっちに行くから。"}
+{"id": "sharedassets0.assets:2839:dialogueText", "source_sha256": "f1869c0110c73e202e65b87dd63006beca87e9c9a794a68f2cd4173d47854eec", "translation": "その……あたしなりに考えたんだけど……"}
+{"id": "sharedassets0.assets:7543:dialogueText", "source_sha256": "a232b14cbcb88d9d0ee040977c7f09422246b6d92eaae985f556b5d2d010dd58", "translation": "サマーとの通話を終えると、ほどなく住所がメッセージで届く。"}

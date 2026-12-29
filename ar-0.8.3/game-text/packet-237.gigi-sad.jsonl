@@ -1,0 +1,27 @@
+{"id":"sharedassets0.assets:1733:dialogueText","source_sha256":"32189bb58790878bac0aa48d836d846f174da8e210c9160b5d9f85a0219edd33","translation":"ماذا فعلت؟"}
+{"id":"sharedassets0.assets:2488:dialogueText","source_sha256":"b554b9bb60992b670e443ff32bbec527880b98d4c74332d2c0b7007569d63ee8","translation":"اسمعي، لا أعرف إن كنت قد فعلت شيئًا أصلًا، لكن إن كانت تشعر بالضيق فأنا هنا لأساعدها.<page>\nهل تخبرينني أكثر عمّا يجري؟"}
+{"id":"sharedassets0.assets:3379:dialogueText","source_sha256":"e71bcb28917e402dda22b51e7c2acc89078b79fa9b107014160c722a83cc9669","translation":"<ov=none><emotion=talking>أجل، لحظة."}
+{"id":"sharedassets0.assets:3585:dialogueText","source_sha256":"408925373c8cac1c8d4e2302d22a52bc7be3397599c27df5f504f599940eb86c","translation":"<show=lilly>تطرق الباب فتفتح ليلي."}
+{"id":"sharedassets0.assets:3879:dialogueText","source_sha256":"c7e666ab218f21610c2dd242786e051dc56e1a2931e01c303a669198545ffa89","translation":"لأنك <i>أنت بالذات</i> تأتينا لتضاجعها، على ما يبدو."}
+{"id":"sharedassets0.assets:3879:choices[0].choiceText","source_sha256":"247637c5c7aa5d8e3e72e87c6cafb1d1a093cb4a33500459bd2431f5599e552b","translation":"اعترف"}
+{"id":"sharedassets0.assets:3879:choices[1].choiceText","source_sha256":"79aebe6bed53e7e72f6bfbc4878d425de618177db1a2112465cbef74774b2f18","translation":"أنكر"}
+{"id":"sharedassets0.assets:4285:dialogueText","source_sha256":"af546905b206e54f376ea2b929cd482041163ea3f2c3d060920a45b4122b6214","translation":"<ov=annoyed>اسمع، ما الأمر بحق الجحيم؟"}
+{"id":"sharedassets0.assets:4350:dialogueText","source_sha256":"38e9c406e03adfab07c325d22f6cb7516aa938b2b74221af5d980f90a47bc76c","translation":"لماذا لا بدّ أن أكون أنا السبب؟ ألا يحدث الكثير في حياتكما؟<page>\nثُمّ ألست، يعني... منزعجة من وجودها أو ما شابه؟<page>\nغريب أن أسمع هذا منك."}
+{"id":"sharedassets0.assets:4519:dialogueText","source_sha256":"5765d39ab20c8dddcda6bf0668eb3f41cc2f48c653b044003b49e76a8e13ee6c","translation":"<ov=none><emotion=talking>همم... حسنًا..."}
+{"id":"sharedassets0.assets:4614:dialogueText","source_sha256":"87632e505b5ebe5a9d430460bb2978f8c7947031a120bab47222e26c05c08fae","translation":"<ov=annoyed><i>أنت.</i>"}
+{"id":"sharedassets0.assets:5119:dialogueText","source_sha256":"99fd359d5c0f30c84259010678248ea75668919da5e0bde44170b668a08b0393","translation":"تتنهد كثيرًا، ولا يبدو أن لديها طاقة تُذكر.<page>\nوأضبطها أحيانًا وهي تتأمّل صوري وأنا صغيرة، أنا وأمّي...<page>\nوهناك صورة لرجل تظلّ تنظر إليها.<page>\nلم تكن تفعل أيًّا من هذا قبل أن تبدأ أنت بزيارتها بانتظام."}
+{"id":"sharedassets0.assets:5146:dialogueText","source_sha256":"ef705702f415aeb4b517c6e58a903f0231b85b448cafb4cd62715a677d5c9cb4","translation":"مـ- أنا... حسنًا...<page>\nجيجي امرأة جميلة وهي تعجبني."}
+{"id":"sharedassets0.assets:6964:dialogueText","source_sha256":"329742969a689e63baade197dc4bef97b000b0d0d4253244b2ad6ecdc69ca53a","translation":"اسمعي، حاولت التحدّث إليها لكنني لا أعرف حقًا ماذا أفعل."}
+{"id":"sharedassets0.assets:7353:dialogueText","source_sha256":"dbb335c5992d74d737e24daa97bb9da37bceb2cb35404c3cfef1a0244e0dd088","translation":"<i>أنا؟</i>"}
+{"id":"sharedassets0.assets:7373:dialogueText","source_sha256":"02336b14abeef2cec1f55908cfc5b75b622c8744f7e17cecb3b4bb575eb8a52d","translation":"حقًا؟ ارفع معنويّاتها!\n"}
+{"id":"sharedassets0.assets:7819:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"هاه؟"}
+{"id":"sharedassets0.assets:8944:dialogueText","source_sha256":"764d034465511d80e0385bc5ea8b5e43bb36a12384e2145b7008ff6fadb0c589","translation":"تبًّا يا رجل، أنا أيضًا لا أعرف...<page>\nلعلّك تدعوها إلى الخروج أو شيئًا كهذا. تبدو مثيرة للشفقة."}
+{"id":"sharedassets0.assets:9840:dialogueText","source_sha256":"a445a155c6b190dddf1a1405b312d85aa79d895d3f3e4a75d135fc9f34f2dd58","translation":"أنا... لست متأكّدًا كيف أفعل ذلك."}
+{"id":"sharedassets0.assets:9933:dialogueText","source_sha256":"d1f7a4756ae8ba7148b166b5dad4540a823e83d0a7997e2ca21db595a698cc4a","translation":"<ov=sad,gigi><show=gigi>تأتي جيجي إلى الباب بعد لحظات ويبدو عليها الإنهاك."}
+{"id":"sharedassets0.assets:10200:dialogueText","source_sha256":"af9675eedf74eb63d326a89aed3ac47306b473cea837d6eff354df02c8d52935","translation":"<hide=lilly>تدخل ليلي وتتركك تنتظر.<page>\nتكاد تقسم أنك تسمع ليلي تقول لها كلامًا مشجّعًا، وهذا عكس ما تذكره تمامًا عن تعاملهما معًا."}
+{"id":"sharedassets0.assets:10396:dialogueText","source_sha256":"be13a6acdf834d5eced850e38c5bf2853e2c64c6ec656105e7abbc000955e522","translation":"ما زالت جيجي تتمشّى كأنها من الموتى الأحياء. هل عالجت الأمر أم لا؟"}
+{"id":"sharedassets0.assets:10575:dialogueText","source_sha256":"c8a9e8e922c81b98f32c5aff38838f813f11c154cbdffe2ad490c56e2f3d7e71","translation":"طريقة غريبة لإلقاء التحيّة... عمّ تتحدّثين؟"}
+{"id":"sharedassets0.assets:10810:dialogueText","source_sha256":"79369ca02b77ea157a3658aff3d64575f54281d1b4c2ff89cadb8a7309ca7922","translation":"جيجي تتجوّل في الشقّة كئيبة منذ فترة.<page>\nلذا فسّر لي. ماذا فعلت؟"}
+{"id":"sharedassets0.assets:10810:choices[0].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"أبدِ استغرابك"}
+{"id":"sharedassets0.assets:10810:choices[1].choiceText","source_sha256":"c1f0fd9541852381e46762ffe04feaa21e8d5915d954145a42b85176464e0464","translation":"أبدِ قلقك"}
+{"id":"sharedassets0.assets:10830:dialogueText","source_sha256":"ec31914a0eeaac4f188516535fa590132f855e475297787bf3d1e2e056548f6f","translation":"حسنًا، فهمت... هل هي هنا؟"}

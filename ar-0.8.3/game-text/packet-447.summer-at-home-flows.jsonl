@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:1003:dialogueText","source_sha256":"ca2f91c30356c1cc359e39193eb870df0e43c4287472e00a676c38093a1e8337","translation":"تضحكان معًا وتنظر إليك بعينيها البنفسجيّتين اللامعتين، ثم تميل نحوك لتقبّلك."}
+{"id":"sharedassets0.assets:2927:dialogueText","source_sha256":"4d24d68bdba534e0d8c8db302207dcb45bcb9018ef4b06219a61ba600a1a1414","translation":"<outfit=casualclip,summer><show=summer>تراك سامر فتنهض لتحيّيك."}
+{"id":"sharedassets0.assets:4369:dialogueText","source_sha256":"e2ce6061db8b0cbc2dccf2968629728e1eef8a47d4b7faa75b0937906a7ebc3f","translation":"آه، تسلم يا صاح، أنا بخير.<page>\nخذ راحتك هنا إن أردت. أنا أيضًا سأرتاح قليلًا."}
+{"id":"sharedassets0.assets:4760:dialogueText","source_sha256":"3d16e0fb287556bd9cff8091b129b35c3073cb6b7cb3c3fdc8df74150dc953dc","translation":"آه، تبًّا. أمم... آسف؟"}
+{"id":"sharedassets0.assets:5054:dialogueText","source_sha256":"fa8551e1cdcc4469aa19f93f6f598c3558611927c89fbf25681ef2463ccecb34","translation":"أردتُ فقط أن أعرف كيف حالكِ."}
+{"id":"sharedassets0.assets:5416:dialogueText","source_sha256":"a5ca182edcc636657dc218ee8c2d0096484dc087fc67830d6636d8bf21fbde93","translation":"حسنًا، كنت أتساءل إن كنتِ تودّين... أن <i>نتسلّى</i> قليلًا؟"}
+{"id":"sharedassets0.assets:6620:dialogueText","source_sha256":"53b4d017531f7e7148f6f740004448b35371ccaccbdd12f7154fbdb5a64d6a88","translation":"طيب، على أيّ حال، ما الأخبار؟"}
+{"id":"sharedassets0.assets:6620:choices[0].choiceText","source_sha256":"17bd1e46c4e0741c6087d2529cb944885182b8e1647d8dd0144c5cada1f9f2fa","translation":"زيارة عابرة"}
+{"id":"sharedassets0.assets:6620:choices[1].choiceText","source_sha256":"5b87e7e6acac715f44a94bda71d51d090f8528bde8764ee339652d17b946e863","translation":"لنتسلَّ قليلًا"}
+{"id":"sharedassets0.assets:8121:dialogueText","source_sha256":"70f34c7af1d9812ce537ac9e46764735b006a574a98c227b2ad836ec9e3379de","translation":"تمسك بيدك وتضعها على بطنها.<page>\nبعد لحظة تشعر بدفعة خفيفة."}
+{"id":"sharedassets0.assets:8371:dialogueText","source_sha256":"269243227319e92407af1611455199ef31916f72dad54d7a17577c3fa4c3782f","translation":"<i>واو.</i>"}
+{"id":"sharedassets0.assets:8489:dialogueText","source_sha256":"f77a5066d30cf13631cddadd7a6b65584fbf89f3fdc85a80e0b60e1975e644a3","translation":"هاها، هدّئ أعصابك يا صاح، الموضوع أهون من كذا.<page>\nبعد ما ملأتني به، كان مستحيلًا ألّا أطلع حاملًا.<page>\nتعال شوف، تقدر تحسّ بركلاتهم وحركاتهم."}
+{"id":"sharedassets0.assets:8573:dialogueText","source_sha256":"65f48b6e7792e5214e020af2cba8ff5a9b7fe3eccc6c3d078f3546d790fc1843","translation":"آه، <i>يا للروعة!</i>"}
+{"id":"sharedassets0.assets:9010:dialogueText","source_sha256":"775033b3618bd196df1057dfdf8fa02dc156741bd3f7869214f0c961cf5d0555","translation":"أهلًا يا صاح، ما الأخبار؟"}
+{"id":"sharedassets0.assets:9010:choices[0].choiceText","source_sha256":"b0df27d22219d858544772b3f33916c0ed8d54fcfde2689ff7bac96cccf96ff9","translation":"مررتُ لأطمئنّ عليكِ"}
+{"id":"sharedassets0.assets:9010:choices[1].choiceText","source_sha256":"5b87e7e6acac715f44a94bda71d51d090f8528bde8764ee339652d17b946e863","translation":"لنتسلَّ قليلًا"}
+{"id":"sharedassets0.assets:10190:dialogueText","source_sha256":"2a5bbdf5e162dce0f2d23800d0661c893c4dd88e9e7fe2a6cdb6c1c132fae8e1","translation":"آه، يا صاح!<page>\nشوف، لقد جعلتني أحمل منك فعلًا!"}
+{"id":"sharedassets0.assets:10190:choices[0].choiceText","source_sha256":"725accb5a8e46d19bc3f3a7636d0860a85470fa450be7f0f6a8c7572756765fd","translation":"افرَح"}
+{"id":"sharedassets0.assets:10190:choices[1].choiceText","source_sha256":"0d0515450720e20b2edfd2e826495670e04b9dbacd8b1ecbe9ae7d5cb0c96481","translation":"أبدِ صدمتك"}
+{"id":"sharedassets0.assets:10190:choices[2].choiceText","source_sha256":"012b86d623f39ed9a1abb6c99d5f5696a30fe62af74a5c493a296c1f4aa28f2e","translation":"أبدِ قلقك"}
+{"id":"sharedassets0.assets:10224:dialogueText","source_sha256":"02e5b92c768d2d4f74e54de8aa9b4da06f58556808b7f3f59100c4bc0419b66f","translation":"هاها، شيء رهيب.<page>\nأشعر أنني مثل مصنع للناس... أو شيء من هذا القبيل."}
+{"id":"sharedassets0.assets:10794:dialogueText","source_sha256":"bc4640f31e0b5c807a7584632611a7961819bd3818809f232f38b2c14990a6d3","translation":"آه... تبًّا... هل...<page>\nهل أنتِ متقبّلة الأمر؟"}

@@ -1,0 +1,25 @@
+{"id":"sharedassets0.assets:1525:dialogueText","source_sha256":"12c3769978f5d44cd3c64b9948737f004bbeb6d1464f56c5a8c9953a0934de34","translation":"<call=ShowSammy>أفّ! هذا محرج جدًّا!"}
+{"id":"sharedassets0.assets:1525:choices[0].choiceText","source_sha256":"4f6b7e45145cff5b609493d84eeff40bbd05a15cbcfdbd5c4a5aaca6a871b185","translation":"اعرض عليها قميصك"}
+{"id":"sharedassets0.assets:1525:choices[1].choiceText","source_sha256":"bb9d2d9bb7f0371941ffbe5363c663a0aa4809f99a1fcbed5d54c2c85e429a57","translation":"اقترح المغادرة"}
+{"id":"sharedassets0.assets:3324:dialogueText","source_sha256":"3e27cd1ec6889d27d6240974c6164c358d02de7dcd9f85827836bc6146cbfeaf","translation":"أنا، أمم... في الحقيقة يعجبني ما أرى."}
+{"id":"sharedassets0.assets:3868:dialogueText","source_sha256":"dc8e1af7764583cdf49d8d1a38d787223d6b3323327fb9746246d713c643c97f","translation":"انكشف أمرك. لقد أدركت ما كنت تحدّق فيه."}
+{"id":"sharedassets0.assets:4106:dialogueText","source_sha256":"6752e3be780425338f9e138369af411c6f4d7aa6a0ddac83dc0d0bf46d1346f8","translation":"ما خطبك بحقّ الجحيم يا رجل!؟"}
+{"id":"sharedassets0.assets:5403:dialogueText","source_sha256":"2d8fc9e214be1f4479b5beae3201f26f65d433ce9d38e82f6953e7b733455c83","translation":"لم ألاحظ شيئًا حتى الآن!"}
+{"id":"sharedassets0.assets:5710:dialogueText","source_sha256":"03cbee28182aac289e6058929d4d7cc96252c13b1bb7e35e828fc7bdfa904588","translation":"تلتزم الصمت، لكنك لا تستطيع منع عينيك من الانزلاق بين حين وآخر إلى ثدييها الضخمين."}
+{"id":"sharedassets0.assets:6335:dialogueText","source_sha256":"6ff144ceab22f575b64ffe16c9bcb62b42aecf1fefcf35cabf5c0adfd54f8017","translation":"ماذا؟ لكنك ستبقى عاري الصدر! سيطردوننا!!"}
+{"id":"sharedassets0.assets:6335:choices[0].choiceText","source_sha256":"82d6a0688cc7ad56503c0c5fe4695e4ffbb3545c14480712a1a6da87526a839c","translation":"أصرّ"}
+{"id":"sharedassets0.assets:6335:choices[1].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"تراجع"}
+{"id":"sharedassets0.assets:6753:dialogueText","source_sha256":"b4868104e97d25a2f525a306ee4fe463fad2ee09973a4dbd83025e55ef030dca","translation":"آه!<delay=0.5> يا ويلي!"}
+{"id":"sharedassets0.assets:7065:dialogueText","source_sha256":"19699bd79d903d1649dfeb0d4eb9f2417e87f715808b56a8abd1b47f886418c7","translation":"مع كل هذا الفرح والحماس، لا يسعك إلّا أن تلاحظ أنها ربما تتحمّس...  أكثر من اللازم بقليل؟<page>\n<music=marchofthespoons>تبرز حلمتاها بوضوح... "}
+{"id":"sharedassets0.assets:7065:choices[0].choiceText","source_sha256":"45c7f64a1042d7114f6467465f8034bd5d11e613a78a38dc172e263d2fabe582","translation":"قل شيئًا"}
+{"id":"sharedassets0.assets:7065:choices[1].choiceText","source_sha256":"2bb2cf1466cca82328a82f65988fdaa2a53357d973560cc1b9a33571b32e97f9","translation":"الزم الصمت"}
+{"id":"sharedassets0.assets:7685:dialogueText","source_sha256":"078f928de5045336d181749770e7a232161a3a3b6dd3afe1ef74ac0e577bac61","translation":"<call=HideAllChars>تقودكما النادلة إلى طاولة فتجلسان. وما هي إلا لحظات بعد الطلب حتى يصل الطعام."}
+{"id":"sharedassets0.assets:7924:dialogueText","source_sha256":"76b5fd889f070b458d46d4329bd8d32e85bf5b8aa27f18b431689168b8fedb70","translation":"عادةً آتي إلى هنا مرة كل بضعة أسابيع. في العادة أحضّر غدائي من البيت كي... ماذا؟ ما الأمر؟ هل سكبت شيئًا على ملابسي؟ "}
+{"id":"sharedassets0.assets:8062:dialogueText","source_sha256":"ff0c77cecf3f3094b38b34e55ee7fcbd16a5592967f3e27a172168c864c088d6","translation":"أمم... آسف، لكن، آه... قميصكِ."}
+{"id":"sharedassets0.assets:8227:dialogueText","source_sha256":"1bc0cccf52a4e8846c1335fd5bb205195564dc84372d0db9f7d39479dc87203c","translation":"يا ويلي! لهذا أحضر كنزة معي!<page>\nلماذا لم تقل شيئًا؟؟"}
+{"id":"sharedassets0.assets:8227:choices[0].choiceText","source_sha256":"2066c1ce5f73e4b4c9dda014efb098ff54607a38f052408adcb5633cf6e8d0fe","translation":"اكذب. لم ألاحظ شيئًا"}
+{"id":"sharedassets0.assets:8227:choices[1].choiceText","source_sha256":"13e9212a532e5957c808a2bab8d1b69dc2ba28647aa8cf74a47c8f0c2324c116","translation":"قل الحقيقة. يعجبني ما أرى"}
+{"id":"sharedassets0.assets:8706:dialogueText","source_sha256":"8d4abfd30d9a2ff6577a4bc6f3c9a3febb2297bece954d631716a5f5136bf9ae","translation":"...لهذا بالضبط أرتدي كنزة في العمل. لا يزعجني البرد... لكن..."}
+{"id":"sharedassets0.assets:8759:dialogueText","source_sha256":"6bb177127b6ebea91734abbe633d106d0849fe70e7fef37931f374357c9b3eb2","translation":"لذيذ إلى هذه الدرجة؟ "}
+{"id":"sharedassets0.assets:8928:dialogueText","source_sha256":"11a23bb25c88cebcfd2d6ca44d10d3a305099d5dcb40e63f45dd907df1a179fe","translation":"يا إلهي، نعم! هذا طبقي المفضّل!"}
+{"id":"sharedassets0.assets:9019:dialogueText","source_sha256":"67253a53cc5d6eee804215032a1b7b9d0d69819fafc290a7c88fea1255405848","translation":"تفضّلي، خذي قميصي."}

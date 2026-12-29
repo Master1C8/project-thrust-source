@@ -1,0 +1,30 @@
+{
+  "license": "OFL-1.1",
+  "inputs": {
+    "NotoSansDevanagariLatin-Regular.ttf": {
+      "sha256": "0170c95346aa3984f3b9d96260333e7f58d8b15608c17810aa527b898fbec794",
+      "sourceProject": "HellTaker",
+      "originalFiles": [
+        "NotoSans-Regular.ttf",
+        "NotoSansDevanagari-Regular.ttf"
+      ]
+    },
+    "NotoSansThaiLatin-Regular.ttf": {
+      "sha256": "587d24571c0509bf756c9062ad58556fdfbd00163660167557ce1515ebbbb631",
+      "sourceProject": "HellTaker",
+      "originalFiles": [
+        "NotoSans-Regular.ttf",
+        "NotoSansThai-Regular.ttf"
+      ]
+    },
+    "NotoSansArabicLatin-Regular.ttf": {
+      "sha256": "f93d0f17bcbc02ec3c73aad54d8291aba84924069545c99a31f9bf2edc95d2ba",
+      "sourceProject": "The Murder of Sonic the Hedgehog Localization",
+      "originalFiles": [
+        "NotoSans-Regular.ttf",
+        "NotoSansArabic-Regular.ttf"
+      ]
+    }
+  },
+  "license_sha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb"
+}

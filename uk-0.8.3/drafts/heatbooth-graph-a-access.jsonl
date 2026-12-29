@@ -1,0 +1,8 @@
+{"id": "sharedassets0.assets:2695:dialogueText", "source_sha256": "eb92f762d33fca564e5104b4ebdf70b57e0ee25cda5da447c9746e083ed5dab3", "translation": "Схоже, замкнено. Варто повернутися завтра."}
+{"id": "sharedassets0.assets:5473:dialogueText", "source_sha256": "1f8c553720e42695034ad0afec23f26b6add1145fcfea8e1de084c6541ce6851", "translation": "Ти проводиш карткою доступу, і лунає різкий сигнал.<page>\n«Кабіною полегшення тічки TheraSci можна скористатися лише раз на день. Будь ласка, приходьте завтра»."}
+{"id": "sharedassets0.assets:5873:dialogueText", "source_sha256": "07849a366793d907109dcf42595240e16d4152f3a72b03ca4050cc9965856ecf", "translation": "Мабуть, прийду завтра."}
+{"id": "sharedassets0.assets:4444:dialogueText", "source_sha256": "103058ecabe026043e25c2fbc8260a4dc1c701c0c69d2c4154828b3fe59939e3", "translation": "Ти проводиш карткою доступу. Загоряється зелена лампочка, і двері відмикаються.<page>\nЗайти всередину?"}
+{"id": "sharedassets0.assets:4444:choices[0].choiceText", "source_sha256": "c71fdb9a3badbf0a9f33bb2b7598391a034178dea9d7b583ddb028671ca349cc", "translation": "Зайти"}
+{"id": "sharedassets0.assets:4444:choices[1].choiceText", "source_sha256": "fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3", "translation": "Піти"}
+{"id": "sharedassets0.assets:10221:dialogueText", "source_sha256": "5d257d41f06daadd75e06757598f49d3f2fef2c9224ed436e21190fc2bc3d94d", "translation": "Ти заходиш, і двері за тобою замикаються. Лунає мелодійний сигнал, а з ним коротка реклама якогось товару для здоров’я."}
+{"id": "sharedassets0.assets:7307:dialogueText", "source_sha256": "bd3604b5c2ced36f652a0748eda3563b752f0ce5123dab36ba1ec533d6160d25", "translation": "Може, іншим разом..."}

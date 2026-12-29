@@ -1,0 +1,10 @@
+{"id":"sharedassets0.assets:3367:dialogueText","source_sha256":"249bf0fda0fd379f57bc5be33aac66a05681c2d225d261c41dea10a9ea474ece","translation":"Gimana kalau...<page>\nGimana kalau aku bisa membuatmu masuk tanpa dia sadar?"}
+{"id":"sharedassets0.assets:8266:dialogueText","source_sha256":"39a1743c70a4b5416f9e818bb4085eed583ca75ae9f8f0eb375d105b8ff43654","translation":"<emotion=standing>....<page>\n<emotion=talking>Jelas nggak boleh."}
+{"id":"sharedassets0.assets:8254:dialogueText","source_sha256":"4a85019fa44ab0bc57d7da405241724787ea0c4937d23ef50c354134fc68c387","translation":"Perlu kuingatkan apa yang bakal Dana lakukan kalau kamu nggak membantuku?"}
+{"id":"sharedassets0.assets:8660:dialogueText","source_sha256":"0573ff3e1b0e0759c400f0ba14ca2bf03a65547666f5351579b93d7d6733496d","translation":"<ov=nervous><i>*Menelan ludah*</i>"}
+{"id":"sharedassets0.assets:9939:dialogueText","source_sha256":"b82db50c1261fa0c9d6375e055902822887d8196275aed5c46acbd0def9db6e0","translation":"Lagi pula, Martin itu bajingan. Kalau dia memang peduli sama kebenaran, dia bakal terus terang."}
+{"id":"sharedassets0.assets:10623:dialogueText","source_sha256":"e1edc40cd1d8420e7af1e912c84f3c874d711f43fa1593b7d5147fec5cdd3697","translation":"<ov=none><emotion=talking>Iya, iya... kamu mau gimana?"}
+{"id":"sharedassets0.assets:10177:dialogueText","source_sha256":"efd3633c97cde00bb218a88abae0aeb93f3ad99960a7ed52a495b37455aa63cc","translation":"Hmm... aku akan mengalihkan perhatiannya, lalu kamu masuk.<page>\nKalau ada sesuatu yang bisa membantu, perhatikan baik-baik..."}
+{"id":"sharedassets0.assets:8132:dialogueText","source_sha256":"2fb4d8b2de700b9543fcf4ada85ea98fec64cdd47b7aaa127a59e9fd13a9ef23","translation":"Oke... oke, baiklah.<page>\nKapan kita mulai?"}
+{"id":"sharedassets0.assets:8132:choices[0].choiceText","source_sha256":"fe18013d93d22f4f2a70344d30c00fe62d2ef29189ae5d25ccbda81fbd9c92b0","translation":"Sekarang"}
+{"id":"sharedassets0.assets:8132:choices[1].choiceText","source_sha256":"73b6e48a1b552d112502d37a7b7870436efc5ea1de0bca58ccf12d6ae15d3a0c","translation":"Nanti"}

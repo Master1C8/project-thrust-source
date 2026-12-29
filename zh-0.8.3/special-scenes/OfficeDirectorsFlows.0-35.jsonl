@@ -1,0 +1,45 @@
+{"id":"sharedassets0.assets:8350:dialogueText","source_sha256":"e05f6bb57663a00a812c694347c45b85d6014d4a139af982d8e27c6b57ec4eb6","translation":"<music=none><sfx=paperslam><vfast><b><i>砰！</i></b></vfast><page>\n<show=bridgette>猝不及防间，你一头撞进了两团硕大的乳房里。"}
+{"id":"sharedassets0.assets:4209:choices[0].choiceText","source_sha256":"e2508497ce5a53269e27c4b7a952461fc1f3198717499dacacbe2a53a0a1905b","translation":"先帮她捡"}
+{"id":"sharedassets0.assets:4209:choices[1].choiceText","source_sha256":"c6245eef1a3391cbce44529749acc601e264b26804cc270167145990f5e1b7cc","translation":"先道歉"}
+{"id":"sharedassets0.assets:4209:dialogueText","source_sha256":"14414c55e29c0fef662f93f1265845d97eecd29cad7a1349e9ceeaeb76e94f62","translation":"你们撞得各自往后一弹，布里奇特手上的文件顿时飞了出去，落了一地。<page>\n<music=ValseGymnopedie>她很快回过神来，伸手去捡文件。\n"}
+{"id":"sharedassets0.assets:4866:dialogueText","source_sha256":"42c6fcb8651b75a3d3b12d685eee9e24f4bedc2a188e989981ea6a5f2a727a2d","translation":"<i>唔！</i>"}
+{"id":"sharedassets0.assets:8721:dialogueText","source_sha256":"b16983b3118add4dd49929f0c028fbfb087895e54d17da689c940f621e3855e1","translation":"<i>哎哟！</i>"}
+{"id":"sharedassets0.assets:8259:dialogueText","source_sha256":"442e345d470e2cf5910b93d458402d7c094a8e080008ae33c9aee35a434e1cb3","translation":"糟了，对不起！"}
+{"id":"sharedassets0.assets:5422:dialogueText","source_sha256":"2ee8cda7e56f6b5f02c31e151e568152a33f9c074333d4a8b1fe5cffcd0313ff","translation":"你蹲下身，帮她捡起铺了满地的文件。"}
+{"id":"sharedassets0.assets:7848:choices[0].choiceText","source_sha256":"9242b7c1c2264ac9ea066e03d151b71fb6e2053e666d95e5c81edaf6dd432461","translation":"说自己没事"}
+{"id":"sharedassets0.assets:7848:choices[1].choiceText","source_sha256":"a65e13a22dcee9ade6084472e168194a00123109fae7faf6238c25c8237ad193","translation":"故意夸张"}
+{"id":"sharedassets0.assets:7848:choices[2].choiceText","source_sha256":"f47a0abd734fa16686394cb576f86055531f968a9c4ab144d53fe362bd260af7","translation":"装作受伤"}
+{"id":"sharedassets0.assets:7848:dialogueText","source_sha256":"cfcb81e058bad20816b9ed3b2e5c271f9de10cfcba6eee8addcc4c963aebb78d","translation":"我没事，抱歉，我该看路的。<page>\n你呢，(you)？你没受伤吧？"}
+{"id":"sharedassets0.assets:2564:dialogueText","source_sha256":"f9152142debb81a289337d5a8e1a536b1f24169aa6ad2e0228d0274af1061175","translation":"唉……没事，(you)，帮我捡一下吧……"}
+{"id":"sharedassets0.assets:3779:dialogueText","source_sha256":"c7e055a695603f2b666bfcbba6246749e004349e5303065a42025e99e0a4ea67","translation":"你没事吧？"}
+{"id":"sharedassets0.assets:8472:dialogueText","source_sha256":"719a707ed44d60452d400d0e7428aaf071ebdb0efba402efb7845f3b8769be5b","translation":"我没事，别担心。"}
+{"id":"sharedassets0.assets:4146:dialogueText","source_sha256":"8397b0f029994e3d2715c2302e66598d5fa3cdd3857ecbbed5541dafa3b75e9b","translation":"怎么会没事，我的脑袋已经被压扁了，恐怕活不成了。 "}
+{"id":"sharedassets0.assets:7533:dialogueText","source_sha256":"bc961c4569ac8d3e7eede60bbfe1b1d26333b340561dd5a11286068a5403b2ae","translation":"啊，我待会儿怕是要头疼了……"}
+{"id":"sharedassets0.assets:8924:dialogueText","source_sha256":"49a8393201285945c6c5ecd62f1f1528591b858d4415ca991a1fda469507d178","translation":"啊，糟了！真的很对不起。"}
+{"id":"sharedassets0.assets:1329:dialogueText","source_sha256":"ac2f0030c3fcfbba52bbf93e9b898ff5248f96ec7ac77b84b3f6c8a8be3b94d6","translation":"哎呀，(you)，别闹了！这么一头撞上你，我已经很过意不去了！"}
+{"id":"sharedassets0.assets:7456:dialogueText","source_sha256":"a160d86d120a0fe3b5ff809a2efcffcb4103a404abf62778c650252b0268c662","translation":"那我就放心了。"}
+{"id":"sharedassets0.assets:9864:dialogueText","source_sha256":"129f8a6ef68f5d87ebeaeea4a1e077bffc55bf059518aadc08abc40c96d1b259","translation":"这些都是什么？"}
+{"id":"sharedassets0.assets:3859:choices[0].choiceText","source_sha256":"73b4e516aa5c67cf92f6a86f276c3cb63a2f86dafb7146c0e0644fc5672f6ba9","translation":"问问文件的事"}
+{"id":"sharedassets0.assets:3859:choices[1].choiceText","source_sha256":"9ea49a41f500f3c3c1d8095df62e416c259b97a5c03b1b9e28467da2d3bae4fa","translation":"帮她把文件捡完"}
+{"id":"sharedassets0.assets:3859:dialogueText","source_sha256":"f6962936b65d15c7ea119f676064b74d0562c46ae947a1d6850cf530b1c8cf79","translation":"这下我记住了，以后不能边走路边看文件了。"}
+{"id":"sharedassets0.assets:3796:dialogueText","source_sha256":"02dde238d25faa291cda9f516f88c631292f497ab05331923ab313bce6250996","translation":"她忍不住笑了，胸脯也随着笑声上下颤动。 "}
+{"id":"sharedassets0.assets:10485:dialogueText","source_sha256":"9a1b9cacc72ed3344dda5a9782c602a5164a5bec1f48fe25205e9c08cdb67690","translation":"没事，吃点阿司匹林就好了。"}
+{"id":"sharedassets0.assets:9591:dialogueText","source_sha256":"e67f1de42d22e1a2488868f651dae07e2f1e86d0f892095c82731bd99e3e773a","translation":"过了一会儿，你们总算把东西全捡了起来。"}
+{"id":"sharedassets0.assets:7391:dialogueText","source_sha256":"62cce5bc6160ecfa92dee278ed6f5bb9a50cc5b6380b8c8280414485b382f654","translation":"东西可多了……税务报表、经费批文、研究日程……<page>\n就是平常那些行政文件。有时候真有点忙不过来。\n"}
+{"id":"sharedassets0.assets:2136:dialogueText","source_sha256":"0c9c8f47ef04ea0dcf1048e466c81e76dc34ca8dff1d89ba07e50f7f834e9d49","translation":"没有……她们对这块不熟。这些基本都是行政工作。<page>\n梅尔倒是能学，可我没时间教她。再说她现在的前台工作做得很好。<page>\n至于萨米，能不让她碰这类杂务，我就尽量不让她碰。<page>\n你和她，还有艾玛，最近的进展都很不错。<page>\n我可不想让这些繁文缛节拖住你们。 "}
+{"id":"sharedassets0.assets:2997:choices[0].choiceText","source_sha256":"42f56fa90fd50aed5882b6ad42f2928cb93c19bc5c755dd222712778aef1037e","translation":"开玩笑"}
+{"id":"sharedassets0.assets:2997:choices[1].choiceText","source_sha256":"a28ffdd7cf5f07f158e487acbd659173b1146582219536272193be641e7d1376","translation":"宽慰她"}
+{"id":"sharedassets0.assets:2997:choices[2].choiceText","source_sha256":"22f8e267c4166d17cc45f649b72d698c70959e4113cfa4ac8dad51cc6adbb242","translation":"说她两句"}
+{"id":"sharedassets0.assets:2997:dialogueText","source_sha256":"1646925d0d66529586a7a059668d509c42cc3164e7e0d996a1f63219dee7d924","translation":"呼！<page>\n谢谢你帮忙，(you)。下次抱着够塞满一间小图书馆的文件赶路时，我保证会小心点。"}
+{"id":"sharedassets0.assets:8905:dialogueText","source_sha256":"0dbcab959a1c17c33a54f60d02e40c0b3ddd1f1e05ba822c5b7f75adbb54ed53","translation":"就没有别人能帮你吗？像梅尔，或者萨米？<page>\n实在不行，我也能试着做做。"}
+{"id":"sharedassets0.assets:2386:dialogueText","source_sha256":"0aa4d4fb2d2d2917ea85c2cf3b95faef88e366bcf567555757d85bf523a63d6e","translation":"也对。不过你要是哪天需要人搭把手，尽管找我。"}
+{"id":"sharedassets0.assets:10154:dialogueText","source_sha256":"dc6b0c35e6027d0e2db85a5bd7ce2664da24ba6f3a2f06c062120ce01f3ddfa4","translation":"谢谢你，(you)。你这么说，我真的很感激。 "}
+{"id":"sharedassets0.assets:2164:dialogueText","source_sha256":"22b3beb3c579ab6cbf488fe0d79b2b06fbdbd5b43df2be46accf9e078645578d","translation":"嘿，能撞见你，我什么时候都高兴。"}
+{"id":"sharedassets0.assets:9159:dialogueText","source_sha256":"876339880ae36f4849baaa5226e87f31491f3792de885a780788e2e7896069d1","translation":"大家应该都会希望你多加小心。毕竟你是这里的当家人，我们都指望着你呢。 "}
+{"id":"sharedassets0.assets:4774:dialogueText","source_sha256":"cffc13475c7a49a6ad23e44c336efdf7171346a77dd51b015e227f45d4b071fa","translation":"不客气，有什么需要就跟我说。"}
+{"id":"sharedassets0.assets:7210:dialogueText","source_sha256":"5219a8f9b1425fc3d0845947647b21d41a4e96dc2130ab91218115aeb754b994","translation":"我会的，(you)。"}
+{"id":"sharedassets0.assets:1301:dialogueText","source_sha256":"4b472d18e25fe93538c58b3290531463a96f37132deff833484ec02bca04d0b3","translation":"她冲你灿烂一笑，整个人一下子轻松了许多。 "}
+{"id":"sharedassets0.assets:7774:dialogueText","source_sha256":"130639b405dec477846db87a0bd4f292ad6035e01094ff1d6645b57308501e19","translation":"<hide=bridgette>短暂相遇过后，布里奇特回了办公室，留下你站在大厅里。"}
+{"id":"sharedassets0.assets:1336:dialogueText","source_sha256":"e09b89719c4da01e553394f5a4b98c30e653b551dd24bf8f526502cf9339e198","translation":"她微微垂下眼睛，点了点头。<page>\n她的眼神变了，目光里透出的那股坚定让你有些措手不及。"}
+{"id":"sharedassets0.assets:7014:dialogueText","source_sha256":"1d641bac5ee5deac4787d91f580149e0ef62bb60e8f1e197ef586d8b31776cfd","translation":"她咯咯一笑，胸脯又跟着颤了颤，你忍不住多看了一眼。<page>\n还好，在被她发现之前，你及时把目光移回了她的眼睛。"}
+{"id":"sharedassets0.assets:3158:dialogueText","source_sha256":"e243c85637a5b4837e27b7bf34a436054d48e6decbc9fc62aa71292a91da415b","translation":"我也是，不过下次能别撞得这么突然吗？"}

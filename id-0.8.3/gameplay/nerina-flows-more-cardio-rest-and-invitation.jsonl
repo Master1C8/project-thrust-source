@@ -1,0 +1,17 @@
+{"id":"sharedassets0.assets:7738:dialogueText","source_sha256":"653aef2b8a8c573684925e4fed8b7f7fd2a10cd1bc5c506d6c49c282301a7c51","translation":"Aku mau latihan kardio lagi."}
+{"id":"sharedassets0.assets:3911:dialogueText","source_sha256":"f14af27cabb55bb81ab8a0778a03c1c71cbfeb26c393e18c0b52d6cba5a2bf6c","translation":"Jangan memaksakan diri, ya!<page>\nAtau... kamu cuma mau lebih lama sama aku?"}
+{"id":"sharedassets0.assets:3911:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"sharedassets0.assets:3911:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"sharedassets0.assets:9627:dialogueText","source_sha256":"d46debe49ace4add5bd2641aa00007642a220a69d35e43acb72dcd891321ef45","translation":"Nggak bisa, Jagoan!<page>\nHabis latihan kamu harus istirahat. Kalau dipaksakan, badanmu bisa rusak.<page>\nDatang lagi besok."}
+{"id":"sharedassets0.assets:3499:dialogueText","source_sha256":"77bc03c389d300575cc64afda3a4c2efb11e99667aa2a8bd6b7b0f7e2d8bc9dc","translation":"Maksudku... iya, sebenarnya aku mau. "}
+{"id":"sharedassets0.assets:9802:dialogueText","source_sha256":"b49212d3d3ebbe1f7fc2d56db0e310f4bd02fa50c9bc8314e02560c219adba08","translation":"Oh, eh, sebenarnya aku lagi ingin... latihan <i>sungguhan</i> lagi."}
+{"id":"sharedassets0.assets:9500:dialogueText","source_sha256":"14372c79540bd2855f2f0b7c329f263b4296ebb1c09ae57c50c3a4658a7401b6","translation":"Aku suka semangatmu, tapi kamu perlu istirahat!"}
+{"id":"sharedassets0.assets:8046:dialogueText","source_sha256":"190e3bffb6e5a73edef84301079f8df71c735cb12d32eeabf962dc416b89879e","translation":"Ah, baiklah. Hari ini aku istirahat dulu."}
+{"id":"sharedassets0.assets:10450:dialogueText","source_sha256":"fda5822e4392cda5695ecbb8bb138035eb840ecad3202cfc64075d39587c4c65","translation":"<i>Anak baik!</i>"}
+{"id":"sharedassets0.assets:7817:dialogueText","source_sha256":"f9af7585c72074b7574212459bf7a83c00a1296038e938c4008a7a26b2afafc2","translation":"Ah, kurasa kita sudah cukup bersenang-senang hari ini, Jagoan. <page>\nTapi aku suka perhatianmu."}
+{"id":"sharedassets0.assets:7695:dialogueText","source_sha256":"9a04e0dee008645b408c1207e9b3a300c39c0a340ea33e4021a07d3fb446848a","translation":"Layak dicoba, kan?"}
+{"id":"sharedassets0.assets:4325:dialogueText","source_sha256":"27935ccf23b01d426ecb4d6e5ecb8d2bc9ece8b40ec1adce0c73865608d1c224","translation":"Iya, haha. Sampai besok, Jagoan."}
+{"id":"sharedassets0.assets:2391:dialogueText","source_sha256":"487063ce04391afd4619de0629f2f2e5057c67dba731f00e0c5fd816297d4bb5","translation":"Oh ho!<page>\nAnak baikku mau bersenang-senang di sauna?"}
+{"id":"sharedassets0.assets:2391:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"sharedassets0.assets:2391:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"sharedassets0.assets:2391:choices[2].choiceText","source_sha256":"371c773a61148e29fc793d21d9108f68faac222c1095de5981e1fcb1ea5112cd","translation":"\"Pijat\""}

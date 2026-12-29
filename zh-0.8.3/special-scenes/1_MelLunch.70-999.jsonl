@@ -1,0 +1,27 @@
+{"id":"sharedassets0.assets:3104:dialogueText","source_sha256":"2a5262b9b3a2a1cf378005a830e346866dd77a0c574f28abd616d71cfd9a2fd6","translation":"她是在自言自语吗？？？"}
+{"id":"sharedassets0.assets:5058:dialogueText","source_sha256":"0c36674e9d23dddb314bb0342f3169a068c0b374e2d05c5d4132958ed626d790","translation":"她深吸一口气，走出门去。"}
+{"id":"sharedassets0.assets:8248:dialogueText","source_sha256":"047b53bce116ff0b4d172c7bc6ba04c0da3055cc292e0554bf0f5454f92d27ca","translation":"<call=HideAllChars>刚才那到底是怎么回事？<page>\n报警？<page>\n<music=none>你多等了一分钟左右，才悄悄溜出洗手间。"}
+{"id":"sharedassets0.assets:10894:dialogueText","source_sha256":"b9253273158b5dc142052dba5cfaddda054ff9c3a60c50cb62f1085a9f6a9988","translation":"<call=ShowMel><music=pleasantporridge>你发现梅尔就在门外等着。"}
+{"id":"sharedassets0.assets:6740:choices[0].choiceText","source_sha256":"63e6f84f8b6125656faf20ed5f6b73adc36d9287a9dcc9a5a2bcea754c2f0f2f","translation":"提一下布里奇特的话"}
+{"id":"sharedassets0.assets:6740:choices[1].choiceText","source_sha256":"a188963564547c2efb3cc24f1403a29cfc67981a60fdc3807c0f11ed7bfcc23b","translation":"算了"}
+{"id":"sharedassets0.assets:6740:dialogueText","source_sha256":"234a801bcc9bb82db4ed6083abb28c9c7bc8600da18d309f2ef7eb9cf802262d","translation":"<position=center,2><override=none><emotion=talking>你掉马桶里了啊，大英雄？"}
+{"id":"sharedassets0.assets:10212:dialogueText","source_sha256":"b45a2cd9e842235c9c50be9dae1fa21b4c5e1b80c63c73bf39419b87ed74802f","translation":"没有，就是，呃……布里奇特在自言自语，听起来压力挺大。<page>\n她跟你说什么了吗？"}
+{"id":"sharedassets0.assets:2022:dialogueText","source_sha256":"22914b26e9b7b220e23ec4325fbb33bf4b4e6fdb94024456c28a3c955d6a159d","translation":"没，就是后悔我怎么想出那么个馊主意，非得困在里面等她出来。"}
+{"id":"sharedassets0.assets:3255:dialogueText","source_sha256":"61f455907b8ed4dbab5b8b2a7f40286c4c0aef25499921ef4a1f482b8bafcc0e","translation":"是挺蠢的，不过我在外边憋笑都快憋死了。干得好！"}
+{"id":"sharedassets0.assets:6318:dialogueText","source_sha256":"49447638161624d9db29584db5cf32273590efbfef27997c87bdd50abf1f0ed3","translation":"她只说自己不太舒服，让我们都提前撤。然后她就去找艾玛了。<page>\n我还留在这儿，是想等你们吃完午饭回来，告诉你们该回家了。 "}
+{"id":"sharedassets0.assets:2745:dialogueText","source_sha256":"59348a64d2f0d757573f86231a2bbe60931053f4148b13655211705b3ceaa4ae","translation":"真奇怪……她刚才还说了句要不要报警。"}
+{"id":"sharedassets0.assets:3112:dialogueText","source_sha256":"68cfa5119e05e73aaa2ec1a4c5a2c1bd94c1439924378cfc3ab28d891dc356ed","translation":"<emotion=nervous>哇哦……"}
+{"id":"sharedassets0.assets:2718:dialogueText","source_sha256":"1aeaa2e09102ce26bacecfc6dd76d7b0fdc60af89ffcb3f370ce5e9564cf3e3f","translation":"要不问问她怎么回事？"}
+{"id":"sharedassets0.assets:3070:dialogueText","source_sha256":"a132c905cc0bca62acb952885b011cd6928b3ea34dc401941661180b98996415","translation":"然后让她知道你躲在厕所偷看她？你傻啊？"}
+{"id":"sharedassets0.assets:7237:dialogueText","source_sha256":"3dae98fef2071e560f87ca66a7c85aadeab4eaae6707e7cc6b308a79c55abf66","translation":"嗯……好像是不太妥。那怎么办？咱们就直接回家？ "}
+{"id":"sharedassets0.assets:3140:dialogueText","source_sha256":"facade735c4549d3c8d815d07389e889d498cb2bbddd8efb3b6e272551edd54d","translation":"<emotion=talking>看来是吧……<page>\n<override=nervous><emotion=nervous>那……今天剩下的时间玩得开心？"}
+{"id":"sharedassets0.assets:3976:dialogueText","source_sha256":"b99f5fa02597ba545ca89c3ef336e40c268822b358af9244301679acdda960de","translation":"<call=ShowEmmaM>你还没来得及走，艾玛就从通往实验室的走廊里怒气冲冲地走了出来。"}
+{"id":"sharedassets0.assets:6776:dialogueText","source_sha256":"f61fd815256279da40482eecd0bf6410acccb6351b16ca8652e0e8485020428b","translation":"<override=none><emotion=upset><position=right,0><music=none>真他妈扯淡！"}
+{"id":"sharedassets0.assets:10138:dialogueText","source_sha256":"d77f6c37ae532e4e76c56656a71981e6736a6bdf80b7babc3dafa6382e304ae6","translation":"你没事吧？ "}
+{"id":"sharedassets0.assets:3222:dialogueText","source_sha256":"cc93767e353419a8b8d059b02a3e405f7086b45c2939303c3208c9a1a69e6273","translation":"不准。<delay=0.5><vfast>他妈的。<delay=0.5>跟我说话。<delay=1><position=offleft,1>"}
+{"id":"sharedassets0.assets:1447:dialogueText","source_sha256":"536b72f93312c32c5687fad827ef897c418ce1db8145daee8e307bca4b525d3e","translation":"<call=HideEmma>她一句话都没再说，推开双扇门就走了。"}
+{"id":"sharedassets0.assets:2868:dialogueText","source_sha256":"7112e91d4372b1cad46384353e2b1c88a359d6c7d799bce74166af7acc375bdb","translation":"……我去。从没见她气成那样！"}
+{"id":"sharedassets0.assets:5657:dialogueText","source_sha256":"8e0185ad61d5d329ceca2cd79babe53b80d9706ab8fb24f4d66d0252566aaf9d","translation":"我……该走了。"}
+{"id":"sharedassets0.assets:9413:dialogueText","source_sha256":"ddd17d2f2066b00d29958029667bf460efbefbcd227d249ada4a4fab9c4656e7","translation":"<call=HideAllChars><music=none>你往家走去，一路在想是什么让布里奇特提前结束了今天的工作，又是什么把艾玛气成那样。"}
+{"id":"sharedassets0.assets:1158:dialogueText","source_sha256":"2f69846a2f07e574fd2f2551175f956cbd151413da04efd72a81736fafb7e989","translation":"……小心点。"}
+{"id":"sharedassets0.assets:8976:dialogueText","source_sha256":"4b4f2693ca6cf5e0a457508bd040a75458911fe11efbef2d39b3545c643c0f81","translation":"……你也是。"}

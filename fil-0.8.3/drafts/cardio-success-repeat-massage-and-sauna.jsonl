@@ -1,0 +1,16 @@
+{"id":"resources.assets:3211:dialogueText","source_sha256":"c122d118d5f4d1a769f95c23e5ec9e971c83bc6c582ff02e0c7889a64e06feab","translation":"Ah, ang galing! Gaya ng inaasahan ko!"}
+{"id":"resources.assets:3206:dialogueText","source_sha256":"8a9e22037bea8533bfd9e0944a69a21216e7cecf98cc143187f65ef357161fa3","translation":"Iniabot ni Nerina ang kamay niya at tinapik ka sa puwit."}
+{"id":"resources.assets:2511:dialogueText","source_sha256":"fda5822e4392cda5695ecbb8bb138035eb840ecad3202cfc64075d39587c4c65","translation":"<i>Good boy!</i>"}
+{"id":"resources.assets:2536:dialogueText","source_sha256":"cd99ce7c752c14831b6e5de982cf921eb60966c71e77741f530aebac1977ec7c","translation":"Heh, salamat. Ang sarap sa pakiramdam ng takbong ganoon."}
+{"id":"resources.assets:3199:dialogueText","source_sha256":"ee24a8ee3e6612176d0c86fefdf7aabaae126dc5f3c901a6e099ba05005653de","translation":"Talagang malaki ang pasasalamat ko sa lahat ng tulong mo."}
+{"id":"resources.assets:2616:dialogueText","source_sha256":"4faa7e40b1e631202e47953556775ea4497e5ae34f67c883243708ce55750b1f","translation":"Mhm, alam mo kung ano pa ang masarap sa pakiramdam?"}
+{"id":"resources.assets:2508:dialogueText","source_sha256":"77b065703f7d82ee1ab632d969b1957ce2692ef3961f7e84b73af278efb9959b","translation":"Isa pang mapang-akit na masahe na tagos sa kalamnan."}
+{"id":"resources.assets:3235:dialogueText","source_sha256":"30e51d2b9ace7c0424289734211df34e31e1e676ec0fbff9a81fe8c3127f646e","translation":"Minasahe niya sandali ang mga balikat mo habang ikinikiling ang ulo niya patungo sa mga silid para sa masahe. "}
+{"id":"resources.assets:3235:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Pumayag"}
+{"id":"resources.assets:3235:choices[1].choiceText","source_sha256":"59ce526bdfd13815004abe12b80854f0dfdb40ffdede986a9b866d2406514dcc","translation":"Mag-sauna na Lang"}
+{"id":"resources.assets:3235:choices[2].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Umalis"}
+{"id":"resources.assets:3280:dialogueText","source_sha256":"43ea91c87695f01674c85d0fdf87c4a9adecd38b107216b07ad31fab33b5736d","translation":"Hmmm, baka puwedeng mag-sauna na lang tayo. "}
+{"id":"resources.assets:2514:dialogueText","source_sha256":"0121e09939567e9e6dff70a3140c030d54c9dc9ed0c60fa65abc2547c234012f","translation":"Ayos din naman ’yan, champ. Tara!"}
+{"id":"resources.assets:3270:dialogueText","source_sha256":"49729cfb30b0244b876fae0f0e2a980d93c7b016071f396c1abb5c6c96363486","translation":"Baka nabanggit ko na dati, pero may mga silid para sa masahe malapit sa mga sauna.<page>\nAt kung hindi ko pa nababanggit... <i>talagang</i> sinanay akong magmasahe.<page>\nMukhang kailangan ng espesyal na binatang gaya mo ng masaheng... <i>tagos</i> sa kalamnan."}
+{"id":"resources.assets:3270:choices[0].choiceText","source_sha256":"a9b2c01fe25fd606e57be10234e4f580d1021b26d7833398b6917db153fe24cd","translation":"\"Magpamasahe\""}
+{"id":"resources.assets:3270:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Umalis"}

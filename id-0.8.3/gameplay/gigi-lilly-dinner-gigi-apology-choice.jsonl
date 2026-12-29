@@ -1,0 +1,6 @@
+{"id":"sharedassets0.assets:2155:dialogueText","source_sha256":"37351ce85f27e1695087956579fe9af9e707d4143b3ad7aacab3d092b4f07448","translation":"<hide=lilly>Lilly pergi dengan kesal."}
+{"id":"sharedassets0.assets:6647:dialogueText","source_sha256":"7b6fe3d6ecba8c96c66c330c4f723bda632d8949736672045131246eceac3251","translation":"<position=center,1><music=latenightradio><emotion=talking>Oh, (you)...<page>\n... Aku udah mengacaukan semuanya, ya?<page>\nAku cuma mau anakku menikmati makan malam yang menyenangkan sama pemuda baik-baik, tapi sekarang...<page>\nAku minta maaf banget.\n"}
+{"id":"sharedassets0.assets:6647:choices[0].choiceText","source_sha256":"040d4645676f60263590e3ab16aee921bdcda42e1e49816792f1d3ecaf693d0e","translation":"Tenangkan Gigi"}
+{"id":"sharedassets0.assets:6647:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Pergi"}
+{"id":"sharedassets0.assets:7716:dialogueText","source_sha256":"c0ccb81e986e8e5fda3de363c3c39d980fe23cb8d9646614e74db0cd758b58c2","translation":"Hei, tenang, nggak apa-apa."}
+{"id":"sharedassets0.assets:5669:dialogueText","source_sha256":"1328b259e01f5cc2cda0ff778b83d082d06abd11b0dc883bdc605f1418984d84","translation":"Gini, eh, kayaknya aku harus pergi."}

@@ -1,0 +1,27 @@
+{"id":"sharedassets0.assets:6657:dialogueText","source_sha256":"d59579f9b5c081f10e37963fb39eb18782f6d1b89c148dd06281d923659f8af4","translation":"<outfit=date,gigi><show=gigi>Lumapit sa pinto si Gigi, nakasuot ng napakagandang pulang bestidang pangtag-init. "}
+{"id":"sharedassets0.assets:4862:dialogueText","source_sha256":"80d1a87e2248ba005bc780a88108b8f305b2bfd4fa1a10d3d027db08ad25b587","translation":"Uy, pogi!"}
+{"id":"sharedassets0.assets:9769:dialogueText","source_sha256":"6a94818b56641cba49bbed2ab60f4c4cf32493c078a0f3256aefc0cfaeb2ac91","translation":"Uy rin, ganda. "}
+{"id":"sharedassets0.assets:2952:dialogueText","source_sha256":"8672da5026f2992d9741b9a672385b6de84b73c67d783596e3b7ebf1fbc600ee","translation":"Namula siya sa papuri, pero pilit siyang nagpakitang kalmado."}
+{"id":"sharedassets0.assets:971:dialogueText","source_sha256":"3aa1e3bcd1611ac73a0502240c3ce9a1f6e6519501c628ae9648dd8b2055b3d2","translation":"Handa ka na sa date natin?"}
+{"id":"sharedassets0.assets:971:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Oo"}
+{"id":"sharedassets0.assets:971:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hindi"}
+{"id":"sharedassets0.assets:1220:dialogueText","source_sha256":"8193a5e3ae1dd0a2b4821e4d259695787d6557d17f0f3512215235371c9f5b22","translation":"Hindi pa, may kailangan pa ’kong asikasuhin."}
+{"id":"sharedassets0.assets:6584:dialogueText","source_sha256":"a69869e96175b0b042f46506a96678d9f58a247f755a53c960a5f14d13b4bb58","translation":"Ay... sige. Sabihan mo lang ako kapag handa ka nang umalis."}
+{"id":"sharedassets0.assets:8825:dialogueText","source_sha256":"4c94160b9384c1a9dd39c6271c8f4d3519e07a2600d74023c3f85418168ac730","translation":"Sige. Salamat sa pagpasensiya sa ’kin."}
+{"id":"sharedassets0.assets:10689:dialogueText","source_sha256":"1c30532f84826dc4540f3d7f2643b1849a7a1ada8581bc7d88a743c15a5077f0","translation":"Kahit ano para sa ’yo, sugar."}
+{"id":"sharedassets0.assets:1269:dialogueText","source_sha256":"a58c9c5762b941cd52ae214b03acc27e2b509ad63bf28a7db2906ea56836545d","translation":"<hide=gigi>Mabilis ka niyang hinalikan sa pisngi bago siya bumalik sa loob. "}
+{"id":"sharedassets0.assets:2007:dialogueText","source_sha256":"cf86f53226fb7693142533bcb58da2bead4c8eb396ab0c2ea663bb9ef043c647","translation":"Handang-handa na. "}
+{"id":"sharedassets0.assets:6845:dialogueText","source_sha256":"e50712c375ed726132eefcb23976761d4afd3487a167ec0e889f35dc708c5c3e","translation":"Ayos, ako na ang magmamaneho."}
+{"id":"sharedassets0.assets:3284:dialogueText","source_sha256":"2ce062167361d61cf01c6a04a426be0c92432d0848444260252cbf9c8e7ba787","translation":"<hide=gigi>Umalis kayo ni Gigi. Saglit lang ang biyahe papuntang sinehan."}
+{"id":"sharedassets0.assets:10415:dialogueText","source_sha256":"7f0d236b77002e1ea830e426f54f6be75a8ed71a0678c0fa82efc0cf3bb43fe2","translation":"Pagdating ninyo, dumiretso kayo sa bintana ng takilya para tingnan kung ano’ng palabas at anong oras ang mga iyon."}
+{"id":"sharedassets0.assets:4101:dialogueText","source_sha256":"4264d04c03fefed589fa3b569fbe80634fc9be3d52596e9cfdb55ec766ef9862","translation":"<show=gigi>May gusto ka ba?"}
+{"id":"sharedassets0.assets:9502:dialogueText","source_sha256":"36b37b0d53d118554a520e1247524c9024ed363e02408b179dd3ec45e8d84621","translation":"Hmm... baka puwedeng ’yong nakakapanabik?\n"}
+{"id":"sharedassets0.assets:5182:dialogueText","source_sha256":"581d400bfc9899aa75fd366ae03d98cb295a2c941326b90e2325e38e705a32d0","translation":"Pinag-isipan mo ’yon habang pumapasok para bumili ng tiket. Nagulat kang may tao sa loob at hindi lang kiosk."}
+{"id":"sharedassets0.assets:3825:dialogueText","source_sha256":"7f4297ed19882f794aee44d8dbaf5e8ccea84735b8fa2df5a6d0156e2d5a9290","translation":"Pinag-isipan mo ’yon habang pumapasok.<page>\nNandoon si Betty, naghihintay na mag-asikaso ng kostumer. Mukha siyang pagod."}
+{"id":"sharedassets0.assets:4952:dialogueText","source_sha256":"6e0d68f043646b17790c5fb70a9c1ee957d1195d526e90cdcc8a2b3a81c86376","translation":"<position=right,betty><show=betty><position=left,gigi,1>Maligayang pagdating sa Sinehang Cosmos, kung saan abot-kamay ang mga bituin. Ano’ng maitutulong ko sa inyo?"}
+{"id":"sharedassets0.assets:10253:dialogueText","source_sha256":"bee547f781d9f1782c5f875f3dcacdc1f5d52bb8c17f3ebe0e83608f2b515874","translation":"Hi, Betty! Manonood kami ng sine ni (you)!"}
+{"id":"sharedassets0.assets:8653:dialogueText","source_sha256":"e57879d635f8877ee80d2219f614c3159c4736c07a5247b97ca9d4af4f066db3","translation":"Napansin mong parang sumigla siya nang kaunti nang makita kayong dalawa."}
+{"id":"sharedassets0.assets:9608:dialogueText","source_sha256":"9983181e41c74bba5da8b8195d81bd1ff33d85dbe34a95b203c3e6022238ec9a","translation":"<position=right,betty><show=betty><position=left,gigi,1>Maligayang pagdating sa- Ay!<page>\nUy, kumusta kayo?"}
+{"id":"sharedassets0.assets:8154:dialogueText","source_sha256":"8693cc3a696f184c01e9232aa422e0e036d49d9250c699b43631a1e6d900ace5","translation":"Hi, Betty! Ayos na ayos kami. Ikaw, kumusta?"}
+{"id":"sharedassets0.assets:8230:dialogueText","source_sha256":"746610aacadc882c0a710a040873097046c4a0c01562dade36d3ba6441eaa2bd","translation":"Hm... mas ayos nang kaunti ngayon."}
+{"id":"sharedassets0.assets:8556:dialogueText","source_sha256":"c2879297e051568b54785abf2f60398a8abea5404d350fcfa394b01d63a8aba6","translation":"Napansin mong nakatingin siya sa ’yo na parang nangangarap."}

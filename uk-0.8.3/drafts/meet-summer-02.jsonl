@@ -1,0 +1,23 @@
+{"id": "resources.assets:3222:dialogueText", "source_sha256": "f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a", "translation": "Клас, мені якраз треба було перепочити. <page>\n...То я тебе раніше тут не бачила. Ти недавно в місті? "}
+{"id": "resources.assets:2490:dialogueText", "source_sha256": "ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba", "translation": "Та ні, я тут уже давно, просто недавно почав працювати неподалік. У TGI. "}
+{"id": "resources.assets:3307:dialogueText", "source_sha256": "b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0", "translation": "Це та лабораторія, так? Ви там варите наркоту чи що?"}
+{"id": "resources.assets:3307:choices[0].choiceText", "source_sha256": "3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b", "translation": "Відповісти серйозно"}
+{"id": "resources.assets:3307:choices[1].choiceText", "source_sha256": "2099dd4a8e9f919c0eb782c7fd6340855b29ee0bcb1b7e34b3f97754c703978f", "translation": "Підхопити її тон"}
+{"id": "resources.assets:3307:choices[2].choiceText", "source_sha256": "64fcf5b25b5a7c8abbecde354e6ac3e4d7411196117676f3457c7c53a4508f8c", "translation": "Продовжити її жарт"}
+{"id": "resources.assets:3251:dialogueText", "source_sha256": "721183c06d36b1e877804080edad7384c3b2fddef42aed5f16355d96e7adf6ba", "translation": "Насправді ми працюємо над тим, щоб врятувати населення. Наша мета — гібридизація. "}
+{"id": "resources.assets:2519:dialogueText", "source_sha256": "f610b827edf7d42befcb230885b11f022512033f034a1e7d54fbc0a88c75cb6d", "translation": "О-о. Звучить важливо. І ти там важлива шишка? "}
+{"id": "resources.assets:2584:dialogueText", "source_sha256": "8156126566fd28e889421018ecd605d618dc1d7be3c66fd9c305224954afc3e1", "translation": "Мабуть."}
+{"id": "resources.assets:2621:dialogueText", "source_sha256": "a11b37e1127fd7e81388e6610cf9bba266faf76101bf52049f5ba086fb3ccee0", "translation": "Твоя відповідь явно її знудила. Вона тихенько зітхає від розчарування."}
+{"id": "resources.assets:2564:dialogueText", "source_sha256": "d9cc30ce9a09a00ce167407391037ac112570a2aaae0a0cc583192af1400c2a2", "translation": "За сусіднім столиком хтось кличе офіціантку, і Саммер це помічає."}
+{"id": "resources.assets:2575:dialogueText", "source_sha256": "698d5d72d827dc477720d3e380599d352fbbdfb42486749e3613769b855221c2", "translation": "<hide=summer>Ну от і вся перерва. Дякую за розмову, любий."}
+{"id": "resources.assets:2480:dialogueText", "source_sha256": "f8aa9a7beefd35aa07919066ce1cf9f49cbb892ff71210566fa44edc44b159d8", "translation": "Скоріше створюємо біологічні жахіття, яких тобі й не збагнути. Або сироватки, що врятують населення. Таке теж може бути."}
+{"id": "resources.assets:2479:dialogueText", "source_sha256": "3f438bc793b6ea6e285b054aa44c49c2f95297ed1ec04116bd7d7a50af997e9e", "translation": "Та невже? Я про таке чула. Якийсь проєкт, щоб чисельність не падала, так? "}
+{"id": "resources.assets:3342:dialogueText", "source_sha256": "caafc26682c969746e8a81914dfc46fa2c999b87d2d5661f9bb271ef64bd9ee2", "translation": "Ага, але у вільний час я точно перевтілюватимусь у Франкенштейна. "}
+{"id": "resources.assets:2604:dialogueText", "source_sha256": "cb7d910f16810bb710bec594773b0a5312faa32d0b7b2a0f83fe4e884cb3c903", "translation": "Ха-ха, круто!"}
+{"id": "resources.assets:3258:dialogueText", "source_sha256": "3eede57146cf577a148e5b0b236fd7121dbcd6fdc33ff8f64d428e411bddf8e9", "translation": "Ага, таку синеньку. Небезпека — це я. "}
+{"id": "resources.assets:3297:dialogueText", "source_sha256": "863640b2c6745105663702fdfdc27206b0b0b540bf01d76dfc100fbd6039176b", "translation": "Ха! Ну, пане Гайзенберґу, сподіваюся, ви викупите цей заклад і зробите з нього прикриття. Мені треба звідси валити. "}
+{"id": "resources.assets:3228:dialogueText", "source_sha256": "8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55", "translation": "О, я не проти."}
+{"id": "resources.assets:2462:dialogueText", "source_sha256": "0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd", "translation": "Е-е... що?"}
+{"id": "resources.assets:3200:dialogueText", "source_sha256": "2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c", "translation": "Ти здавався самотнім, от я й подумала скласти тобі компанію."}
+{"id": "resources.assets:3200:choices[0].choiceText", "source_sha256": "da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a", "translation": "Відмовити їй"}
+{"id": "resources.assets:3200:choices[1].choiceText", "source_sha256": "319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c", "translation": "Погодитися на компанію"}

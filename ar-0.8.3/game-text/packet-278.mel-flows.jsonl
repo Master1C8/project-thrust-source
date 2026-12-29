@@ -1,0 +1,25 @@
+{"id":"sharedassets0.assets:1065:dialogueText","source_sha256":"05db734bcd45f079f8a55cbd086b8aa64bec436c78a2aea8acb5dbe67e435d78","translation":"<ov=upset,mel>تقدّم لها الزهور فيتجهّم وجهها على الفور."}
+{"id":"sharedassets0.assets:1555:dialogueText","source_sha256":"c8025a51bdc45ef7f21745d7e0a1969742e1ad9bad0b0352e297cd3e60f18cd0","translation":"<i>*تس*</i> على أيّ حال، سأعود إلى «العمل»."}
+{"id":"sharedassets0.assets:1654:dialogueText","source_sha256":"844ad56ae684063f420cc19228861c83a1f5fb696117a46e8e999dd326828b85","translation":"آسف، أردت فحسب، آه... أن أفعل شيئًا لطيفًا لصديقة. "}
+{"id":"sharedassets0.assets:2300:dialogueText","source_sha256":"4cfdb9bfba74b950cf2823a2fd223ce0447ac685a724184c397a1ae9b52c7a1c","translation":"آه، أمم... حسنًا.<page>\nشكرًا على كلّ حال."}
+{"id":"sharedassets0.assets:2326:dialogueText","source_sha256":"49dc0487d8e30cb77fb7cccf408ca45eef0b9479e5d4527d0897180c04cb2138","translation":"الأمر... *<i>تنهيدة</i>* لا بأس.<page>\n<ov=none><emotion=talking>إذا أردت <i>حقًّا</i> أن تفعل شيئًا لطيفًا لصديقة...<page>\n<ov=hungry>يمكننا دائمًا الذهاب «للغداء»."}
+{"id":"sharedassets0.assets:2326:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"وافق"}
+{"id":"sharedassets0.assets:2326:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"ارفض"}
+{"id":"sharedassets0.assets:3567:dialogueText","source_sha256":"aa8e1710dc66dc63ec8f12cb65f5a8ef6fa095a2c0a7803a01d6381f6adac5c6","translation":"تدير عينيها قليلًا ثم تهدأ بعض الشيء."}
+{"id":"sharedassets0.assets:4003:dialogueText","source_sha256":"ad32e62c20e194ce7ba2dd8de03fe374a3bc8b4e27312b70df9ae08ac6955133","translation":"<i>آها.</i>"}
+{"id":"sharedassets0.assets:4051:dialogueText","source_sha256":"82d58984307ae67223358aa3744b0819502e633c1120dd2b661d93d53119ef0d","translation":"مهلًا، ما سبب هذه العداوة؟"}
+{"id":"sharedassets0.assets:4374:dialogueText","source_sha256":"c7e0c0bc2c1f1e64e6208659564efe127c0a81514368df6f8321f8679cf8fbc0","translation":"آه، أمم... إنها للمكتب، أتفهمين؟ ليشعر الزوّار بترحيب أكبر."}
+{"id":"sharedassets0.assets:4915:dialogueText","source_sha256":"50a758edada59eca19373c39d7f31a12e05623705b035208df777d969e713704","translation":"تلك الحقيرة؟ لا.<page>\nلكن ربّما تعرف بريدجيت أكثر منّي."}
+{"id":"sharedassets0.assets:5045:dialogueText","source_sha256":"04533d5bd22ec7ca104b24a2523c706081bd3bbf918e287f9dcddf01a9a4117b","translation":"<i>أفّ.</i>"}
+{"id":"sharedassets0.assets:5385:dialogueText","source_sha256":"2fbf754e24bc95af409f7ac534bbd0fb64595fcd7285fef57045b995e6dceb39","translation":"آسفة، أنا فقط، آه... الزهور لا تعجبني <i>إطلاقًا</i>."}
+{"id":"sharedassets0.assets:5385:choices[0].choiceText","source_sha256":"9fa6a38d3c3bfae6388593d1f843c2586b10bbf907fc029403d07c9a9917f6c3","translation":"أبدِ استياءك"}
+{"id":"sharedassets0.assets:5385:choices[1].choiceText","source_sha256":"86d46933d5fa6df04fe38bdedad79ecb5439c64dbd2a9c8a8559d4c8acc0f508","translation":"غيّر مسار الحديث"}
+{"id":"sharedassets0.assets:5385:choices[2].choiceText","source_sha256":"580086020e822977d73f8fa53ff9a515020d4ac8ee4142a4411a8796652e153c","translation":"اعتذر"}
+{"id":"sharedassets0.assets:6347:dialogueText","source_sha256":"6bafe9fa89a3ecc336a1b3a89c82d1c669418c53227a7c79dfa757d7a57c34c5","translation":"تنتزع ميل الزهور وتدسّها بلا مبالاة في مزهريّة قريبة، فتتساقط بعض البتلات."}
+{"id":"sharedassets0.assets:6968:dialogueText","source_sha256":"e933b879f73a92b2acde6fb2e410623d1b0853f9c6fa2731f73f3b3130f4be35","translation":"هل رأيتِ إيما في الأرجاء؟"}
+{"id":"sharedassets0.assets:8507:dialogueText","source_sha256":"792e83552deba8704848e116d1ac939b587b59c4ff8110a19ff9c14906098898","translation":"لا جديد، لكنني أحضرت لكِ هديّة."}
+{"id":"sharedassets0.assets:9217:dialogueText","source_sha256":"591c1576adc063cae276bd9121895fef92dbf2de885e8297d8c73256d50b7bb9","translation":"تبدأ بتجاهلك. يبدو أنها <i>حقًّا</i> لا تحبّ الزهور."}
+{"id":"sharedassets0.assets:9277:dialogueText","source_sha256":"9cbcf5a04b0a961f130ab0805e07354a122411fb43865ad160bbdc11219ca180","translation":"آه، آخر مرّة رأيتها كانت يوم قبضوا عليك.<page>\nكانت تتصرّف بسخافة وهي خارجة، وحاولت أن أسألها عمّا جرى، فقالت لي «ابتعدي عن طريقي، <i>يا ساقطة!</i>»<page>\nفلتذهب إلى الجحيم، تلك الحقيرة."}
+{"id":"sharedassets0.assets:10125:dialogueText","source_sha256":"b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748","translation":"هاه؟"}
+{"id":"sharedassets0.assets:10164:dialogueText","source_sha256":"5b18ab1abb1ac1347c527545f2207ab38028bd13a1676f3d6ff88b8856baaa47","translation":"تبًّا، سأحاول ألّا أفعل لكِ شيئًا لطيفًا من الآن فصاعدًا."}
+{"id":"sharedassets0.assets:10269:dialogueText","source_sha256":"14dbbf30bcd406274c7c29c08a48ef6e8b1bb47d9ee5d4c717b026ff123a1f18","translation":"لا مشكلة."}

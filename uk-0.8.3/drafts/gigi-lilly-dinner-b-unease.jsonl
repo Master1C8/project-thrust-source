@@ -1,0 +1,13 @@
+{"id": "sharedassets0.assets:4851:dialogueText", "source_sha256": "f96313288ff2b76cf68611f56e3b513feb8000e3847943ade78e018e946e3e82", "translation": "Та ні, усе гаразд.<page>\nЇї, мабуть, добули гуманно?"}
+{"id": "sharedassets0.assets:8057:dialogueText", "source_sha256": "856adc6dca1d5146224d9a83d4baf8bbd5b91455cccdac308a4e19727b38e420", "translation": "Е-е... це... <i>законно?</i>"}
+{"id": "sharedassets0.assets:8362:dialogueText", "source_sha256": "ff52acbb4e3b79b6a72bea828024990a0fa2114f938cbfdf48c4e078dbd075b9", "translation": "Авжеж! <page>\nТут є центр регулювання чисельності диких тварин, і коли треба зменшити популяцію, вони-<autoadvance>"}
+{"id": "sharedassets0.assets:7797:dialogueText", "source_sha256": "c4b905b8b088b283d95c0895ad23025bbd34f20d9ac2050b8dad2d60d08f41ba", "translation": "<ov=annoyed><music=none><i>Я НЕ голодна.</i>"}
+{"id": "sharedassets0.assets:9071:dialogueText", "source_sha256": "e3762f5da860dbab05f2a08cadf6155ae43bace47a162a79edb84f394f9c465d", "translation": "Ліллі рушає до своєї кімнати."}
+{"id": "sharedassets0.assets:1852:dialogueText", "source_sha256": "048f297e331a60752b098c03a7c696c992e7504f3b0107ae4bd0171559d65cdb", "translation": "Ліллі! Не грубіянь! Він наш гість. Треба зважати на його потреби й на потреби його виду!"}
+{"id": "sharedassets0.assets:1562:dialogueText", "source_sha256": "7bc7ab7943b3376d75e0f94d8b06fa93f4d77345acdc283a825d29ab8fedbaf6", "translation": "Я цього не їстиму. Ти знаєш, як я до цього ставлюся."}
+{"id": "sharedassets0.assets:9198:dialogueText", "source_sha256": "dbf5a58262db2a0de13814aff36716a651bd15a3762d9445a503787cde72ca2c", "translation": "Ліллі... ну не треба так..."}
+{"id": "sharedassets0.assets:10789:dialogueText", "source_sha256": "520a12363d56e30c4c3f1bb0fb33091cb1706a0448d39af56b13a98daebb1832", "translation": "Байдуже. Я йду. "}
+{"id": "sharedassets0.assets:2155:dialogueText", "source_sha256": "37351ce85f27e1695087956579fe9af9e707d4143b3ad7aacab3d092b4f07448", "translation": "<hide=lilly>Ліллі сердито йде геть."}
+{"id": "sharedassets0.assets:6647:dialogueText", "source_sha256": "7b6fe3d6ecba8c96c66c330c4f723bda632d8949736672045131246eceac3251", "translation": "<position=center,1><music=latenightradio><emotion=talking>Ох, (you)...<page>\n... Я все зіпсувала, так?<page>\nЯ лише хотіла, щоб моя донька гарно повечеряла з милим хлопцем, а тепер...<page>\nМені так шкода.\n"}
+{"id": "sharedassets0.assets:6647:choices[0].choiceText", "source_sha256": "040d4645676f60263590e3ab16aee921bdcda42e1e49816792f1d3ecaf693d0e", "translation": "Заспокоїти"}
+{"id": "sharedassets0.assets:6647:choices[1].choiceText", "source_sha256": "fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3", "translation": "Піти"}

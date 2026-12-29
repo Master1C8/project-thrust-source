@@ -1,0 +1,26 @@
+{"id":"sharedassets0.assets:9653:dialogueText","source_sha256":"ef0a7c7808a5fe06cbc8c1fbe50ec75a06881336a0ffc576fc759eea091cc710","translation":"Sorry, sweetheart, wala siya ngayon.<page>\nBaka nasa klase o namimili. Hindi ko na talaga maalala kung alin sa dalawa nitong mga araw na ’to."}
+{"id":"sharedassets0.assets:8291:dialogueText","source_sha256":"6805b3363a99009bb5a66c37f46b5ec542a32439fc9faf8293954ec47dbe5042","translation":"May iba ka pa bang kailangan, sweetie?"}
+{"id":"sharedassets0.assets:8291:choices[0].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hindi"}
+{"id":"sharedassets0.assets:8291:choices[1].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Oo"}
+{"id":"sharedassets0.assets:9316:dialogueText","source_sha256":"412ff67fee5ead8251224da5b0dd9c2b4c44ed50911650d87570795c5c0e27f8","translation":"Wala muna. Salamat pa rin."}
+{"id":"sharedassets0.assets:7384:dialogueText","source_sha256":"51a6da5513563180381f77a822bef9ed32eefdbb0096b27144bfcde9b4c1ea2a","translation":"Sige kung gano’n, daan ka lang kung may kailangan ka."}
+{"id":"sharedassets0.assets:1148:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"Oh?"}
+{"id":"sharedassets0.assets:2009:dialogueText","source_sha256":"8299a691427636988798d9041dab7262634b8af38a7599afe5d8b418419cd53d","translation":"Oh, oo, nandito siya!<page>\nSandali, sugar, tatawagin ko."}
+{"id":"sharedassets0.assets:9903:dialogueText","source_sha256":"decffdad4975cf3adad93cd4f25ef9f6e24b3536210b1e16059f5dbe67957073","translation":"<hide=gigi>Pumasok si Gigi para hanapin si Lilly.<page>\n<show=lilly><emotion=annoyed,lilly>Lumapit si Lilly sa pinto. Mukhang naiirita siya dahil naistorbo pa siya."}
+{"id":"sharedassets0.assets:1716:dialogueText","source_sha256":"9fe9759a0b86809d3f0286bb1e865d3fb69282b0b372372ddccff3af6e1db318","translation":"Uy, Gigi, kumusta ang lahat?"}
+{"id":"sharedassets0.assets:3106:dialogueText","source_sha256":"5969197f7920ced5d646760e4d1fb7a366e0de959b74034397d880921af9af24","translation":"Mukhang medyo stressed siya. "}
+{"id":"sharedassets0.assets:998:dialogueText","source_sha256":"4e82bcc030f3f7cfec15a5d1a97c14dd2f3307f19b85d5add709214b24c4344c","translation":"Oh, ayun, nagloko ’yong lintik na gripo pagkakaalis mo no’ng gabing ’yon.<page>\nMarunong ka bang gumamit ng mga kasangkapan?<page>\nMukhang kailangan ko ng tutulong mag-ayos ng mga tubo ko."}
+{"id":"sharedassets0.assets:998:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Oo"}
+{"id":"sharedassets0.assets:998:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hindi"}
+{"id":"sharedassets0.assets:10377:dialogueText","source_sha256":"52f3235f96d3d58943950dfa9ba98ba1580aded50c67675968644e8420b8bf59","translation":"Heh, ah... oo, marunong naman ako.<page>\nPuwede kong... ayusin ang mga tubo mo."}
+{"id":"sharedassets0.assets:9315:dialogueText","source_sha256":"9e6611c13173004873bd5bc4842030c07998d38a451733ffa63fd292c30eec50","translation":"Ay, hulog ka ng langit!<page>\nPuwede ka bang tumulong ngayon?"}
+{"id":"sharedassets0.assets:9315:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Oo"}
+{"id":"sharedassets0.assets:9315:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hindi"}
+{"id":"sharedassets0.assets:4001:dialogueText","source_sha256":"65e2ad49da3c000400f4f34de918eca20db0ac1e204596b8e81550cf5ee8cc03","translation":"Oo naman, sige, ayusin na natin!"}
+{"id":"sharedassets0.assets:2709:dialogueText","source_sha256":"940c6802eecf8a860d53b1137ad33562d7ab95c61880b76a91767bdf9aeb4278","translation":"Pasok na, pogi!"}
+{"id":"sharedassets0.assets:1847:dialogueText","source_sha256":"37ec887f158791742fb93017ec6f22d615d1b38cf2bcc0956cd92def11094f2e","translation":"Hmm, parang may kailangan pa pala akong unahing asikasuhin."}
+{"id":"sharedassets0.assets:6608:dialogueText","source_sha256":"95dcbf980df83db46f8355e9ce88270ed1bd68c562f8c2fdaa86b7f6e4a29a9f","translation":"Sayang! O, sige, pogi.<page>\nHabang naghihintay..."}
+{"id":"sharedassets0.assets:10228:dialogueText","source_sha256":"8ac5b980bafb7a6d403338d0c31e7188877a70130c0c66b9135c057f4418e068","translation":"Ehhh... hindi, sorry. Hindi ako gaanong marunong niyan.<page>\nPero tatandaan ko ’yan."}
+{"id":"sharedassets0.assets:2867:dialogueText","source_sha256":"faafaf490dfe3c71d8119cc82ecf54c4d7d5afe4e814c0dfc9abca4c44d959ad","translation":"O, sige, hun.<page>\nBukod do’n..."}
+{"id":"sharedassets0.assets:8460:dialogueText","source_sha256":"796c6548ea90dc355b67829354ca38825a0fe79df15fbdab5425cb0d98ff43f3","translation":"May oras na yata ’kong tumulong sa problema mo sa gripo. Bakante ka ba ngayon?"}
+{"id":"sharedassets0.assets:6797:dialogueText","source_sha256":"95a796e19d586f13ae9c41aff1abb4fa9f2e0a253aad14ba84a7dec37014e234","translation":"Oo naman!"}

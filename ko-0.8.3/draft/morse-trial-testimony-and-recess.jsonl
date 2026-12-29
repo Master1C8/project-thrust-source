@@ -1,0 +1,66 @@
+{"id":"sharedassets0.assets:8861:dialogueText","source_sha256":"ed2c4297702fd0df34a17df4d86549adbc1deaf6be0fd315813fc5ab5dc0919f","translation":"<position=center,carla><show=carla>저기요, 거기 앉아도 돼요?"}
+{"id":"sharedassets0.assets:4784:dialogueText","source_sha256":"8e5e2f6c406e67f5a7549b3f1fb0440bae5e33cf9f3c84b1c1860feca6bc7985","translation":"오, 좀 멋진데요.<page>\n저기, 혹시…<autoadvance>"}
+{"id":"sharedassets0.assets:6669:dialogueText","source_sha256":"7a7a1f5edf773934141957cf2c04df6441bf9dc308118cd0bf35bc28bf67e618","translation":"모두 기립하십시오!"}
+{"id":"sharedassets0.assets:2707:dialogueText","source_sha256":"b61c908f617f9b74cd5eba334a93672b24a7920b904669c728d49d814887068b","translation":"<hide=carla>법정이 조용해진다. 판사가 입장해 재판장석으로 가는 동안 당신을 포함해 모두가 일어선다."}
+{"id":"sharedassets0.assets:9124:dialogueText","source_sha256":"c75bca6c5157d7d7251d58750cfe5ec65f674a5cf6208fa5ecbe1a4fa41fb307","translation":"<position=right,jasmine><show=jasmine>커먼웰스 측 재스민 헤일 검사입니다, 재판장님."}
+{"id":"sharedassets0.assets:8600:dialogueText","source_sha256":"48ba41270ac2356f590e31958a9fc70f3e8da99294736a5bb98facd20d0e8747","translation":"<hide=jasmine><position=left,yates><show=yates>변호인 빅터 예이츠입니다, 재판장님. 대니얼스 씨는 출석했습니다. 재판부의 허가를 받고 제 옆에 앉은 칼라 대니얼스 씨는 사건 기록 검토를 보조합니다."}
+{"id":"sharedassets0.assets:7494:dialogueText","source_sha256":"b7caf7e32a4b36f48f411c9f46419f0ddb2cd9cd13d3defc9233288f1c579221","translation":"<hide=yates>확인했습니다… 대니얼스 씨는 재판부나 배심원에게 발언할 수 없습니다. 이해하셨습니까?"}
+{"id":"sharedassets0.assets:5032:dialogueText","source_sha256":"6bf542e936e7d3e655ae2bb2d8fcaba32a9617429542794145265412bd990b30","translation":"<position=left,carla><show=carla>예, 재판장님."}
+{"id":"sharedassets0.assets:1486:dialogueText","source_sha256":"4a7971fe3d2d6b06cc5cb5fc23474824f87a1a359689c519d2a6d159fe4f2df1","translation":"<hide=Carla>좋습니다.<page>\n배심원단을 들여보내십시오."}
+{"id":"sharedassets0.assets:1070:dialogueText","source_sha256":"ec7b3c9529d786cc3eb027597413bc532cfeb8483042369b6ae7e2852d265296","translation":"법정 한쪽의 문으로 여러 사람이 들어와 자리에 앉는다.<page>\n젊은 사람과 나이 든 사람이 두루 섞여 있다. 대략 3분의 1은 인간이다."}
+{"id":"sharedassets0.assets:9262:dialogueText","source_sha256":"20c533f9fcd044da3448d060eb0e30d9d4608ca5c9fa1b72782bada55caa9ad6","translation":"<hide=jasmine><show=lewis>예이츠 변호인?"}
+{"id":"sharedassets0.assets:982:dialogueText","source_sha256":"7abfdd91d875d001597193f90bd6b9c2015d0ea2c1490f88bc3b740828c133d6","translation":"<hide=yates><show=lewis>헤일 검사, 증인을 부르십시오."}
+{"id":"sharedassets0.assets:6174:dialogueText","source_sha256":"9937694c191370b9101a6f7f2bafeb897fcded340f9449d9559d088d1b1b7bd6","translation":"<hide=lewis><position=right,jasmine><show=jasmine>커먼웰스 측은 마틴 모스 씨를 증인으로 부르겠습니다…"}
+{"id":"sharedassets0.assets:11006:dialogueText","source_sha256":"d4974f969b21fd9353a2ede36e51d3264bbd6a49dea331bbcbc0d77cb55e5469","translation":"<position=left,martin><show=martin>마틴이 증인석에 올라 선서하고 나자 헤일 검사가 질문을 시작한다. 당신에게 먼저 들려준 것과 거의 같은 식으로 사건의 경위를 설명하게 한다.<page>\n배심원들은 마틴의 슬픔에 공감하는 듯하다. 좌석 몇 곳에서 오스카 쪽으로 노려보는 눈길이 느껴진다.\n"}
+{"id":"sharedassets0.assets:1067:dialogueText","source_sha256":"8ffff186624dbb12e6ca1aa0fd9de2abfdaa6592d13dd743fdfd2f33705ef967","translation":"반대신문하십시오, 예이츠 변호인."}
+{"id":"sharedassets0.assets:9297:choices[0].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"손자국"}
+{"id":"sharedassets0.assets:9297:choices[1].choiceText","source_sha256":"9e203d8bb467d12cabd0edb91568b54d0eba11f9d569fb7b3aea2237c4f5b339","translation":"찢어진 가방"}
+{"id":"sharedassets0.assets:9297:choices[2].choiceText","source_sha256":"5d515e62518c970755aa8752c5895b69123aa6196fea48f9823ad9dd75dd47eb","translation":"커터칼"}
+{"id":"sharedassets0.assets:5629:dialogueText","source_sha256":"0a2c6c209e31a7193098f877c15db670a13766934302a8ae630c0d1cd7e78717","translation":"네, 제 겁니다. 그게 왜요? "}
+{"id":"sharedassets0.assets:5629:choices[0].choiceText","source_sha256":"9e203d8bb467d12cabd0edb91568b54d0eba11f9d569fb7b3aea2237c4f5b339","translation":"찢어진 가방"}
+{"id":"sharedassets0.assets:5629:choices[1].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"손자국"}
+{"id":"sharedassets0.assets:10242:dialogueText","source_sha256":"cdb9e9ec9fdad516b747d06e64e3df6dd024cbb71706251fc2abfac40baffec9","translation":"대니얼스 씨의 공구 가방은 찢어져 있었습니다… 정확히는… <i>칼로 잘려</i> 있었죠. 뭘로 그랬는지 아십니까?"}
+{"id":"sharedassets0.assets:4343:dialogueText","source_sha256":"9124330ca6990ebfbbbf8a82c87cf128eb7e471014030f2009771d83040f8786","translation":"<exp=nervous>당신 손자국이, 어… 거기서 발견됐습니다."}
+{"id":"sharedassets0.assets:9992:dialogueText","source_sha256":"7e7b3c4a75a457ef1e822d4d98df54f5776105c25536ae34bde679e7f40aebda","translation":"<ov=none,martin>이의 있습니다. 사건과 관련이 있습니까?"}
+{"id":"sharedassets0.assets:7740:dialogueText","source_sha256":"170e881b52e72d24566e6c7f33f545982a6103569a26240350729a908e2ef6bd","translation":"이의를 받아들입니다. 예이츠 변호인… 쟁점에서 벗어나지 마십시오."}
+{"id":"sharedassets0.assets:3852:dialogueText","source_sha256":"b526afadc4460f71f4760a1ed12fbfac7ce6277d8d48e584848c234d6f2db1e5","translation":"<hide=jasmine><position=right,Yates><show=Yates>모스 씨…"}
+{"id":"sharedassets0.assets:9189:dialogueText","source_sha256":"2868314d62faabb3dd581e4ee96b55551bcccbbd560b233c2783f474142d2c31","translation":"대니얼스 씨의 공구 가방이 찢어져 있었습니다… 혹시 왜 그랬는지… 아십니까?"}
+{"id":"sharedassets0.assets:8931:dialogueText","source_sha256":"e3f7e26fbadec0122bf19db43de5e59fa34de3c8b353ff6ca1896e73c54eba9b","translation":"마틴이 그를 험악하게 쳐다본다."}
+{"id":"sharedassets0.assets:10223:dialogueText","source_sha256":"2d5e8b40a728cdea272c2e372deb61ef6cc2f7e0a747bdf45a68acf8939969cd","translation":"아니요…"}
+{"id":"sharedassets0.assets:5238:dialogueText","source_sha256":"ea29d1565c4001f32a21cd1d30558e89a5bb9e7a331d61dcf98129cb351b1abe","translation":"<hide=yates><show=lewis>수고하셨습니다, 예이츠 변호인.<page>\n증인 신문을 계속하기 전에 잠시 휴정하겠습니다. 헤일 검사는 재개할 때 증인을 준비해 주십시오."}
+{"id":"sharedassets0.assets:1899:dialogueText","source_sha256":"7dba5003e3ffb21d5ba607d2e33e039ef05028bdbf4f7cc49dfd886767b3944e","translation":"<hide=lewis>루이스 판사가 의사봉을 두드린다. 모두 예를 갖춘 뒤 잠시 쉬러 자리에서 일어난다."}
+{"id":"sharedassets0.assets:1899:choices[0].choiceText","source_sha256":"975d23d9d2a5d0456911ccb2b595abf5f376a59a397f47035a5809b9488e4eef","translation":"화장실 가기"}
+{"id":"sharedassets0.assets:1899:choices[1].choiceText","source_sha256":"0292d3af0e0ab628edfe8315867b0b621da94f93d248f9565acd6301f467ce3f","translation":"자리에 남기"}
+{"id":"sharedassets0.assets:10494:dialogueText","source_sha256":"678f62f40e288ea9a311f98e2dc182f028ce2b83df221f8990b1589719e92226","translation":"화장실로 향한다."}
+{"id":"sharedassets0.assets:2736:dialogueText","source_sha256":"aeb15b78fcf64590974217cca62737dccbed7d06e478de0e313dd35de383f7f3","translation":"잠시 뒤 사람들이 법정으로 돌아온다. 거의 곧바로 심리가 재개된다."}
+{"id":"sharedassets0.assets:3903:dialogueText","source_sha256":"7de5c8c08cb8b4303db33023c52ae5309af710ff405df31ce7e65853ab9fc85a","translation":"잠시 돌아다니다 붐비지 않는 남녀 공용 화장실을 찾는다.<page>\n칸이 하나뿐이라 다행히 혼자 쓸 수 있을 것 같다.<page>\n칸으로 들어가려는데 안에서 여자의 낮은 신음 소리가 들린다."}
+{"id":"sharedassets0.assets:3903:choices[0].choiceText","source_sha256":"a1ee129ed7e315e3d741db3d0ba06b955412b74e3a2f2b6e1975bb610d78802b","translation":"소리 내어 부르기"}
+{"id":"sharedassets0.assets:3903:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"나가기"}
+{"id":"sharedassets0.assets:4762:dialogueText","source_sha256":"0e821790110c099e4bde43224090a7e47c6702661b84ce00692c6c4a982db824","translation":"어, <i>저기요?</i>"}
+{"id":"sharedassets0.assets:10329:dialogueText","source_sha256":"64363ea7f70ef98047073d9059622bc3149cccf044b1083929119816df6496b3","translation":"안에 있는 사람이 누구든 방해하지 않고 다른 화장실을 찾기로 한다.\n"}
+{"id":"sharedassets0.assets:9083:dialogueText","source_sha256":"7a09ea2e8e51974c50200833cc3398e364c7a071b570d9bd9d25fdeee7a0ed70","translation":"<position=center,jasmine><i>씨발!</i>"}
+{"id":"sharedassets0.assets:6290:dialogueText","source_sha256":"8af19e5958d969ccdb222403fa2f63692a11092133d34f3abfb330b8dfa63bf8","translation":"<show=jasmine>우당탕하는 소리가 들리고 재스민이 칸 밖으로 나온다."}
+{"id":"sharedassets0.assets:10695:dialogueText","source_sha256":"99c678a618685ac0a98ccd0891c30aa34909ddc1af125e4a9593da929949504d","translation":"<ov=smug>그, 그러니까 상대편을 <i>음흉하게 훔쳐보러</i> 오셨군요?"}
+{"id":"sharedassets0.assets:9774:dialogueText","source_sha256":"b97d000d6ffd0e72983958d9e6645cc9b8d89a1138f9a93a2ae54feb08edab6d","translation":"…아무도 없는 줄 알았어요. 문도 안 잠겨 있었고요."}
+{"id":"sharedassets0.assets:5480:dialogueText","source_sha256":"15d22f4096d86ea71502f9ebf4f9118164747996d8ee013fbba59680bfc6a82a","translation":"잘난 체하던 표정이 흔들린다. 완전히 허를 찔렸다는 게 느껴진다."}
+{"id":"sharedassets0.assets:8546:dialogueText","source_sha256":"085fa4d297905efba11c23b95963f6fe96564f64898d6469da6835b878656cb3","translation":"<ov=none><exp=talking><i>*크흠*</i>…네, 뭐…"}
+{"id":"sharedassets0.assets:6770:dialogueText","source_sha256":"9d2f697ea3fb0f80ee80f5469008315e8a3060572ac02ccc96d825eeede32582","translation":"혹시… 자위하고 계셨어요?"}
+{"id":"sharedassets0.assets:6551:dialogueText","source_sha256":"378a645fe9233a1a0f8388dd9d8c454a2a329d1fc14ce71bb9307d79fb9c679b","translation":"<ov=annoyed><i>쯧</i>… 그렇게 티가 났어요?"}
+{"id":"sharedassets0.assets:3975:dialogueText","source_sha256":"b5f2372213c177bd35230df896dce56a8fa6a9cfdec40d6d369c94e3fb110467","translation":"음, 그렇게까지는 아닌데, 소리도 낯이 익고, 어… <i>냄새</i>도요."}
+{"id":"sharedassets0.assets:7876:dialogueText","source_sha256":"8229cf56c8b6c78d83ef47f2befbb6477cfea037e2e336823ebfc780a5a8559c","translation":"으… 그렇군요…<page>\n<ov=shocked>아!<page>\n<ov=none><exp=talking>좋은 생각이 났어요!"}
+{"id":"sharedassets0.assets:5765:dialogueText","source_sha256":"92edb3ce9c6fa04c52538e8cefbc363305edcd8c5a379078bfb6de2ec1820422","translation":"네?"}
+{"id":"sharedassets0.assets:6643:dialogueText","source_sha256":"80e00a66f7d29a55de455b76760de0aa7e91dda737dc59dbcdffaeb7c5e5e724","translation":"제가 조금… <i>도움을 받을 수 </i>있을까요?<page>\n한 번 가야 재판에 집중할 수 있거든요. 손을 좀 빌려주실 수 있을 것 같아서요… 아니, 혀라도요."}
+{"id":"sharedassets0.assets:5267:dialogueText","source_sha256":"b6262f5e7637fe015e2fae4a0de6ec6739203a5cf7e04ca8377c8c607144cab0","translation":"어… 저한테는 너무 일방적인데요.<page>\n윤리에도 어긋나고요. 제가 변호인 측인 건 아시<i>죠?</i>"}
+{"id":"sharedassets0.assets:4366:dialogueText","source_sha256":"98457b2e0a239e2476395e21128096a1e2253158135910ded1088caded0cb406","translation":"맞아요, 그렇죠!<page>\n이렇게 해요. 당신 얼굴 위에 앉게 해 주면 대니얼스 씨한테 좀 봐줄게요."}
+{"id":"sharedassets0.assets:4366:choices[0].choiceText","source_sha256":"1066ad272125714b4edb59433859ead4279daddd56304daf20e02b2eaadc65ff","translation":"조건을 더 요구하기"}
+{"id":"sharedassets0.assets:4366:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"동의하기"}
+{"id":"sharedassets0.assets:4366:choices[2].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"거절하기"}
+{"id":"sharedassets0.assets:6950:dialogueText","source_sha256":"9aa496a5aea5b52c21e6c4a88f756914c699265bdcb68b42ff527064ef209126","translation":"안 돼요. 공소를 취하하면 해 줄게요."}
+{"id":"sharedassets0.assets:9720:dialogueText","source_sha256":"ce8fd230c8e09c8f58ca7bc84cfaede0ad2455a05b69702c5cc12f71304a1365","translation":"음… 좋아요."}
+{"id":"sharedassets0.assets:4736:dialogueText","source_sha256":"658033a7e710c2dc2dc7820ad09969dbf1e51d8b3848a0278ba92e4fcf91f823","translation":"아뇨, 이딴 짓 안 해요. 갈게요."}
+{"id":"sharedassets0.assets:4502:dialogueText","source_sha256":"0fd29c7abb14a21d367ed52b7126199af704ad84ffde9b8007ba08f9c6f4416b","translation":"이봐요, 젊은 양반. 재판에 집중하려고 필요한 일인 거예요.<page>\n제가 사건을 포기할 거면 굳이 이럴 이유가 없죠… 뭐, 잘생긴 얼굴에 올라탈 수 있다는 걸 빼면요."}
+{"id":"sharedassets0.assets:1176:dialogueText","source_sha256":"4a8395adedc0e891deb6c9e2a7ea2a1aa37013402590aad5d8e5076a065b93b8","translation":"재스민이 비뚜름하게 미소 짓고, 손은 다리 사이로 내려간다."}
+{"id":"sharedassets0.assets:9104:dialogueText","source_sha256":"deea1b189bc29bfbca895e679fc64b8384ec8e18e7d657bfd57aaefa92b6d7fd","translation":"그래서, 어때요?"}
+{"id":"sharedassets0.assets:9104:choices[0].choiceText","source_sha256":"9cf97915e720bf0a4ba614d63884c7012e8ec32ee784e47dce9ed7015978826d","translation":"혀로 해 주기"}
+{"id":"sharedassets0.assets:9104:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"나가기"}
+{"id":"sharedassets0.assets:9157:dialogueText","source_sha256":"5d7d28ff268b1f12cee009dd8b2c23ee9648c14da8e8df1ae4e52dcd37d3e56b","translation":"<emotion=shocked>저기요, 잠깐…"}

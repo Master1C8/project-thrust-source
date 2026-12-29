@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	คู่ที่เหลือ: 
+ui	gene.required-stability	Required Stability: 	ความเสถียรขั้นต่ำ: 
+ui	gene.sequence-stability	Sequence Stability: 	ความเสถียรของลำดับยีน: 
+ui	gene.bypassed	Bypassed	ข้ามขั้นตอนแล้ว
+ui	gene.bypassed	Success?	สำเร็จหรือไม่?
+ui	gene.success	Success!	สำเร็จ!
+ui	gene.failed	Failed	ล้มเหลว
+ui	name.too-long	Name too long!	ชื่อยาวเกินไป!
+ui	contact.height	{0} cm / {1}' {2}"	{0} ซม. / {1} ฟุต {2} นิ้ว
+ui	contact.weight	{0} kg / {1} lbs	{0} กก. / {1} ปอนด์
+ui	save.new	New Save	ช่องบันทึกใหม่
+ui	save.overwrite-prefix	Overwrite Save:\n	บันทึกทับ:\n
+ui	save.load-prefix	Load Save:\n	โหลดข้อมูลบันทึก:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\nความคืบหน้าที่ยังไม่ได้บันทึกจะหายไป.
+ui	save.notice-saved-prefix	Saved to 	บันทึกลงใน 
+ui	save.notice-loaded-prefix	Loaded from 	โหลดจาก 
+ui	gallery.page	Page {0} of {1}	หน้า {0} จาก {1}
+ui	gallery.unlocked	{0} of {1} Unlocked	ปลดล็อกแล้ว {0} จาก {1}
+ui	gallery.unlocks-version	Unlocks in v	ปลดล็อกใน v
+ui	cardio.target	Target: {0}	เป้าหมาย: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	ก้าว/นาที: {0}
+ui	log.you	You	คุณ
+ui	clock.am	AM	ก่อนเที่ยง
+ui	clock.pm	PM	หลังเที่ยง
+ui	clock.day-prefix	Day {0}, 	วันที่ {0}, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	คำเตือน: แพ็กภาษานี้จัดทำสำหรับเวอร์ชัน 
+ui	language.version-warning-current	.\nCurrent version is 	.\nเวอร์ชันปัจจุบันคือ 
+ui	language.version-warning-end	. Some text may not be translated.	. ข้อความบางส่วนอาจยังไม่ได้แปล.

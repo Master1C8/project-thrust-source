@@ -1,0 +1,36 @@
+{"id":"sharedassets0.assets:9842:dialogueText","source_sha256":"f1b9dc772057bb8b6b4d84e3b12367573753e4ab588f71ac7abf8ed4535aa7c0","translation":"Kapıyı çalıyorsun ama açan olmuyor."}
+{"id":"sharedassets0.assets:6560:dialogueText","source_sha256":"824cd35e246aa0887ec3e7e69ac6992e14bdfd8df703c9f233f1401df196324e","translation":"Lilly sabahları burada olacağını söylemişti."}
+{"id":"sharedassets0.assets:9651:dialogueText","source_sha256":"aa0debd6889c942d9a9d4a77607f6b1f7f0036677cb66a6ef22619035c115dfa","translation":"Kapıyı çalıyorsun."}
+{"id":"sharedassets0.assets:1643:dialogueText","source_sha256":"c2e6c362192c4c4eb156cb19ac690fead6a788d4c008c0a88e8d61885e44cfaa","translation":"Birkaç saniye sonra elinde kamera olan bir adam gelip kapıyı açıyor."}
+{"id":"sharedassets0.assets:8136:dialogueText","source_sha256":"8967370c255518b66b35bcc4b8b88072cf46ff2114ec1f681b15ab782bd07ade","translation":"<position=center,harvey><show=harvey>Birkaç saniye sonra Harvey kapıyı açıyor."}
+{"id":"sharedassets0.assets:5276:dialogueText","source_sha256":"a78368cb218513ba9866ebd68fb7bd532f717d8492b5a52c1916c88157181be2","translation":"<position=center,harvey><show=harvey>Şey, merhaba?"}
+{"id":"sharedassets0.assets:1784:dialogueText","source_sha256":"1ff54f5e6b28ebc40fd1e1f6bdd80b067861354c0dc40aa5d945aac0294f5c35","translation":"Selam, şey... Lilly burada mı?"}
+{"id":"sharedassets0.assets:6475:dialogueText","source_sha256":"ceff917fb7ca4d7db491e9c615d38934667eb656b5685219f510451968c552f3","translation":"...kim soruyor?"}
+{"id":"sharedassets0.assets:1685:dialogueText","source_sha256":"e3dae50e1d5d76f3b20422374a46577b5d8f17fdb8f93814fa03b90195949cfc","translation":"Harvey, dallamalığı bırak da içeri al şunu!"}
+{"id":"sharedassets0.assets:8153:dialogueText","source_sha256":"81f26e053c1b123a1f4ba4d1bf7005ad9df1e13fac0cd2e018ee5da5c1b86562","translation":"Hey, bu hıyarın kim olduğunu nereden bileyim lan?"}
+{"id":"sharedassets0.assets:3905:dialogueText","source_sha256":"0052572c1a4b475e39ff90806c236d47e76880b0cea47e185dbbc38c22c0d0c8","translation":"Elini sıkmak için uzatıyorsun. Elini süzüp suratını ekşitiyor."}
+{"id":"sharedassets0.assets:3771:dialogueText","source_sha256":"7e92c6325be2ebb083c1854797fd141e670f1dfa0597e96af025c43ab8c67c70","translation":"Ben (you), Lilly'nin şey... arkadaşıyım.<page>\nÇekime ee... <i>yardım</i> etmem için uğramamı istedi?"}
+{"id":"sharedassets0.assets:10750:dialogueText","source_sha256":"54011494bf6c2c8db31741b986bf001414f8fe469aab2a9d91db6321d0c4f81b","translation":"Bakışları elinle yüzün arasında gidip geliyor.<page>\nSana ne kadar gıcık olduğu her hâlinden belli."}
+{"id":"sharedassets0.assets:6239:dialogueText","source_sha256":"bb7ad5f4b3cab7833cc2e4fd9764c02fc6f66a0a3370d31481ccb83edc3293b9","translation":"<b><i>Harvey!!</i></b>"}
+{"id":"sharedassets0.assets:5818:dialogueText","source_sha256":"5191f55df0515f22410105a037a51cd78e82031eaa46a64edeb63870cda8aba4","translation":"Hay sıçayım, tamam!<page>\nGir içeri, çıkar o lanet ayakkabıları da. Burası kiralık!"}
+{"id":"sharedassets0.assets:9386:dialogueText","source_sha256":"244abd86b6c556407c2da7163ad67fc816c8c962c8a71a87315043385d925c1e","translation":"<hide=harvey>Ayakkabılarını çıkarmaya dikkat edip içeri giriyorsun. Harvey köşeyi dönüp gözden kayboluyor."}
+{"id":"sharedassets0.assets:6878:dialogueText","source_sha256":"4f358d85465fac57d40dc2cd763930a73c025ab514f9678c965ffd2328305c97","translation":"Ah, <i>sen.</i><page>\nGel içeri."}
+{"id":"sharedassets0.assets:6376:dialogueText","source_sha256":"09d3dfec70b90341914400f99aec5137108d643694fcae82dafd039cf04406e1","translation":"Onun peşinden köşeyi dönünce Lilly'yi göz alıcı bir elbiseyle poz verirken buluyorsun.<page>\nBir an öylece bakakalıyorsun.<page>\nFotoğraf makinesinin art arda patlayan flaşları seni kendine getiriyor."}
+{"id":"sharedassets0.assets:6772:dialogueText","source_sha256":"e537dd69d2dd2469ef0be11f12e6831a27db93a4b97bdd2af45478a456c631d0","translation":"Selam, (you), işe koyulmaya hazır mısın?"}
+{"id":"sharedassets0.assets:6772:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Evet"}
+{"id":"sharedassets0.assets:6772:choices[1].choiceText","source_sha256":"d61c9d27f5845ec10aa5ea7d0a07f913f4d6e568f553d0873bc6a80c3ceb7084","translation":"Aslında..."}
+{"id":"sharedassets0.assets:5474:dialogueText","source_sha256":"6f6dc9d52bc60325db338baec388b4d3827b4a4edd0178cf306047597e5989e1","translation":"Kesinlikle."}
+{"id":"sharedassets0.assets:3741:dialogueText","source_sha256":"e26cc46e658579ae73df0644e7453d883cff741f8e21f4676fa4e850127c863c","translation":"Aslında... şey, yetişmem gereken bir işi unuttum.<page>\nBaşka bir zaman yapabilir miyiz?"}
+{"id":"sharedassets0.assets:4093:dialogueText","source_sha256":"954f587521bab76aead784b3f16a711b8ae26181771242ae0d072621f211b3c2","translation":"Cık, belliydi zaten."}
+{"id":"sharedassets0.assets:4288:dialogueText","source_sha256":"abdbac83e1f4e8f6f90eafbf2d711f374171b9ebc26f53cefff6c0ef71f10f87","translation":"Kes sesini, Harvey. <i>Kasten vaktimi harcamıyor</i> sonuçta.<page>\n<i>Değil mi???</i>"}
+{"id":"sharedassets0.assets:5075:dialogueText","source_sha256":"62079665cdc4cb7ab97f235f51664e4347b051f8459cbb231021f0097ff7337b","translation":"Son kısmı tehdit eder gibi söylüyor."}
+{"id":"sharedassets0.assets:6211:dialogueText","source_sha256":"702190b3a52126501bed842194437f182d1baf900ca86194de33a044b2ebd767","translation":"Hayır, yemin ederim. Aklımdan tamamen çıkmış önemli bir işe yetişmem gerek sadece."}
+{"id":"sharedassets0.assets:2185:dialogueText","source_sha256":"b9344d94f2b7ad16e17fd8135d3c671f9583f9a773b3f13d1cb1f50a2083b785","translation":"Tabii, neyse. Sonra görüşürüz."}
+{"id":"sharedassets0.assets:2180:dialogueText","source_sha256":"94f12bd62d2eb8ee9fb4d0f81984d6ab91bced3272ab8eae24b19c056a56ba74","translation":"<hide=lilly><hide=harvey>Ayakkabılarını tekrar giyip dışarı çıkıyorsun."}
+{"id":"sharedassets0.assets:9659:dialogueText","source_sha256":"ab914e1c17456c47b52f439946526f6c714ec8822e20b0b8c88528507441d2b7","translation":"Harika!<page>\nGidip üstümü değiştireyim."}
+{"id":"sharedassets0.assets:4870:dialogueText","source_sha256":"2ffa7ae4671ffd8831d29acdc73c9b27a25d1cdd3a323b5b34a6c0390d634381","translation":"Lilly odadan çıkıyor, Harvey ekipmanları yerinden oynatmaya başlıyor. "}
+{"id":"sharedassets0.assets:8189:dialogueText","source_sha256":"b22e3ef489fde2f367547953a4486397ec80a15bf8e9385ebfb954f2c7adefdd","translation":"<show=Harvey>Ee, evlat, bu işi profesyonel olarak mı yapıyorsun yoksa sokaktan geçen bir hödük müsün?"}
+{"id":"sharedassets0.assets:8189:choices[0].choiceText","source_sha256":"b2a3aa602762a782e47a4f8e93bb5ae1b8819d1b92b7e6ceb3ef46a3c7077eb0","translation":"Cevap Ver"}
+{"id":"sharedassets0.assets:8189:choices[1].choiceText","source_sha256":"c81add179f50aa1e2c8c098098dd82c8d99f99cb3d9f2305a913b9c46463162b","translation":"Tersle"}
+{"id":"sharedassets0.assets:5438:dialogueText","source_sha256":"dcdb2fb79f1980399193bd156050898f03ad60d09b3d0ecc5f3e64ccd9a76c16","translation":"Profesyonel değilim, hödük de değilim.<page>\nLilly'yi bir süredir tanıyorum.<page>\nYetmez mi?"}
+{"id":"sharedassets0.assets:4879:dialogueText","source_sha256":"632261f1fce8043bc04906430a13b2f1357b03d5bab496b52adef9404fdb77a2","translation":"Ah, siktir git, Harvey."}

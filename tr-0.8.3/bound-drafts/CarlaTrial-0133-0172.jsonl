@@ -1,0 +1,36 @@
+{"id":"sharedassets0.assets:9567:dialogueText","source_sha256":"b54e73ce968dd507a901ceee030f7c63810e60024929a37eaef3f93d918160e8","translation":"Ah, evet,<i> tam orası!</i>"}
+{"id":"sharedassets0.assets:4090:dialogueText","source_sha256":"c310adbd3cb89830065fcb37a19248f1b09ca2a354147de41de76dc453ea126f","translation":"Dudaklarınla dilin bir ritim tuttururken onun titreyip kasılmaya başladığını hissediyorsun."}
+{"id":"sharedassets0.assets:2154:dialogueText","source_sha256":"0e0566f4699bc0fcdcefac5aafce620f1c802f5e539b43331291e06dfa802986","translation":"Evet evet, <i>siktir</i>, evet!<page>\nNghhhh...<i>!</i>"}
+{"id":"sharedassets0.assets:4646:dialogueText","source_sha256":"56e637f5f23053cdf6dee01e22b5c30b169986efd160fc614ca5f06f27cb1c50","translation":"Tam yeniden yumulacakken elini başına koyup seni geri itiyor."}
+{"id":"sharedassets0.assets:10141:dialogueText","source_sha256":"a68415e205d41068adea61ed102605d6536c18a53c2dc39e073438537def876a","translation":"<music=none,5>Ah- ne oluyor be?"}
+{"id":"sharedassets0.assets:7457:dialogueText","source_sha256":"62056bdc229949efc83334ae959d0015c664f01780eb175980149f070a262140","translation":"<i>*Oh be*!</i><page>\nHım? Bu kadar. İşim bitti."}
+{"id":"sharedassets0.assets:2531:dialogueText","source_sha256":"5336453c45c7ff6e73556fc9b56a720e1d3fb4633b5f936a93b46a89d2d80b99","translation":"Ne? <i>Bu</i> kadar çabuk mu?"}
+{"id":"sharedassets0.assets:8630:dialogueText","source_sha256":"c35e9f390c23d1baefd9992ea24a230c031a8fae1b703f5b7e74ae2b1a6a8bfb","translation":"Tabii ya!<page>\nAra bitmeden kendi kendime boşalmayı planlıyordum. Yüzüne oturunca daha çabuk boşalabileceğimi düşünmedin mi?"}
+{"id":"sharedassets0.assets:1305:dialogueText","source_sha256":"5394463e0559d06183e4f55f23cb9cf19f03e33c3c535d278da35f8d2cb36428","translation":"Hım... herhâlde.<page>\nEe, işin bittiyse çabucak çıkar mısın, tuvaleti kullanacağım."}
+{"id":"sharedassets0.assets:2005:dialogueText","source_sha256":"b1f89f27ba5bc35f0ae59ad6ca2e7f2e23540379f0ba16147dd2a7d13282f5cb","translation":"Tabii, tabii. Hepsi senin.<page>\nCiao!"}
+{"id":"sharedassets0.assets:10897:dialogueText","source_sha256":"1f3eee5c177dde0c34108133a4049da1f81509d14846f3de5af6615ab9d10525","translation":"<hide=jasmine>Seke seke tuvaletten çıkıyor. Onun yaptığı hataya düşmemek için ardından kapıyı kilitliyorsun."}
+{"id":"sharedassets0.assets:8157:dialogueText","source_sha256":"87472daca4cee51bcb5293efbbd3fe5508c5895cc5090848b5859f8e0cff9e1f","translation":"... Umarım bu davada <i>gerçekten</i> bir işe yarar..."}
+{"id":"sharedassets0.assets:5472:dialogueText","source_sha256":"368e52d5b53f1c2416ecf0df7c54fe9ad7bae2aa4455758f865a68c94fea53c4","translation":"Tuvalette işini bitirip duruşma salonuna dönüyorsun."}
+{"id":"sharedassets0.assets:2678:dialogueText","source_sha256":"957b607db18efe9f35a0d960f557be1868fd3d9d4f06cd6695d31190e0f6a942","translation":"Bulundu mu? Şey... ee, yani-<page>\nAa- Aa evet!<page>\nDaniels'la konuşmaya çıktığımda bağırarak dikkatini çekemedim. Şey... kamyonun yanına vurmam gerekti.<page>\nO zaman bana baktı."}
+{"id":"sharedassets0.assets:9696:dialogueText","source_sha256":"f609214bd8dd39cf72fe806e78c89c1e07bbcc107fdae9305a238bb579a8ae13","translation":"Ben nereden bileyim yahu?"}
+{"id":"sharedassets0.assets:6671:dialogueText","source_sha256":"d36cabfda02a2364403b038907569abcf7476772533e6bc2a283ebac3d992828","translation":"Soruya doğrudan cevap verin, Morse Bey."}
+{"id":"sharedassets0.assets:10798:dialogueText","source_sha256":"67e71208473fb79a654f88f13efc6fb26cb95c6f28acc04b9bade7a035450ddd","translation":"Hayır, şey, Sayın Hâkim. Neden yırtıldığını bilmiyorum."}
+{"id":"sharedassets0.assets:10798:choices[0].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"El İzleri"}
+{"id":"sharedassets0.assets:10798:choices[1].choiceText","source_sha256":"5d515e62518c970755aa8752c5895b69123aa6196fea48f9823ad9dd75dd47eb","translation":"Maket Bıçağı"}
+{"id":"sharedassets0.assets:5520:dialogueText","source_sha256":"b6d79e47f9a03dbe96f42391cc4144c436d733a9f28582150584aaf8375a4cc5","translation":"İzleriniz sepetli kamyonda bulundu!"}
+{"id":"sharedassets0.assets:7036:dialogueText","source_sha256":"96e86133343abcdc3f6c31d0626b38294fe43c4e922872cb55f3fc250b97c726","translation":"Evet, ne olmuş?"}
+{"id":"sharedassets0.assets:7190:dialogueText","source_sha256":"176911cd0b95b660eefdeb3f38e0a61d0c863de93d33097b888a8ba3c1353fa4","translation":"Yates'in artık daha çok jüriye hitap ettiğini fark ediyorsun. Sonra tekrar Morse'a dönüyor."}
+{"id":"sharedassets0.assets:9174:dialogueText","source_sha256":"5196eb3d2aa90b261dbef184a09e8ac3eb99337c90b760a8571516fd55987612","translation":"Maket bıçağınızı en son nerede gördüğünüzü hatırlıyor musunuz, Morse Bey?"}
+{"id":"sharedassets0.assets:10879:dialogueText","source_sha256":"d58a7b73013ccb9f0c01b99c5ec48097890d456da5181b4036e9fff9d0ff9bf8","translation":"Morse homurdanıp hatırlamıyormuş gibi yapıyor."}
+{"id":"sharedassets0.assets:10886:dialogueText","source_sha256":"48798c91687fc366a9866d84137d203cb9c8b7f0bfec4666823dc1e613d80563","translation":"Tam hatırlamıyorum..."}
+{"id":"sharedassets0.assets:10886:choices[0].choiceText","source_sha256":"e795c7b57ce53db8002bd6a5f4846c1eb26eb3a181dfe28ccde995e5dd479fd5","translation":"Doğrudan sor"}
+{"id":"sharedassets0.assets:10886:choices[1].choiceText","source_sha256":"1a7b2266eddb757bafd29bf42b483baa56ba1e7684f7fc1c1b6122b6c319da57","translation":"İzleri sor"}
+{"id":"sharedassets0.assets:2735:dialogueText","source_sha256":"c71364a2eeda3bdfd000c9d42f60a4c5e2a97479b96be04cf5ea7ca09cb91d60","translation":"Evet... şey...<page>\nHım..."}
+{"id":"sharedassets0.assets:6246:dialogueText","source_sha256":"43182f421b42cd55b5fe0e051c59fa4a2b0b46eccf6470108255a3370a28cf5b","translation":"Martin Bey.<page>\nAlet çantasını siz mi kestiniz?"}
+{"id":"sharedassets0.assets:3588:dialogueText","source_sha256":"8daa1248b9299999b6ed1c66e25393d3adea9e55dd388c0e23683de494da8056","translation":"<ov=shocked>Ne, ben... hayır!<page>\nOraya uzanamazdım bile!"}
+{"id":"sharedassets0.assets:6483:dialogueText","source_sha256":"97dbce51991c8fae866e1a198f7ff0d1af58d383d66a4a39f28d26ba5e25ae1e","translation":"Demek alet çantasının nerede olduğunu biliyordunuz?"}
+{"id":"sharedassets0.assets:8482:dialogueText","source_sha256":"92d52a45f50b1f67e3aca3b96931759152450783aa3dcf59b7f02960106b5bc7","translation":"Ta-... tabii, uzaktan r-rahatça görülüyor."}
+{"id":"sharedassets0.assets:8482:choices[0].choiceText","source_sha256":"bd1ec2c3dba93b1fc2eb50bc698a2be32eb51e74747c3800aec904e3412911cd","translation":"Mesafenin üstünde dur"}
+{"id":"sharedassets0.assets:8482:choices[1].choiceText","source_sha256":"f0bc5a90a5f33317eefa85c16cb2666313b49b37cef87405f5a11abacf0fd777","translation":"Parmak izleri!"}
+{"id":"sharedassets0.assets:4622:dialogueText","source_sha256":"dcce0f80a1fb9352eaab02f870694b3308fe3de7349f1f01e0d3410c76bef31d","translation":"O konuda... ben gözlük kullanıyorum, siz de kullanıyorsunuz, Morse Bey... gözlük numaranızı söyleyebilir misiniz?"}
+{"id":"sharedassets0.assets:6785:dialogueText","source_sha256":"7e7b3c4a75a457ef1e822d4d98df54f5776105c25536ae34bde679e7f40aebda","translation":"<ov=none,martin>İtiraz ediyorum. Konuyla ilgisi nedir?"}

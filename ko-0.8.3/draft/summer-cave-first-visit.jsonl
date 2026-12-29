@@ -1,0 +1,50 @@
+{"id":"resources.assets:3238:dialogueText","source_sha256":"74b67a07fc6e723035b81bf711576f68a1ad9b5f007c064563d501d06c8b3de7","translation":"서머는 동굴 벽에 등을 기대고 한껏 느긋하게 앉아 있다."}
+{"id":"resources.assets:3334:dialogueText","source_sha256":"285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe","translation":"그래서…"}
+{"id":"resources.assets:2551:dialogueText","source_sha256":"36654c5b5f5725000162a03828d965e81c5f7a2ab069a3ad25194946d0eaac55","translation":"서머 옆에 자리를 잡자 다 안다는 듯 미소를 짓는다."}
+{"id":"resources.assets:3236:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"응?"}
+{"id":"resources.assets:2594:dialogueText","source_sha256":"045b06ff9751eb50a5aff19f1d867ec1835c931d83a1cef8dfeec62e09e306c0","translation":"아냐, 그냥, 어… 시간을 어떻게 보낼까 생각하고 있었어…"}
+{"id":"resources.assets:2568:dialogueText","source_sha256":"bc90cf5f1ccce7b305854f69ef976e9dde55052137910b8c21cfd2b4a3f89c70","translation":"<music=none,2>아, 뭐, 떡 쳐도 되지.<page>\n그거 꽤 재밌잖아."}
+{"id":"resources.assets:2513:dialogueText","source_sha256":"1c1cea0e45b53b92f46f5d7b92f7f91275988f4b5164a71424fb38bb404ac177","translation":"아, 맞다, 그러면 되…<autoadvance><page>\n잠깐, <i>뭐라고???</i>"}
+{"id":"resources.assets:3248:dialogueText","source_sha256":"f95276c3cae01c3567ae39710e652f215cc4f2acef5b427fc6a064f7050639f9","translation":"<music=marchofthespoons>하하, 진정해, 친구. 그냥 섹스잖아.<page>\n게다가 넌 처음 만났을 때부터 날 훑어봤잖아."}
+{"id":"resources.assets:3259:dialogueText","source_sha256":"e5d86de8dd292704ee81abbd58b67c915e95d35ad976c483462ccb13ff8cf894","translation":"아, 어… 응, 조금 그랬지. 미안."}
+{"id":"resources.assets:2661:dialogueText","source_sha256":"18f2216bfef19b8850d090629c8a783d4b33d0a2455e3cb120e1e94c0cca222b","translation":"괜찮아, 친구.<page>\n나도 널 훑어봤거든."}
+{"id":"resources.assets:2517:dialogueText","source_sha256":"e5c3b1c4897c96a7124587da8050720f8e5f1949452fbe0c77b8e1923de56d9b","translation":"그랬어??"}
+{"id":"resources.assets:2681:dialogueText","source_sha256":"efe4bf51458626085711f5d1141e270d76cca26ddecc8214122cb068cdb22de9","translation":"당연하지!<page>\n이봐, 친구, 눈치 못 챘어?"}
+{"id":"resources.assets:2681:choices[0].choiceText","source_sha256":"1f954b0ba63a37c3950dad8bcd23b29576587c9b79dba6e9969e664a37ec9964","translation":"몰랐어 (눈이 안 보여서)"}
+{"id":"resources.assets:2681:choices[1].choiceText","source_sha256":"17ea9c987cd2eac22d2379e9f2f955337fd9f226c3f2d8539c4e7ea19c35dc51","translation":"몰랐어"}
+{"id":"resources.assets:2681:choices[2].choiceText","source_sha256":"57c7680bab28ca7c7d5cdd963f3fcb15fd9faac285e6ae5930951b0b5dbdbbe1","translation":"알고 있었어"}
+{"id":"resources.assets:2488:dialogueText","source_sha256":"c1bc2e1a3e6a3c3b06a6992063c35b000d2295515da00be4a37bc73343df3038","translation":"아니, 당연히 몰랐지! 넌 눈을 늘 가리고 다니는데 내가 어떻게 알아??<page>\n좀 불공평해. 난 네 마음을 제대로 읽을 수가 없어. 그러니까… 네가 느긋한 건 <i>알지만</i>, 화가 났는지, 슬픈지, 기쁜지… 뭐 그런 건 모르겠어.<page>\n나더러 어떻게 하라는 거야?"}
+{"id":"resources.assets:3198:dialogueText","source_sha256":"9c95cfce948d8df95b142272af789ddd926e67a8883c45037568fe257fc7823e","translation":"아니, 미안한데 몰랐어.<page>\n그냥 알아차리지 못했나 봐."}
+{"id":"resources.assets:3326:dialogueText","source_sha256":"99f4ad3451c2d2c97094a10e1c2012d8ecd870c718633f0edb49c2b14ce1e8bb","translation":"아, 그래, 완전 알고 있었지.<page>\n그러니까, 날 보고 안 훑어보기는 어렵잖아, 응?"}
+{"id":"resources.assets:3210:dialogueText","source_sha256":"9416149b09dd5f34d1e14255d18a2df2aa9e1a7e45e001901a2eaa8979008f2d","translation":"젠장, 친구… 그렇게까지 신경 쓰여?"}
+{"id":"resources.assets:2608:dialogueText","source_sha256":"d46470d56dda6684deb732ad530a1add48210ae44d0e3fb13d61265ff4fbf803","translation":"응, 조금."}
+{"id":"resources.assets:2591:dialogueText","source_sha256":"c5244a144dab456de6af19e0798d980eef8ef442a54746e4c853f996298811aa","translation":"미안, 나는 그냥, 어…<page>\n개인적인 일이라서, 알지?<page>\n언젠가 좀 더 말해 줄 수는 있을 텐데… 지금은 아냐.<page>\n그리고 도움이 된다면 눈도 덜 가리도록 해 볼게."}
+{"id":"resources.assets:3232:dialogueText","source_sha256":"a5174c1397374780a0bcbf9419052fecdea838fda3864b8bd6488ca2f1b8ad0b","translation":"고마워. 정말로."}
+{"id":"resources.assets:2550:dialogueText","source_sha256":"285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe","translation":"그래서…"}
+{"id":"resources.assets:2482:dialogueText","source_sha256":"3c7a31f8f994ed72384c95433777029baf9a2be58c0c50468229e5d139a8b2bc","translation":"<music=none,2>떡 칠래, 말래?"}
+{"id":"resources.assets:2482:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"응"}
+{"id":"resources.assets:2482:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니"}
+{"id":"resources.assets:2656:dialogueText","source_sha256":"10a98dbbdc22a69368cefa346112027817ec9e4046383bb2422bedae6b6ea4a5","translation":"존나 좋지, 하자."}
+{"id":"resources.assets:2455:dialogueText","source_sha256":"0e80e9c2da477f393d73f1104bdf4fe087efda138e47e70340189aba431096b7","translation":"음… 별로 마음이 편하지 않아.<page>\n외진 곳에 갇혀 있기도 하고… 영 아닌 것 같아서. 알겠지?"}
+{"id":"resources.assets:3346:dialogueText","source_sha256":"58f7c2571f46a88215b669f057d8d28c70303e98d9e12ab62149def3d3f53af7","translation":"아, 그래. 네가 괜찮은 대로 해, 친구.<page>\n대신 지루해도 나한테 불평하지나 마."}
+{"id":"resources.assets:3244:dialogueText","source_sha256":"7255b03735ab98cbdf9331b0d1b5f062902c6e1fe6e0202d487180e3649df0e5","translation":"아, 그럼 좀 더 눈치가 빨라야겠는데, 친구."}
+{"id":"resources.assets:3172:dialogueText","source_sha256":"e814a592fa8c399617e771e7dd2965b87fd28c230c12a79def6ac3a68b486217","translation":"흥, 그렇게 우쭐해서 고개 들지 말고…<page>\n아래쪽 고개라면 들어도 좋지만, 무슨 말인지 알지? 헤헤!"}
+{"id":"resources.assets:3306:dialogueText","source_sha256":"a56080846a56706e1099c7ba03fcd29d0cc347f660dc40e0bfa481ae26e8b736","translation":"<i>끝내주네에.</i>"}
+{"id":"resources.assets:3264:dialogueText","source_sha256":"8ae3baf5ca430a88e5e302dcecd939c03f0c430f73b0c3bff03f4f769c1d5791","translation":"<music=ultralounge>서머가 상의를 벗자 눌려 있던 가슴이 풀려 가슴팍 위로 쏟아진다. 짙은 색 젖꼭지가 흥분으로 벌써 단단해지고 있다."}
+{"id":"resources.assets:3284:dialogueText","source_sha256":"6d07dd4be582d46647765f4453b6362e7c6c32bd746ca23121cbc3ad0cbe1768","translation":"제대로 한 판 하고 싶어서 근질근질했어.<page>\n자, 꺼내 봐."}
+{"id":"resources.assets:2529:dialogueText","source_sha256":"2a97a1f75b42b35f7974e458e47da70d0734b1df3be30e9a57d0cc01e6ae313a","translation":"수영복 바지를 벗자 흥분으로 커진 성기가 서머 앞에 툭 튀어나온다.<page>\n당연히 서머의 눈은 볼 수 없으니 반응을 읽기는 어렵지만, 몸짓만으로도 충분히 알 수 있다."}
+{"id":"resources.assets:2610:dialogueText","source_sha256":"230dab02c436c4eafb0dad72e6cee3ab9d2560d040648b4f0f4fe009b4e4bbaf","translation":"바짝 다가와 당신을 붙든다. 한 손으로 성기 기둥을 잡아 천천히 쓸어 내리고, 다른 손으로 고환 밑부분을 감싸 쥐고 손가락으로 움직인다."}
+{"id":"resources.assets:3289:dialogueText","source_sha256":"e875daa6c0211bf587209adb1e4a6c944773fa8376337c677e18cb40747691b3","translation":"이야, 너 여기 탄두를 숨겨 놨구나, 친구.<page>\n이걸로 누구 다치게 한 적은 없고?"}
+{"id":"resources.assets:3289:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"있어"}
+{"id":"resources.assets:3289:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"없어"}
+{"id":"resources.assets:2497:dialogueText","source_sha256":"3770a74cb969c3de023a382e0cd42ef6ee51f2ac684550bd87bf0804324d94bb","translation":"전에 사귀던 사람 중에 어떤 자세는 감당 못 하는 사람이 몇 있었어…"}
+{"id":"resources.assets:2678:dialogueText","source_sha256":"1352a837affd2e7ed4d4c47b8a0cd2ec4c66576fb493519a709f2089a2f2fbc4","translation":"지금까지 불평은 없었어."}
+{"id":"resources.assets:3350:dialogueText","source_sha256":"9a36359ea0a857d577b60798602a76a0530784fb36fc735eb478ec86bf79c587","translation":"헤, 그래, 그럴 것 같네."}
+{"id":"resources.assets:2603:dialogueText","source_sha256":"1236f44ef26f8a4e2b5f5851becf747f140d5585e7aaf9bf271dbb1e407e5956","translation":"서머가 한층 가까이 붙어 당신 성기를 가슴으로 감싼다. 부드러운 살결이 벨벳처럼 피부에 닿는다.<page>\n혀를 내밀고 가슴 사이에 침을 흘려 둘 다 움직이기 좋게 만든다. 손을 움직이기 시작하자 젖가슴이 성기를 오르내린다."}
+{"id":"resources.assets:3237:dialogueText","source_sha256":"e50cedcc4fbda74d4a8b197a09ea7105fe013ea4850b3c02c4237c0500e65c85","translation":"<i>으음…</i>"}
+{"id":"resources.assets:2543:dialogueText","source_sha256":"a759cb1f8207d518ccfce53e15bbda575a58bf36f62628d9b5899c46650990f7","translation":"가슴으로 성기를 문지르며 작은 신음이 새어 나온다. 놀랍게도 당신만큼이나 즐기는 게 분명하다.<page>\n가슴이 닿는 느낌이 너무 좋아 벌써 몸에 힘이 들어간다. 이제 막 시작했으니 어떻게든 참아 보려 한다."}
+{"id":"resources.assets:2670:dialogueText","source_sha256":"d476223e28b39f3e2e7120d0a90a05d5d043595c2f3e609d91d7c560096899e6","translation":"기분 좋지, 응?<page>\n아직 터지면 안 돼, 친구. 우리 시간 많으니까."}
+{"id":"resources.assets:2493:dialogueText","source_sha256":"c559ea64af9875c2cd3c8a0f48852023e730086d833b2e19b4a74776d58520d9","translation":"서머가 한동안 가슴으로 해 준다. 좀 더 편하게 자세를 바꾸고 가끔 성기에 침을 더 흘려 매끄럽게 움직인다.<page>\n작은 신음 사이사이 헐떡임과 기분 좋은 콧소리가 섞이기 시작한다.<page>\n서머가 제대로 달아오른 게 보인다.<page>\n몸이 굳고 움찔거린다. 당장이라도 터질 것 같다.<page>\n서머가 멈추고 아슬아슬하게 제때 놓아 준 뒤 물러난다."}
+{"id":"resources.assets:2467:dialogueText","source_sha256":"83ed7c192dc1c086cbf461b2268d7636271b78bdaa0c41b94f4b5378c378fda9","translation":"어어, 나만 그냥 두면 안 되지!<page>\n배 속 깊숙이 느끼고 싶어."}
+{"id":"resources.assets:3282:dialogueText","source_sha256":"bc159e6f53bfb2d53fc7d10adbc4d79c87f4b59caa2c331875aeec4cf1e31f9d","translation":"서머가 수영복 하의를 벗고 옆으로 눕는다. 다리 하나를 들어 아래를 그대로 드러낸다.<page>\n그곳 살결이 짙은 빛이다. 예상하지 못했지만 기분 좋은 놀라움이다.<page>\n그보다 더 두드러지는 건 젖은 음부의 향기가 공기를 채운다는 것이다. 막힌 공간에 있어서인지 그 향 자체가 강렬해서인지, 정신이 아찔해진다."}
+{"id":"resources.assets:2600:dialogueText","source_sha256":"9dd12f6598d3cc54453f80854828e4e0c00482182d397ba1ef7a13f0035b7ffd","translation":"괜찮아, 친구?"}

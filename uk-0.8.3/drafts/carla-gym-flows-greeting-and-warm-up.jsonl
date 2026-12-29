@@ -1,0 +1,23 @@
+{"id": "sharedassets0.assets:10217:dialogueText", "source_sha256": "2fe9e5273f965989fdb250699e780c1c48eef4df5f1045d6afa02e1def53ea0a", "translation": "Привіт, Карло."}
+{"id": "sharedassets0.assets:5317:dialogueText", "source_sha256": "e83c4208dfe453c2ebb78aac659b5b51e2fa4e18198707a6bab7cc78d9fb1176", "translation": "О, (you), привіт!<page>"}
+{"id": "sharedassets0.assets:4430:dialogueText", "source_sha256": "2416896796e9f7fd10d884d8f6180a498078f4bb3255701e8205ff99606798de", "translation": "Не думала, що побачу тебе тут."}
+{"id": "sharedassets0.assets:8276:dialogueText", "source_sha256": "2be2da908daa8df3bd718f4d90cc141aa74d33a31b95306634ce34da3691f13c", "translation": "Ти на терапію?"}
+{"id": "sharedassets0.assets:8276:choices[0].choiceText", "source_sha256": "d1b5c0fe0c0ba1c335864b2275d817016a31c803e8e3a01e62fe8389bf704b85", "translation": "На терапію"}
+{"id": "sharedassets0.assets:8276:choices[1].choiceText", "source_sha256": "97f1d02fceff3c54d7ca8a77fbebee175c0ee6297870e43ce3d16b0afa2fb498", "translation": "До неї"}
+{"id": "sharedassets0.assets:8276:choices[2].choiceText", "source_sha256": "02ad2aa4b4157783870f4dc2d7f6a55420a98530eaab1fc9af9dfd4b8f0e948a", "translation": "Уже йду"}
+{"id": "sharedassets0.assets:5262:dialogueText", "source_sha256": "ea54c25d138f2d1902f61261bfba0f64a8efaa9f318c3cd1e5b8b36b0eccba64", "translation": "Так, хочу знову бути здоровим!"}
+{"id": "sharedassets0.assets:8657:dialogueText", "source_sha256": "fe8ab2aff9402647bc75ffbb8ff5facc7c7b506fd69b0ca1cae04227230e1171", "translation": "Клас!<page>\nХочеш позайматися разом? Певно, хоч якісь вправи в нас збігаються."}
+{"id": "sharedassets0.assets:8657:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:8657:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:3459:dialogueText", "source_sha256": "f1e5a998caa23b8eee70d1de55ddebb049ceab705b333461a9cf2df3f3f7ccb2", "translation": "Авжеж, ходімо попітніємо!"}
+{"id": "sharedassets0.assets:7416:dialogueText", "source_sha256": "b2804349472361ca7f3de1d572589ba6672971d14041f5c4a7ca2f5fa56aa5af", "translation": "Ще б пак!"}
+{"id": "sharedassets0.assets:6694:dialogueText", "source_sha256": "a65f1a130f18bd2c1a1ce347488263c4ca160ed13b7c967ebef3fdd82e869858", "translation": "<hide=Carla>Ви розминаєтесь і водночас розмовляєте."}
+{"id": "sharedassets0.assets:1986:dialogueText", "source_sha256": "8c4da217cb5ef38f6bdf8380ccf5e0c3d0311d344d9f94e5ed1c710024b55531", "translation": "Ти не можеш відвести від неї очей, поки вона розтягується. Її бездоганну фігуру видно в усій красі.<page>\nВона помічає твій погляд, але нічого не каже й далі розмовляє, лише ледь усміхаючись."}
+{"id": "sharedassets0.assets:2400:dialogueText", "source_sha256": "6cf0a6b11a7b0ecb0b7fc3c40fd679773ebf00e1d602042c2fd9dae4591e0676", "translation": "Подобається те, що бачиш?"}
+{"id": "sharedassets0.assets:2400:choices[0].choiceText", "source_sha256": "7f19669b9f45fd76bb3ef98e2547325492ce8293ec3e80a214d4cce4afa760e8", "translation": "Зізнатися"}
+{"id": "sharedassets0.assets:2400:choices[1].choiceText", "source_sha256": "05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753", "translation": "Заперечити"}
+{"id": "sharedassets0.assets:6159:dialogueText", "source_sha256": "eaeda40a4b05869226a7c5e00269fbcb69e9953210d4628e8afc8fd5f56bd24b", "translation": "Так, подобається. "}
+{"id": "sharedassets0.assets:3362:dialogueText", "source_sha256": "6ea003f962a981edca0873f9613e906a0aa5b0b84f58cba457f424c022d147c9", "translation": "Вона усміхається ширше, розводить ноги трохи далі й проводить рукою по внутрішньому боці стегна.<page>\nЗа мить вона знову розтягується як завжди, але від її погляду твоє серце калатає."}
+{"id": "sharedassets0.assets:5290:dialogueText", "source_sha256": "980c4624b9807aa371c48563b95edad5e10fae9d2bc308d9b5e50c1bc4124168", "translation": "Я просто, е-е... намагаюся тримати тіло так само, як ти."}
+{"id": "sharedassets0.assets:1936:dialogueText", "source_sha256": "b03b907fde0074d66a74e7f489dc5e9b2c101b3c698e4f37a609cd3f8c8d606b", "translation": "Вона тихенько хихоче й далі розтягується як завжди."}
+{"id": "sharedassets0.assets:3633:dialogueText", "source_sha256": "e83c4208dfe453c2ebb78aac659b5b51e2fa4e18198707a6bab7cc78d9fb1176", "translation": "О, (you), привіт!<page>"}

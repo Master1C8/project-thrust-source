@@ -1,0 +1,47 @@
+{"id":"sharedassets0.assets:1233:dialogueText","source_sha256":"5a77023723b0bff41330fdf40f9140dd6a5ef961445622cb045e0e17ab881ceb","translation":"Вот, теперь должно помочь.<page>\nОсталось всё закрутить обратно."}
+{"id":"sharedassets0.assets:1815:dialogueText","source_sha256":"1414bc97f31b67f50fa353e3e3cc1978b3d3e0cd977d4ed6e2e6be2f069018a1","translation":"<hide=gigi>Она оставляет тебя разбираться с краном."}
+{"id":"sharedassets0.assets:1848:dialogueText","source_sha256":"f1eecf0d24ea76bf734668a65ecb4ad3de9a1f1cd5b12573bfde57e54a44864f","translation":"В перчатках неудобно подцепить край ленты на мотке.<page>\nНадо сперва их снять."}
+{"id":"sharedassets0.assets:1903:dialogueText","source_sha256":"354528c0598061b1bf70ae3b0f08ac47034b1e2e774bc8f09eb00353c7504d9c","translation":"Какой инструмент возьмёшь?"}
+{"id":"sharedassets0.assets:1946:dialogueText","source_sha256":"739599ab23049e5acf7369b268202f99364e6e3cf5e46361a8320ee3a2ce10ac","translation":"Ты берёшь разводной ключ."}
+{"id":"sharedassets0.assets:2119:dialogueText","source_sha256":"4e5a31dab5b027b3e034dbef87c30cd7cf86a5fee797ac431f95b5f349c6aa33","translation":"Чёрт, похоже, придётся стукнуть… <page>\nМожет, есть ещё какой-нибудь инструмент, чтобы сдвинуть её с места?"}
+{"id":"sharedassets0.assets:2212:dialogueText","source_sha256":"8fa4121a091ba4a690f626181c77619d65b7a8f94167039f4f0d355bacb1c4c2","translation":"Похоже, надо сначала снять головку крана, а потом уже наматывать ленту."}
+{"id":"sharedassets0.assets:2732:dialogueText","source_sha256":"7a94a03d67f81cc790adacd653d4289f899bf8c3a0f97007cc623e666644b741","translation":"Что ты будешь делать дальше?"}
+{"id":"sharedassets0.assets:2753:dialogueText","source_sha256":"3be46848240c9c2a89d616992a5941db06a66c142cc9b10eb5502828f438f1a5","translation":"Ты крепко держишь ключ и легонько постукиваешь по нему киянкой, постепенно усиливая удары, пока гайка не поддаётся.<page>\nТеперь резьба открыта и до неё легко добраться.<page>\nПохоже, лента здесь либо износилась, либо её с самого начала намотали неправильно. Вот и потекло."}
+{"id":"sharedassets0.assets:3085:dialogueText","source_sha256":"bd84e7d42c455c54d1440cadd7b5e56d7bd6b4c9c2fe342e4a7a2db8ab701532","translation":"Чтобы работать с лентой, нужны обе руки…<page>\nНадо отложить то, что я уже взял."}
+{"id":"sharedassets0.assets:3205:dialogueText","source_sha256":"abc85b521e8a18dda85582d499c348eba9d6e3cfa4cede1f5b805d19fc050488","translation":"Ты обматываешь резьбу тефлоновой лентой."}
+{"id":"sharedassets0.assets:3492:dialogueText","source_sha256":"55909b1c485944d16838c2ec7749dc573ba5ec9cd140be47536fb52ac4247fd6","translation":"Эй, Джиджи? Кажется, теперь у нас всё в порядке!"}
+{"id":"sharedassets0.assets:3514:dialogueText","source_sha256":"de2aa2c226ac06cebe0d009366245fa5e52ae350a4bd488926100b6152ebf467","translation":"Ты откладываешь ключ."}
+{"id":"sharedassets0.assets:3526:dialogueText","source_sha256":"95835c80b2e67019b420e9b78a77e3e9a21630b5e3472eb723ee138fb48d107c","translation":"Ну и хорошо, милый. Если надо будет помочь, только крикни. Я в соседней комнате."}
+{"id":"sharedassets0.assets:3589:dialogueText","source_sha256":"54688c52bba1eedb5cf9b22563ea369e26ef0143872c3fdb95fefa3d240e3910","translation":"Ты берёшь киянку."}
+{"id":"sharedassets0.assets:3639:dialogueText","source_sha256":"54a20b0bc9f452469616b475d8d3e1d35034fa67e4f249fce7c211c1e27bb2ae","translation":"Ты пытаешься провернуть ключ, но он еле поддаётся."}
+{"id":"sharedassets0.assets:3785:dialogueText","source_sha256":"439edc67dc61cd84b9eb8d3574904f1eac2f6ff8f94597e7a69e37ee63500ee5","translation":"<show=gigi>Я точно не знаю, что тебе понадобится, но подумала, что этого хватит."}
+{"id":"sharedassets0.assets:4619:dialogueText","source_sha256":"6a629fe795ac84d70f09c08acf95ffcc1005f3ea2c0c224efe00ed56100c9cb2","translation":"Что теперь?"}
+{"id":"sharedassets0.assets:4682:dialogueText","source_sha256":"4b9db81fe875e73ce96e32fc2fa8f96eb2d088a3dbd62ab11b84047ba9fd0a1b","translation":"Соединение трубы под краном закручено."}
+{"id":"sharedassets0.assets:5023:dialogueText","source_sha256":"4a475c7cd1dfb4f65d0f703cd636fce756662d830079f599d6ecb9072094b74b","translation":"<advancetime><hide=gigi>Ты затягиваешь соединение ключом.<page>\nПохоже, всё готово!"}
+{"id":"sharedassets0.assets:5322:dialogueText","source_sha256":"717f7e7fdea8c27792fafd3fcb5e6b9867537dec99cb7e024e25af7b9be586a3","translation":"Ты снимаешь перчатки."}
+{"id":"sharedassets0.assets:6392:dialogueText","source_sha256":"a413a0b6097c2496c2b0355daafee7acf5867e0b11ff822eb8c91f2e78a269da","translation":"Резьба обмотана тефлоновой лентой. Теперь течь не должно."}
+{"id":"sharedassets0.assets:6667:dialogueText","source_sha256":"714bc115371fdd3821bb953de6273b0cfcfaa1775e99309a55349904307dd456","translation":"<music=smoothlovin>Ты заходишь в квартиру. Джиджи показывает тебе кран, а рядом уже разложены инструменты."}
+{"id":"sharedassets0.assets:6678:dialogueText","source_sha256":"439725ca17c034b56be0a920aa948485038dead09541c7b273e841f0218f2563","translation":"Ты откладываешь ленту."}
+{"id":"sharedassets0.assets:6892:dialogueText","source_sha256":"d95440f108d8cb0d8efb07c62d860b946201fdcb80422023e779a008dbdd1cbc","translation":"Не хватало ещё разнести кран. Надо взять другой инструмент."}
+{"id":"sharedassets0.assets:7460:dialogueText","source_sha256":"281787ca93e064ad380355bd4a92730b90b7a7555c0f882cbbadf7df4e18a51d","translation":"Ты замечаешь, что на резьбе нет тефлоновой ленты.<page>\nСкорее всего, поэтому и течёт."}
+{"id":"sharedassets0.assets:7662:dialogueText","source_sha256":"5ca4555901d91e31108aaee1d1290d0567406a8eddf1d3bf0aae1d56d3b1f004","translation":"Ты берёшь ленту."}
+{"id":"sharedassets0.assets:8006:dialogueText","source_sha256":"a42e4d0a5564819c333e2f318c5c3a8650aba0dd5594ac012cbdcd3a4a795855","translation":"Наверное, сначала стоит надеть перчатки."}
+{"id":"sharedassets0.assets:8026:dialogueText","source_sha256":"5ecd2fac320b9a3509a5f45c3335b80938e8dad42d34dbcd98e5471e7d4450c4","translation":"Соединение трубы уже раскручено."}
+{"id":"sharedassets0.assets:8243:dialogueText","source_sha256":"12e5adee9022b009854df17b08ee198035dff550bdfccfb84b10dfbfd8f76cdd","translation":"Этого должно хватить. Спасибо!"}
+{"id":"sharedassets0.assets:8635:dialogueText","source_sha256":"63c85f5e1a33a88730274126020f140fc726304015fd0a2e3a96944caf38f889","translation":"Соединение трубы под краном раскручено. Видна резьба."}
+{"id":"sharedassets0.assets:8987:dialogueText","source_sha256":"ed726374c164dd68647386a2caaef8c23bf01b8b70d6a95f7893499ae375913a","translation":"Ты зажимаешь трубу разводным ключом."}
+{"id":"sharedassets0.assets:9118:dialogueText","source_sha256":"968be35fcca51d12fc46856308a05c9c62716355fc140a8dae964eeee6234f2b","translation":"Отвёртка тут бесполезна."}
+{"id":"sharedassets0.assets:9655:dialogueText","source_sha256":"7d57856f9bf9f2a883098ce6294b033b8769349b0927222b49aebdecc8c5f7ad","translation":"Сейчас руки у тебя заняты лентой."}
+{"id":"sharedassets0.assets:10626:dialogueText","source_sha256":"d814000f5749dcc97ec2d7872cebf84cd498ad2824e76c8fa9b618bb469baf52","translation":"Ты откладываешь киянку."}
+{"id":"sharedassets0.assets:10757:dialogueText","source_sha256":"b9166d0d337d61156a32863f6b9d7eb1e7c22545f847d6d3b9ccffc9a0bb6202","translation":"Ты надеваешь перчатки."}
+{"id":"sharedassets0.assets:2732:choices[0].choiceText","source_sha256":"682d339cf6d2252a617aa271436a7eec6ed24fbae479ccc195e09a2e3ba2b48a","translation":"Осмотреть трубу под краном"}
+{"id":"sharedassets0.assets:2732:choices[1].choiceText","source_sha256":"ea93d6a262ecb87a9fa4d09edbd7654c046597936a8e235fc3949eb01775ff99","translation":"Взять инструмент"}
+{"id":"sharedassets0.assets:1903:choices[0].choiceText","source_sha256":"5c4a86a81eca111d4f09d9c877b5e3a0c5c0a713fd4834a66112807410d633cb","translation":"Перчатки"}
+{"id":"sharedassets0.assets:1903:choices[1].choiceText","source_sha256":"bcf057618e03ffa76cb77982edeb81e8ee18255f82f50762650e1b5a9b2e501d","translation":"Ключ"}
+{"id":"sharedassets0.assets:1903:choices[2].choiceText","source_sha256":"3e21b6da330217c7376e210a109705487e1b1f7285cfb8e10a4a7ac2d82386b3","translation":"Отвёртка"}
+{"id":"sharedassets0.assets:1903:choices[3].choiceText","source_sha256":"cf8363970c5e12830b0f367d7e57921d2cd0c68238ff508275e085dc4ce9d2bb","translation":"Киянка"}
+{"id":"sharedassets0.assets:1903:choices[4].choiceText","source_sha256":"0d7b89bdb5a5916235aafb83a314fe334e14af39cefb2e2910e146f829f932d9","translation":"Лента"}
+{"id":"sharedassets0.assets:1903:choices[5].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Назад"}
+{"id":"sharedassets0.assets:4619:choices[0].choiceText","source_sha256":"525d221cbf57778dbcbc70c309631c63f8b773e1b68c501ee6c8bbe3dff92dcc","translation":"Воспользоваться инструментами"}
+{"id":"sharedassets0.assets:4619:choices[1].choiceText","source_sha256":"ea93d6a262ecb87a9fa4d09edbd7654c046597936a8e235fc3949eb01775ff99","translation":"Выбрать инструмент"}
+{"id":"sharedassets0.assets:4619:choices[2].choiceText","source_sha256":"76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769","translation":"Назад"}

@@ -1,0 +1,15 @@
+{"id":"sharedassets0.assets:9297:choices[0].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"รอยฝ่ามือ"}
+{"id":"sharedassets0.assets:9297:choices[1].choiceText","source_sha256":"9e203d8bb467d12cabd0edb91568b54d0eba11f9d569fb7b3aea2237c4f5b339","translation":"กระเป๋าเครื่องมือขาด"}
+{"id":"sharedassets0.assets:9297:choices[2].choiceText","source_sha256":"5d515e62518c970755aa8752c5895b69123aa6196fea48f9823ad9dd75dd47eb","translation":"คัตเตอร์"}
+{"id":"sharedassets0.assets:5629:choices[0].choiceText","source_sha256":"9e203d8bb467d12cabd0edb91568b54d0eba11f9d569fb7b3aea2237c4f5b339","translation":"กระเป๋าเครื่องมือขาด"}
+{"id":"sharedassets0.assets:5629:choices[1].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"รอยฝ่ามือ"}
+{"id":"sharedassets0.assets:5629:dialogueText","source_sha256":"0a2c6c209e31a7193098f877c15db670a13766934302a8ae630c0d1cd7e78717","translation":"ใช่ครับ ของผมเอง แล้วทำไมครับ? "}
+{"id":"sharedassets0.assets:10242:dialogueText","source_sha256":"cdb9e9ec9fdad516b747d06e64e3df6dd024cbb71706251fc2abfac40baffec9","translation":"กระเป๋าเครื่องมือของคุณแดเนียลส์ขาด... พูดให้ชัดก็คือถูก<i>กรีด</i> คุณทราบไหมครับว่าใช้สิ่งใดกรีด?"}
+{"id":"sharedassets0.assets:4343:dialogueText","source_sha256":"9124330ca6990ebfbbbf8a82c87cf128eb7e471014030f2009771d83040f8786","translation":"<exp=nervous>เราพบ เอ่อ... รอยฝ่ามือของคุณอยู่บนนั้นครับ"}
+{"id":"sharedassets0.assets:9992:dialogueText","source_sha256":"7e7b3c4a75a457ef1e822d4d98df54f5776105c25536ae34bde679e7f40aebda","translation":"<ov=none,martin>ขอคัดค้านค่ะ คำถามนี้เกี่ยวข้องกับคดีอย่างไรคะ?"}
+{"id":"sharedassets0.assets:7740:dialogueText","source_sha256":"170e881b52e72d24566e6c7f33f545982a6103569a26240350729a908e2ef6bd","translation":"รับคำคัดค้านครับ คุณเยตส์... ขอให้ถามเฉพาะเรื่องที่เกี่ยวข้องครับ"}
+{"id":"sharedassets0.assets:3852:dialogueText","source_sha256":"b526afadc4460f71f4760a1ed12fbfac7ce6277d8d48e584848c234d6f2db1e5","translation":"<hide=jasmine><position=right,Yates><show=Yates>คุณมอร์สครับ..."}
+{"id":"sharedassets0.assets:9189:dialogueText","source_sha256":"2868314d62faabb3dd581e4ee96b55551bcccbbd560b233c2783f474142d2c31","translation":"กระเป๋าเครื่องมือของคุณแดเนียลส์ขาด... คุณพอจะทราบไหมครับว่าทำไมถึงขาดได้?"}
+{"id":"sharedassets0.assets:8931:dialogueText","source_sha256":"e3f7e26fbadec0122bf19db43de5e59fa34de3c8b353ff6ca1896e73c54eba9b","translation":"มาร์ตินถลึงตามองเยตส์"}
+{"id":"sharedassets0.assets:10223:dialogueText","source_sha256":"2d5e8b40a728cdea272c2e372deb61ef6cc2f7e0a747bdf45a68acf8939969cd","translation":"ไม่ทราบครับ..."}
+{"id":"sharedassets0.assets:5486:dialogueText","source_sha256":"056a6b0a7bb0ff055094639a1f8512a66d0e4c38ccd5cc48b2a1664dff9e4ddb","translation":"รายงานจากห้องปฏิบัติการนิติวิทยาศาสตร์ระบุว่าเส้นใยที่พบบนคัตเตอร์ตรงกับเส้นใยของกระเป๋าเครื่องมือ<page>\nนี่แสดงชัดว่ามีการใช้คัตเตอร์กรีดกระเป๋าเครื่องมือจนขาด ลองนึกดูนะครับ รูนั้นกว้างพอให้เครื่องมืออย่างประแจที่กระแทกศีรษะคุณนายมอร์สลอดออกมาได้"}

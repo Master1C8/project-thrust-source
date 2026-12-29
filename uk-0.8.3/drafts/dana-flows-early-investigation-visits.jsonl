@@ -1,0 +1,12 @@
+{"id": "sharedassets0.assets:1142:dialogueText", "source_sha256": "b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228", "translation": "Гм?"}
+{"id": "sharedassets0.assets:4977:dialogueText", "source_sha256": "0869efb4fa1bb04efdc32a67e1ec1ab90ac3fef9b3bb1137dde22f9bb0898d04", "translation": "Привіт, (you)."}
+{"id": "sharedassets0.assets:4863:dialogueText", "source_sha256": "c7e26ad3b851ff7c8d44ff626ce88ac3dbb293f2f947d38b32650db02270b425", "translation": "Чого тобі, злочинцю?"}
+{"id": "sharedassets0.assets:4863:choices[0].choiceText", "source_sha256": "2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901", "translation": "Просто зайшов"}
+{"id": "sharedassets0.assets:4863:choices[1].choiceText", "source_sha256": "463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e", "translation": "Про твоє чергування"}
+{"id": "sharedassets0.assets:1325:dialogueText", "source_sha256": "3b46a2a6b6c2ea60e00b0d75f4527ee8ae309f1e213f226a403cf9f93befa3c3", "translation": "Просто хотів дізнатися, чи ти не помітила чогось підозрілого."}
+{"id": "sharedassets0.assets:10908:dialogueText", "source_sha256": "edb3ee5324e0d77f6b51c012625bd9f077637caab00dddaae771dc1192eef9f0", "translation": "Крім тебе?<page>Ні."}
+{"id": "sharedassets0.assets:4384:dialogueText", "source_sha256": "695ed2e19b8972178ea5d49683ec7e30a332cf841d60f4723e0fc74c1c2dbd6f", "translation": "А, так і думав. Ну, гарно поговорили."}
+{"id": "sharedassets0.assets:9705:dialogueText", "source_sha256": "c0ee663faca1a3ae4b64c4b7d99983e53620f8766971f8ee484deb6bd5c36e84", "translation": "Ага. Тільки не встрявай у халепу."}
+{"id": "sharedassets0.assets:4659:dialogueText", "source_sha256": "65631c50a14a2fadcec6c80d325a8fd53456f46805a1d15d2bd09128df6f388e", "translation": "А, просто хотів привітатися."}
+{"id": "sharedassets0.assets:7783:dialogueText", "source_sha256": "f485d94046297c1b357f56a641b74f8964cd3b29d6cc2784b8c01224c7b60d59", "translation": "Хе, дякую, (you). Тут іноді нудно стовбичити.<page>\nЗаходь побалакати, коли хочеш."}
+{"id": "sharedassets0.assets:9587:dialogueText", "source_sha256": "d548d62edd2fd901de72155ba6cb11caf0abefcbada7f3295bbef117f3720cc2", "translation": "Ти залишаєш її на посту."}

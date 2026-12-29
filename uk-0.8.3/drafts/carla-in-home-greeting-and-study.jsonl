@@ -1,0 +1,14 @@
+{"id": "sharedassets0.assets:2162:dialogueText", "source_sha256": "bb53752b87a651c5476a46707512a0b23d0dcfc3a69aa8dfebf7a402626f1d0a", "translation": "<show=oscar>Привіт, хлопче. Вибач, але Карли зараз немає вдома."}
+{"id": "sharedassets0.assets:6544:dialogueText", "source_sha256": "eeedcdd5eaa1311039929d8aca4294d8a6e612eaed0114a6ff5c402151e9157f", "translation": "Ой, вибачте."}
+{"id": "sharedassets0.assets:1751:dialogueText", "source_sha256": "fef2e655dc20b5f049752321c0e8d7e581317c1106d008e1673f493796259833", "translation": "<emotion=smile>Та годі, нема за що вибачатися.<page>\n<emotion=talking>Кажи, якщо я чимось можу допомогти."}
+{"id": "sharedassets0.assets:3021:dialogueText", "source_sha256": "ca518354e1f14735f3f1823480988835208d836925ae57ce6ba47baa60ba6b1f", "translation": "Добре, дякую."}
+{"id": "sharedassets0.assets:3073:dialogueText", "source_sha256": "e1e488e266a673f72b5cd06dd4026abc338c149324d36a4bcf69c75593281466", "translation": "<outfit=home><show=carla>Привіт, (you), як справи?"}
+{"id": "sharedassets0.assets:3073:choices[0].choiceText", "source_sha256": "e02672398d701072d0cc49c33a139327bd653e30ba63261c0ee7a340e2ab1553", "translation": "Просто привітатися"}
+{"id": "sharedassets0.assets:3073:choices[1].choiceText", "source_sha256": "fda4312ad35f2f28bc8a8919b808b4c7282d792a09b2728a1b8175bc390baa0f", "translation": "Допомогти з навчанням"}
+{"id": "sharedassets0.assets:3073:choices[2].choiceText", "source_sha256": "0cf656dc4ef41e7af03e67eadf344664fb4ec94924d94777d76f7a60cfccebf8", "translation": "Запропонувати секс"}
+{"id": "sharedassets0.assets:3073:choices[3].choiceText", "source_sha256": "d538747a6eee5c55ff909e8c70321525bee9f36c3f9abb735323dc548a0298b8", "translation": "Зняти напругу"}
+{"id": "sharedassets0.assets:1413:dialogueText", "source_sha256": "29c3911351c0436ae766be3d70e36fa67a5b0ac97343ecc72cbf912933e744d8", "translation": "Просто зайшов привітатися."}
+{"id": "sharedassets0.assets:1392:dialogueText", "source_sha256": "07c2164fb2d69b73cd7981cb846b9188b6016721058153c29db8748787603fd6", "translation": "Ой, як мило."}
+{"id": "sharedassets0.assets:3782:dialogueText", "source_sha256": "ac749dfbfa5e1c90f862f932f846a30f681024851f08ad5de836987effab533f", "translation": "Вона на мить цілує тебе в губи й повертається до своєї кімнати."}
+{"id": "sharedassets0.assets:9299:dialogueText", "source_sha256": "9953e4c99e42d4dea83e9f776c3a2d0a905370140bb0ec2265035cc1bb63f346", "translation": "Хочеш, допоможу з навчанням?"}
+{"id": "sharedassets0.assets:3831:dialogueText", "source_sha256": "1976e7477a26b6802bad7bcaa8915ab5ac8cd493ee46a065ae282e58ac75015d", "translation": "Звісно!"}

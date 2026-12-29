@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:1067:dialogueText","source_sha256":"8ffff186624dbb12e6ca1aa0fd9de2abfdaa6592d13dd743fdfd2f33705ef967","translation":"تفضّل باستجواب الشاهد يا سيد ييتس."}
+{"id":"sharedassets0.assets:1899:dialogueText","source_sha256":"7dba5003e3ffb21d5ba607d2e33e039ef05028bdbf4f7cc49dfd886767b3944e","translation":"<hide=lewis>يضرب القاضي لويس بمطرقته، وبعد إبداء الاحترام الواجب يقف من في القاعة لأخذ استراحة قصيرة."}
+{"id":"sharedassets0.assets:1899:choices[0].choiceText","source_sha256":"975d23d9d2a5d0456911ccb2b595abf5f376a59a397f47035a5809b9488e4eef","translation":"اذهب إلى دورة المياه"}
+{"id":"sharedassets0.assets:1899:choices[1].choiceText","source_sha256":"0292d3af0e0ab628edfe8315867b0b621da94f93d248f9565acd6301f467ce3f","translation":"ابقَ في مكانك"}
+{"id":"sharedassets0.assets:2736:dialogueText","source_sha256":"aeb15b78fcf64590974217cca62737dccbed7d06e478de0e313dd35de383f7f3","translation":"بعد وقت قصير يعود الحضور إلى القاعة وتُستأنف الإجراءات على الفور تقريبًا."}
+{"id":"sharedassets0.assets:3852:dialogueText","source_sha256":"b526afadc4460f71f4760a1ed12fbfac7ce6277d8d48e584848c234d6f2db1e5","translation":"<hide=jasmine><position=right,Yates><show=Yates>سيد مورس..."}
+{"id":"sharedassets0.assets:3903:dialogueText","source_sha256":"7de5c8c08cb8b4303db33023c52ae5309af710ff405df31ce7e65853ab9fc85a","translation":"بعد شيء من التجوّل تجد دورة مياه مشتركة غير مزدحمة.<page>\nفيها مقصورة واحدة فحسب، ولحسن حظّك يبدو المكان خاليًا.<page>\nتقترب من المقصورة لتدخلها، فتسمع أنين امرأة من داخلها."}
+{"id":"sharedassets0.assets:3903:choices[0].choiceText","source_sha256":"a1ee129ed7e315e3d741db3d0ba06b955412b74e3a2f2b6e1975bb610d78802b","translation":"اسأل إن كان هناك أحد"}
+{"id":"sharedassets0.assets:3903:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"غادر"}
+{"id":"sharedassets0.assets:4343:dialogueText","source_sha256":"9124330ca6990ebfbbbf8a82c87cf128eb7e471014030f2009771d83040f8786","translation":"<exp=nervous>عُثر، آه... على طبعات كفّك عليه."}
+{"id":"sharedassets0.assets:4762:dialogueText","source_sha256":"0e821790110c099e4bde43224090a7e47c6702661b84ce00692c6c4a982db824","translation":"آه، <i>هل من أحد؟</i>"}
+{"id":"sharedassets0.assets:5238:dialogueText","source_sha256":"ea29d1565c4001f32a21cd1d30558e89a5bb9e7a331d61dcf98129cb351b1abe","translation":"<hide=yates><show=lewis>شكرًا يا سيد ييتس.<page>\nسنرفع الجلسة لاستراحة قصيرة قبل مواصلة سماع الشهود. السيدة هيل، جهّزي شهودكِ عند عودتنا."}
+{"id":"sharedassets0.assets:5629:dialogueText","source_sha256":"0a2c6c209e31a7193098f877c15db670a13766934302a8ae630c0d1cd7e78717","translation":"نعم، إنه لي. وما شأنه؟ "}
+{"id":"sharedassets0.assets:5629:choices[0].choiceText","source_sha256":"9e203d8bb467d12cabd0edb91568b54d0eba11f9d569fb7b3aea2237c4f5b339","translation":"حقيبة الأدوات الممزقة"}
+{"id":"sharedassets0.assets:5629:choices[1].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"طبعات كفّ"}
+{"id":"sharedassets0.assets:7740:dialogueText","source_sha256":"170e881b52e72d24566e6c7f33f545982a6103569a26240350729a908e2ef6bd","translation":"الاعتراض مقبول. سيد ييتس... التزم بموضوع الاستجواب من فضلك."}
+{"id":"sharedassets0.assets:8931:dialogueText","source_sha256":"e3f7e26fbadec0122bf19db43de5e59fa34de3c8b353ff6ca1896e73c54eba9b","translation":"حدّق فيه مارتن بنظرة لئيمة."}
+{"id":"sharedassets0.assets:9083:dialogueText","source_sha256":"7a09ea2e8e51974c50200833cc3398e364c7a071b570d9bd9d25fdeee7a0ed70","translation":"<position=center,jasmine><i>تبًّا!</i>"}
+{"id":"sharedassets0.assets:9189:dialogueText","source_sha256":"2868314d62faabb3dd581e4ee96b55551bcccbbd560b233c2783f474142d2c31","translation":"حقيبة أدوات السيد دانييلز ممزّقة... ألا تعرف بالصدفة لماذا تمزّقت؟"}
+{"id":"sharedassets0.assets:9297:choices[0].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"طبعات كفّ"}
+{"id":"sharedassets0.assets:9297:choices[1].choiceText","source_sha256":"9e203d8bb467d12cabd0edb91568b54d0eba11f9d569fb7b3aea2237c4f5b339","translation":"حقيبة الأدوات الممزقة"}
+{"id":"sharedassets0.assets:9297:choices[2].choiceText","source_sha256":"5d515e62518c970755aa8752c5895b69123aa6196fea48f9823ad9dd75dd47eb","translation":"سكّين قطع"}
+{"id":"sharedassets0.assets:9992:dialogueText","source_sha256":"7e7b3c4a75a457ef1e822d4d98df54f5776105c25536ae34bde679e7f40aebda","translation":"<ov=none,martin>أعترض. ما صلة هذا بالقضية؟"}
+{"id":"sharedassets0.assets:10223:dialogueText","source_sha256":"2d5e8b40a728cdea272c2e372deb61ef6cc2f7e0a747bdf45a68acf8939969cd","translation":"لا..."}
+{"id":"sharedassets0.assets:10242:dialogueText","source_sha256":"cdb9e9ec9fdad516b747d06e64e3df6dd024cbb71706251fc2abfac40baffec9","translation":"حقيبة أدوات السيد دانييلز ممزّقة... وبتعبير أدقّ... <i>مشقوقة بأداة حادّة</i>. هل تعرف بأيّ أداة؟"}
+{"id":"sharedassets0.assets:10329:dialogueText","source_sha256":"64363ea7f70ef98047073d9059622bc3149cccf044b1083929119816df6496b3","translation":"تقرّر أن تدع من في الداخل وشأنه وتبحث عن دورة مياه أخرى.\n"}
+{"id":"sharedassets0.assets:10494:dialogueText","source_sha256":"678f62f40e288ea9a311f98e2dc182f028ce2b83df221f8990b1589719e92226","translation":"تتّجه إلى دورة المياه."}
+{"id":"sharedassets0.assets:11006:dialogueText","source_sha256":"d4974f969b21fd9353a2ede36e51d3264bbd6a49dea331bbcbc0d77cb55e5469","translation":"<position=left,martin><show=martin>يصعد مارتن إلى منصّة الشهود ويؤدّي اليمين، ثم تبدأ هيل بطرح الأسئلة فتقوده إلى سرد الأحداث على نحو قريب ممّا سمعته منه سابقًا.<page>\nيبدو أن المحلّفين يتعاطفون مع حزنه، وتلمح بينهم بضع نظرات حادّة نحو أوسكار.\n"}

@@ -1,0 +1,32 @@
+{"id":"sharedassets0.assets:5645:dialogueText","source_sha256":"5994903b4292af34dd9b0fd7f408fa8bad807574883e1e1fce1b8b980a6d3514","translation":"모스 씨. 고소 작업차에 올라갔습니까, 안 올라갔습니까?"}
+{"id":"sharedassets0.assets:5350:dialogueText","source_sha256":"93c2df0071b4846231636667ae0012bcc42be0c93578ae1c60467c33802896da","translation":"<ov=shocked>뭐요? 아, 아닙니다!"}
+{"id":"sharedassets0.assets:1739:dialogueText","source_sha256":"68ff57395097fee6d7f1bd1d6c84b51f89d9171663eff9f9874555dc75de0bd5","translation":"어… 저는 그, 그분 주의를 끌려고요. 제가, 그… 목소리가 약해서, 어…"}
+{"id":"sharedassets0.assets:3455:dialogueText","source_sha256":"7443d9a9c98c3ae07699ea6ab3eaf98be477abdb6a16fd84061c2e0330ecaf01","translation":"법정에 작게 숨을 들이켜는 소리가 울린다."}
+{"id":"sharedassets0.assets:3687:dialogueText","source_sha256":"19ef435b6fd40f5a9c23f99a538603e36fbbeeea5a458a2da213e0bf9878c09a","translation":"…마지막 질문입니다… 대니얼스 씨가 부인에게 화를 낼 이유가 있었습니까?"}
+{"id":"sharedassets0.assets:8610:dialogueText","source_sha256":"19e5ae373298335d8b434f7ac7f844298f8ea75c127fe2fea5196f041313d337","translation":"저는… 아뇨."}
+{"id":"sharedassets0.assets:9555:dialogueText","source_sha256":"ffc28e6b751674eb0b7b907f2f87fbbe6ace39ac61ee912bcab70daf1cc852d9","translation":"헤일 검사는 다음 증인을 부르십시오."}
+{"id":"sharedassets0.assets:2583:dialogueText","source_sha256":"0bbc60ba85af758bc542d25b6b744c59151324dda2565fbbd7bf843a6bf67069","translation":"검사 측은 당황한 듯하다. 마틴이 무너진 것처럼 사건에 대한 주장도 통째로 무너지고 있다.<page>\n다행히 너무 늦기 전에 모든 증인의 증언과 증거 제시가 끝나고, 배심원단은 평의를 하러 나간다."}
+{"id":"sharedassets0.assets:3995:dialogueText","source_sha256":"0ff95fac6cc8611ba604886900fa02d2d6c9bcbc3ff16b4fa44abe8d4883f5f6","translation":"<show=lewis>법정 경위, 배심원단이 다시 입정하게 해 주십시오."}
+{"id":"sharedassets0.assets:10956:dialogueText","source_sha256":"14307248fb04a3dc494c41282b8ef0abcada2d8287118a54f8d6e15bd8bc34ad","translation":"배심원들이 법정으로 돌아와 저마다 자리에 앉는다."}
+{"id":"sharedassets0.assets:1554:dialogueText","source_sha256":"d3f7ac135fd993579ced441f53e01dd9015ff0b1a4d6374d8662389551773011","translation":"배심원단은 결론에 도달했습니까?"}
+{"id":"sharedassets0.assets:1731:dialogueText","source_sha256":"e9ad3e3d9e138a73d2769a3222e730c4b5c5bf815ec3a0083a911b3dab1f05b6","translation":"작은 환호가 터지고, 루이스가 질서를 유지하려고 의사봉을 두드린다.<page>\n헤일은 배를 걷어차이기라도 한 듯 망연자실해 보인다."}
+{"id":"sharedassets0.assets:5111:dialogueText","source_sha256":"5f6d19b9a0c2c77a223a85e9235d9fd5a0ebf54ec5c6a0f0ef89ca7b854ba36a","translation":"<ov=smile,oscar><posiiton=left,oscar><position=center,carla><position=right,yates><show=carla><show=yates><show=oscar>재판이 끝나고 모두 밖으로 나온다."}
+{"id":"sharedassets0.assets:8870:dialogueText","source_sha256":"90fadcc80dd4ce0abd590c035d3c3beef98f3f5da537bf2d98a220425d317d68","translation":"세상에, 너무 긴장했어요!"}
+{"id":"sharedassets0.assets:1699:dialogueText","source_sha256":"b884a229b3bfbffa2430a7e8c60504243cac07d1267930578679c479c7e3756d","translation":"내 말이 그 말이야. 모스 반대신문할 때는 지릴 뻔했다니까!<page>\n얘들아, 정보 고마워. 두 사람한테 정말 큰 도움을 받았어. 사건에서 졌다고 헤일이 저렇게 화내는 건 처음 보네."}
+{"id":"sharedassets0.assets:3775:dialogueText","source_sha256":"9273a6532aff7e28eb6bb7c368c7c2ef8db1b1a56d66e4a9bd284983a7c7bcd5","translation":"유죄 인정 합의로 가자고 하셨던 거 생각나세요?"}
+{"id":"sharedassets0.assets:3985:dialogueText","source_sha256":"f5c002f55cf1510ec9b15a8c70bf8b6989ed75d3c610beeb51057d9761942482","translation":"<ov=nervous,yates><ov=none><expression=talking>뭐, 뭘 하자고 했다고?"}
+{"id":"sharedassets0.assets:3611:dialogueText","source_sha256":"fdbf39332d71d410766de3a60a5c6a96ffc7092bbd7c1f4fcade0f9dae541011","translation":"어이쿠, 벌써 시간이 이렇게 됐네. 다른 의뢰인을 만나야 하는데, 며칠 뒤에 재판이 있어서 <i>정말로</i> 가 봐야겠다.<page>\n나중에 보자, 축하해!"}
+{"id":"sharedassets0.assets:3434:dialogueText","source_sha256":"e2def5ebd4ace47cec0ef328c07feb4b0d4b53e09ea702eb73aa849c479e3189","translation":"<position=offleft,1,linear,yates>예이츠가 주차장 쪽으로 잽싸게 사라진다."}
+{"id":"sharedassets0.assets:2023:dialogueText","source_sha256":"d8e63e0df1af6eb6ce4638cdc74e98fc961f4deac3b2797d077cd68d56022e2d","translation":"아, 그게 최선이라고 생각했겠지."}
+{"id":"sharedassets0.assets:1723:dialogueText","source_sha256":"8a43c517c4dfb15e7e53a839900cd6009807263c9b9d1f3a05387e38914fee93","translation":"<position=right,1>아빠, 집에 가요."}
+{"id":"sharedassets0.assets:2296:dialogueText","source_sha256":"b0b81b722cb665d8667a67218601b8d007d28a8421bbb02a5c38ad3f32e85f64","translation":"먼저 가. 곧 따라갈게."}
+{"id":"sharedassets0.assets:1503:dialogueText","source_sha256":"f7e3f71a3c8a2d36a5dab2281560304fc89fb300bdc91bf4e8c8083ec1de146c","translation":"네? 왜요?"}
+{"id":"sharedassets0.assets:3483:dialogueText","source_sha256":"e8437341e643cad51861bfcc8a0bcd3664acbbc4f2c39b2d5a09f9bb190947ad","translation":"맥주를 일주일 넘게 못 마셨거든요.<page>\n<ov=smile>한잔하러 가야죠!<page>\n집에서 보자, 얘들아!"}
+{"id":"sharedassets0.assets:2548:dialogueText","source_sha256":"1a1d8475ce5f6e4ea5d6354cf5099d3e136d1b46b3cc13f553fcb2a77078e329","translation":"<position=offleft,0.5,linear,oscar>오스카<i>도</i> 주차장 쪽으로 잽싸게 사라진다."}
+{"id":"sharedassets0.assets:1831:dialogueText","source_sha256":"3fa0d1cdedf992db08be6d0a556fc45ae1d6925fc715d36df85390a7df43fb91","translation":"<position=center,1,carla><ov=none,carla>어… 또 우리 둘뿐이네요?"}
+{"id":"sharedassets0.assets:9984:dialogueText","source_sha256":"df840a207cadad06afe5ffaece6530a39964107cc3ab782859a36c7a38666dac","translation":"아빠!<page>\n<ov=angry>으으…"}
+{"id":"sharedassets0.assets:7651:dialogueText","source_sha256":"e2e76f073963076f2b9d3ce127c89b0bb3076cd71486b18f3d5d2a45cf939767","translation":"그러네요…<page>\n우리 집에 갈래요…?<page>\n아무래도…<page>\n부모님이 집에 안 계시니까요</i>."}
+{"id":"sharedassets0.assets:8708:dialogueText","source_sha256":"5eaeec0e9e7438c6730587a7b7a24ffbca3fff65fab03b1121398d07d9f6e5cd","translation":"어, <i>그럼요</i>."}
+{"id":"sharedassets0.assets:10011:dialogueText","source_sha256":"3e0df2a90d9a4fa2d2d43e5f30f88033c7913f32cc5ec6bbbfa46259726142cb","translation":"<hide=Carla>두 사람은 버스 정류장으로 가서 칼라의 집으로 향한다."}
+{"id":"sharedassets0.assets:2889:dialogueText","source_sha256":"ef215eb3c441309e3297881cf27bb779555f1d3435fc0967f2d143204c79ba64","translation":"도착하자 칼라는 옷을 갈아입는 동안 이번에도 거실에서 기다려 달라고 한다."}
+{"id":"sharedassets0.assets:3586:dialogueText","source_sha256":"9c5bde94e01ffb9000fba7c70ac2e5fc36c60175ca0f9935814a468528ce4764","translation":"좋아요, 들어와요!"}

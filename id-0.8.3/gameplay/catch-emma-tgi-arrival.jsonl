@@ -1,0 +1,12 @@
+{"id":"sharedassets0.assets:1418:dialogueText","source_sha256":"5fbbc22d04cb9c9193cb673e0bc6f5a716be626a42101ca8e5691c9814c4b6b7","translation":"<hide=dana>Kalian berdua menuju kantor TGI. "}
+{"id":"sharedassets0.assets:7585:dialogueText","source_sha256":"ef23c2e119a3486b2ea37e28134bcd31064cd9a2b0a7bf76dfcaff8b4aeb4b59","translation":"Saat kalian tiba, Auggie ada di sana seperti biasa."}
+{"id":"sharedassets0.assets:5770:dialogueText","source_sha256":"4ace707e04dde00358d171d91b482bb3f8f396f5acec939ac2869d2265ea57f5","translation":"<show=august>Hei, Bro. Oh, hei, Dana. Ada apa nih?"}
+{"id":"sharedassets0.assets:10778:dialogueText","source_sha256":"19b58378b6ecf2bc5e5b3724ad73cc3a9b035c1d31c1c0786b4b50a9de711e06","translation":"<show=dana>Nggak ada waktu, Auggie. Kami lagi sibuk.<page>\nJangan ikut. Ini bukan waktu atau tempat yang tepat."}
+{"id":"sharedassets0.assets:3926:dialogueText","source_sha256":"38b8801b5a500c6e1a961299a3242373baa016c6b34c191b12175334b50bc837","translation":"Maaf, Bro."}
+{"id":"sharedassets0.assets:8298:dialogueText","source_sha256":"99cbeac90122684c35d28d1bb528cc34d5eb8751e1ca4482cf36df3bf87a373f","translation":"<position=left,0.5>Wah, eh, nggak apa-apa kok. Silakan masuk."}
+{"id":"sharedassets0.assets:2171:dialogueText","source_sha256":"bea69db5f92cab6e031df825ad8af7f47cbbdc00fac527af0061637c6a245f1a","translation":"<hide=august><hide=dana>Begitu kalian masuk, Mel menyambut kalian."}
+{"id":"sharedassets0.assets:4631:dialogueText","source_sha256":"c469b21b1c87e2f8c196550f757a2f550218ab297b59305bc72bf1b7874a9385","translation":"<show=dana><show=mel>Selamat datang di TG- <i>wah</i>.<page>\n<ov=nervous>(you), ada apa kok bawa polisi?"}
+{"id":"sharedassets0.assets:4780:dialogueText","source_sha256":"e79bfe58bddd79f0fa069a2d892cf4448d31f410f0222e8546f8c54a8f408d95","translation":"Selamat siang, Bu. Saya mencari Emma Neumann. Apa dia masuk hari ini?"}
+{"id":"sharedassets0.assets:6557:dialogueText","source_sha256":"a722a2b5a3ca70ab7bacf593b56e3bf5dae3f0044b4ac3bc445732f573375c0e","translation":"<emotion=nervous>Eee, i-iya, dia ada.<page>\nHarusnya dia di lab.<page>\nHei, (you), ini sebenarnya ada apa?"}
+{"id":"sharedassets0.assets:6557:choices[0].choiceText","source_sha256":"3b61e4e9365235501dca9ed55c630b3e3950ca45b6cdc908c8d2f37880c71c57","translation":"Jelaskan"}
+{"id":"sharedassets0.assets:6557:choices[1].choiceText","source_sha256":"ece384fb33f32ae5dad8cd11dd35a556184a7add56c9d678dae9715ed1c8b49d","translation":"Nggak Ada Waktu"}

@@ -1,0 +1,36 @@
+{"id":"resources.assets:3160:dialogueText","source_sha256":"12d30ab7863a21e19f3df51e5c03ea5d14018a1f73ab665b91e526391afc4f70","translation":"你搭上下一班公交回家。 "}
+{"id":"resources.assets:2623:dialogueText","source_sha256":"f2a66261e62fcc7934a28cd93cd82c8b87b3ddcc1241b4ff5524b30634ac0f34","translation":"<advancetime>到小区时，你原以为自己会好受些，可身上还是又冷又黏。<page>\n达娜明明有足够的时间追上来，你却没在停车场看见她的警车。"}
+{"id":"resources.assets:2663:dialogueText","source_sha256":"4b927bb5a3339cd7ad65bcca15e351e2bde9a5d9d97ffd4570d4d8e99e14a51c","translation":"操……她人呢？"}
+{"id":"resources.assets:3351:dialogueText","source_sha256":"175e70578c81375ccf36220a59cbe308c2ab936acd548cae987528ab7dcbb6dc","translation":"<music=staticmotion>你踉跄着进了公寓。<page>\n你耳边全是怦怦的心跳声，整个人累得不行。"}
+{"id":"resources.assets:3354:dialogueText","source_sha256":"62ae794f04503f336db121f72cbb48671bfedc5193bafd9f994b27348d991265","translation":"你的房间，你的<i>床</i>，都在召唤你。你还没反应过来……"}
+{"id":"resources.assets:3227:dialogueText","source_sha256":"54b2c839d2e3582d571c0779210cb39ab20da16b297e1b13125ed2a4d9f71e13","translation":"<music=none><i>*咚*</i><page>\n眼前一黑。"}
+{"id":"resources.assets:3186:dialogueText","source_sha256":"ee4457d4bee33281ea92dec87c2c3c745d385ffab6801b2d5e883261ff812425","translation":"这一觉没有梦。<page>\n<call=NextDay><page>\n<music=scpx1x>你恢复了意识，能感觉到的只有疼，疼得你眼睛都睁不开。"}
+{"id":"resources.assets:2586:dialogueText","source_sha256":"2e69dd965e7b1caad1ffb7a266db4844832269296517f7a38bc51b8afc8a375f","translation":"啊……<i>操</i>！天哪！<b>啊啊啊！</b>"}
+{"id":"resources.assets:2526:dialogueText","source_sha256":"fed7c57dd3a026a80b50ff05cecdaa8a734fc24824eaaaec8efb852644d66172","translation":"啊……我的……我的腿，我的腿没感觉了。<page>\n我的……"}
+{"id":"resources.assets:2582:dialogueText","source_sha256":"90100a19e611c35497a7b2759559d99f99b33584dcae14dccb899707b01036ec","translation":"那股感觉一涌上来，你就在床上痛得直打滚，放声尖叫。<page>\n你的腿已经麻了，膝盖以下一点感觉都没有。<page>\n再往上，胯间痛得要命，仿佛有什么一下下碾压着那里，逼出一阵阵灼痛。<page>\n你又惨叫一声。痛得五感几乎全没了，你却隐约听见有人说话。"}
+{"id":"resources.assets:3216:dialogueText","source_sha256":"536d7a13363d5490722019dad7849b0096eb49353e5e1de673cc48b8f8607a17","translation":"(you)？"}
+{"id":"resources.assets:3190:dialogueText","source_sha256":"449bb5e2149fc872abe06e0dd113783778b46fec8d9714ba67060d36a4f1216d","translation":"你勉强把眼睛睁开一条缝，看到达娜正俯身看着你，满脸惊慌和担忧。"}
+{"id":"resources.assets:2618:dialogueText","source_sha256":"e3af2a594c69310f46553740615193133e6b0aececdf36c0e79f3c8995768c00","translation":"怎么了？你受伤了吗？ "}
+{"id":"resources.assets:2671:dialogueText","source_sha256":"fb9d29db54c6f43c400e4588b71d1efb038b6346fe7e774560918387304cd228","translation":"你疼得过了一会儿才发现，裤子鼓起了好大一团，就连你兴奋起来的时候也从没这么夸张。 "}
+{"id":"resources.assets:3277:dialogueText","source_sha256":"b77b143499a1fddd96df10f770105b367f3b9fe2734766794976f04952139516","translation":"什……<i>他妈的怎么回事？</i>"}
+{"id":"resources.assets:2499:dialogueText","source_sha256":"d7e812d0ddd15c31fe1c67b0e08a07f56984ec5c57628ca34be384096a87b2f1","translation":"又是一阵剧痛，像子弹打进了身体。感觉跟上次中枪差不多，只是这回位置更低。"}
+{"id":"resources.assets:2619:dialogueText","source_sha256":"5eaccac6af1d886019f0a46d084f87bfbf91dce7b81e042b1b6cb62ce480e84c","translation":"<b>啊！</b><page>\n好……好像是我的蛋！"}
+{"id":"resources.assets:2574:dialogueText","source_sha256":"423e29aa8774ff3914de05a5d9257fb36f0c8e1d2ca8a915d176000081261e40","translation":"……真好笑，行了，你到底哪儿——<autoadvance>"}
+{"id":"resources.assets:2646:dialogueText","source_sha256":"ab9fd2b63ec17261bbb7317656e5c9141361d5e2632c1a15bcc76b874b4ee367","translation":"你在床上扭成一团，从喉咙深处挤出一声惨叫，打断了她。 "}
+{"id":"resources.assets:2615:dialogueText","source_sha256":"093c1013a368bb5676bbba1ed06ec68fb7117ec4af142882bb41bec9c1c6d8e4","translation":"操，达娜，<i>我是认真的！</i>"}
+{"id":"resources.assets:2572:dialogueText","source_sha256":"99de23bcee63dcb0acb0d9711acc9cab4539b8af9d90c2ae1b51ca6407eb6950","translation":"她又紧张起来，凑近察看你的下半身"}
+{"id":"resources.assets:2471:dialogueText","source_sha256":"b01c64097d5d2cac29ebe17efabeb08db142f6742f8e8c679601f5249d97e7ea","translation":"你中枪了？有人袭击你吗？<page>\n我……我搞不懂……"}
+{"id":"resources.assets:2583:dialogueText","source_sha256":"a63f0eac8698226c118accc094a0a039a0ce9ceb5732436bb5d3460558d9a0bd","translation":"操，没有，我……我觉得是出了什么问题……血……血清。"}
+{"id":"resources.assets:3356:dialogueText","source_sha256":"180a6326e8fcb8923640dcdd215b8fc06478ac911ad59ae321485ac939e3e8ba","translation":"血清能把人弄成这样……？<page>\n我叫救护车，再给萨米打电话，也许我们可以——<autoadvance>"}
+{"id":"resources.assets:3335:dialogueText","source_sha256":"44bbd1b7b2b74590f22491a4033ae4a2c18fe817f6c0617bea43f56d1b129657","translation":"胯下猛地一震，你全身又绷紧了，抽搐间猛地吐出一口气。 <page>\n你吸不进气，视线滑到自己的手上。专员抓出的那道伤痕颜色刺眼，周围的血管也根根分明。<page>\n肺里的气已经没剩多少了，你还是硬挤出最后一点气来说话。"}
+{"id":"resources.assets:3323:dialogueText","source_sha256":"a5cfc633c9d58cef604dabb5ab1b304702f58aa5bd8d4dbb5f3b2fdfb8a083c9","translation":"赛拉斯……抓的伤……<page>\n我死定了……毒……有毒。\n"}
+{"id":"resources.assets:2561:dialogueText","source_sha256":"59baca5393fb67f944d3dfa78e41b5244f2bbed012ec9098983c22c96755ddcc","translation":"喂！<page>\n给我撑住，<i><b>不准</b></i>放弃，听见没有？"}
+{"id":"resources.assets:3246:dialogueText","source_sha256":"10d78e509b84e19356dca71b03525989fd69b92e43f6daacc9348ce862289eb3","translation":"你本能地伸手去解裤子，可你疼得连手指都不听使唤，只能胡乱去扒拉拉链上方的扣子。<page>\n达娜见状，上前帮你。 "}
+{"id":"resources.assets:2547:dialogueText","source_sha256":"3d965675e5e40298fb4b170ab215040561958e49ce960c5fe0f7b739095b4d7b","translation":"我操，(you)……"}
+{"id":"resources.assets:3327:dialogueText","source_sha256":"82ded6c70e0d07effb774360eabaea60a2863e4e615b057d24a5ef7c6a2dd373","translation":"<music=none>你的鸡巴差点从裤子里弹出来，达娜连忙抓住，免得被它打到脸。<page>\n裤子一松，挤压消失，疼痛也突然退了下去，你一下子轻松了不少。<page>\n你总算能好好想事情了，脑子里冒出的第一个念头是，这玩意儿怎么比以前还大。 "}
+{"id":"resources.assets:3325:dialogueText","source_sha256":"7421344e32d2bb41430d63347aba71c192af88643db87d414554588b1bafef28","translation":"它他妈怎么又变大了？"}
+{"id":"resources.assets:2598:dialogueText","source_sha256":"45a162f110c125dcf238a923f3a790bb6c2d89da1ea4d3c09c6810b1de5f45a2","translation":"比我的胳膊还粗！<page>\n……还有你的蛋！"}
+{"id":"resources.assets:3328:dialogueText","source_sha256":"5cbdb764f4e57a8eb3ac82a84ff02e8800160e652f4f4ad73a19ca6407e1f0ba","translation":"<music=ultralounge>达娜二话不说，张嘴轻松含住了你的鸡巴。<page>\n那感觉好得不得了，你差点当场就射了。可腹中突然一沉，刚涌上来的高潮也跟着退了下去。 "}
+{"id":"resources.assets:3252:dialogueText","source_sha256":"ab96c3667d6b29bc72b2ae73fa61471ac5e69912da0535b7ac593106e9e95b6d","translation":"感觉要炸了。能先解决问题，别光盯着我鸡巴看吗！？我中毒了！<page>\n呃，我觉得他动的手脚跟血清起反应了。"}
+{"id":"resources.assets:3271:dialogueText","source_sha256":"80ffb717b21c0da6b1ba9ee5259b037e8c1121177766e623e8e1b14e07eb18ef","translation":"嗯，看着像是给你憋出了一对超级蓝蛋……<page>\n都绷成这样了，该叫红蛋才对。 "}
+{"id":"resources.assets:3225:dialogueText","source_sha256":"184c4fa2b4db78183508bb467da891172e2f09a4f535a833397a3cd00d67cdde","translation":"嗯……我想我有办法。 "}

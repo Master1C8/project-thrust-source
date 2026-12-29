@@ -1,0 +1,44 @@
+{"id":"sharedassets0.assets:7288:dialogueText","source_sha256":"a8f2ee180601885d13bd0736efeeb0c48aedda6ef46e213ef768f4e9a9ed68c1","translation":"<show=dana>喂，(you)，等一下。有大消息。"}
+{"id":"sharedassets0.assets:5076:dialogueText","source_sha256":"1b187befb1cd294ce2682531b715e927c373c3388fe4f36bd32b2f3186525c47","translation":"嗨，达娜，怎么了？<page>\n你朋友有回音了？"}
+{"id":"sharedassets0.assets:11011:dialogueText","source_sha256":"1c48e7875397a1468d97ae85883ea88e0843c76cea3529cbc90e6108131bea7f","translation":"什么？<i>真的假的？！</i>"}
+{"id":"sharedassets0.assets:2692:choices[0].choiceText","source_sha256":"2b818fce8ac932f732690611703af68d25ea1f549ffd40a2fdbf32facdd08aa3","translation":"感到意外"}
+{"id":"sharedassets0.assets:2692:choices[1].choiceText","source_sha256":"ca99b7f1b14ee2c04f7aaefde89858fc947fa88de518c2e6d4b6132892175218","translation":"早有预料"}
+{"id":"sharedassets0.assets:2692:dialogueText","source_sha256":"1543b730667e16835347bd4d826cdaea50e668467f172b0815308d945fa9c3fc","translation":"对，有回音了。<page>\n看来咱们没猜错……<page>\n<music=none>艾玛现在是头号嫌疑人，<i>而且</i>我已经有足够的证据把她带回局里。"}
+{"id":"sharedassets0.assets:10335:dialogueText","source_sha256":"cffd4bf5d06b58dd8eeb003cecf6dce7060b5be91ffca4029dd6564e3a660316","translation":"我就猜到了。我<i>早知道</i>她有点可疑。"}
+{"id":"sharedassets0.assets:3531:dialogueText","source_sha256":"5f38196c67bb7433d681f5d91a69ab261165fc1f16fbf44fe431b4191b49f280","translation":"真的。<page>\n没想到你听了会这么惊讶。"}
+{"id":"sharedassets0.assets:7906:dialogueText","source_sha256":"a78d3ad9478d75cb162424fc73b7f0cba3c8abf9844ad25e1a57cc6fbd41dffc","translation":"看来你跟她出去打听到的事，跟我掌握的情况对得上。 "}
+{"id":"sharedassets0.assets:2413:dialogueText","source_sha256":"b33e40a1256abbe217e773d683b6dc0f0a562d8c2ce5745e7058c9fee3f75924","translation":"光靠猜也查不出多少东西……"}
+{"id":"sharedassets0.assets:4362:dialogueText","source_sha256":"64e1fab0106ccb11c80bd0179294c9fefb3022f46b124de9b062ec2c75b9eaf8","translation":"不好说……<page>\n她好像很介意我，呃……<page>\n跟兽人<i>「好上」</i>。<page>\n她还提过她爸，说他替联合国家打仗，阵亡了。<page>\n可她自己也在研制血清，所以…… "}
+{"id":"sharedassets0.assets:9142:choices[0].choiceText","source_sha256":"289aff12b04274cb04b8f7dbf486ba8b3528c6fd16b60b9a31d31ce23b339236","translation":"追问"}
+{"id":"sharedassets0.assets:9142:choices[1].choiceText","source_sha256":"31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8","translation":"接着往下说"}
+{"id":"sharedassets0.assets:9142:dialogueText","source_sha256":"c9f2564f5e8dedc3d7250627dda0545aa17ccb196a6822a4c57105bf35744421","translation":"对不上，是吧？<page>\n<music=groovegrove>那是因为她<b>撒了谎</b>。<page>\n细节我不能跟你说，但有一点我敢肯定，她在骗你。"}
+{"id":"sharedassets0.assets:2523:dialogueText","source_sha256":"4b747e65660ce1a69381f85bf013485eb1ffa4c3a1b971efa43e00dab1b97e95","translation":"我去……<page>\n好吧，接下来怎么办？"}
+{"id":"sharedassets0.assets:7402:dialogueText","source_sha256":"fae1cd1b4494d53a73eb68ecbd81562ca5bbd1f77c3652bb3e1ae1a037cc86e3","translation":"为什么不能说？"}
+{"id":"sharedassets0.assets:2392:dialogueText","source_sha256":"7753e60bab5cd83a6068545ea59f695a1d3a07be0a691d093afb796cfc59f181","translation":"没时间了。<page>\n已经有人开始行动了。我们要是不尽快处理，恐怕……<page>\n事情就要闹大了。<page>\n还有，万一我判断错了——我<i>没错</i>，但万一呢……<page>\n我不想冒险把假消息传出去。"}
+{"id":"sharedassets0.assets:2399:choices[0].choiceText","source_sha256":"5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f","translation":"准备好了"}
+{"id":"sharedassets0.assets:2399:choices[1].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"难以置信"}
+{"id":"sharedassets0.assets:2399:dialogueText","source_sha256":"0ee6aa170a02e5007988e3f22b243b6fbc1c5c2b44fe012991cbf2d79c1d632b","translation":"接下来我去逮捕她。<page>\n你跟我一起去。"}
+{"id":"sharedassets0.assets:1883:dialogueText","source_sha256":"08aae84ec81b76ed3fa69c14ab3e2cb76fc1159a5f3013fa078e1718ac6a41b3","translation":"好，你要我干什么？"}
+{"id":"sharedassets0.assets:5507:dialogueText","source_sha256":"cc8d500798025ca4b241db12460bde0ac23d7b2465c3348ca3302b2569a9dfc6","translation":"<i>我？！</i><page>\n为什么？"}
+{"id":"sharedassets0.assets:8524:dialogueText","source_sha256":"29ddce9caa86d9e53161f7fbb73e09243136987c74a213ebb2c8be00d3e3845b","translation":"我得有个人在场帮我。还有……我<i>再说一遍</i>，<b>万一</b>我弄错了……<page>\n我可不想把奥吉从岗位上拉过来。他的前途都可能搭进去。<page>\n你是受害人，真出了岔子也还有点回旋余地。<page>\n再说你本来就在 TGI 工作。我们去她上班的地方抓人，你在场也不奇怪。"}
+{"id":"sharedassets0.assets:10438:dialogueText","source_sha256":"af985de14cae3646eeed455270264d30edc9323b5dc1337b6686d8a3e1429f01","translation":"你愿意来就好。"}
+{"id":"sharedassets0.assets:9709:dialogueText","source_sha256":"fe0d8aaf1d0c82fd866b279db4c396c77934a85aad28df4102e9f4ef3b1135a4","translation":"你保持警惕，她可能会反抗。<page>\n真要按住她，我可能需要你搭把手。<page>\n那么……<page>\n准备好出发了吗？"}
+{"id":"sharedassets0.assets:7280:dialogueText","source_sha256":"1367e211ad1ab2ec5ba98fa77cf6291edb46ea1eaeb7d18accd92c99ce68db52","translation":"也只能准备到这个份上了吧。"}
+{"id":"sharedassets0.assets:1433:dialogueText","source_sha256":"483013d4ba562b5358cd8bedb49ea92e6516b085f8321e056ce02197fb5683e0","translation":"好，出发。"}
+{"id":"sharedassets0.assets:1418:dialogueText","source_sha256":"5fbbc22d04cb9c9193cb673e0bc6f5a716be626a42101ca8e5691c9814c4b6b7","translation":"<hide=dana>你们两人一起赶往 TGI 的办公楼。 "}
+{"id":"sharedassets0.assets:7585:dialogueText","source_sha256":"ef23c2e119a3486b2ea37e28134bcd31064cd9a2b0a7bf76dfcaff8b4aeb4b59","translation":"你们到了以后，奥吉照常守在那里。"}
+{"id":"sharedassets0.assets:5770:dialogueText","source_sha256":"4ace707e04dde00358d171d91b482bb3f8f396f5acec939ac2869d2265ea57f5","translation":"<show=august>嘿，哥们儿。哦，达娜也来了，怎么了？"}
+{"id":"sharedassets0.assets:3926:dialogueText","source_sha256":"38b8801b5a500c6e1a961299a3242373baa016c6b34c191b12175334b50bc837","translation":"抱歉，哥们儿。"}
+{"id":"sharedassets0.assets:10778:dialogueText","source_sha256":"19b58378b6ecf2bc5e5b3724ad73cc3a9b035c1d31c1c0786b4b50a9de711e06","translation":"<show=dana>没时间，奥吉。我们有事。<page>\n也别跟过来，这时候这地方都不合适。"}
+{"id":"sharedassets0.assets:8298:dialogueText","source_sha256":"99cbeac90122684c35d28d1bb528cc34d5eb8751e1ca4482cf36df3bf87a373f","translation":"<position=left,0.5>哇，呃，好好好。你们忙吧。"}
+{"id":"sharedassets0.assets:2171:dialogueText","source_sha256":"bea69db5f92cab6e031df825ad8af7f47cbbdc00fac527af0061637c6a245f1a","translation":"<hide=august><hide=dana>你们走进去，梅尔一见你们就打招呼。"}
+{"id":"sharedassets0.assets:4631:dialogueText","source_sha256":"c469b21b1c87e2f8c196550f757a2f550218ab297b59305bc72bf1b7874a9385","translation":"<show=dana><show=mel>欢迎来到创世研——<i>哇哦</i>。<page>\n<ov=nervous>(you)，怎么回事？你怎么把条子带来了？"}
+{"id":"sharedassets0.assets:4780:dialogueText","source_sha256":"e79bfe58bddd79f0fa069a2d892cf4448d31f410f0222e8546f8c54a8f408d95","translation":"您好，女士。我找艾玛·诺伊曼。她今天在吗？"}
+{"id":"sharedassets0.assets:6557:choices[0].choiceText","source_sha256":"3b61e4e9365235501dca9ed55c630b3e3950ca45b6cdc908c8d2f37880c71c57","translation":"解释情况"}
+{"id":"sharedassets0.assets:6557:choices[1].choiceText","source_sha256":"ece384fb33f32ae5dad8cd11dd35a556184a7add56c9d678dae9715ed1c8b49d","translation":"来不及解释"}
+{"id":"sharedassets0.assets:6557:dialogueText","source_sha256":"a722a2b5a3ca70ab7bacf593b56e3bf5dae3f0044b4ac3bc445732f573375c0e","translation":"<emotion=nervous>呃，在、在的。<page>\n她应该在实验室。<page>\n喂，(you)，到底怎么回事？"}
+{"id":"sharedassets0.assets:4850:dialogueText","source_sha256":"02a53522f3165caef9a65ea3f1f2776776b69e252a39ad5a2f29c6523215d059","translation":"嗯，呃……听着，我中枪那晚的事，艾玛可能也牵涉其中。"}
+{"id":"sharedassets0.assets:8645:dialogueText","source_sha256":"0ea0ce6d4cbd698d2a8d2b9f09599dc50f00fc9a214df6407d45f4283cb37d71","translation":"(you)，我们没时间——<autoadvance>"}
+{"id":"sharedassets0.assets:5557:dialogueText","source_sha256":"1b5a951079f84cec4698907be9095b9718f7412aa8fad9b70ce67d932ef29c1b","translation":"不会吧！<page>\n是她开的——<autoadvance>"}
+{"id":"sharedassets0.assets:1969:dialogueText","source_sha256":"14bc338d59718685d7c95b30840a8a3399fd14311ff5a2584eb9a1afd2eead04","translation":"(you)！<page>\n<i><b>走了。</b></i>"}
+{"id":"sharedassets0.assets:1372:dialogueText","source_sha256":"395dc3b3857f9fb9d6629021822036bd60530261bdb971b2d657b33e5c6c8175","translation":"抱歉，梅尔。<page>\n来不及解释。"}

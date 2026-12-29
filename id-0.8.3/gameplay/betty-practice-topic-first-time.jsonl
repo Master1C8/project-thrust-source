@@ -1,0 +1,6 @@
+{"id":"sharedassets0.assets:5719:dialogueText","source_sha256":"56247ba6bb9779a7c82d2ffd561bcca6526a6dec410165f93575dd404daf466c","translation":"Hei, aku mau ngobrol soal yang kamu tanyain waktu itu."}
+{"id":"sharedassets0.assets:2465:dialogueText","source_sha256":"bda3aaaf41f5273da94171ab8ad2305e5e3ee9eaa5c92eee10b4c994a44d3b7b","translation":"Kamu... mau bantu aku?"}
+{"id":"sharedassets0.assets:2465:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"sharedassets0.assets:2465:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"sharedassets0.assets:7323:dialogueText","source_sha256":"67bf243e752cf22fbcd4bdaf2a39b396e3e8e0fd6077f7a1011150a104465f9c","translation":"Eh, iya, tapi kita nggak bakal kelewat jauh, ya?"}
+{"id":"sharedassets0.assets:9884:dialogueText","source_sha256":"5eb5908d59add768864895d076e3b2922c965891eca4eb1bca77002131dc663f","translation":"Nggak, aku cuma mau coba bahas itu dulu, soalnya hal kayak gini nggak bisa langsung dilakuin sama-<autoadvance>"}

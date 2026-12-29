@@ -1,0 +1,33 @@
+{"id":"sharedassets0.assets:10529:dialogueText","source_sha256":"8acd3d21a9bd854b1b6a2023b6796991ec0c31d9a77c0ce3089ebe156659f843","translation":"<emotion=shocked,francine>Soruyu doğrudan kendisine sormana şaşırıp kasılıyor. "}
+{"id":"sharedassets0.assets:1330:dialogueText","source_sha256":"fd9bbcb99a6a83c58df8eb63dfa1d9c522b1db9918034feb920a21d700d16a9c","translation":"<ov=shy>Ah, şey, ben... ben iyiyim.<page>\nBugün şey... kabini kullanmayı düşünüyor musunuz?"}
+{"id":"sharedassets0.assets:1330:choices[0].choiceText","source_sha256":"23db860e293a4d6611a979ea24b4c4946b48628749ea5daff37f57d5924775a6","translation":"Evet (Kaba)"}
+{"id":"sharedassets0.assets:1330:choices[1].choiceText","source_sha256":"908af9f65e435ff45f31320f2f56faccf3522e44f633764bf500f3f6f44be192","translation":"Evet (Kibar)"}
+{"id":"sharedassets0.assets:1330:choices[2].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hayır"}
+{"id":"sharedassets0.assets:9200:dialogueText","source_sha256":"b07f620e6ec7fb6e1ef13bad5fdea3dddbb85485ac8bb980747d7764066f737a","translation":"Kesinlikle. Boşaltacak koca bir yüküm var, ne demek istediğimi anlarsın ya."}
+{"id":"sharedassets0.assets:5562:dialogueText","source_sha256":"3781e80d8ebfd0c6da02a8ddbfaeec935298f5d3d4a34398e71dbf10e681efc5","translation":"Evet, aslında bugün çok stresli geçti. İhtiyacı olan başka birine de yardımcı olmak güzel olur."}
+{"id":"sharedassets0.assets:1630:dialogueText","source_sha256":"fd3bf4961a637dd1ba0cfb4866228ceb4c47d6a820e23fd36bda65141bf148ad","translation":"Yok, hayır.<page>\nBugün değil."}
+{"id":"sharedassets0.assets:2722:dialogueText","source_sha256":"82e4887bb188bd0f157572ce5d4c61d81ec46b2e3557c81e862a43868d96808e","translation":"<ov=none><emotion=angry>Of...<page>\nNe hâlin varsa gör, <i>yavşak</i>..."}
+{"id":"sharedassets0.assets:8327:dialogueText","source_sha256":"ca5fe5bc3f89f6047e20c4a0f9efcfc0766a34b1a3e2fc8df9e0bace423ca342","translation":"Ne dedin? "}
+{"id":"sharedassets0.assets:4623:dialogueText","source_sha256":"1f1cfd3a14f20a452d6471b78886b71d3afef7f458e92a4753bdeab1dc4d7124","translation":"<emotion=shocked,francine>Sen sorana kadar hakareti sesli söylediğini fark etmemiş."}
+{"id":"sharedassets0.assets:5673:dialogueText","source_sha256":"2e9753b43ae735b1005c21a04148da7279428c85cf3bf253bdfd3247ec61a04e","translation":"Şey, l-lütfen TheraSci kabininde keyifli vakit geçirin efendim. İ-iyi günler!"}
+{"id":"sharedassets0.assets:8027:dialogueText","source_sha256":"0042f2d242f77cb37cbc6f30c43ea85cd2fdd15c5fa65ff54abfd0ab72961053","translation":"<ov=none><emotion=talking>Ah, anladım. İyi ki TheraSci yardımınıza hazır.<page>\n<i>Bir izin verseler ben de bir denesem, neler vermezdim.</i>"}
+{"id":"sharedassets0.assets:6690:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"Hı?"}
+{"id":"sharedassets0.assets:6974:dialogueText","source_sha256":"3499db5ff7508a008fa6cac6baf94e8dbb106f43ab5b5d1d153dbabdc9d4e6d3","translation":"<emotion=shocked,francine>İçinden geçeni sesli söylediğinin farkında değilmiş."}
+{"id":"sharedassets0.assets:8649:dialogueText","source_sha256":"bd3a035cd859f6759ac3fa846319d6ccf5f6e4bde084ff298d0b2d94f949cffb","translation":"<emotion=shy>Şey, l-lütfen TheraSci kabininde keyifli vakit geçirin efendim. İ-iyi günler!"}
+{"id":"sharedassets0.assets:4405:dialogueText","source_sha256":"3414a221a6a4f95f085adc77d19abadafccfbfd8a0c4ec6ff0e8350ab51a7d22","translation":"Peki...<page>\nBir şeye ihtiyacınız olursa bana söyleyin!"}
+{"id":"sharedassets0.assets:7936:dialogueText","source_sha256":"5863f09a958e630b034fb9528c89a7e85e3dadb9ce7b726c3152ab4d16a5efdd","translation":"Hı? Kabinle ilgili neyi?"}
+{"id":"sharedassets0.assets:7936:choices[0].choiceText","source_sha256":"e0e75babf292fc126591534412c41a74558538af65ef17ecb84dd1657ed8962c","translation":"Koşullara Tekrar Bak"}
+{"id":"sharedassets0.assets:7936:choices[1].choiceText","source_sha256":"8f262a081444175add7537cc60967652ba07773dc0ad83a37d989b9f7a644b78","translation":"Vazgeç"}
+{"id":"sharedassets0.assets:1001:dialogueText","source_sha256":"f74544885dbd62877b9c18372f1a5df5c94232db165f8a0b92edda4deccb0ca6","translation":"Kurallara falan bir bakabilir miyim?"}
+{"id":"sharedassets0.assets:4861:dialogueText","source_sha256":"56e7cb2c70e61ebc40f51ecc0a982eaf3e4cac2569da126f103d526d8f78aad5","translation":"Ah, boş ver. Gerek yok."}
+{"id":"sharedassets0.assets:3923:dialogueText","source_sha256":"c10c037156053bfe962132f8eb70e273899bcbf44d3db5e8d88a465a07e84d9e","translation":"Tabii."}
+{"id":"sharedassets0.assets:2902:dialogueText","source_sha256":"02531523fe36b5e103ea3f83e72eaf2607cdcbcfcbb0159a5edd1740233a6060","translation":"Anladım.<page>\nTeşekkürler!"}
+{"id":"sharedassets0.assets:2058:dialogueText","source_sha256":"ec22f5b1240375033ec40b4ba70ec7c5fe0ce0201e11eff719b0ff76f8b4bf2c","translation":"Yazı tahtasını geri veriyorsun. O da sana içten bir gülümsemeyle karşılık veriyor."}
+{"id":"sharedassets0.assets:7170:dialogueText","source_sha256":"890fe944c389ef77a91d780257697ec04b026ddd7ba51a1392db5d1b56dca7e4","translation":"<ov=shocked,francine>Francine'e yaklaşınca gözleri irileşiyor. Sana önemli bir şey soracak gibi."}
+{"id":"sharedassets0.assets:10735:dialogueText","source_sha256":"2cc5f940d3b129190c254173360587389b6f95198879db8575e636854b79ec15","translation":"Ah! Efendim!<page>\n<ov=none><emotion=talking>Şey... Kızgınlık Giderme Kabini'ni kullanıyorsunuz, değil mi?"}
+{"id":"sharedassets0.assets:10333:dialogueText","source_sha256":"acad4847d2325a596e0b4a66f52d4514da0ce8b783f2ad87510a93f8338a4d91","translation":"Şey, evet. Elimden geldiğince yardımcı oluyorum."}
+{"id":"sharedassets0.assets:2281:dialogueText","source_sha256":"763e3d03bfa517d99fa0f213d0e6a1e59c122de0f33853d6b4a398146574e719","translation":"Ne işler çeviriyorsun?"}
+{"id":"sharedassets0.assets:8418:dialogueText","source_sha256":"3c748021bdd2b3f601768175ce38916869ba8f65099dfbf37a78480046ecf99b","translation":"<ov=angry,francine>Birden tavrı değişiyor."}
+{"id":"sharedassets0.assets:2265:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"Ha?"}
+{"id":"sharedassets0.assets:7243:dialogueText","source_sha256":"ae65cbe69baa8797f196f8791fe79f8c2329011409f7f203609a921679d92fee","translation":"Bir sürü kadın hamile kaldığını bildirmiş. TheraSci de tepeme biniyor.<page>\nHepsi bu kabinden. Hepsi de <i>senin</i> kabini kullandığın saatlere denk geliyor.<page>\nBir açıklaman var mı?"}
+{"id":"sharedassets0.assets:7243:choices[0].choiceText","source_sha256":"13a9d3b33ec81cf43b9536f371e11ef0af7bf8722a677829dbaeea8ef488ba4f","translation":"Dürüst Ol"}

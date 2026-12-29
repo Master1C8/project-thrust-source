@@ -1,0 +1,24 @@
+{"id":"sharedassets0.assets:1078:dialogueText","source_sha256":"853d0afd9c941f2ab62cd22ac74c341b0a2463184d18904870b796628f313cfc","translation":"بالتوفيق!"}
+{"id":"sharedassets0.assets:1209:dialogueText","source_sha256":"95a796e19d586f13ae9c41aff1abb4fa9f2e0a253aad14ba84a7dec37014e234","translation":"بالتأكيد!"}
+{"id":"sharedassets0.assets:1467:dialogueText","source_sha256":"24794814ba5f5db233a39cb149c5fa8d5145ef5c8d4ea299e4d85f2d8f31f0be","translation":"آه... لا... حسنًا، يبدو أنني سأذهب إلى موقف السيّارات."}
+{"id":"sharedassets0.assets:2459:dialogueText","source_sha256":"b03c37318e377b1464d8ed5abfc4aa6b0e480c9e544b076ab24fbe6e9b730189","translation":"يا صاح، إنها مفاجأة. اذهب فحسب."}
+{"id":"sharedassets0.assets:2497:dialogueText","source_sha256":"98e3067ca5042a5e7056f71c53beeb2072a41bb0c6a55e692bf56fdedeb8dbef","translation":"أها... حسنًا، ماشي."}
+{"id":"sharedassets0.assets:3838:dialogueText","source_sha256":"d010153bdb068a474a113a2dc46f889c671b501c5d540353b5a5785970a6945c","translation":"هم؟ <page>\nأهلًا يا (you)!<page>\nأأنت مستعدّ للانطلاق؟"}
+{"id":"sharedassets0.assets:4117:dialogueText","source_sha256":"79cec24da7dc28e66bbdee4a2ff660d8aa1a681ec1ce21f58f78c817c7415823","translation":"هل تلعثمتُ؟"}
+{"id":"sharedassets0.assets:4117:choices[0].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"أبدِ استغرابك"}
+{"id":"sharedassets0.assets:4117:choices[1].choiceText","source_sha256":"b0518596223fe09b4f2ca8d47371140730d4cb3bcb02c390f4f3cad21c3146fc","translation":"افعل ما تقترحه"}
+{"id":"sharedassets0.assets:5865:dialogueText","source_sha256":"94c2e85c08d45f7c7bf7e24b0e158744061c077ec18b73ceeaee1aa781c965db","translation":"<hide=mel><music=none>تخرج من الأبواب متّجهًا إلى موقف السيّارات ولا تدري تمامًا ما الذي ينتظرك."}
+{"id":"sharedassets0.assets:6164:dialogueText","source_sha256":"2bf32a92053fe4f62018fe49d749941314fdc9de0fd618f047c6e8272ab49338","translation":"لا، لكن ما الحكاية؟ لماذا موقف السيّارات؟"}
+{"id":"sharedassets0.assets:7311:dialogueText","source_sha256":"d6294a78dd1ba33ec1eec6217266a674f66a48a7b2067c7d8df88d7986d64643","translation":"آه، حسنًا، شكرًا يا ميل!"}
+{"id":"sharedassets0.assets:7446:dialogueText","source_sha256":"91c063b961c86912bfbcbe0cfe734c633c4b73d0e15105009604d9494fe745cd","translation":"ما الذي يجري؟"}
+{"id":"sharedassets0.assets:7551:dialogueText","source_sha256":"4d8c46f1cd7d126e983aa1929b8b2a75bff1a9117d61debd0049dd855f83c784","translation":"ما إن تدخل الردهة حتى تلوّح لك ميل لتلفت انتباهك."}
+{"id":"sharedassets0.assets:7730:dialogueText","source_sha256":"ce2b4b9fc409060aa8e2f63b53483889680b252fcb13306b52538965352a56a6","translation":"<emotion=hungry>أتمنّى لك وقتًا <i>ممتعًااا~!</i>"}
+{"id":"sharedassets0.assets:8101:dialogueText","source_sha256":"06e4e48d8b4b23faf6e570baa1324ea5958fdf51e22be225fa19d7cc47993cb3","translation":"كانت بريدجيت تبحث عنك. طلبت أن تلاقيها في موقف السيّارات."}
+{"id":"sharedassets0.assets:8309:dialogueText","source_sha256":"6aadbf61067f84a68deba04db673b58b699119a5b2da7f014728c253ee017cb0","translation":"<show=mel>أهلًا يا (you)!"}
+{"id":"sharedassets0.assets:8550:dialogueText","source_sha256":"8ffaa436e8a627ed299a9c13648c97cd0b9c3d527c304538198376ac79467a1a","translation":"عليك أن تذهب إلى موقف السيّارات."}
+{"id":"sharedassets0.assets:9444:dialogueText","source_sha256":"1397c8710878a0da2d87b3ac55359d6d35a663d8cf3fe4d26ab249eec164cd76","translation":"هناك ترى بريدجيت بثياب أبسط كثيرًا ممّا اعتدت أن تراها فيه، وهي تضع بعض العدّة في صندوق سيّارتها."}
+{"id":"sharedassets0.assets:9508:dialogueText","source_sha256":"4e1c05219e29c84eb77b081e8dfb23cc3c2a3724cc75578b968c945a95b2403a","translation":"ماذا؟ موقف السيارات؟"}
+{"id":"sharedassets0.assets:9581:dialogueText","source_sha256":"9ef6c2a099c875181eb05fdb32262606bedd1a8257329c6bf5290c0206e91b9f","translation":"آه..."}
+{"id":"sharedassets0.assets:9581:choices[0].choiceText","source_sha256":"98c3bd6d9868b29833654a5dd11e5c90e7f5e5a86103580f3878df43ee720925","translation":"استفسر"}
+{"id":"sharedassets0.assets:9581:choices[1].choiceText","source_sha256":"9f322b78b08501870b32fb2bdb7ce5b83bc40b927e995698224b9b77ee6b7fdd","translation":"جارِها"}
+{"id":"sharedassets0.assets:10801:dialogueText","source_sha256":"ec696aa75dd409111f67f98cec025ff0378743856d2a2388fa15afd620c2c184","translation":"<hide=mel><music=none>تخرج من الأبواب متّجهًا إلى موقف السيّارات."}

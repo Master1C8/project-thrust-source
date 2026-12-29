@@ -1,0 +1,43 @@
+{"id":"sharedassets0.assets:1533:choices[0].choiceText","source_sha256":"21f39e35308eb5d322376ebdfb1394237c9ec0c3eed6601371ba325b7b8c785a","translation":"연구 시작하기"}
+{"id":"sharedassets0.assets:1533:choices[1].choiceText","source_sha256":"0d4ca41401322f4b4dbff9df75a8612d58610268c6fa7b8d7efe6d23d2727608","translation":"관찰실 문 열기"}
+{"id":"sharedassets0.assets:1533:dialogueText","source_sha256":"b84e2aeecfab86048eb1bed714707e0c015a18a6bbaf597bbe8afd3aa1b24347","translation":"<music=none>조금 기다리자 휴대전화가 울린다. 준비가 됐다는 브리짓의 문자다.<page>\n다시 한번 침실 문 앞에 선다.<page>\n시선이 브리짓이 기다리는 관찰실로 이어지는 옆문으로 향한다."}
+{"id":"sharedassets0.assets:1988:dialogueText","source_sha256":"36abf4a575edb66edf3dc97809700770934b0189aa4800f2cdc49f6a3363023a","translation":"시험실 문손잡이를 잡아 문을 연다. "}
+{"id":"sharedassets0.assets:1377:dialogueText","source_sha256":"d1bf6bbf165c30200f9f31eeb644c5b4bbad2b21a65498c600b10b5c360ca783","translation":"문손잡이를 잡고 돌리려는데 너머에서 어거스트의 목소리가 들린다."}
+{"id":"sharedassets0.assets:8545:dialogueText","source_sha256":"efb6b0e60336cc07d6b60205e83a0afeafd837c11fa15572d4732c5e5e5cb82b","translation":"그러니까, 난 (you)를 믿거든요. 매번 남아 있을 필요는 없잖아요, 아시죠?"}
+{"id":"sharedassets0.assets:9362:dialogueText","source_sha256":"ce110f1158a4c7cdf6aef60ebaa2229d6f44d864e18e8e700e46ec9a373f00ac","translation":"알아요, 어거스트. 그래도 프로젝트에서 절차를 정했으니 지켜야 해요.<page>\n우리 감정과는 상관없이요.<page>\n그렇지 않으면 다른 회사가 인수할 테고… 어쩌면 (you)를 다시 못 볼 수도 있어요."}
+{"id":"sharedassets0.assets:2101:dialogueText","source_sha256":"fb039809bf3dc080c1d02c02ba2aa0bba649146a30716d34e16fcd0c2726d6ec","translation":"와… 가혹하네요… 진짜 가능하다고 봐요?"}
+{"id":"sharedassets0.assets:8625:dialogueText","source_sha256":"238884461943561b37cd3999996666bf4b6d65b4169aeea4e16d6cfa8a55ccee","translation":"가능하다는 걸 알아요.<page>\n미래의 운명이 이 연구들에서 얻는 데이터에 달렸어요. 장난치는 사람들이 아니에요. "}
+{"id":"sharedassets0.assets:2441:dialogueText","source_sha256":"4926c667dd9d7619ff563e0b8b26d6cfe10aecb6bd0459c2269e8c6cfa29947f","translation":"문손잡이를 놓고 한숨을 쉰다. 지금까지 해 온 대로 계속 나아가는 게 낫다는 걸 안다."}
+{"id":"sharedassets0.assets:8578:dialogueText","source_sha256":"93d2422bd1e980d981dd2906a551fd8feba827bfcad69df8c375f489a9ce299d","translation":"문 너머에는 거대한 여성이 기다리고 있다. 너보다 훨씬 크고 브리짓이나 네리나보다도 머리 하나는 더 클 것 같다.<page>\n고급스러운 옷차림과 짙은 향수를 보면 부자인 게 분명하다. 키 차이보다 지갑 두께 차이가 훨씬 더 클 것이다."}
+{"id":"sharedassets0.assets:8151:dialogueText","source_sha256":"30f5f50ce553c77ad60da39991a662903e8fdc52de12cf9ab9b371989d7f9045","translation":"어머, 세상에. 참 맛있어 보이는 남자 아닌가요?"}
+{"id":"sharedassets0.assets:10611:dialogueText","source_sha256":"23cafdfd2c9fd8f53fc86846ca40f66fdc332dddee786675a18a07f36a8ce9ad","translation":"스피커에서 브리짓의 단조로운 목소리가 울린다. 어서 이 일을 끝내 버리고 싶은 모양이다."}
+{"id":"sharedassets0.assets:10967:dialogueText","source_sha256":"d4249a60aa9f7744ec7a3ea513b8b50179a2cd659e90b91463fbdbe888b2959a","translation":"<music=marchofthespoons>자, 옷 벗고 침대로 올라와요."}
+{"id":"sharedassets0.assets:8674:dialogueText","source_sha256":"e43c448910a13506b8061496edee21002b69b8db921f900073d808f04074f1b5","translation":"어… 안녕하세요, 저는—<autoadvance>"}
+{"id":"sharedassets0.assets:7645:dialogueText","source_sha256":"350e09db31dd1f2ca5d850e7d32f226e6f38dbb2af2d2f4ad3f6da6855fd2748","translation":"아… 그런데 아직 누구인지도 모르시—<autoadvance>"}
+{"id":"sharedassets0.assets:1750:choices[0].choiceText","source_sha256":"588622d03cd90c2e47a9216e711cc6dab46b9deb36564591b9a16bdbc5c292d1","translation":"이의 제기하기"}
+{"id":"sharedassets0.assets:1750:choices[1].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"따르기"}
+{"id":"sharedassets0.assets:1750:dialogueText","source_sha256":"279c8576d20b88f1db9b256ad2ee47ba816aea9e1cf2f106cffdb7fa3d276d65","translation":"그 귀여운 입으로 재잘대지 말고 시키는 대로 해요, 젊은이."}
+{"id":"sharedassets0.assets:4201:dialogueText","source_sha256":"4999d2b916aa5e4b7741f6501b8e5b2597d81a1579d3d111836c62b319d3b46d","translation":"실례지만, 이 일은 서로 예의를 갖추고 할 수 있잖아요.<page>\n저는 장난감이 아니에요. 이름이 있어요."}
+{"id":"sharedassets0.assets:1357:dialogueText","source_sha256":"e8d4ce68cc5f6047745b547b481b4bc56b7028e9c34bcee0df8b13c5a1ab1595","translation":"네, 알겠습니다!"}
+{"id":"sharedassets0.assets:7471:dialogueText","source_sha256":"205f81b0ee24702d102bfcbd8cbeacb326f57507f703b233039bb378cb034d9e","translation":"으음…"}
+{"id":"sharedassets0.assets:10308:dialogueText","source_sha256":"6c55ee0ba336342358fd0b8755923834ba18cd76a3d793f84d24e357ed0c9ea7","translation":"브리짓의 어조가 네 말에 동의하는 듯하다. 조금 자랑스러워하는 기색도 있다.<page>\n호프는 눈을 굴리고 기대하는 얼굴로 너를 내려다본다. "}
+{"id":"sharedassets0.assets:6611:dialogueText","source_sha256":"98febcb663ae35f891786bc52285810f088b731d82abdf80226d937d0d285518","translation":"(you)예요. 만나서 정말 반가워요."}
+{"id":"sharedassets0.assets:10055:dialogueText","source_sha256":"7cf476973ca4e9cdd269dc322ca6d0359878f0342c2762f634db38ef4945c06b","translation":"손을 내밀자 호프가 조심스럽게 잡는다. 발톱 끝으로 네 손가락만 살짝 쥔다."}
+{"id":"sharedassets0.assets:10289:dialogueText","source_sha256":"3e36f509366f97382b7ae5415f782d18236e760ad36c9118d48fe8bafb78abc9","translation":"네, 네, 반가워요. 이제 옷 벗어요."}
+{"id":"sharedassets0.assets:7428:dialogueText","source_sha256":"3881313e368cf493fd36b2f1768c9c5c6e68487b23e39b04f132e5e3383fc39a","translation":"<music=none>시키는 대로 옷을 벗고 침대에 등을 대고 눕는다."}
+{"id":"sharedassets0.assets:4191:dialogueText","source_sha256":"49a1a2341871cb6a73bdb2c5baaa61b010b073e5b0b4f938273e61d88a11e5cc","translation":"<music=ultralounge>호프는 곧장 몸을 맞대는 대신 자지를 움켜쥐고 천천히 문지른다. 예상 밖이다."}
+{"id":"sharedassets0.assets:2350:dialogueText","source_sha256":"2a6fbc80d614c825069b5c9f4206a484af170d402d503624bb001d9718be666e","translation":"아, 뭐 하시는 거예요?<page>\n시간이 촉박한 거 아니었어요?"}
+{"id":"sharedassets0.assets:1514:dialogueText","source_sha256":"0f10da5765270a730289c7d84f6eadf079c3f5b44dd8444ddaf05b9e68aef765","translation":"아, 조용히 해요. 몇 번 쑤시고 ‘좋은 하루 보내세요’라는 말이나 들으려고 돈을 낸 게 아니에요."}
+{"id":"sharedassets0.assets:4052:dialogueText","source_sha256":"a098d92167f4d3518de3a115257f16c7f0713cb6a465cd669bb36a0a6448bba0","translation":"<i>돈을 냈다고요??</i>"}
+{"id":"sharedassets0.assets:2813:dialogueText","source_sha256":"de7a8df2c98618e374236de9a90e69002a35ee9ea82c2115e1e3bfe05b533798","translation":"진정해요, 자기야. 시험 참가 자체는 무료지만 서류에 도장 찍힐 때까지 빈둥거릴 순 없잖아요.<page>\n다른 여자들보다 내 신청서가 빨리 통과하게 돈 좀 찔러 줬다고 뭐 어때요?"}
+{"id":"sharedassets0.assets:1728:dialogueText","source_sha256":"7ab8d60ab9b53ad1148950e8d1f9473c2e8925bbe4ead064fc593bf079e498ab","translation":"<i>그렇게</i> 성급하세요?"}
+{"id":"sharedassets0.assets:8632:dialogueText","source_sha256":"3d0037befcb96e608f098615b02e0a4300f1406e0a2e847cbecc086f1f06f256","translation":"뭐, 그것도 있지만 남자는 때 안 탄 게 좋거든요.<page>\n벌써 여자 몇 사람이 거쳐 갔다고 들은 것만 해도 탐탁지 않은데요."}
+{"id":"sharedassets0.assets:1634:dialogueText","source_sha256":"0bde2d40ee26af6a43287a013cccf2d162a0b65db56610758e36b222150f0ef2","translation":"호프가 자지를 아플 만큼 꽉 쥔 채 힘을 주어 길게 훑어 올린다. 자지 끝에 쿠퍼액이 왈칵 솟는다."}
+{"id":"sharedassets0.assets:7418:dialogueText","source_sha256":"688ea0bee3bf72084e57f81f14ee2402ad4c7651061e019a77e94d97d0e312e8","translation":"으음… 그래도 이 정도면 <i>아주</i> 괜찮겠어요."}
+{"id":"sharedassets0.assets:1105:dialogueText","source_sha256":"6a6d2bad22dd22ce47641029ea42632d984d4e73c5df98b6b12ed28d0cc65be0","translation":"호프는 날렵한 동작 하나로 자지를 전부 받아들인다. 부리가 네 골반에 닿을 만큼 가까이 붙고 쾌감에 뒤틀리는 모습에서 눈을 떼지 않는다."}
+{"id":"sharedassets0.assets:5201:dialogueText","source_sha256":"7291c6a8685cf21607ee431085ca4e25823635990bdfb29475358bdc5920b8b6","translation":"와, 와, 씨발!"}
+{"id":"sharedassets0.assets:5067:dialogueText","source_sha256":"5272112391ddb8755f76f0ff92cf61a86cc87737fd4faaa2281ab3621d552962","translation":"호프가 고개를 위아래로 움직이는데도 자지는 내내 목 깊이 들어 있다. 혀로 불알을 놀리면서도 너를 능숙하게 다룬다."}
+{"id":"sharedassets0.assets:8582:dialogueText","source_sha256":"5f447d5059ca462d8dace810694e1c54d8c7cd773f2dad0939a0615975043da5","translation":"으음…"}
+{"id":"sharedassets0.assets:7327:dialogueText","source_sha256":"9ae22a32d67cb147b0d67f49ff19bc00175363947ceae296104c5003c0a3b91f","translation":"씨발… 호프 씨, 저… 쌀 것 같아요.<page>\n멈춰야 하는 거죠?"}
+{"id":"sharedassets0.assets:2681:dialogueText","source_sha256":"24f044eeea857e0ef844802518ff6278b1ab0d21fea193ba0ca037cd292e89f0","translation":"호프가 고개를 젓자 입속에서 자지가 비틀리고 한계에 한발 더 가까워진다.<page>\n절박하게 애원하는 표정으로 거울을 보자 안내 방송이 켜지는 소리가 들린다."}
+{"id":"sharedassets0.assets:2834:dialogueText","source_sha256":"f738d6234fb38c5793d95f154c2f991a7e6a610819a6d6086decdcc9e6572fb8","translation":"피험자는 임신으로 이어질 가능성이 없는 사정을 유발하는 행위를 삼가 주시기 바랍니다.<page>\nD. 씨, 연구 지침을 준수해 주세요. *딸깍*."}

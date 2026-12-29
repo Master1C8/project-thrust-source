@@ -1,0 +1,141 @@
+{"id":"sharedassets0.assets:1656:dialogueText","source_sha256":"0fb57820744c53ca18ee3d2f9474877c448d123a835143c10c9c72f62a838303","translation":"<emotion=talking>おはようございます、TGIへようこそ！　すみません、ちょっと片づけてまして。<page>\nご用件は？"}
+{"id":"sharedassets0.assets:5743:dialogueText","source_sha256":"b3e45257c955e3d68948523e15b247d36f6fbecc4bc1e4a167d562be6a42da29","translation":"どうも。今日からこちらで働くことになっていて、ウェーバーさんを訪ねるように言われたんですが。 "}
+{"id":"sharedassets0.assets:9203:dialogueText","source_sha256":"4d68151a2fbeb1acace82d509186c5a10c74353f510c53beccc9b35227f7e2cb","translation":"あ、新しく入る人？　やった、いらっしゃい！　あたしはメル。よろしくね！"}
+{"id":"sharedassets0.assets:9899:dialogueText","source_sha256":"e4648c8789188087eda0c77e1e477f1cbadec0ba201bc24f33818ac6ce04dec2","translation":"ブリジット……あ、ウェーバーさんは今、打ち合わせ中。でもすぐ終わると思うよ。それまで……何かしてあげられることある？ "}
+{"id":"sharedassets0.assets:7124:dialogueText","source_sha256":"5ad315b5b91933b81e15801355ab08e3b94a95d573f630da02c380cddab854d4","translation":"<override=hungry>あなたを上から下まで眺める彼女の顔に、獲物を見つけたような表情が浮かぶ。"}
+{"id":"sharedassets0.assets:10800:dialogueText","source_sha256":"f013402f56f0fc063b427595ac296ba564daf7f4bcc65fa381695aebdabdfd05","translation":"じゃあ、お手洗いはどこですか？ "}
+{"id":"sharedassets0.assets:3750:dialogueText","source_sha256":"9281ffe78a045bd748959ef1d92ee8a0e0cb2dcea14a0503a63750d8a3700b87","translation":"いいよ、そこの角を曲がってすぐ。"}
+{"id":"sharedassets0.assets:6329:dialogueText","source_sha256":"f51bead488e14b656af3a13e33eb1d6fa9580832cbb9d7a20061f84c4b1c160f","translation":"ありがとう。"}
+{"id":"sharedassets0.assets:3763:dialogueText","source_sha256":"5b7775596c10cfa7dbddfa777d4ae4ff908631742f69451f67b24bb95be2b4e2","translation":"<vfast>狙い、つけてあげよっか？</vfast>"}
+{"id":"sharedassets0.assets:10392:dialogueText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"え？"}
+{"id":"sharedassets0.assets:10134:dialogueText","source_sha256":"b9eac21bb5cbf621de41994166d4d67f0a0260da21b683f91b9c3693af05a578","translation":"<override=nervous><vfast>ん？</vfast>"}
+{"id":"sharedassets0.assets:10134:choices[0].choiceText","source_sha256":"3831b4c6751f837662c7737654599732099b227befb4be7042455d5eadcbccea","translation":"誘いに乗る"}
+{"id":"sharedassets0.assets:10134:choices[1].choiceText","source_sha256":"86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b","translation":"聞き流す"}
+{"id":"sharedassets0.assets:10134:choices[2].choiceText","source_sha256":"7d09ffc7bacb948a9a221dc0cfb1eb430996b7e376d20e0d2877342479efb15a","translation":"問いただす"}
+{"id":"sharedassets0.assets:10645:dialogueText","source_sha256":"bfef18204ae56ad8d945cc2cbb27e4e83af0294a43ce6834fa9d6e0ed110e3cb","translation":"うまく扱える自信ある？ "}
+{"id":"sharedassets0.assets:5650:dialogueText","source_sha256":"52c109c8bfc0e3b09c65a11a2a13ec2220503712d95b45cd0cc71b9eec936b9c","translation":"いや、なんか聞こえた気がして……何でもない。"}
+{"id":"sharedassets0.assets:7045:dialogueText","source_sha256":"3eedaac4c3e2da95f138b53b645e7e5393dca330f6aeadfb6eb1aec27782a457","translation":"すみません、今なんて？ "}
+{"id":"sharedassets0.assets:9675:dialogueText","source_sha256":"629dab400df549f5d06377e3586116c150e5533845f1f7ba2212a3a0ada5443c","translation":"だから……案内したほうがいいかなって。 "}
+{"id":"sharedassets0.assets:7640:dialogueText","source_sha256":"cf07f80462a6f1cddb7ed18568b0cc938cb7a82f9b70153d9cad4624e1aa2455","translation":"<override=hungry>んー、手に負えないかもね？<page>\nねえ、ウェーバーさんとの話が終わった頃にお昼休みに入るから、一緒に「何か食べる」ってのはどう？"}
+{"id":"sharedassets0.assets:7640:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"乗り気で答える"}
+{"id":"sharedassets0.assets:7640:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"断る"}
+{"id":"sharedassets0.assets:2440:dialogueText","source_sha256":"8ae38abce1fd75213c130604cab6d1d0932832a90f82ae14796c9f2b4139d2d0","translation":"また今度かな。何しろ初日だし。 "}
+{"id":"sharedassets0.assets:8133:dialogueText","source_sha256":"684bc14f8fbc125b042af6d74430d4d7d911dc955cfc1a4dc02a5cc29a239a2e","translation":"おいしそうなつまみが待ってるみたいだ。"}
+{"id":"sharedassets0.assets:5496:dialogueText","source_sha256":"6a43a2cdd07467cf8e048c784a254e69c925ce7b2736f7b03740bb747c67fb1b","translation":"いや……結構です。"}
+{"id":"sharedassets0.assets:3863:dialogueText","source_sha256":"6b0013af2c94c2006a9a8191ad6eb28f28a366d890c115fee73b30f14213584f","translation":"<call=HideAllChars><advancetime=1>そうして、新しい上司に会う前に身なりを整えようと、お手洗いへ向かう。"}
+{"id":"sharedassets0.assets:7587:dialogueText","source_sha256":"0f67e51028ef95298c83e5a7957bba76f2b6c8dc1beba211e83d8276cf2d39a8","translation":"<override=none><emotion=talking>ぶー。思わせぶりなんだから。"}
+{"id":"sharedassets0.assets:10681:dialogueText","source_sha256":"17af50181944113d1f4a44f6f108e94862a80ee5a8add1bfd511e93f29d316cb","translation":"お互いさまね。じゃ、お昼にね、色男。"}
+{"id":"sharedassets0.assets:3108:dialogueText","source_sha256":"020ace74c8e514d6279999b74c2cb35e77def0d96a066f225e5c825f9df25e56","translation":"<override=none><emotion=talking>そっか。ほかに何かあったら声かけてね！"}
+{"id":"sharedassets0.assets:9282:dialogueText","source_sha256":"1e4bc93a8fda337a5932f94560215f3f88d6d7d6e2560afe802b7b633ca82914","translation":"これからの「昼食」が頭から離れず、なかなか落ち着かない。用を済ませてロビーに戻ると、息をのむほど色っぽい女性が待っている。"}
+{"id":"sharedassets0.assets:10628:dialogueText","source_sha256":"193d759b7bbdfc9c5655fa0d9b8e763a535931040e9dea852d4f480f36cf482b","translation":"用を済ませてロビーへ戻ると、息をのむほど色っぽい女性が待っている。"}
+{"id":"sharedassets0.assets:5684:dialogueText","source_sha256":"873bae544b224261dd68fd5d9aa1eb31aeefb4ea38ff0b2dc763f4af74f8002c","translation":"いったいどんな厄介事に首を突っ込んだのかと、お手洗いにいる間ずっと考えていた。用を済ませてロビーに戻ると、息をのむほど色っぽい女性が待っている。"}
+{"id":"sharedassets0.assets:1857:dialogueText","source_sha256":"11b1a7ad68d461e6ed81c0789033f62d09317a9b31d51cdbfb3d865f54708646","translation":"<call=ShowBridgette>見つめていればすぐ気づかれると分かっていても、目をそらせなかった。 "}
+{"id":"sharedassets0.assets:2513:dialogueText","source_sha256":"5cb6aef7476c2eb0ca1a4f7099bff5f158b2f3a16c9e71e4cbebe900782ee21b","translation":"おはようございます、(you)さん。メルからお待ちだと聞きました。契約上の責任者を務めるブリジット・ウェーバーです。"}
+{"id":"sharedassets0.assets:3519:dialogueText","source_sha256":"5eef52f18de8e693f4242c89f2e0d21946813fe1cdd16ba43a14ed1deaec021b","translation":"ブリジットと呼んでください。ここでは気兼ねなく働けるようにしていますし、仲間から「ウェーバー様」だとか、よそよそしく呼ばれるのは苦手なんです。<page>\nでは、私の執務室へどうぞ。"}
+{"id":"sharedassets0.assets:2752:dialogueText","source_sha256":"da8b51ccfc1c6eb87cbe51b9df0510a9a101ca03adc086dff0ef95c119c6db98","translation":"「お、おはようございます、ウェーバー様」どうにかそう口にする。彼女は、受付係ほど欲のこもっていない目で、あなたを頭から足元まで眺める。"}
+{"id":"sharedassets0.assets:9435:dialogueText","source_sha256":"e681fc406ae0e60977a83393d8d900bd3401d97336c007e9c25c24fad2cfec9d","translation":"<call=HideAllChars><music=valsegymnopedie>執務室は照明が落としてあり、居心地がいい。左の壁を占める本棚には本がぎっしり詰まり、家具はすべて上質な木を使った現代的なデザインだ。<page>\n室内は暖かく、清潔で香りのする外のフロアとは対照的だ。この部屋にいるだけで、緊張がすっと引いていく。"}
+{"id":"sharedassets0.assets:9215:dialogueText","source_sha256":"01f3198b75a03392d637d73a81c03f8d27b7b607605c55c9d639e74831c73761","translation":"<call=ShowBridgette>どうぞ、おくつろぎください。 "}
+{"id":"sharedassets0.assets:10751:dialogueText","source_sha256":"75f08c74842019e03d6176f103d908bcb332b749f1f58c7011f515431573a731","translation":"ブリジットの向かいに腰を下ろす。彼女の椅子とは机をはさんだ側に二脚あり、その片方にゆったりと座る。"}
+{"id":"sharedassets0.assets:2984:dialogueText","source_sha256":"26f20246c5f4076d103d62ec1f8e5971f0bfb48490cb08af4bbc7620da6c0c4d","translation":"そうですか……。 <page>あの、戦争のことなんですが……僕は人間ですし、何か問題になりますか？　HAFを支持していたわけじゃないですし、皆さんもすごく丁寧に接してくれています。でも、あの戦争のせいで人間に恨みを……いや、その……偏見を持つ人も多いって聞いていて。 "}
+{"id":"sharedassets0.assets:2134:dialogueText","source_sha256":"aac5f9d11d4f187e86934b7add3bb1c557500d6b820035dd49341a845eeb4966","translation":"なるほど。説明してくださって、ありがとうございます。"}
+{"id":"sharedassets0.assets:3582:dialogueText","source_sha256":"503965a1283eccb1ddd70cb90c86183d63314344ff35cc5f59ab41571da17d12","translation":"ほかに何か質問はありますか？ "}
+{"id":"sharedassets0.assets:3582:choices[0].choiceText","source_sha256":"9f2d14b797fe8dc7505912f9c8d33c12c6b6d4513fa616794abb4cc51b4d633e","translation":"TGIについて"}
+{"id":"sharedassets0.assets:3582:choices[1].choiceText","source_sha256":"fe66e0c65427028648001d8248634ef95712ac78f1a1bd970f514bb9e7cee6b8","translation":"T.H.R.U.S.T.について"}
+{"id":"sharedassets0.assets:3582:choices[2].choiceText","source_sha256":"2b0a33de1699c3025768ff36510e2ae7bbe8519a7c1a5a7e4a1966989a7afbbd","translation":"戦争について"}
+{"id":"sharedassets0.assets:3582:choices[3].choiceText","source_sha256":"713914513f0a86efe8fd73eaed7752eb939665172c1fc35892921bf28e8b8159","translation":"ブリジットについて"}
+{"id":"sharedassets0.assets:3582:choices[4].choiceText","source_sha256":"950bb07940b084de9535744821339aa4446ece52792e63cdafcb2972ce8d4fdd","translation":"質問は以上"}
+{"id":"sharedassets0.assets:3872:dialogueText","source_sha256":"2684f861493bc2c2989e1fb1ee4a1646ab4c12d56e869fb79828e21d483c64af","translation":"会社のことですが、TGIはいつ設立されたんですか？ "}
+{"id":"sharedassets0.assets:3823:dialogueText","source_sha256":"1c112b29bbe529c6001064cca23c346a6ff15a76932b0eb223c629c345bd444e","translation":"<call=ShowBridgette>プロジェクトが正式に始まる前です。当初は、ごく限られた種族のあいだで異種交配を可能にすることだけが目標でした。T.H.R.U.S.T.に資金がつくと声がかかり、プロジェクトに加わって、今ではこの課題に取り組む主要な研究所になっています。 "}
+{"id":"sharedassets0.assets:4400:dialogueText","source_sha256":"5226615cf33ea260e8163dca88d5a6838dc114c6bfd86434443ab46243293615","translation":"じゃあ、資金がつく前から取り組んでいたんですか？"}
+{"id":"sharedassets0.assets:4086:dialogueText","source_sha256":"f1583a86b4073136b4ac3e55c0d9af6e603c600bde76e54472281a718d097f71","translation":"<call=ShowBridgette>だいたいそうです。始めたときは私と、あなたの同僚になるサマンサ・コールの二人だけでした。私は大学を出たばかりで、彼女はまだ学生でしたが、技術的な細かいことは私よりずっと得意なんです。"}
+{"id":"sharedassets0.assets:2213:dialogueText","source_sha256":"ff82d2ce4cb14080724051346063ace2d139641379e6b99e57940bbf143a8673","translation":"プロジェクトについて、もう少し詳しく聞かせてもらえますか？"}
+{"id":"sharedassets0.assets:4409:dialogueText","source_sha256":"41a6b2a4156c4361c82ade958b8611de44472fda2ae104225ca7db02ca761778","translation":"それはひどい話ですね。 "}
+{"id":"sharedassets0.assets:9749:dialogueText","source_sha256":"95020920ad8aa64e4b095deb33a0de4b7236a011593e5888827d4f98299efa8e","translation":"<call=ShowBridgette>だから私たちがいるんです。あなたにも、ここに来てもらったんです。"}
+{"id":"sharedassets0.assets:4809:dialogueText","source_sha256":"f9faeeebdf536a190bd69449dcdc3a4396bce18a1c91012c4ac069c57a96ac3d","translation":"彼女は温かくほほ笑む。プロジェクトにも、あなたの腕にも信頼を置いているのが伝わってくる。"}
+{"id":"sharedassets0.assets:4613:dialogueText","source_sha256":"2131ec6e699a5aabec68bf46a4b9d90502f0e4b294153e82fd27dfc1c1d0d556","translation":"戦争とHAFについて、もう少し聞かせてもらえますか？ "}
+{"id":"sharedassets0.assets:6986:dialogueText","source_sha256":"84d015af93eff38ba61cea5315dff5088c6fa4ef7c46c31ba9273c6f292af160","translation":"ブリジットさんご自身は？　もう少し知りたいです。"}
+{"id":"sharedassets0.assets:7889:dialogueText","source_sha256":"69d2e2ebb3e224caecb2bbac22e050ef2c6408ba1d08b6f5d4143c2fb72d7573","translation":"質問はもう大丈夫です。早く仕事を始めたいです。"}
+{"id":"sharedassets0.assets:8475:dialogueText","source_sha256":"1c65ff1f3c3aff78c618fecf6b67d726138eeed459c56439e064c4d58c479955","translation":"両親は連合諸国が先に攻撃したと言っていました。本当かどうかは、よく分かりませんが。"}
+{"id":"sharedassets0.assets:4640:dialogueText","source_sha256":"a2baf3bb8f08bd6d21d7209b2b57ee70bfbdc01518c50bd6ed25f807b81b1ed0","translation":"そう……そんなこと、聞いたこともありませんでした。"}
+{"id":"sharedassets0.assets:6216:dialogueText","source_sha256":"b4e19a0b07472c5e0937a960436db522fad297a90a422bea36b19bc11f88de0c","translation":"<call=ShowBridgette><emotion=worry>……そう遠くない昔、世の中は今よりずっと暗い場所でした……。<page>\n<emotion=talking>でも、この話はこの辺にしておきましょう。人口の危機を食い止めなくては。"}
+{"id":"sharedassets0.assets:9961:dialogueText","source_sha256":"e25624fc9e9b4c9b50af3b5c839f9c1a8822a4571ac5f2495e31e12e45c7a049","translation":"<call=BridgetteWorryOv>意表を突かれたようだ。少しうろたえたのが、はっきり見て取れる。"}
+{"id":"sharedassets0.assets:2262:dialogueText","source_sha256":"3ceb250a8f7c33d29b375522efdac247e908f4a62103d22c71359091086d6b0a","translation":"すごいですね。お若いのにそこまでやり遂げたなんて。 "}
+{"id":"sharedassets0.assets:7888:dialogueText","source_sha256":"646c1da6648c7cb2478475673cd306df2d357f9fa3d65d7c77ad9529b3dd45bd","translation":"<emotion=worry>あら、<vslow>いえいえ</slow>、私なんて大したことはありません。 <emotion=talking>本当にすごいのはサマンサです。博士号を驚くほど早く取って、論文も見事でした。あれが実質、会社の基礎になったんです。 "}
+{"id":"sharedassets0.assets:5559:dialogueText","source_sha256":"d3026239e58532c23c815acc0dfa85305db7d876cde1b9b8fc1d52b66f62a64c","translation":"ご自分を過小評価しすぎだと思いますよ。 "}
+{"id":"sharedassets0.assets:6421:dialogueText","source_sha256":"42e1f16681be31dc72bff5d4f32e5e7a3fe9c70401a506d26f4c51cbb2853890","translation":"<cov><emotion=talking>そうかもしれませんね……でも、私は何よりも現実的な人間だと思っていたいので。 "}
+{"id":"sharedassets0.assets:10806:dialogueText","source_sha256":"33600f1b0b149e28fb49122528949148e9ca1871e1fd829b4bb7bf64018c252f","translation":"<call=ShowBridgette>よかった。では実験室に来ていただければ、サマンサを紹介できます。 "}
+{"id":"sharedassets0.assets:6499:dialogueText","source_sha256":"4f2baa861219802105c83bc2a6bda9d03c86504c1612c1de5aab93508f096d79","translation":"<call=HideAllChars><advancetime=1><music=pleasantporridge>建物の中を実験室に向かうと、空気がまたひんやりしてくる。香りはついてこない。<page>\n清潔で無菌の空間だ。隅々まで手が行き届いている。もっと冷たく、居心地の悪い場所だと思いきや、むしろ気持ちがしゃんとする。<page>\nここが職場だ。あなたの職場であり、この仕事のために訓練を受けてきた。ブリジットの執務室も居心地がよかったが、ここは自分の居場所だと感じる。"}
+{"id":"sharedassets0.assets:7697:dialogueText","source_sha256":"031459c30c6308bcfe01a719c94df3d64b6dc914bacc3f94efa6198b26ec975c","translation":"<call=ShowBridgette>ここが実験室です。最新鋭というわけではありませんが、資金が増えたので機器の更新を進めていますし、連合諸国も積極的に支援してくれています。  "}
+{"id":"sharedassets0.assets:5784:dialogueText","source_sha256":"7b410a15dd7e41812ec2ebcdce6550d6ea801d85648334a490b634539a037bea","translation":"<position=right,0>ブリジット、あなた？"}
+{"id":"sharedassets0.assets:2744:dialogueText","source_sha256":"4e899e81900c7ae9d0d58aebb9cf455ec371799e48c1f6ec6ac926c06db2a067","translation":"「物置」と書かれた扉の向こうから声がする。"}
+{"id":"sharedassets0.assets:5535:dialogueText","source_sha256":"60d01b5b70de767b1134cea84da5f3d00f99e00481868b5a5ad4fa38ade668a2","translation":"<position=left,2,sine>ええ、そうよ。プレゼントがあるの。出ておいで。"}
+{"id":"sharedassets0.assets:2995:dialogueText","source_sha256":"7dc2acbd1c329c4ed37cc5488b14024094ff463c7c8b781be9f304c0d246194a","translation":"<call=ShowSammyF>えっ、新しい遠心分離機！？　……あっ。"}
+{"id":"sharedassets0.assets:2960:dialogueText","source_sha256":"dd73ea0c6c62531d516168cf9410e89f365bec5067296dd11691240605061628","translation":"サマンサ、今日から新しく入る人です。これからあなたとエマと一緒に働いてもらいます。 "}
+{"id":"sharedassets0.assets:10474:dialogueText","source_sha256":"3e752bf9c9d6c6074d00e5d92238daecdb9938db15d8fd0118ae524c0595d4d6","translation":"あ、はい！　お話は聞いてます。サミーって呼んでください。"}
+{"id":"sharedassets0.assets:5181:dialogueText","source_sha256":"172c9a3c54b3ee1690984836d55f04d92fbedf4bb98686fb077f255cec65751f","translation":"はじめまして。遠心分離機じゃなくてすみません。"}
+{"id":"sharedassets0.assets:4805:dialogueText","source_sha256":"9755e70100131747c7a63982915b82772582f875061512f9870dbdd6b9ce2e58","translation":"あ、いや、気にしないでください。新しいおもちゃが来るってなると、つい興奮しちゃって……。"}
+{"id":"sharedassets0.assets:3323:dialogueText","source_sha256":"060d4fd8c54f0e70f16abf32c7733d150b09139d89ac649153bd2a6502fcce9a","translation":"<sfx=phonevibe>―ブブッ、ブブッ、ブブッ―　ブリジットのほうから大きな振動音がする。彼女はため息をつき、携帯を取り出す。"}
+{"id":"sharedassets0.assets:10147:dialogueText","source_sha256":"4aeb3d0a1583216bddf476c853828b10fd0cd5bffc1b93943b766d84e049fbc7","translation":"二人ともごめんなさい、ちょっと失礼……この電話に出ないと。サミー、中を案内してあげて。"}
+{"id":"sharedassets0.assets:7739:dialogueText","source_sha256":"0066d8f2ab68ad517d3ef35d70220025c6184dc54a114ca070ac9cefbef341f4","translation":"ひどく緊張しているようだ。何か言って場を和ませたほうがいいかもしれない。"}
+{"id":"sharedassets0.assets:7739:choices[0].choiceText","source_sha256":"da63a4eb184db153cb8bb74c2ce5efd3f89405974d8e719e3dfef389be3ae5eb","translation":"実験室について聞く"}
+{"id":"sharedassets0.assets:7739:choices[1].choiceText","source_sha256":"2fbe5826ad57334c6129cf213be108d3dcc8b6b9981289dd883d9ae11f4501dd","translation":"褒める"}
+{"id":"sharedassets0.assets:7739:choices[2].choiceText","source_sha256":"b8ce21814550ab90da0aa6748444914e2b45d085b3a8e5a2b5e5e30e5e311788","translation":"サミーのことを聞く"}
+{"id":"sharedassets0.assets:7739:choices[3].choiceText","source_sha256":"3ef2e82aa02e32e4926fd6d792b985fc23b996e6855746297e295bb266364b98","translation":"冗談を言う"}
+{"id":"sharedassets0.assets:9078:dialogueText","source_sha256":"c0a8968cc25d31e951aa9ef3eee4dbc7661c021381f11d7e14ff4d08c562fbf5","translation":"ええと、どんな機器があるんですか？ "}
+{"id":"sharedassets0.assets:8558:dialogueText","source_sha256":"a826a4def40ebcd953ce7d2c43fd49ec5a28b67434670977c4377e804574e558","translation":"その眼鏡、いいですね。どこで買ったんですか？ "}
+{"id":"sharedassets0.assets:9517:dialogueText","source_sha256":"6a50be2c40c09d38baf5d4977b7ea92295dbdb674f548a09dd15b9c3bf462c12","translation":"えっと、何をするのが好きなんですか？ "}
+{"id":"sharedassets0.assets:7099:dialogueText","source_sha256":"6139befd25f7e66aa5c018458a8a32a057d2496753d3a993ca9fbbeeb04532d6","translation":"酵素とホルモンの違い、分かります？<page>\n……酵素はあえがない。ホルモンのほうは「モーン」ってね！"}
+{"id":"sharedassets0.assets:7047:dialogueText","source_sha256":"5634149410ac26ba6f53276a6fb3be0b86ed04b1cbbd3f400889cf38451a902d","translation":"そうですね、まず……。"}
+{"id":"sharedassets0.assets:4628:dialogueText","source_sha256":"24387519195f5593b9dd7f730f6a1f7f50157db54d7e019e3942eac7b013f0bd","translation":"あ、ありがとうございます！　この先に小さなお店があって、特注で作ってくれるんです。本当に上手で。<page>\n隣にすごくおいしいイタリア料理店もあって。修理とか調整で長く待つときは、時々そこに寄るんです。"}
+{"id":"sharedassets0.assets:4628:choices[0].choiceText","source_sha256":"76929cf49194061651e334e1c475f9bdaa66fe5c33728636ac625668c20026fd","translation":"いいですね"}
+{"id":"sharedassets0.assets:4628:choices[1].choiceText","source_sha256":"28c5a39b9ff1ccabd0ecbd00bd0e1e2f6590c96c9eef1fa9490089b3b62a6e56","translation":"一緒に行こうと誘う"}
+{"id":"sharedassets0.assets:5090:dialogueText","source_sha256":"d15c902cdb7204cd3d8e36a5a25b13824537d4a25c184e40574bc0ad52609faa","translation":"何をするのが……好きか、ですか？　遺伝子配列を眺めること、とか？"}
+{"id":"sharedassets0.assets:1428:dialogueText","source_sha256":"63d51d100ea417e0d60ad4d004f3d63d17acb5c14076e9d2ce22eb08b4ed8c71","translation":"酵素は……あえが……あっ。ああ！　あはは！　いけない冗談ですね。目を光らせておかないと。"}
+{"id":"sharedassets0.assets:9480:dialogueText","source_sha256":"60a7e6553d45d5545f961b111e8b6803ce57829a81bb05d448c410ab4efac1d4","translation":"少し心を閉ざしているようで、緊張も解けていない。本人に話題を向けたのは、いい考えじゃなかったのかもしれない……。"}
+{"id":"sharedassets0.assets:5289:dialogueText","source_sha256":"c473a876261c62f3be170bfcf339a6cd2b72aa9eb135c916181c5dd9ed708bbc","translation":"今度、案内してもらえませんか？"}
+{"id":"sharedassets0.assets:4252:dialogueText","source_sha256":"91b34cc1c8b5de1be5070d748d07d85bcbf9ffbd3a1a9785ebe1c0b4c52c1a73","translation":"は、はい。いいですね。 "}
+{"id":"sharedassets0.assets:10129:dialogueText","source_sha256":"7c98825216101bafa79719ee0593bbee86707abe6f0542638f577adcea189006","translation":"<advancetime=1>サミーがさらに機器を見せてくれているところに、ブリジットが戻ってくる。何かにいら立っているようだ。"}
+{"id":"sharedassets0.assets:7425:dialogueText","source_sha256":"514fbff60bad0dc931b9cce7cc2e3961d4b89f02151069fbbc4f55e3f5f34aec","translation":"サミーは機器を一つ残らず詳しく説明し、使える作業区画や安全設備など、何から何まで教えてくれる。<page>\n話が終わる頃には少し疲れてしまったが、チームが使えるものをすべて紹介できて、本人はとても楽しそうだ。"}
+{"id":"sharedassets0.assets:2647:dialogueText","source_sha256":"dc62761aa7e79d0bace835e2cdd75039b90dcb73a66ccb0666d1b689ff792cfe","translation":"<position=left,1,sine>あっ、エマが来ました！　エマ！　新人さんが来たよ！ "}
+{"id":"sharedassets0.assets:2118:dialogueText","source_sha256":"aa7037a7a1bf4d442a83ff41ad9afc39870d2a8a43736aabc67ea779bd32d221","translation":"どうも。"}
+{"id":"sharedassets0.assets:6222:dialogueText","source_sha256":"988c931ee3e614b40850325c155cfcb9ceda2050b0fefb2c898000d7dce1140f","translation":"エマはうちの分子生物学者です。口数は少ないけど、すごい人なんですよ（しかもきれい）！"}
+{"id":"sharedassets0.assets:3940:dialogueText","source_sha256":"9ae526014cc0569b952816e1fab80cfff08e500778ab54c7d196ac55ca08e07f","translation":"<emotion=talking>悪いけど、今ちょっと忙しくて。試験用の配列がもう少しで仕上がるから、邪魔されたくないの……。<page>\n<emotion=faceaway>……会えてよかったです……。"}
+{"id":"sharedassets0.assets:10951:dialogueText","source_sha256":"b56463e62d1f454e49d30a5bfb65b313452c0254dd2af00820deda2157a39e6e","translation":"なぜか、あなたがここにいるだけで、彼女はいら立つようだ。"}
+{"id":"sharedassets0.assets:8148:dialogueText","source_sha256":"975e368a8b0101860ab60574e243dbf078803b292470e72c6cb5f80a23048c7a","translation":"<hide=emma><position=center,1,sine><emotion=talking>ええと……ごめんなさい。打ち解ければ本当にいい人なんですけど、殻のかたい木の実みたいで、なかなか心を開いてくれないんです。 "}
+{"id":"sharedassets0.assets:8148:choices[0].choiceText","source_sha256":"7ce845b513bfdb24304d4e1332ca15146377668ffc3a985b3fdd81682fb61830","translation":"機嫌が悪そうだった"}
+{"id":"sharedassets0.assets:8148:choices[1].choiceText","source_sha256":"f61212ee28c7b1319206194c7d8089714c3b3e92360a8b15fad88dfd81897503","translation":"忙しいんでしょう"}
+{"id":"sharedassets0.assets:8148:choices[2].choiceText","source_sha256":"7ada53fb87d549aba3eac32b1470d19379167181884a8077c6507f5efde71e09","translation":"今のはリスの冗談？"}
+{"id":"sharedassets0.assets:9451:dialogueText","source_sha256":"1aeca6434ea76410e8ec7482283f3655cac729dd3ebd429c008945fe4139ed3e","translation":"何かまずいことを言いましたか？　人間だからとか？ "}
+{"id":"sharedassets0.assets:9843:dialogueText","source_sha256":"17a4a31a38f915070541c9cae3fbf8bf8b5beed39aadc3b12a8782d5f6aab3e5","translation":"新しい配列？　何か大事なものなんですよね？"}
+{"id":"sharedassets0.assets:7969:dialogueText","source_sha256":"617dfd85be4d1a092f5c046dafa3e83d3772dd7c93c973a0a1e46d575bed2f83","translation":"……今の、リスの冗談ですか？"}
+{"id":"sharedassets0.assets:5179:dialogueText","source_sha256":"53e221149c78439e13aaa110102503242689e79b61c77b875dfe7a316aabea2f","translation":"え？　ああ、違うと思います。初対面の人にはいつもあんな感じです。大丈夫。エマが来たときなんて、私には一週間ほとんど口をきいてくれませんでしたよ。"}
+{"id":"sharedassets0.assets:10541:dialogueText","source_sha256":"8b55089de0f5c4d2810e5b5915c29dbb34fcf6103a45d4cd391466e409bd180e","translation":"はい。今の手法ではDNAの特定の鎖を対象にして、異種交配を可能にする形質を発現させるんです。エマは最近とても熱心に取り組んでいて。もちろんみんなそうなんですけど、エマにとってはちょっと個人的な問題みたいで。"}
+{"id":"sharedassets0.assets:2670:dialogueText","source_sha256":"9a0bc66452143c8edfaef257b9180bd9549d0edb3d54961fb2d93f99cfcb9c59","translation":"リスの冗談……？　あっ、あはっ！　木の実か！　なるほど！　ぜんぜん狙ってませんでしたよ！"}
+{"id":"sharedassets0.assets:3914:dialogueText","source_sha256":"24c12a470e0cc964c5c97fd6fdff2633662e8453d6cf51d8a4b53f5f0208256b","translation":"ほんとかなあ。"}
+{"id":"sharedassets0.assets:5211:dialogueText","source_sha256":"81e7410f15fc26f9986feb70453639916a5f9e5edcabf400f3850b96e231c319","translation":"<advancetime=1>二人でしばらく軽口をたたき合っていると、何かにいら立った様子のブリジットが戻ってくる。"}
+{"id":"sharedassets0.assets:9973:dialogueText","source_sha256":"e38767cf7314d0ac48a3deff088bdae7afc22a71f49533b7def2591e671f2626","translation":"できる限りエマの力になります……それか、邪魔しないようにします。"}
+{"id":"sharedassets0.assets:5342:dialogueText","source_sha256":"27aabe6c8240d9f9ff58be10b43aa257bb536d7ec46053134629644bc69a61ea","translation":"ふう、よかった。一瞬、心配になりました。 "}
+{"id":"sharedassets0.assets:8169:dialogueText","source_sha256":"59559dcc68137fec01d159bce48381a028cdd1c97e4774f5ed6c3cd2b38d087c","translation":"それはいいですね。すごく便利だ。"}
+{"id":"sharedassets0.assets:6887:dialogueText","source_sha256":"dd7d0fc9171549dfe49bfd24bc1138d6274a92c3521a687b2022f2d48c911f7d","translation":"そうなんですよ！"}
+{"id":"sharedassets0.assets:5443:dialogueText","source_sha256":"f70deb6427b823e3fc696810e693aa1bc6a2dd3a170b639a88a62c9d865d8a77","translation":"はい。サミーが近くにおいしいイタリア料理店があるって言ってたので。"}
+{"id":"sharedassets0.assets:7654:dialogueText","source_sha256":"52c3a863725a069211abd9929f32c2ff68bc4f9c7222421e4e0fcf485331f3a0","translation":"ええと……はい、さっきメルに誘われました。"}
+{"id":"sharedassets0.assets:6380:dialogueText","source_sha256":"4d906a1bc86261f315923b1e27af8314ace985f1edbfa35f1a5fc9ee5c6367a2","translation":"<call=ShowBridgette><position=right,1,sine>あ、ブリジット。大丈夫？"}
+{"id":"sharedassets0.assets:8768:dialogueText","source_sha256":"5963ea8908a1157be2ba8e4a6d4ba5c0940c85d542924037693897ba1e02d26f","translation":"うーん……いえ、特に予定はないです。 "}
+{"id":"sharedassets0.assets:10878:dialogueText","source_sha256":"3a136cfad18e0abd0a31b79c2d99849c1406d0a668ba3d3e37e67d49a461fe15","translation":"そう。ごめんなさい、昼食にお連れして仕事のことをもう少し話すつもりだったんですが、また今度になりそうです。これで何かおいしいものでも食べてください。私のおごりです。"}
+{"id":"sharedassets0.assets:7868:dialogueText","source_sha256":"552825444a2ced59c590e1248406a02e65cae37137e08dcb8a58697de835f401","translation":"現金で200ドルを手渡される。まともな昼食をとるには十分すぎる額だ。"}
+{"id":"sharedassets0.assets:6397:dialogueText","source_sha256":"5bd0fdeeec818ffd429a2b73d561474404c87928d2d1a643bdb3076d8cd20937","translation":"えっ、あの、いいんですか？"}
+{"id":"sharedassets0.assets:9068:dialogueText","source_sha256":"ec6939748c9ee60323bef9915e434b5bfe58caf00e54109af4a014eba3aedd7b","translation":"もちろん。ささやかな入社祝いだと思って。お昼、楽しんできてください！"}
+{"id":"sharedassets0.assets:3728:dialogueText","source_sha256":"8977063aa10a1b00d05bb2b348da70304c7c5140787c2eeef89d920dfcfcce6d","translation":"あら、いいですね。サミー、よろしくね。"}
+{"id":"sharedassets0.assets:2366:dialogueText","source_sha256":"566bfabad781137e381584672e65392917374ce58a21b36450e855a412a59d34","translation":"メルに？　気をつけて。あの子、なかなか手ごわいですよ。"}
+{"id":"sharedassets0.assets:5835:dialogueText","source_sha256":"e6d364b7c7deeb81ae97cb01b8f1dc50bd2c0b15f037b5e4f7505f074add5518","translation":"は、はい、分かりました！"}
+{"id":"sharedassets0.assets:2624:dialogueText","source_sha256":"817ab5013585d3709066794ec27f3dac9160b9b53a3855700e71983dc84fc1fc","translation":"<call=HideAllChars><music=none>お金を受け取り、近くでよさそうな食事処を探す。"}
+{"id":"sharedassets0.assets:9883:dialogueText","source_sha256":"ae1173c59632ca630c558d471bb033548d34f0167c27683db49a08d285828ba1","translation":"気をつけます。"}
+{"id":"sharedassets0.assets:8063:dialogueText","source_sha256":"81c76fb0c7829eaa7f124eea0277d522f44e12a4d4406371c3e43f7a8d8bb3e7","translation":"<call=HideAllChars>メルを探しにロビーへ戻る。"}
+{"id":"sharedassets0.assets:5345:dialogueText","source_sha256":"b44e36024e477d6a494b5c472fa95be7be76509006a96504730fbf5d6b7b7ee4","translation":"<call=HideAllChars><music=none>実験室を出て、レストランへ向かう。"}
+{"id":"sharedassets0.assets:3777:dialogueText","source_sha256":"009795e9c38f837be5461f315232290310e3f67b68123492add2f496b6a73383","translation":"こっちで片づけることがあるので、現地で待ち合わせでもいいですか？ "}
+{"id":"sharedassets0.assets:7421:dialogueText","source_sha256":"25958323046edb6cea4b7a0efca7a8d5f0ec425f4ac00a6e4b25cd03849e92a9","translation":"もちろん！"}
+{"id":"sharedassets0.assets:6416:dialogueText","source_sha256":"9ebc5d5829d4ce8efa350fd6cea50b78b74adced4420d999ad6ac625e0fec20b","translation":"<show=mel,center><music=pleasantporridge>受付の奥から若い女性がひょいと顔を出す。"}
+{"id":"sharedassets0.assets:1496:dialogueText","source_sha256":"1b30577592b4ceb813b72f1b8701265e07a1b79030b5f7465a2d02ac7593acac","translation":"ご予定はありますか？"}
+{"id":"sharedassets0.assets:1496:choices[0].choiceText","source_sha256":"3015d791d13408e2b143a1d4127e9d8c3f1ab8057f8610cbe16ea452003e8ba5","translation":"サミーと昼食"}
+{"id":"sharedassets0.assets:1496:choices[1].choiceText","source_sha256":"6e88ac9670a1df56371bf99234110c74494d26907c474880eb441709e21a8dea","translation":"メルと「昼食」"}
+{"id":"sharedassets0.assets:1496:choices[2].choiceText","source_sha256":"69ed7485e45bccc3624602269d11f215972634017ec29c77ecfa05d67cdb1740","translation":"特に予定はない"}

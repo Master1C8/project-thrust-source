@@ -1,0 +1,7 @@
+{"id":"resources.assets:2681:dialogueText","source_sha256":"efe4bf51458626085711f5d1141e270d76cca26ddecc8214122cb068cdb22de9","translation":"Ya iyalah!<page>\nMasa kamu nggak sadar, Sob?"}
+{"id":"resources.assets:2681:choices[0].choiceText","source_sha256":"1f954b0ba63a37c3950dad8bcd23b29576587c9b79dba6e9969e664a37ec9964","translation":"Nggak Sadar (Matanya)"}
+{"id":"resources.assets:2681:choices[1].choiceText","source_sha256":"17ea9c987cd2eac22d2379e9f2f955337fd9f226c3f2d8539c4e7ea19c35dc51","translation":"Nggak Sadar"}
+{"id":"resources.assets:2681:choices[2].choiceText","source_sha256":"57c7680bab28ca7c7d5cdd963f3fcb15fd9faac285e6ae5930951b0b5dbdbbe1","translation":"Sadar"}
+{"id":"resources.assets:2488:dialogueText","source_sha256":"c1bc2e1a3e6a3c3b06a6992063c35b000d2295515da00be4a37bc73343df3038","translation":"Ya nggaklah! Mana aku tahu kalau kamu terus-terusan menyembunyikan matamu??<page>\nAgak nggak adil. Aku nggak pernah bisa nebak perasaanmu. Maksudku... aku <i>tahu</i> kamu orangnya santai, tapi aku nggak tahu kamu lagi cenderung marah, sedih, senang, atau... entahlah.<page>\nAku mesti gimana?"}
+{"id":"resources.assets:3198:dialogueText","source_sha256":"9c95cfce948d8df95b142272af789ddd926e67a8883c45037568fe257fc7823e","translation":"Nggak, maaf, aku nggak sadar.<page>\nKayaknya aku memang kurang memperhatikan."}
+{"id":"resources.assets:3326:dialogueText","source_sha256":"99f4ad3451c2d2c97094a10e1c2012d8ecd870c718633f0edb49c2b14ce1e8bb","translation":"Oh, iya, jelas dong.<page>\nMaksudku, susah kan buat nggak lirik-lirik aku."}

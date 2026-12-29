@@ -1,0 +1,11 @@
+{"id":"sharedassets0.assets:6667:dialogueText","source_sha256":"714bc115371fdd3821bb953de6273b0cfcfaa1775e99309a55349904307dd456","translation":"<music=smoothlovin>Kamu masuk ke apartemennya. Dia menunjukkan keran yang perlu diperbaiki. Perkakasnya sudah ditata, siap kamu pakai."}
+{"id":"sharedassets0.assets:3785:dialogueText","source_sha256":"439edc67dc61cd84b9eb8d3574904f1eac2f6ff8f94597e7a69e37ee63500ee5","translation":"<show=gigi>Aku nggak tahu persis apa saja yang kamu perlukan, tapi kurasa ini sudah lebih dari cukup."}
+{"id":"sharedassets0.assets:8243:dialogueText","source_sha256":"12e5adee9022b009854df17b08ee198035dff550bdfccfb84b10dfbfd8f76cdd","translation":"Harusnya ini cukup. Makasih!"}
+{"id":"sharedassets0.assets:3526:dialogueText","source_sha256":"95835c80b2e67019b420e9b78a77e3e9a21630b5e3472eb723ee138fb48d107c","translation":"Baiklah. Panggil saja kalau butuh bantuan, Sayang. Aku ada di ruangan sebelah."}
+{"id":"sharedassets0.assets:1815:dialogueText","source_sha256":"1414bc97f31b67f50fa353e3e3cc1978b3d3e0cd977d4ed6e2e6be2f069018a1","translation":"<hide=gigi>Dia meninggalkanmu untuk mengurusnya sendiri."}
+{"id":"sharedassets0.assets:2732:dialogueText","source_sha256":"7a94a03d67f81cc790adacd653d4289f899bf8c3a0f97007cc623e666644b741","translation":"Apa yang kamu lakukan selanjutnya?"}
+{"id":"sharedassets0.assets:2732:choices[0].choiceText","source_sha256":"682d339cf6d2252a617aa271436a7eec6ed24fbae479ccc195e09a2e3ba2b48a","translation":"Periksa Pipa Keran"}
+{"id":"sharedassets0.assets:2732:choices[1].choiceText","source_sha256":"ea93d6a262ecb87a9fa4d09edbd7654c046597936a8e235fc3949eb01775ff99","translation":"Perkakas"}
+{"id":"sharedassets0.assets:8635:dialogueText","source_sha256":"63c85f5e1a33a88730274126020f140fc726304015fd0a2e3a96944caf38f889","translation":"Pipa keran sudah terbuka dan ulirnya terlihat."}
+{"id":"sharedassets0.assets:7460:dialogueText","source_sha256":"281787ca93e064ad380355bd4a92730b90b7a7555c0f882cbbadf7df4e18a51d","translation":"Kamu melihat ulirnya belum dililit pita Teflon.<page>\nItu mungkin penyebab kebocorannya."}
+{"id":"sharedassets0.assets:6392:dialogueText","source_sha256":"a413a0b6097c2496c2b0355daafee7acf5867e0b11ff822eb8c91f2e78a269da","translation":"Ulirnya sudah dililit pita Teflon. Mestinya sekarang nggak bocor."}

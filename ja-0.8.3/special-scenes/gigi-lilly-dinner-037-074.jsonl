@@ -1,0 +1,36 @@
+{"id": "sharedassets0.assets:10990:dialogueText", "source_sha256": "1eb01fa5f917559416538132b913e9202dd6e0c3b47ace3acfa957698aca6a1e", "translation": "ごめん、その……今日は無理だ。<page>\nでも今度、別のことを一緒にしないか？"}
+{"id": "sharedassets0.assets:5586:dialogueText", "source_sha256": "f57f26bdbb4f069aa100c90f487560b2d6d24a54bc8f1010442e8365f83aa308", "translation": "分かった。残るよ。"}
+{"id": "sharedassets0.assets:1249:dialogueText", "source_sha256": "9b4c7cb962b2c124d93cde63c241ee039b8ee1d1847dd2286ef3bd956d3f6be4", "translation": "ありがとう……帰らないでくれて。"}
+{"id": "sharedassets0.assets:8735:dialogueText", "source_sha256": "9923b9eec2fc63b53ff43a12bcb122d8def9bbb35004ec1debe4a4e1eb321300", "translation": "ジジは鼻をすすりながらあなたを引き寄せ、ぎゅっと抱きしめた。<page>\n体が押し当てられ、そのぬくもりに驚くほどほっとした。"}
+{"id": "sharedassets0.assets:3330:dialogueText", "source_sha256": "4485f365df5b669a769aeb739b4a1554202c480c82a90e6e34d3f86b42cacd32", "translation": "ジジを落ち着かせようと、手を差し伸べる。"}
+{"id": "sharedassets0.assets:7064:dialogueText", "source_sha256": "e768e6e9339386c2ff08f83f047e7178cc938c8961a81246d3063372b2273873", "translation": "あ……私……分かったわ。"}
+{"id": "sharedassets0.assets:9031:dialogueText", "source_sha256": "13fc85f09af5f44c7a0879022801fdbe2748df162fc668830ba59abdf1ea70a7", "translation": "まだ動揺しているのは明らかだが、少しずつ落ち着きを取り戻しているようだ。"}
+{"id": "sharedassets0.assets:5214:dialogueText", "source_sha256": "6892fbacf9b46aeaceb2e81f54b790d1f3db76a505eebd8f72b999cd8845f1e7", "translation": "リリーと話してみるわ。<page>\nそれで、何か別のことができればいいんだけど。"}
+{"id": "sharedassets0.assets:8962:dialogueText", "source_sha256": "176dd54f41ab5a79c5d7557a73660de7e415e6786eaebcc859ed2a0ef57bbf40", "translation": "リリーはあんまり乗り気じゃなさそうだ。<page>\nでもジジがよければ、二人で過ごすのもいいな。"}
+{"id": "sharedassets0.assets:7159:dialogueText", "source_sha256": "0d52d2782cfd390824a767ba9ab089a90287091ef4c97647a186532ac4e6fc32", "translation": "ジジは不意を突かれ、急にあなたから目をそらして、あちこちに視線をやる。"}
+{"id": "sharedassets0.assets:4371:dialogueText", "source_sha256": "15df7234b446a42c7369bbe21dfb680b56579a486b5a5a3e6d886a98ed0c203e", "translation": "あら！　私……ええ、いいわよ。ご近所だものね。<page>\nええ、いつか何かしましょう。たぶん……"}
+{"id": "sharedassets0.assets:10034:dialogueText", "source_sha256": "27ff8b88500bce8dd5ed9fcbfad1bad09a152101cad8f971282e4327b41ecdf5", "translation": "こんなにうろたえるジジは初めて見る。<page>\n今は気持ちが入り乱れているのだろう。早めにおいとました方がよさそうだ。"}
+{"id": "sharedassets0.assets:7441:dialogueText", "source_sha256": "64ab5edd6de7653f22458ba5d7a4df6e15ba47c8f16d105bc67dcd1944558045", "translation": "招いてくれてありがとう。こうなって残念だけど。<page>\nじゃあ、おやすみ、ジジ。"}
+{"id": "sharedassets0.assets:4700:dialogueText", "source_sha256": "6b337534fe62b1549f139d3f190596e21582dfcabc20bb724682dfbae185f29b", "translation": "<settime=22>おやすみなさい、いい夢をね。"}
+{"id": "sharedassets0.assets:4775:dialogueText", "source_sha256": "3cac82156bfff774158a07485d6f6a1d5bf4436214323f99bb3422bb6d4fddfc", "translation": "ジジははっとしてこちらを向き、力なく微笑んだ。"}
+{"id": "sharedassets0.assets:7788:dialogueText", "source_sha256": "19cfeb9e140d230ca8c901b74e1d135a7b438cacf78a3c9f236f35b6bd3e6920", "translation": "<hide=gigi>アパートを出る。ドアが閉まった向こうで、ジジがリリーを呼ぶ声がした。"}
+{"id": "sharedassets0.assets:3276:dialogueText", "source_sha256": "fe5320f06e64e3c2080534c90d0a3880f71595d0dac90e23490ebf921d33628b", "translation": "その言い方には、もっと深い事情がありそうだ。<page>\n聞いてみるべきだろうか。"}
+{"id": "sharedassets0.assets:3276:choices[0].choiceText", "source_sha256": "b8c209cdead61a095ec097b7a13c4fc9264c04b3e3bd0fca42ec8dbaeebeeafe", "translation": "聞く"}
+{"id": "sharedassets0.assets:3276:choices[1].choiceText", "source_sha256": "916b0a531165cbd76446c74d69ff6108878e17bdae14ba62408bf390899093f9", "translation": "聞かない"}
+{"id": "sharedassets0.assets:2121:dialogueText", "source_sha256": "3b511a85c760d9906068aecfc7c341eca40b4c36d82d6ebaa1d460d7a319b255", "translation": "リリーのことだけじゃないみたいだけど。<page>\n……話したいか？"}
+{"id": "sharedassets0.assets:4241:dialogueText", "source_sha256": "aeca113f9e0df90bda660aaf6041c23a1f114ab3c1cf8b0c5c185c0795863b9e", "translation": "今は聞くときじゃないと判断し、黙って皿洗いを手伝い続ける。"}
+{"id": "sharedassets0.assets:5063:dialogueText", "source_sha256": "91f8fef774ef280060176041aa1baf0a9dec5dcd4c3e582ca28432eded68c246", "translation": "ええと、その……ええ、話したいわ。"}
+{"id": "sharedassets0.assets:7492:dialogueText", "source_sha256": "d0f3a8d4d51a5f00c5bdbef76078d5bd6f0b18a59c2e6fd9551be7167f10cb85", "translation": "ジジは皿を洗う手を止めた。言葉を探すうちに、その目に涙が浮かぶ。"}
+{"id": "sharedassets0.assets:4932:dialogueText", "source_sha256": "7048d026d60b270290f3b2fa2da7780e93c49efc973a139c7515887073935a17", "translation": "皿を泡立った水に滑り込ませ、長く息を吐いて肩の力を抜く。"}
+{"id": "sharedassets0.assets:4986:dialogueText", "source_sha256": "5e22d44776c53a051a7545ddd0b845e0810b893f2b5a1718e5524093d8994bf7", "translation": "え、知らなかった。てっきり……"}
+{"id": "sharedassets0.assets:10090:dialogueText", "source_sha256": "ddffb914da0e7703dfbc9c8daa34145bc8c0ded23eb400ddeaf566515ccb828b", "translation": "なんとか言葉を絞り出そうとして、震える息を吐いた。もう涙が頬を伝っている。"}
+{"id": "sharedassets0.assets:2585:dialogueText", "source_sha256": "6477f87975bbccdadd8e99b3892286e25d3c39d2c585bc0449f952008a29e923", "translation": "ジジ、無理に話さなくていいんだぞ。"}
+{"id": "sharedassets0.assets:4709:dialogueText", "source_sha256": "19357a696b842d273bf7a92692a3096ff5179e5ee01361329ccefb7cfa10fca2", "translation": "ねえ、片付けを手伝おうか？"}
+{"id": "sharedassets0.assets:1108:dialogueText", "source_sha256": "a9be03eb1d220a35fcd7b99900b34c4116f96d0bbeaa8101155596c4afbee5a6", "translation": "えっ！？　いいのよ、そこまでしてくれなくても。"}
+{"id": "sharedassets0.assets:2463:dialogueText", "source_sha256": "d63d3ee1791950f427b5bed4e754dae27c657407ca388de1934dd827cfa16c35", "translation": "頼むよ、手伝わせてくれ。"}
+{"id": "sharedassets0.assets:7940:dialogueText", "source_sha256": "607160b139a9f39714804d3d8e30d8062206cec6aa994b8e1128cb2c8381e818", "translation": "じゃあお願い。でも洗うのは私がやるから、拭くだけでいいわよ。"}
+{"id": "sharedassets0.assets:10460:dialogueText", "source_sha256": "82a36c0f35b66f5aea3509a2af54d4703f87fe293d06331a680c31697530b082", "translation": "ジジは少し考えてから、ようやく折れた。"}
+{"id": "sharedassets0.assets:3632:dialogueText", "source_sha256": "9f93361e700449d1fabc0dea15b16a5cfb491d248e2654b605c850d34fbb62b4", "translation": "二人で皿を集めて流しへ運び、一緒に洗い始める。<page>\nジジはスポンジを泡立てて皿を洗い、あなたに渡す。あなたは布巾で水気を拭いて、水切りかごに置いていく。<page>\n手は動かしているものの、ジジは心ここにあらずで、考え込んでいるようだった。"}
+{"id": "sharedassets0.assets:7706:dialogueText", "source_sha256": "acd46a2ec5b23ac2d4fa90170087f0a4beb64c444748d75d74cf60c93e3cf714", "translation": "起こるって……何が？"}
+{"id": "sharedassets0.assets:1619:dialogueText", "source_sha256": "44a655bcb10d186d6fc364edaf594307cbbce0daf5153ddc39280a149baf791a", "translation": "涙を拭いながら、ジジは声をひそめた。"}
+{"id": "sharedassets0.assets:6305:dialogueText", "source_sha256": "76f47679d14498b0494a11c077e76438be75db57d84fededf7c8a8d9038c8dbe", "translation": "ジジが手を握り込むと、爪が少し伸びた。脳裏に浮かんだ悪党に、今にも飛びかかりそうだ。"}

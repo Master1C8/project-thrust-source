@@ -1,0 +1,46 @@
+{"id":"resources.assets:2462:dialogueText","source_sha256":"0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd","translation":"어… 뭐라고요?"}
+{"id":"resources.assets:2470:dialogueText","source_sha256":"fd8b07b3f01328682428b6f4133767d26fdcd38d0372181a0259ce3c6d8d063f","translation":"음. 알겠어요. 고르실 시간을 조금 드리고 주문 받으러 올게요."}
+{"id":"resources.assets:2479:dialogueText","source_sha256":"3f438bc793b6ea6e285b054aa44c49c2f95297ed1ec04116bd7d7a50af997e9e","translation":"아, 그래요? 얘기 들었어요. 인구를 유지하려는 무슨 프로젝트라면서요? "}
+{"id":"resources.assets:2480:dialogueText","source_sha256":"f8aa9a7beefd35aa07919066ce1cf9f49cbb892ff71210566fa44edc44b159d8","translation":"상상도 못 할 생물학적 괴물을 만드는 쪽에 더 가까워요. 그러다 인구를 구할 혈청이 나올 수도 있고요."}
+{"id":"resources.assets:2484:dialogueText","source_sha256":"c5391f815e715ae141c0d6e85002bf92a3787ac6de2ba291ecabe67571372f6a","translation":"한숨을 쉬며 맞은편에 앉는다. "}
+{"id":"resources.assets:2490:dialogueText","source_sha256":"ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba","translation":"아뇨, 여기 산 지는 좀 됐는데 근처에서 일하게 된 건 얼마 안 됐어요. TGI에서요. "}
+{"id":"resources.assets:2515:dialogueText","source_sha256":"20a3a282b8683a3c30486c78cd1121f97d97b943b031f43a1f53b1f235fc9d81","translation":"정말 맛있어요! 고마워요!"}
+{"id":"resources.assets:2519:dialogueText","source_sha256":"f610b827edf7d42befcb230885b11f022512033f034a1e7d54fbc0a88c75cb6d","translation":"오. 중요한 일 같은데요. 그쪽도 중요한 사람이에요? "}
+{"id":"resources.assets:2523:dialogueText","source_sha256":"927f79fde15b9954da545b8069a951b33573094cc292ce6e749d8a3c7904c006","translation":"다른 분도 오시나요? "}
+{"id":"resources.assets:2541:dialogueText","source_sha256":"8ced86f28a4dd8d478915c0b77d3a7c1de23c7b42bb6c4970507bee5e7c852cc","translation":"네, 따라오세요."}
+{"id":"resources.assets:2560:dialogueText","source_sha256":"b7a859930939644422e96b7548fb9b08fc529b6396aac9b6d94d049bef1ff007","translation":"<hide=summer>조금 뒤에 주문을 하고, 시간이 좀 지나 음식이 나온다.<page>\n음식은 훌륭하다. 꼭 다시 올 생각이다… 계산서가 너무 비싸지만 않다면.<page>\n<show=summer>한창 먹고 있을 때 종업원이 돌아온다. 하필이면 입에 음식을 가득 넣은 바로 그 순간이다."}
+{"id":"resources.assets:2564:dialogueText","source_sha256":"d9cc30ce9a09a00ce167407391037ac112570a2aaae0a0cc583192af1400c2a2","translation":"근처 테이블에서 다른 손님이 종업원을 부르자 서머가 알아차린다."}
+{"id":"resources.assets:2575:dialogueText","source_sha256":"698d5d72d827dc477720d3e380599d352fbbdfb42486749e3613769b855221c2","translation":"<hide=summer>뭐, 쉬는 시간은 끝났네요. 얘기해 줘서 고마워요, 자기."}
+{"id":"resources.assets:2584:dialogueText","source_sha256":"8156126566fd28e889421018ecd605d618dc1d7be3c66fd9c305224954afc3e1","translation":"그런 셈이죠."}
+{"id":"resources.assets:2590:dialogueText","source_sha256":"b7556e51de7ee826718c69a15569ab82274485861a7e1464c058f508b8e5d59a","translation":"어, 그래요. 같이 앉아도 괜찮아요. 네."}
+{"id":"resources.assets:2601:dialogueText","source_sha256":"5084c5daee4ceb0471b13dd7e31d0ffbc0464354397644d68b610bcda0ab2580","translation":"아가씨, 한 명 자리 부탁드려요. "}
+{"id":"resources.assets:2604:dialogueText","source_sha256":"cb7d910f16810bb710bec594773b0a5312faa32d0b7b2a0f83fe4e884cb3c903","translation":"하하, 끝내주네!"}
+{"id":"resources.assets:2609:dialogueText","source_sha256":"337b8ad7e0a613580eb476c6d45305630f97b0432014978daf979c8ad11b20b2","translation":"흠… 좋아요. 손해 보는 건 자기죠."}
+{"id":"resources.assets:2621:dialogueText","source_sha256":"a11b37e1127fd7e81388e6610cf9bba266faf76101bf52049f5ba086fb3ccee0","translation":"그 대답이 따분했는지 실망한 기색으로 작은 한숨을 쉰다."}
+{"id":"resources.assets:2653:dialogueText","source_sha256":"7777dd9059f860b50ca168477375b2a7dd71ade1bb0ef530ec7bd2b6020f2b6f","translation":"아, 어, 아뇨. 오늘은 저 혼자예요. 감사합니다."}
+{"id":"resources.assets:3158:dialogueText","source_sha256":"75603010f711f6008778f466197a9752d94b1712a5ab263f471de68ff435939c","translation":"나 같이 앉으면 싫어요? "}
+{"id":"resources.assets:3158:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"resources.assets:3158:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"resources.assets:3158:choices[2].choiceText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"네?"}
+{"id":"resources.assets:3163:dialogueText","source_sha256":"60e432816d7cf90d5fbe276d62eb57b337584771e6aabb0e443ffe1d3bea9ef4","translation":"작은 2인석으로 안내하더니 메뉴판 하나를 내려놓는다. <page>\n메뉴판을 하나 더 꺼내려다 멈칫한다."}
+{"id":"resources.assets:3176:dialogueText","source_sha256":"e7e77be68af568f077dffcf562430a6ca831129a39c040cd8e190f4c5738fc7f","translation":"네?<page>\n외로워 보이길래 같이 있어 줄까 했다고요. "}
+{"id":"resources.assets:3176:choices[0].choiceText","source_sha256":"6febd5eb46610c907f254c79639eb83ea334fe140e17de644bfc3d9d8c8e38fa","translation":"거절하기"}
+{"id":"resources.assets:3176:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"함께 앉자고 하기"}
+{"id":"resources.assets:3195:dialogueText","source_sha256":"10be7aeb40b8e6caf99f230dcadf7d44f79f30f14284d710585e38884857b0e0","translation":"<hide=Summer>어, 네. 좀 곤란한데요."}
+{"id":"resources.assets:3200:dialogueText","source_sha256":"2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c","translation":"외로워 보이길래 같이 있어 줄까 했죠."}
+{"id":"resources.assets:3200:choices[0].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"거절하기"}
+{"id":"resources.assets:3200:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"함께 앉자고 하기"}
+{"id":"resources.assets:3222:dialogueText","source_sha256":"f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a","translation":"좋네요. 마침 좀 쉬고 싶었는데. <page>\n…여기서 처음 보는 얼굴이네요. 이 동네에 처음 왔어요? "}
+{"id":"resources.assets:3224:dialogueText","source_sha256":"5ef951d3377c039a0fea3ea11185dd44b46be83f59b654867b3bd8ade7da88fb","translation":"<emotion=standing><advancetime><music=none>식사를 마치고 계산한 뒤 밖으로 나와 실험실로 돌아가려는데, 에마가 이쪽으로 걸어오는 게 보인다.<page>\n<show=emma>버스 정류장으로 가는 모양이다."}
+{"id":"resources.assets:3228:dialogueText","source_sha256":"8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55","translation":"아뇨, 괜찮아요."}
+{"id":"resources.assets:3239:dialogueText","source_sha256":"9b8b1d1575444c857896b8698c96156b392bbe71789062150fed9c82eee3f614","translation":"음식은 입에 맞아요?"}
+{"id":"resources.assets:3251:dialogueText","source_sha256":"721183c06d36b1e877804080edad7384c3b2fddef42aed5f16355d96e7adf6ba","translation":"사실은 인구를 지키는 일을 해요. 목표는 종간 교배고요. "}
+{"id":"resources.assets:3258:dialogueText","source_sha256":"3eede57146cf577a148e5b0b236fd7121dbcd6fdc33ff8f64d428e411bddf8e9","translation":"네, 파란 걸로요. 내가 바로 위험 그 자체죠. "}
+{"id":"resources.assets:3266:dialogueText","source_sha256":"0badbb1d593d84b9eae20cd69e17a7515993d3e8b3b7bca152b71ed4f67ed87e","translation":"<hide=summer><position=center,0><override=none>남은 식사를 혼자 하도록 자리를 비켜 준다."}
+{"id":"resources.assets:3290:dialogueText","source_sha256":"edd5483c54d12dd332a2e4d10a12d5ef2891165a38d86257443548f7a262c189","translation":"<show=summer>식당 안으로 들어가 웨이트리스에게 다가간다.<page>\n가슴팍 명찰에는 \"서머\"라고 적혀 있다."}
+{"id":"resources.assets:3297:dialogueText","source_sha256":"863640b2c6745105663702fdfdc27206b0b0b540bf01d76dfc100fbd6039176b","translation":"하! 그럼 하이젠버그 선생님, 이 가게 좀 인수해서 위장 점포로 써 주세요. 나도 여기서 벗어나게요. "}
+{"id":"resources.assets:3307:dialogueText","source_sha256":"b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0","translation":"거기 연구소죠? 안에서 약이라도 만들어 팔아요?"}
+{"id":"resources.assets:3307:choices[0].choiceText","source_sha256":"3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b","translation":"진지하게 대답하기"}
+{"id":"resources.assets:3307:choices[1].choiceText","source_sha256":"2099dd4a8e9f919c0eb782c7fd6340855b29ee0bcb1b7e34b3f97754c703978f","translation":"장단 맞추기"}
+{"id":"resources.assets:3307:choices[2].choiceText","source_sha256":"64fcf5b25b5a7c8abbecde354e6ac3e4d7411196117676f3457c7c53a4508f8c","translation":"농담 이어가기"}
+{"id":"resources.assets:3342:dialogueText","source_sha256":"caafc26682c969746e8a81914dfc46fa2c999b87d2d5661f9bb271ef64bd9ee2","translation":"네. 그래도 일 없을 땐 프랑켄슈타인 박사 노릇을 좀 하려고요. "}

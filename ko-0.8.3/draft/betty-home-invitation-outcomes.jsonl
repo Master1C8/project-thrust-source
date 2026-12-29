@@ -1,0 +1,8 @@
+{"id":"sharedassets0.assets:1169:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"시간 있다고 하기"}
+{"id":"sharedassets0.assets:1169:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"나중에 하자고 하기"}
+{"id":"sharedassets0.assets:1169:dialogueText","source_sha256":"c0eaeafb752ad13391fbefbfc4c14351bafac59407e52439f9b7f0601c83c88e","translation":"좋아요. 지금 시간 있어요?"}
+{"id":"sharedassets0.assets:7837:dialogueText","source_sha256":"f113d29a4a17cc3354b528b43b086316b89e102c884b9d100f4260efa21c5b2c","translation":"어, 네, 사실 지금 돼요."}
+{"id":"sharedassets0.assets:1855:dialogueText","source_sha256":"eb210f10fd8c7f0f70e45fd4593d9c8668f855535f830d749e52fc8784af302b","translation":"사실 지금은 안 돼요.<page>\n시간이 날 때 들를게요."}
+{"id":"sharedassets0.assets:2848:dialogueText","source_sha256":"7358bc918a719f29d4ff3da3e4f53feb18722000df8cf6b3b7f2df310934047c","translation":"그럼 안으로 들어와요!"}
+{"id":"sharedassets0.assets:1139:dialogueText","source_sha256":"b09e39ee5a35414ccec3566f13300960f3c8dc7efd840ddfcc17531cd8c69ff9","translation":"…아, 그래요."}
+{"id":"sharedassets0.assets:7488:dialogueText","source_sha256":"5c0548dd07b0ade6b3d39199ad808ef356b7470f86ebeb334c1f2a8bff22ec1b","translation":"<hide=betty>베티는 실망한 기색이 역력하다. 슬그머니 집 안으로 들어가 문을 닫는다."}

@@ -1,0 +1,15 @@
+{"id":"sharedassets0.assets:5167:dialogueText","source_sha256":"029624a96c6d9cd6fe8cab94433d6b1981062392437ba19e69d884ef9e5be8e2","translation":"梅塞德斯强挤出一个大大的笑容，亲了他一下。"}
+{"id":"sharedassets0.assets:5641:dialogueText","source_sha256":"5c1ae64f41d5d89a5213afede38f771ad79b767a0b2bcf4b5192a8d42c527197","translation":"<position=center,1,mercedes><position=offright,kai,1>凯走了，临走时你发现他一脸狐疑，眼神一直盯着你。"}
+{"id":"sharedassets0.assets:9827:choices[0].choiceText","source_sha256":"7712615367d513891cd3a7c5626d1997a7a3df967bb2bba934ee56c5a27f7ec5","translation":"问问凯是谁"}
+{"id":"sharedassets0.assets:9827:choices[1].choiceText","source_sha256":"3dc2914174a8893067a83cf9478cf346e377b26f31350d46db91716897e92a7c","translation":"质问凯是谁"}
+{"id":"sharedassets0.assets:9827:dialogueText","source_sha256":"eb5041c56eff556fc9cd43c9189338d8016f3c0307f719574ef43c3d2b35379e","translation":"两人沉默了片刻，听着他的脚步声沿着走廊远去。<page>\n确定他走了，梅塞德斯才松了口气。"}
+{"id":"sharedassets0.assets:4731:dialogueText","source_sha256":"1d423b8a4d0715a9715669d1ffcdecb5ecdfa39586293c0e7afa6f9f9806f423","translation":"所以……你有对象了？<page>\n……你刚才犹豫就是因为这个？"}
+{"id":"sharedassets0.assets:7260:dialogueText","source_sha256":"0c0f827d3ddd42a5aa01d486fe3808700e430be3376ec5d9b8f9523eb09b3c83","translation":"……这他妈是怎么回事？"}
+{"id":"sharedassets0.assets:5325:dialogueText","source_sha256":"aeff4d36884936ddb12aaca9d0f5eb6392bf2046225c1ce43859e328a0ec052b","translation":"对不起……<page>\n我结婚了。"}
+{"id":"sharedassets0.assets:8295:dialogueText","source_sha256":"2db46fe9f8cc3cc6b2fbd88e82d5b1bfb3686f73945cc678ee92fdd30c0ece52","translation":"Si……<page>\n真的对不起，(you)。<page>\n他是……我丈夫。"}
+{"id":"sharedassets0.assets:1526:dialogueText","source_sha256":"bf5f34185cae04e5e148d17b16c07285dce11d77b72d95b430eb2657eb538f62","translation":"我……没看到戒指，我还以为……"}
+{"id":"sharedassets0.assets:10966:dialogueText","source_sha256":"5ba3fb103038202841639a72e3ca0386971259c3b15b4e64710566f48b6e1464","translation":"我上班的时候不戴……"}
+{"id":"sharedassets0.assets:7218:dialogueText","source_sha256":"f1bdb9fc48df6ce6c507cec189efcbd9f4213a84484464a6e78da7a35d6a83cf","translation":"现在才知道，可真好啊……<page>\n你没戴戒指？"}
+{"id":"sharedassets0.assets:4171:dialogueText","source_sha256":"283c695b5f95f00b338e43a63edf69825c53ea6bd6553fae4d8908b1f518c1f3","translation":"两人紧绷着沉默了一会儿，你定了定神，站了起来。"}
+{"id":"sharedassets0.assets:3680:dialogueText","source_sha256":"2d25fcc6615afe538c53d615571dee03e5762006c62f3bdcc477456e8620489f","translation":"我得走了。<page>\n……回头见。"}
+{"id":"sharedassets0.assets:3640:dialogueText","source_sha256":"9e7b6c2e66dc4034686117cf61a1ccbbe5663f6c1cacaeecc72b5520e00c5098","translation":"<hide=mercedes>你收拾好东西离开，梅塞德斯没有拦你。"}

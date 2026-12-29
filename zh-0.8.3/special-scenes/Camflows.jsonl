@@ -1,0 +1,47 @@
+{"id":"sharedassets0.assets:9713:dialogueText","source_sha256":"7223f1eebc953f8d6beaa7e085ad3c8896adee7b6467fd5db1c3b18f2d2fa12a","translation":"<show=cam>嘿，卡姆。"}
+{"id":"sharedassets0.assets:5505:choices[0].choiceText","source_sha256":"49780701dc2d7cc65cb60e61a79e282a7f062cadaf32890796c36723f277f236","translation":"不用了，谢谢"}
+{"id":"sharedassets0.assets:5505:choices[1].choiceText","source_sha256":"d02760b2baebd0960ecc614e33c4dcbe6c0d61e17dbdb60aed4d778f192b81f4","translation":"不能喝"}
+{"id":"sharedassets0.assets:5505:choices[2].choiceText","source_sha256":"496b16e2c83d09c112c2d030e29a9c9b2d43de7bc1c337a13305d5aeceb90b3f","translation":"特调饮品"}
+{"id":"sharedassets0.assets:5505:dialogueText","source_sha256":"1601aa76866317ff758f57ef3d9d463adf6cf3397c06ad73ff1946beacefe6c2","translation":"嘿，(you)。<page>\n来喝一杯？"}
+{"id":"sharedassets0.assets:10743:dialogueText","source_sha256":"87f5b42b794102cd8edc0c3074ccb36056d384f91dfbec263c640ab49c86a7f9","translation":"不了，就是顺路来看看。"}
+{"id":"sharedassets0.assets:5339:dialogueText","source_sha256":"7d13722b95ece972b3648bda35be5f36b23e81fd8ef15a936449e1f1e405629f","translation":"想待多久就待多久。"}
+{"id":"sharedassets0.assets:9252:dialogueText","source_sha256":"41407770b910a56fbe275246edeece416cb15678119cfdcbc3e82a991cc99bcd","translation":"卡姆默默点头，又拿起一个杯子擦了起来。 "}
+{"id":"sharedassets0.assets:9353:dialogueText","source_sha256":"2631c829387f0ee614b1f05ab2a914500244b88bdb19dd399a5645c2ddf5976e","translation":"啊，我不能喝…… <page>\n我身体有点……<i>特殊情况。</i>"}
+{"id":"sharedassets0.assets:10562:dialogueText","source_sha256":"07061a0dab9ca6d0e8273f2653431d7310d16c03df9e990a4000048e66027938","translation":"嘿，对，我想来一杯你那个特调。"}
+{"id":"sharedassets0.assets:7054:dialogueText","source_sha256":"ee82c09835127b4b1f92dd2f9cb0f43f4e23a3a1e6c8939323490b1452eae749","translation":"嗯，布里奇特提过。<page>\n她那会儿可难受了。"}
+{"id":"sharedassets0.assets:10738:dialogueText","source_sha256":"102582826c19007ce91fac21d8a36730ffa69c0d4e603c37eff98dd13a9ea1eb","translation":"呵，是她的作风……"}
+{"id":"sharedassets0.assets:3731:choices[0].choiceText","source_sha256":"e54c04483d6376eda02871cc3f43bc7d5f729cd231c4c2ea02b709ec8583b561","translation":"感兴趣"}
+{"id":"sharedassets0.assets:3731:choices[1].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"表示怀疑"}
+{"id":"sharedassets0.assets:3731:dialogueText","source_sha256":"43287771259cc2da00873b70e8804b47f71a9df24d7e1954c88a2be07f87e971","translation":"嘿，这样吧，我有一种……<i>特调饮品。</i><page>\n算是我这阵子在试做的东西。"}
+{"id":"sharedassets0.assets:9794:dialogueText","source_sha256":"75af9243c005ea6d5a0b828238612e8809c9d00fe465eccfa7e9476e92dbb56f","translation":"他注意到你神色有些沉重，大概看出来这给你和布里奇特带来了不小的压力……<page>\n也可能他就是觉得，你因为再也不能喝酒而<i>特别</i>郁闷。"}
+{"id":"sharedassets0.assets:8464:dialogueText","source_sha256":"2230a245336a934380989935827473181e69fe9e744d0df458a798ff5c330904","translation":"哦？<page>\n那敢问这杯……「特调」里有什么？"}
+{"id":"sharedassets0.assets:3637:dialogueText","source_sha256":"2e82c625fa408f50b440b64f95a32dcd9f3b763cf33e182015dda7ce05b53a6e","translation":"呃……我可不是让你拿奇怪饮料做实验的试验对象。"}
+{"id":"sharedassets0.assets:2200:dialogueText","source_sha256":"7122bfcec8e9018de04967fa88abd455a739a4fbef9b4f9479beea0e9bc90ad9","translation":"嘿，放松点，保证不难喝，你也不是第一个试的。"}
+{"id":"sharedassets0.assets:5373:dialogueText","source_sha256":"3b3f00aed9e538d33cc3f1b0c2781e86b387b502dd22e3c9edb84ea71aecec8e","translation":"这是我给不喝酒的人调的，能给你差不多的感觉，又不伤肝……也不糟蹋脑细胞。<page>\n它有点……<i>草本</i>的味道……其实更像一杯茶。<page>\n<i>而且</i>……喝过的人说挺喜欢。"}
+{"id":"sharedassets0.assets:10229:dialogueText","source_sha256":"8982de21f7e711e490d9a5c6dd02ed79cefea7889fbae8cadd7c0905b5bb4850","translation":"等等，真这么好，你怎么还藏着掖着，没放菜单上当招牌？"}
+{"id":"sharedassets0.assets:7675:dialogueText","source_sha256":"d39b247a9fe35798a06ace6759684e8a9cd28b50521b8d11544de87ecbbeb67e","translation":"主要的抱怨是，呃……就那个价钱来说，劲儿太小。<page>\n谁会在酒吧花双倍的钱，买一杯连微醺都喝不出来的东西，对吧？"}
+{"id":"sharedassets0.assets:8306:dialogueText","source_sha256":"67db5d5c2c8830626dcc5c6a85760358cc34fabbc47ea2227552a38c37c8fbf2","translation":"嗯……也是。"}
+{"id":"sharedassets0.assets:1460:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"尝尝"}
+{"id":"sharedassets0.assets:1460:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"不了"}
+{"id":"sharedassets0.assets:1460:dialogueText","source_sha256":"792a4056c973beadc50b475ec672459ed1875ae0df182cb42465ed31ee33a4c4","translation":"所以说，虽然它卖不出去，可按你这情况，说不准刚好适合你。<page>\n想尝尝吗？"}
+{"id":"sharedassets0.assets:9697:dialogueText","source_sha256":"911d08d27f7d1452023837a8d97410591b2a264a9d7a02eca501d33a2a41e4fc","translation":"好，给我来一杯。"}
+{"id":"sharedassets0.assets:3405:dialogueText","source_sha256":"6482d15ac8022971e86d943ad11473728e55ca45e8a98ab9546ad613503c4748","translation":"呃……还是改天吧。"}
+{"id":"sharedassets0.assets:9387:dialogueText","source_sha256":"a541c51e03ebd93cc82539b666e93ff2548ef6e6b6f3ac4a8bdeb086ebe15d83","translation":"马上就来！"}
+{"id":"sharedassets0.assets:8664:dialogueText","source_sha256":"1ed716437fc00e0541eaa1dabf1b9308a1405c6caa3d7b611fd28a459f19ff1f","translation":"<hide=cam>卡姆走到一边，拿出几样原料，给你调了一杯。<page>\n没一会儿，他端着一杯香气扑鼻、滋滋冒泡的饮料回来，放到你面前。"}
+{"id":"sharedassets0.assets:2577:dialogueText","source_sha256":"0cc7f898ac761cc61d7013a99301551f2b694f871599ab36a74407166450b31a","translation":"<show=cam>来，这杯免费。"}
+{"id":"sharedassets0.assets:4845:dialogueText","source_sha256":"86d9bc8c7e56d6bc604816fac5ba6b6905845d957ceba17afe27b922887c9616","translation":"哇，真的？ "}
+{"id":"sharedassets0.assets:2042:dialogueText","source_sha256":"0df63316d0db63770878585a436e2e743fd4ae1da62e27fb91ab9a0d268565f3","translation":"算是试饮优惠吧。 "}
+{"id":"sharedassets0.assets:2657:dialogueText","source_sha256":"fbd29b3972e340a1c39b4c824cf9871ae971723dea82e29b90a5b1a575e75d2b","translation":"你端起杯子抿了一口。<page>\n一股浓烈的味道迎面撞上来。倒也好喝，就是来得太猛，害你惊得咳了几声。"}
+{"id":"sharedassets0.assets:9474:dialogueText","source_sha256":"c679b1e226d3c7668bcee2c06daa591e0958f80c12156f658a079f64e60c881d","translation":"呃……这么难喝啊？ "}
+{"id":"sharedassets0.assets:7011:dialogueText","source_sha256":"4179a16eb82623fa2fdc38e20b770bf4c5782c57d63134d7e4f8f43b7d909922","translation":"没有，好喝！就是……劲儿<i>特别</i>大。"}
+{"id":"sharedassets0.assets:5815:dialogueText","source_sha256":"9d85a3ab7911571a3dfa2ef079a4b8c280a9699a98ed624ceeb2708e4a51a8fe","translation":"真的？嗯……那你过会儿告诉我感觉怎么样。"}
+{"id":"sharedassets0.assets:10746:dialogueText","source_sha256":"37cecb3278d2a666e7cec182845f5f5edcb0b3ac7f1e19c41b922627664593a5","translation":"<hide=cam>你朝他举了举杯，他转身去招呼别的客人。"}
+{"id":"sharedassets0.assets:4753:dialogueText","source_sha256":"578a739efdf008092e6ec9c8abe3632db84fc8e518c226dc4ebd94c1bf4c22fc","translation":"好吧，想试就告诉我。<page>\n第一杯我请。"}
+{"id":"sharedassets0.assets:1805:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"好。"}
+{"id":"sharedassets0.assets:7749:dialogueText","source_sha256":"f2472bcad4b2966391fe600614228ff3142fa3c17e8d8402bf7bd337bb3de2b1","translation":"哦，改主意啦？"}
+{"id":"sharedassets0.assets:4265:dialogueText","source_sha256":"603c7ad338299439e7bcf335f2ed2c0bf24f581a5cb8890b62374ea90f979198","translation":"嗯，尝尝看！"}
+{"id":"sharedassets0.assets:1344:dialogueText","source_sha256":"4010c34b1e43536837967815d19b9153af3394ea780fbc74ddf2e48086041be6","translation":"好嘞！"}
+{"id":"sharedassets0.assets:2278:dialogueText","source_sha256":"e7ff1293aad7e34d6343eccc73ce9430580ae1f63039f947b92f2a46a1b183a0","translation":"<hide=cam>卡姆走到一边，拿出几样原料，给你调了一杯。<page>\n没一会儿，他端着那杯香气扑鼻、滋滋冒泡的饮料回来，放到你面前。"}
+{"id":"sharedassets0.assets:4556:dialogueText","source_sha256":"2a145175601e13bb5345b09bd0bb19a44491f5ce0eecb334cfae50abbf52e49d","translation":"嗯……你脸色有点发青啊……就那么个意思。<page>\n我看你还是休息一下吧。这东西一天喝两杯，多半就难受了。"}
+{"id":"sharedassets0.assets:7781:dialogueText","source_sha256":"efa22b2b2d15822f8efd965995eb6e9f4d7e4fa81711cd218980df64af0d1d6d","translation":"嗯……有道理。<page>\n还是谢谢你。"}
+{"id":"sharedassets0.assets:1283:dialogueText","source_sha256":"073957bd44cbd25f2d92967f3d9bf9b485000f8b16d849fd33160f28eea35bf6","translation":"随时来。"}

@@ -1,0 +1,24 @@
+{"id":"sharedassets0.assets:2162:dialogueText","source_sha256":"bb53752b87a651c5476a46707512a0b23d0dcfc3a69aa8dfebf7a402626f1d0a","translation":"<show=oscar>어, 젊은이. 미안하지만 칼라가 지금 집에 없다네."}
+{"id":"sharedassets0.assets:1751:dialogueText","source_sha256":"fef2e655dc20b5f049752321c0e8d7e581317c1106d008e1673f493796259833","translation":"<emotion=smile>무슨 소리야, 사과할 것 없네.<page>\n<emotion=talking>내가 도울 일이 있으면 말해."}
+{"id":"sharedassets0.assets:6544:dialogueText","source_sha256":"eeedcdd5eaa1311039929d8aca4294d8a6e612eaed0114a6ff5c402151e9157f","translation":"아, 죄송해요."}
+{"id":"sharedassets0.assets:3021:dialogueText","source_sha256":"ca518354e1f14735f3f1823480988835208d836925ae57ce6ba47baa60ba6b1f","translation":"네, 고맙습니다."}
+{"id":"sharedassets0.assets:3073:choices[0].choiceText","source_sha256":"e02672398d701072d0cc49c33a139327bd653e30ba63261c0ee7a340e2ab1553","translation":"그냥 인사하기"}
+{"id":"sharedassets0.assets:3073:choices[1].choiceText","source_sha256":"fda4312ad35f2f28bc8a8919b808b4c7282d792a09b2728a1b8175bc390baa0f","translation":"공부 돕기"}
+{"id":"sharedassets0.assets:3073:choices[2].choiceText","source_sha256":"0cf656dc4ef41e7af03e67eadf344664fb4ec94924d94777d76f7a60cfccebf8","translation":"잠자리 제안하기"}
+{"id":"sharedassets0.assets:3073:choices[3].choiceText","source_sha256":"d538747a6eee5c55ff909e8c70321525bee9f36c3f9abb735323dc548a0298b8","translation":"‘풀자’고 제안하기"}
+{"id":"sharedassets0.assets:3073:dialogueText","source_sha256":"e1e488e266a673f72b5cd06dd4026abc338c149324d36a4bcf69c75593281466","translation":"<outfit=home><show=carla>안녕하세요, (you). 무슨 일이에요?"}
+{"id":"sharedassets0.assets:7258:dialogueText","source_sha256":"40cb1721e17b20c82f15cf326958a07108da90a21a7446caeb9dd79522a058c0","translation":"그러고 싶은데 지난번에 너무 재밌게 놀아서 좀 지쳤어요.<page>\n내일은 어때요?"}
+{"id":"sharedassets0.assets:1413:dialogueText","source_sha256":"29c3911351c0436ae766be3d70e36fa67a5b0ac97343ecc72cbf912933e744d8","translation":"그냥 인사하러 들렀어요."}
+{"id":"sharedassets0.assets:9299:dialogueText","source_sha256":"9953e4c99e42d4dea83e9f776c3a2d0a905370140bb0ec2265035cc1bb63f346","translation":"공부하는 거 좀 도와드릴까요?"}
+{"id":"sharedassets0.assets:5107:dialogueText","source_sha256":"9030364dc4d15c5e8dae979ddc6b78f227d0e0c08cba7c369fe88f5e0ab1591a","translation":"저기, 어…"}
+{"id":"sharedassets0.assets:6559:dialogueText","source_sha256":"47666f09fa1406fdbac6a16190fd96db0eafb125318d6d3d235025180e94a1ad","translation":"같이… ‘<i>풀래요</i>’?"}
+{"id":"sharedassets0.assets:3831:dialogueText","source_sha256":"1976e7477a26b6802bad7bcaa8915ab5ac8cd493ee46a065ae282e58ac75015d","translation":"좋아요!"}
+{"id":"sharedassets0.assets:1392:dialogueText","source_sha256":"07c2164fb2d69b73cd7981cb846b9188b6016721058153c29db8748787603fd6","translation":"아아."}
+{"id":"sharedassets0.assets:3782:dialogueText","source_sha256":"ac749dfbfa5e1c90f862f932f846a30f681024851f08ad5de836987effab533f","translation":"칼라가 네 입술에 짧게 입을 맞춘 다음 방으로 돌아간다."}
+{"id":"sharedassets0.assets:10063:dialogueText","source_sha256":"0bd560c7a10df0c53f540864cbc1fff381d93df16f55d3162d78104dacf78013","translation":"그럼 내일 봐요."}
+{"id":"sharedassets0.assets:8099:dialogueText","source_sha256":"43031aa3b81706f1e48e4a8f0a986fb8d800b2a43c930d97851061fc9770f162","translation":"오오, 네, 부탁할게요."}
+{"id":"sharedassets0.assets:3191:dialogueText","source_sha256":"4f0d4e4bccf259a549767b5ed4d7d3bb403fcd13487e47bca6cfc9184f769fe9","translation":"칼라에게 바짝 다가가 귓가에 속삭인다."}
+{"id":"sharedassets0.assets:5277:dialogueText","source_sha256":"f6301fd33f8610e8a4d40d5c70675daeb2b3500f33bc0fb25c133660fec31d34","translation":"안에 가득 채워 줄까요?"}
+{"id":"sharedassets0.assets:9121:dialogueText","source_sha256":"dfff7b89da20b7a1d15d3463ca09e52a00582a2549f555a466be8c4f66eab29f","translation":"칼라가 흥분에 몸을 떤다."}
+{"id":"sharedassets0.assets:7609:dialogueText","source_sha256":"2422d5e4eb6fcade6690a2a4baeecd20393d68c6d7513a64c779f925761c672b","translation":"<hide=carla>칼라는 잠깐 문밖에서 기다리게 한 뒤 안으로 부른다."}
+{"id":"sharedassets0.assets:7858:dialogueText","source_sha256":"8841a200e7ca53328b1df1835381258de488d2b4083eb18cc19966482b59e12b","translation":"<hide=carla>칼라가 방 안으로 사라지고 잠시 후 들어오라고 부른다."}

@@ -1,0 +1,17 @@
+{"id": "sharedassets0.assets:9275:dialogueText", "source_sha256": "d2c84bf9c6c462852de20bee9aaf391d3f6c1e37de3ba22347f61937f4aa2ff8", "translation": "<show=penny>Знову привіт! Як ти?"}
+{"id": "sharedassets0.assets:9154:dialogueText", "source_sha256": "08e5224b702c36a4a1c55f9a0f17d8c2de8c413400c46a7898da998d1b8ec387", "translation": "Непогано, а ти як?"}
+{"id": "sharedassets0.assets:8837:dialogueText", "source_sha256": "01cc471d953d0032ee8e3ace8d1b2a8b1f82af79d5a3f5d48c911f0db3e66eac", "translation": "Доволі добре, <i>*фух*</i>... хоча..."}
+{"id": "sharedassets0.assets:5091:dialogueText", "source_sha256": "828c61a1733c191371c4fb821971685082295a40c108defc2d74b210f6816d71", "translation": "Вона зупиняється й потягується, і ти бачиш її спітніле тіло."}
+{"id": "sharedassets0.assets:9163:dialogueText", "source_sha256": "28ae3f0fb20d2b6ab8bb25e338ff30bf7179709599ff1758c8c94fd081b53da3", "translation": "Ах- От якби біг так не набридав.<page>\nУсі хороші подкасти я вже переслухала."}
+{"id": "sharedassets0.assets:9330:dialogueText", "source_sha256": "140dd3d496077f090ebe7743ebac98f636891cac43c284b7218bb6ab87662b4c", "translation": "А, шкода."}
+{"id": "sharedassets0.assets:9714:dialogueText", "source_sha256": "c0e9514e241ffaa9d8f3480c2b8b7d5408e4484f419223e9953155f8419e8d31", "translation": "Розмова наче затихає, та вона набирає повітря й затримує подих."}
+{"id": "sharedassets0.assets:8511:dialogueText", "source_sha256": "43879980684c4791aad38b24ad50ea354ab0d53e0c0e262c9481f7e1a50c04bb", "translation": "Слухай, е-е, я зазвичай такого не питаю, але, е-е...<page>\nТи з кимось зустрічаєшся?"}
+{"id": "sharedassets0.assets:8511:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:8511:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:10564:dialogueText", "source_sha256": "c3837243e5869c2fe346a968a2329a5eb40f32ceca67adecb93c75ed0847716a", "translation": "Ну, наче так... "}
+{"id": "sharedassets0.assets:7527:dialogueText", "source_sha256": "c507ce811bdf576d34284bf12f2d07192d9734e28c612677e7a60e7ff1da940a", "translation": "Усе трохи складно... "}
+{"id": "sharedassets0.assets:10015:dialogueText", "source_sha256": "35a6c7323e10502d82671e929ef12d2584864440aeb526857ce7c8e4b239d3cc", "translation": "Мене складнощі не лякають."}
+{"id": "sharedassets0.assets:7305:dialogueText", "source_sha256": "b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748", "translation": "Га?"}
+{"id": "sharedassets0.assets:8902:dialogueText", "source_sha256": "507e6ac2671c34e3a369601082fdf7c91c06cab9af325740f50956c3c1944d0c", "translation": "Е-е, ні, не... не <i>зовсім?</i>"}
+{"id": "sharedassets0.assets:10710:dialogueText", "source_sha256": "c142d46e6360cb1b9c5d0fee98886d9d57ee590ffdfbffb94700583b4bfe3384", "translation": "Ну, я ж казала, що мені трохи нудно...<page>\nА я якраз знаю <i>чудовий</i> спосіб добряче позайматися кардіо. "}
+{"id": "sharedassets0.assets:1778:dialogueText", "source_sha256": "7ba1fb7d2aa58b87ddd8ec9cb4ba8bcc8e728032302a96450305cc1263231e1b", "translation": "<i>А-а...</i><page>\nМи ж, е-е, ну, тут люди."}

@@ -1,0 +1,80 @@
+{"id":"sharedassets0.assets:2826:dialogueText","source_sha256":"0fb15fc5ce93252510a566f235ae00f5ae18e3219d320b27f82cc9d5cbc4bf83","translation":"Grazie per questo."}
+{"id":"sharedassets0.assets:9587:dialogueText","source_sha256":"d548d62edd2fd901de72155ba6cb11caf0abefcbada7f3295bbef117f3720cc2","translation":"La lasci al suo posto di guardia."}
+{"id":"sharedassets0.assets:4659:dialogueText","source_sha256":"65631c50a14a2fadcec6c80d325a8fd53456f46805a1d15d2bd09128df6f388e","translation":"Ah, passavo solo a salutare."}
+{"id":"sharedassets0.assets:7783:dialogueText","source_sha256":"f485d94046297c1b357f56a641b74f8964cd3b29d6cc2784b8c01224c7b60d59","translation":"Eh, grazie, (you). A volte stare qui è una noia.<page>\nVieni a fare due chiacchiere quando vuoi."}
+{"id":"sharedassets0.assets:6515:dialogueText","source_sha256":"e187b83de1c865ddf55d61cd06b1b86c08123255cc4c17d7627e080fe3b2b172","translation":"<show=dana><emotion=talking>Ciao, (you). <page>\nCome stai?"}
+{"id":"sharedassets0.assets:1504:dialogueText","source_sha256":"66d562a33ec6a5f9cbd321ec0f0c379e557635c9e5852be12d43cb14ff6fd926","translation":"Bene. E tu?"}
+{"id":"sharedassets0.assets:10467:dialogueText","source_sha256":"9235e51e94e4b6c6b82d532ac935b453e7eafb31a515a7ec2c5893e2eb6f4f48","translation":"Non mi lamento."}
+{"id":"sharedassets0.assets:6905:dialogueText","source_sha256":"f53d50b5f65870cd95a7878e3bfe60ef5e6d2308498491a7dee2bc51c5f4229b","translation":"Ti fa l'occhiolino."}
+{"id":"sharedassets0.assets:9193:dialogueText","source_sha256":"a8fae095d607a8a22028b1a1f3eb90fba472c912ec72c52f8dbb769415bf7806","translation":"<show=dana>Ciao, Dana."}
+{"id":"sharedassets0.assets:6459:dialogueText","source_sha256":"b659f0bcb379a900fe7f6abc65877f6c8e9b79eecb579542ece88f781c2fb493","translation":"Bene, bene. Passavo a salutare."}
+{"id":"sharedassets0.assets:2596:dialogueText","source_sha256":"3e1935dc17659fc4a80a3a064a39b7e419beb35369bc05b36e59c5d66b869948","translation":"Ti, ehm... va di divertirti un po'?"}
+{"id":"sharedassets0.assets:7777:dialogueText","source_sha256":"0c32bf3d9980a4d60463c319ab70ea040a0c70008c55203b126103a33f5b7292","translation":"Eh, va bene, sciocchino.<page>\nNon cacciarti troppo nei guai. "}
+{"id":"sharedassets0.assets:10215:dialogueText","source_sha256":"9ddb62c79a41de3be59bc402c4d67c32f47a98a494fff80ebb87daa2c90b4d04","translation":"Non prometto niente."}
+{"id":"sharedassets0.assets:3378:dialogueText","source_sha256":"431c84699d6542ee8dfe661327e92fdb068a9261b54125399ce80571185d772d","translation":"Ah sì?<page>\nCerto, mi va di fare qualche palpatina seria. "}
+{"id":"sharedassets0.assets:2961:dialogueText","source_sha256":"0b0d50c7e888a1a4d0cfadfd493d16bd69537248e5ccecfd7f78f35c6c395bf7","translation":"<hide=dana>Ti dà un bacetto prima di andare sul divano e spogliarsi."}
+{"id":"sharedassets0.assets:8948:dialogueText","source_sha256":"4f15c7c428ecbf23f127a2bccee59da28ecb108ef2b9d88e512e6f8f444cd611","translation":"<hide=dana>Ti dà un bacetto ed entrate nel tuo appartamento. Va subito al divano e si spoglia."}
+{"id":"sharedassets0.assets:4994:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"Passavo di qui"}
+{"id":"sharedassets0.assets:4994:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"A proposito del tuo posto di guardia"}
+{"id":"sharedassets0.assets:4994:dialogueText","source_sha256":"6f812e8c88ff1bcfa38cdb5f38b7b0c413952d6b745cde0df33d9e353cf755c5","translation":"Ti serve altro?"}
+{"id":"sharedassets0.assets:1142:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"Mmh?"}
+{"id":"sharedassets0.assets:3982:dialogueText","source_sha256":"04b44d3520ce2ae5156b9c05b7a4e0ebfa115a9e028d81d2f567e4fd0375826a","translation":"...Ehm... mi pare che tu sia un po'..."}
+{"id":"sharedassets0.assets:5029:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"Mmh?"}
+{"id":"sharedassets0.assets:6788:dialogueText","source_sha256":"0f98bf82781b71332d5243c170790f3faa57a1b3f166a4db4379f061af4e79bd","translation":"Dana non fa una piega. Si chiede di cosa parli, finché non segue il tuo sguardo."}
+{"id":"sharedassets0.assets:2172:dialogueText","source_sha256":"7d3ad3b50c10806a562654fbc5e8ffce35337b94353453a4c8c72090f293f411","translation":"Ah, già.<page>\nSono incinta, non certo grazie a te."}
+{"id":"sharedassets0.assets:6777:dialogueText","source_sha256":"2c7e7b61b24f4d1dff99d0e2c48af4a198d2123eb596e7f760ad520742a68165","translation":"Alza un po' gli occhi al cielo nel vederti lì a bocca aperta."}
+{"id":"sharedassets0.assets:9153:dialogueText","source_sha256":"1a14c982a34d8a02ae3b47ab5c4b09013f65a4e86f53ed3dd4dc301ec0dce1e8","translation":"Difficile il contrario dopo quanto mi hai riempita.<page>\nHo camminato storta tutto il giorno dopo."}
+{"id":"sharedassets0.assets:1403:dialogueText","source_sha256":"1ce20e2e6574e178e4b9eadf85c9cebc6cc628d68c02d15164ee08bedeb568f8","translation":"Ah... giusto, ma... ah... come fai, ehm, a essere già così avanti?"}
+{"id":"sharedassets0.assets:5305:dialogueText","source_sha256":"b1a0799e2407d61788bd34d8f4077e9862c904c8d7650248bf32c6fe17c03c1d","translation":"Mmh?<page>\nNon sai come funziona per noi?<page>\nCioè, in generale sì, è una gestazione piuttosto rapida anche per gli antro, ma credo c'entri il siero.<page>\nSe non altro, vuol dire meno tempo col mal di schiena."}
+{"id":"sharedassets0.assets:10784:dialogueText","source_sha256":"195b4c9f8cd8d066013a99f94fa869e3539dc16ec79e18ea9ff3a8522948a568","translation":"Si accarezza teneramente la pancia, appoggia l'altra mano sulla schiena e si raddrizza un po'."}
+{"id":"sharedassets0.assets:5040:dialogueText","source_sha256":"c9368b9d8b689f8c776d912d012dafe4d932ea7c8aaea8710f4e68655a4cfe44","translation":"Comunque..."}
+{"id":"sharedassets0.assets:4977:dialogueText","source_sha256":"0869efb4fa1bb04efdc32a67e1ec1ab90ac3fef9b3bb1137dde22f9bb0898d04","translation":"Ciao, (you)."}
+{"id":"sharedassets0.assets:10161:choices[0].choiceText","source_sha256":"ce786ad1e3f5dbed710a6bf4f6d65f09f1eedf2cce13ed8b6ede06bbb49a15ee","translation":"Passavo a salutare"}
+{"id":"sharedassets0.assets:10161:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"A proposito del tuo posto di guardia"}
+{"id":"sharedassets0.assets:10161:choices[2].choiceText","source_sha256":"0cbc9ba91da2e3ec5d77907a952a4ed0e7a796a9c0403c6757d0e187ab2787db","translation":"Divertitevi un po'"}
+{"id":"sharedassets0.assets:10161:choices[3].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Regala dei fiori"}
+{"id":"sharedassets0.assets:10161:choices[4].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Regala dei biscotti"}
+{"id":"sharedassets0.assets:10161:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Regala delle candele"}
+{"id":"sharedassets0.assets:10161:dialogueText","source_sha256":"b86971f0953fc58f284a1453f287604a370d5c302a24628a3ce18ddd5be1c40a","translation":"Come va?"}
+{"id":"sharedassets0.assets:6789:dialogueText","source_sha256":"baf2520fbaf99a3ac5c4078fac17dd7b3ff47ae61aed2c2de964f81ab83806b4","translation":"Sembra divertente, ma per ora passo.<page>\nMagari dopo che sarà nato il piccolo."}
+{"id":"sharedassets0.assets:8922:dialogueText","source_sha256":"c7a605370a28ce854d63c3c73617838a67303f44a75941c9dd8a715ff47dabd2","translation":"Ah, be', valeva la pena provare, no?"}
+{"id":"sharedassets0.assets:4177:dialogueText","source_sha256":"c2ff9b638448155d90632c0eec16a30077894ecdc44bdd5630f583c023ed2bb3","translation":"Eh, certo...<page>\nNon cacciarti nei guai, (you)."}
+{"id":"sharedassets0.assets:6946:dialogueText","source_sha256":"9ddb62c79a41de3be59bc402c4d67c32f47a98a494fff80ebb87daa2c90b4d04","translation":"Non prometto niente."}
+{"id":"sharedassets0.assets:6346:choices[0].choiceText","source_sha256":"7b588d45ef6a7dfe0c90346dacf9b95c4556c8775eb816c8ab245ac212881c7a","translation":"Fatti cavalcare"}
+{"id":"sharedassets0.assets:6346:choices[1].choiceText","source_sha256":"0cbdff0adf9aa9ba74dd4324c41e9eb8d28cbe534b662e29bc77be2cced8fd06","translation":"Solo le mani"}
+{"id":"sharedassets0.assets:6346:dialogueText","source_sha256":"76ef17a70a2c736449580dce4d9429b54f7b7650fea71cc041fe4114de23ad18","translation":"O magari... andiamo in camera tua e ti cavalco di nuovo?"}
+{"id":"sharedassets0.assets:6815:dialogueText","source_sha256":"dc70a9b57c05afee820fdb2a406cef5eb6a117d104017f97244cba5dfb969fd2","translation":"Credo che un po' di «palpatine serie» sia proprio quello che mi serve."}
+{"id":"sharedassets0.assets:5360:dialogueText","source_sha256":"c0e632d4e5e838873f992fc26eec2a2656cd6204354df8d438c5f2db04c392c5","translation":"La seconda. Decisamente la seconda."}
+{"id":"sharedassets0.assets:5797:dialogueText","source_sha256":"e898c2d82ef4041e21fe1bad0b3388b1ed0a42bb2cd8b5210fdf606cac7d6f1e","translation":"Mmm, va bene."}
+{"id":"sharedassets0.assets:6264:dialogueText","source_sha256":"b2c7670c3434f06eda5aeca2809b4c423d547569906df5735499d2e5eb9d75be","translation":"Ah! Entra, sciocchino."}
+{"id":"sharedassets0.assets:6304:dialogueText","source_sha256":"2157f4db80d2d8d96a343c59ad01b3b346fd0509a2e5f095aa5f8cd8f4804af4","translation":"Ti spinge mentre andate in camera da letto. È chiaro che non vede l'ora di ripetere quello che avete fatto l'ultima volta."}
+{"id":"sharedassets0.assets:3292:dialogueText","source_sha256":"81f918dc99b575fb009117947f32b90a9e5b5279027f1292ec5bcf319fb25896","translation":"Piuttosto bene... Ehm, ho una cosa per te."}
+{"id":"sharedassets0.assets:6809:dialogueText","source_sha256":"413c1c9a0cd57900817af578e8adccf176d23eaef217b52bf39f361c15ffdff6","translation":"Non un altro problema, spero."}
+{"id":"sharedassets0.assets:8265:dialogueText","source_sha256":"93e619353e49a5dd3abe7ccb8a23c5c145d93c8818a75538c75846c8a4803e83","translation":"Le mostri i fiori e lei si tira un po' indietro."}
+{"id":"sharedassets0.assets:6610:dialogueText","source_sha256":"cbe6d26e8dc6b891420c15cb8a24f1e6e4d4cca328cc92219db4c3639e3588e8","translation":"<i>Uff</i>... ehm, hanno un odore... <i>forte.</i>"}
+{"id":"sharedassets0.assets:5173:dialogueText","source_sha256":"719adf0030966ca2f7132fd6c034dec302da2b1aa62a07446449301ee330f80f","translation":"Eh? Non... ti piacciono?"}
+{"id":"sharedassets0.assets:5301:dialogueText","source_sha256":"f70f2a7544555816dcf4a26d16f30df17b6ea592ccfe0d5327093b5fd2671dd8","translation":"Oh, no, mi piacciono, è che... ho un naso piuttosto sensibile.<page>\nDovresti darli a qualcun altro."}
+{"id":"sharedassets0.assets:10445:dialogueText","source_sha256":"b6217228ca4315d901f6c44782f99cb1e8e3f73de47e48454ebdeaf23cff1496","translation":"Ah, va bene..."}
+{"id":"sharedassets0.assets:1846:dialogueText","source_sha256":"4bc1d2ea1bfad7242d76679f92ed0949ccde47b470c8c9dfbfe1ad41668a73c2","translation":"Ehi, non prendertela. Sono solo fiori."}
+{"id":"sharedassets0.assets:6555:dialogueText","source_sha256":"c44abf04222536c9325fe009b7f14d2ab757f6c5be8973792253d67b761224ed","translation":"Mmh... immagino tu abbia ragione."}
+{"id":"sharedassets0.assets:4748:dialogueText","source_sha256":"0a4eedfb929d3226d9be512fab659a9983bb332d00bb4e3ce7331b6563233692","translation":"Non male, ma magari andrà meglio con questi."}
+{"id":"sharedassets0.assets:8791:dialogueText","source_sha256":"f1be9e9651f038aa5d557568a53218faaae6d07e2077bb01dc59395adbf39db9","translation":"Bene. Piuttosto... piuttosto bene. Ehi, ehm... ti ho preso una cosa."}
+{"id":"sharedassets0.assets:1018:dialogueText","source_sha256":"eeb2166eeba484bfcf417dc19f0c84b119cb19624fd126e60b97d33bc4ff66fd","translation":"Tiri fuori la scatola di biscotti e gliela porgi."}
+{"id":"sharedassets0.assets:5013:dialogueText","source_sha256":"ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46","translation":"..."}
+{"id":"sharedassets0.assets:3394:dialogueText","source_sha256":"068aa0e25e4fd03058940aa667fb75878e24c5763c676c695c0d36cc3aaeb072","translation":"<i>Maledetto...</i>"}
+{"id":"sharedassets0.assets:9900:dialogueText","source_sha256":"124518bb6fde45f5ba2e0081c038dec7227c6c8da093568af02a333f36f5a724","translation":"Ne prende uno e lo addenta, sforzandosi di non farti vedere che ha apprezzato il pensiero."}
+{"id":"sharedassets0.assets:3614:dialogueText","source_sha256":"853a84ad87951feb00bae006c0ac80510024082efddebb2452d17fc5b60ad22a","translation":"Sono sbalordito, davvero."}
+{"id":"sharedassets0.assets:5856:dialogueText","source_sha256":"6e1aa6f5261f178442052efe5cf73d32a6cc9ba805f7accaa185cd6ba6ce1513","translation":"Non costringermi a infilarti la scatola su per il culo.<page>\nDove li hai presi?"}
+{"id":"sharedassets0.assets:10336:dialogueText","source_sha256":"178726f9febadd9be5e8cccc0c41a05a3d6daef922b66f072eb0fc66184fba62","translation":"È un segreto."}
+{"id":"sharedassets0.assets:9775:dialogueText","source_sha256":"40da1f2e9a61917dcefb3a0c65c12e718b72f2e605d8379d9158a3f5aaf54f19","translation":"<emotion=shocked>...<page>\n<emotion=talking>Lo <i>sapevo</i> che sei malvagio.<page>\nVa bene, toglimi questi cosi da davanti. Non devo mangiarne troppi."}
+{"id":"sharedassets0.assets:9980:dialogueText","source_sha256":"b71cb59db2dd5cfc6f0e83e4582a0ffeee7fb16f0c2ca0e45e643abfc8e82fea","translation":"No, devi prenderli."}
+{"id":"sharedassets0.assets:10649:dialogueText","source_sha256":"6531eb7414c5f4a4c8ea865a48678c0ca1a115d9338a6e4e4a645e985f1d971f","translation":"<i>*Sospiro*</i>... va bene...<page>\n<i>Bastardo.</i>"}
+{"id":"sharedassets0.assets:4506:dialogueText","source_sha256":"49766a0d0b8c6b59d58351d3bb1d910f2070cd0d7b41a815cead3d0edb459b90","translation":"Che c'è adesso?"}
+{"id":"sharedassets0.assets:2079:dialogueText","source_sha256":"c923046edb4632e3a5a689628ddd776d6c40daadc5880a224fec795a218f4131","translation":"Tiri fuori le candele e gliele mostri."}
+{"id":"sharedassets0.assets:4904:dialogueText","source_sha256":"2bfd03ea88eba6171be172cf764b5e7795000dbb5769f36cf0c265bf1f2ed302","translation":"Oh... non mi piacciono molto gli odori... forti..."}
+{"id":"sharedassets0.assets:4302:dialogueText","source_sha256":"7a16d8fca3e3f009d5c1d18741ad74685af0bf78f58c015cb946e2701b4f5902","translation":"Le freme il naso e si sporge in avanti."}
+{"id":"sharedassets0.assets:10636:dialogueText","source_sha256":"fea0f8ab71191ad93d5d42d60eeae0773133c904bff114a78e46c21ae75cbf4c","translation":"Ehi... queste non sono niente male.<page>\n...Le hai prese proprio per me?"}
+{"id":"sharedassets0.assets:2762:dialogueText","source_sha256":"6a43a0b3dc97cc50d27a88905bde864f277447e03ee979cb24deff866dadb700","translation":"Sì, proprio per te."}
+{"id":"sharedassets0.assets:8174:dialogueText","source_sha256":"bb3ac335ac8e6bc2e69ad760926457904107afe97b4d11dd86a59b8bd472dacb","translation":"Prende la scatola con cautela e ti accenna un sorrisetto."}
+{"id":"sharedassets0.assets:3583:dialogueText","source_sha256":"a0f51f4625343adb0fdb7f8b3510a55b0664b953882fadb1a7450260f8b00e4e","translation":"Grazie... Non so quando potrò usarle come si deve, con la guardia a casa tua, ma...<page>\nGrazie."}
+{"id":"sharedassets0.assets:10661:dialogueText","source_sha256":"4cfd298266db323e594eaffadf84489c96924ad00c2abd76768fc274515f6c12","translation":"Figurati."}

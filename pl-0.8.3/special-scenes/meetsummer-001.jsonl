@@ -1,0 +1,46 @@
+{"id":"resources.assets:3158:dialogueText","source_sha256":"75603010f711f6008778f466197a9752d94b1712a5ab263f471de68ff435939c","translation":"Ma pan coś przeciwko, jeśli się dosiądę? "}
+{"id":"resources.assets:3158:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Tak"}
+{"id":"resources.assets:3158:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nie"}
+{"id":"resources.assets:3158:choices[2].choiceText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"Co?"}
+{"id":"resources.assets:3195:dialogueText","source_sha256":"10be7aeb40b8e6caf99f230dcadf7d44f79f30f14284d710585e38884857b0e0","translation":"<hide=Summer>Eee, tak. Mam coś przeciwko."}
+{"id":"resources.assets:3200:dialogueText","source_sha256":"2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c","translation":"Wyglądałeś na samotnego, więc pomyślałam, że się dosiądę."}
+{"id":"resources.assets:3200:choices[0].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"Odmów"}
+{"id":"resources.assets:3200:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Przyjmij towarzystwo"}
+{"id":"resources.assets:2462:dialogueText","source_sha256":"0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd","translation":"Eee... co?"}
+{"id":"resources.assets:3176:dialogueText","source_sha256":"e7e77be68af568f077dffcf562430a6ca831129a39c040cd8e190f4c5738fc7f","translation":"O?<page>\nWyglądałeś na samotnego, więc pomyślałam, że się dosiądę. "}
+{"id":"resources.assets:3176:choices[0].choiceText","source_sha256":"6febd5eb46610c907f254c79639eb83ea334fe140e17de644bfc3d9d8c8e38fa","translation":"Odmów"}
+{"id":"resources.assets:3176:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Przyjmij towarzystwo"}
+{"id":"resources.assets:3228:dialogueText","source_sha256":"8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55","translation":"Och, nie mam nic przeciwko."}
+{"id":"resources.assets:3222:dialogueText","source_sha256":"f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a","translation":"Super, przyda mi się przerwa. <page>\n...No więc, nie widziałam cię tu wcześniej. Jesteś nowy w mieście? "}
+{"id":"resources.assets:2609:dialogueText","source_sha256":"337b8ad7e0a613580eb476c6d45305630f97b0432014978daf979c8ad11b20b2","translation":"Hmm... dobra, twoja strata, skarbie."}
+{"id":"resources.assets:2490:dialogueText","source_sha256":"ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba","translation":"Nie, mieszkam tu od jakiegoś czasu. Dopiero niedawno zacząłem pracę niedaleko, w TGI. "}
+{"id":"resources.assets:3307:dialogueText","source_sha256":"b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0","translation":"To to laboratorium, co? Gotujecie tam dragi czy coś?"}
+{"id":"resources.assets:3307:choices[0].choiceText","source_sha256":"3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b","translation":"Odpowiedz poważnie"}
+{"id":"resources.assets:3307:choices[1].choiceText","source_sha256":"2099dd4a8e9f919c0eb782c7fd6340855b29ee0bcb1b7e34b3f97754c703978f","translation":"Dostosuj się do jej tonu"}
+{"id":"resources.assets:3307:choices[2].choiceText","source_sha256":"64fcf5b25b5a7c8abbecde354e6ac3e4d7411196117676f3457c7c53a4508f8c","translation":"Podchwyć żart"}
+{"id":"resources.assets:2480:dialogueText","source_sha256":"f8aa9a7beefd35aa07919066ce1cf9f49cbb892ff71210566fa44edc44b159d8","translation":"Raczej biologiczne koszmary, których nie ogarniesz. No albo serum, które uratuje populację. To też może się zdarzyć."}
+{"id":"resources.assets:3251:dialogueText","source_sha256":"721183c06d36b1e877804080edad7384c3b2fddef42aed5f16355d96e7adf6ba","translation":"Właściwie pracujemy nad ratowaniem populacji. Chodzi o hybrydyzację. "}
+{"id":"resources.assets:3258:dialogueText","source_sha256":"3eede57146cf577a148e5b0b236fd7121dbcd6fdc33ff8f64d428e411bddf8e9","translation":"Tak, te niebieskie. To ja jestem zagrożeniem. "}
+{"id":"resources.assets:3297:dialogueText","source_sha256":"863640b2c6745105663702fdfdc27206b0b0b540bf01d76dfc100fbd6039176b","translation":"Ha! No to, panie Heisenberg, liczę, że wykupi pan ten lokal i zrobi z niego przykrywkę. Muszę się stąd wyrwać. "}
+{"id":"resources.assets:2479:dialogueText","source_sha256":"3f438bc793b6ea6e285b054aa44c49c2f95297ed1ec04116bd7d7a50af997e9e","translation":"Serio? Słyszałam o tym. Taki projekt, żeby ludzi nie ubywało, co? "}
+{"id":"resources.assets:3342:dialogueText","source_sha256":"caafc26682c969746e8a81914dfc46fa2c999b87d2d5661f9bb271ef64bd9ee2","translation":"Tak, ale po godzinach na pewno będę się bawił w Frankensteina. "}
+{"id":"resources.assets:2604:dialogueText","source_sha256":"cb7d910f16810bb710bec594773b0a5312faa32d0b7b2a0f83fe4e884cb3c903","translation":"Haha, ekstra!"}
+{"id":"resources.assets:2564:dialogueText","source_sha256":"d9cc30ce9a09a00ce167407391037ac112570a2aaae0a0cc583192af1400c2a2","translation":"Ktoś z sąsiedniego stolika woła kelnerkę. Summer to zauważa."}
+{"id":"resources.assets:2575:dialogueText","source_sha256":"698d5d72d827dc477720d3e380599d352fbbdfb42486749e3613769b855221c2","translation":"<hide=summer>No, tyle z mojej przerwy. Dzięki za pogawędkę, skarbie."}
+{"id":"resources.assets:2519:dialogueText","source_sha256":"f610b827edf7d42befcb230885b11f022512033f034a1e7d54fbc0a88c75cb6d","translation":"Uuu. Brzmi poważnie. Ważny z ciebie facet? "}
+{"id":"resources.assets:2584:dialogueText","source_sha256":"8156126566fd28e889421018ecd605d618dc1d7be3c66fd9c305224954afc3e1","translation":"Chyba tak."}
+{"id":"resources.assets:2621:dialogueText","source_sha256":"a11b37e1127fd7e81388e6610cf9bba266faf76101bf52049f5ba086fb3ccee0","translation":"Wyraźnie nudzi ją twoja odpowiedź. Wzdycha cicho z rozczarowaniem."}
+{"id":"resources.assets:2590:dialogueText","source_sha256":"b7556e51de7ee826718c69a15569ab82274485861a7e1464c058f508b8e5d59a","translation":"Eee, dobra, chyba możesz się dosiąść."}
+{"id":"resources.assets:3290:dialogueText","source_sha256":"edd5483c54d12dd332a2e4d10a12d5ef2891165a38d86257443548f7a262c189","translation":"<show=summer>Wchodzisz do restauracji i podchodzisz do kelnerki.<page>\nNa plakietce na piersi widnieje imię „Summer”."}
+{"id":"resources.assets:2601:dialogueText","source_sha256":"5084c5daee4ceb0471b13dd7e31d0ffbc0464354397644d68b610bcda0ab2580","translation":"Poproszę stolik dla jednej osoby. "}
+{"id":"resources.assets:2541:dialogueText","source_sha256":"8ced86f28a4dd8d478915c0b77d3a7c1de23c7b42bb6c4970507bee5e7c852cc","translation":"Jasne. Proszę za mną."}
+{"id":"resources.assets:3163:dialogueText","source_sha256":"60e432816d7cf90d5fbe276d62eb57b337584771e6aabb0e443ffe1d3bea9ef4","translation":"Prowadzi cię do mniejszej, dwuosobowej loży i kładzie przed tobą kartę. <page>\nZatrzymuje się, już prawie wyjmując drugą."}
+{"id":"resources.assets:2523:dialogueText","source_sha256":"927f79fde15b9954da545b8069a951b33573094cc292ce6e749d8a3c7904c006","translation":"Czy ktoś jeszcze do pana dołączy? "}
+{"id":"resources.assets:2653:dialogueText","source_sha256":"7777dd9059f860b50ca168477375b2a7dd71ade1bb0ef530ec7bd2b6020f2b6f","translation":"Och, eee, nie. Dzisiaj tylko ja, dziękuję."}
+{"id":"resources.assets:2470:dialogueText","source_sha256":"fd8b07b3f01328682428b6f4133767d26fdcd38d0372181a0259ce3c6d8d063f","translation":"Hm. Dobrze, dam panu chwilę do namysłu i wrócę po zamówienie."}
+{"id":"resources.assets:2560:dialogueText","source_sha256":"b7a859930939644422e96b7548fb9b08fc529b6396aac9b6d94d049bef1ff007","translation":"<hide=summer>Po pewnym czasie zamawiasz, a chwilę później dostajesz jedzenie.<page>\nDanie jest świetne. Na pewno jeszcze tu wrócisz... jeśli rachunek nie będzie za wysoki.<page>\n<show=summer>W trakcie posiłku wraca kelnerka, oczywiście w chwili, kiedy masz pełne usta."}
+{"id":"resources.assets:3239:dialogueText","source_sha256":"9b8b1d1575444c857896b8698c96156b392bbe71789062150fed9c82eee3f614","translation":"Czy smakuje panu jedzenie?"}
+{"id":"resources.assets:2515:dialogueText","source_sha256":"20a3a282b8683a3c30486c78cd1121f97d97b943b031f43a1f53b1f235fc9d81","translation":"Świetne! Dziękuję!"}
+{"id":"resources.assets:2484:dialogueText","source_sha256":"c5391f815e715ae141c0d6e85002bf92a3787ac6de2ba291ecabe67571372f6a","translation":"Z westchnieniem siada naprzeciwko ciebie. "}
+{"id":"resources.assets:3266:dialogueText","source_sha256":"0badbb1d593d84b9eae20cd69e17a7515993d3e8b3b7bca152b71ed4f67ed87e","translation":"<hide=summer><position=center,0><override=none>Zostawia cię, żebyś spokojnie dokończył posiłek."}
+{"id":"resources.assets:3224:dialogueText","source_sha256":"5ef951d3377c039a0fea3ea11185dd44b46be83f59b654867b3bd8ade7da88fb","translation":"<emotion=standing><advancetime><music=none>Kiedy kończysz i płacisz, wychodzisz i ruszasz z powrotem do laboratorium. Wtedy dostrzegasz Emmę idącą w twoją stronę.<page>\n<show=emma>Chyba zmierza na przystanek autobusowy."}

@@ -1,0 +1,21 @@
+{"id":"sharedassets0.assets:1714:dialogueText","source_sha256":"03c6fb89c850625e9524be87c8a9b92a794884cce5d9e65ac2b5adc48bf9460d","translation":"嘿，我跟我那位警察朋友达娜谈过了，她帮我拿到了进案发现场的许可。"}
+{"id":"sharedassets0.assets:3196:dialogueText","source_sha256":"39e02f75e6279faf80d91779b5e81e003f2d082739972952cec1a4ea7170ad28","translation":"<ov=worry><i>案发现场？</i>天哪……我都没想到还会有这么个地方…… "}
+{"id":"sharedassets0.assets:9872:choices[0].choiceText","source_sha256":"a6dcd93814b7c6d856bdd48b16a73f059ef0cdafffa4d8f986d5933209b2970e","translation":"告诉她详情"}
+{"id":"sharedassets0.assets:9872:choices[1].choiceText","source_sha256":"4523c28bd677f8a9dd3e93b409b899047fbd48406d2833e00a27fcbf8255b0b6","translation":"含糊带过"}
+{"id":"sharedassets0.assets:9872:dialogueText","source_sha256":"8429223be912ff2dcfeeb9b20ddeb4524324e00e1447c4d01f415e6bf6ce0b79","translation":"嗯……那个…… "}
+{"id":"sharedassets0.assets:8643:dialogueText","source_sha256":"a77691ed9581619d54354d92cdf8cae65b551c6a145d6972fb976f70c078dde3","translation":"莫尔斯夫人的情况不太好……她还没完全稳定下来，如果她……<i>去世了</i>，那就……"}
+{"id":"sharedassets0.assets:8713:dialogueText","source_sha256":"bf1562c39a8516c176173222094f65262973618af659eb2904ea2a1bb22c4d16","translation":"情况有点复杂……"}
+{"id":"sharedassets0.assets:10265:dialogueText","source_sha256":"e628b3728141f13f86857ab6b12daabd96004a51389dade6af1f18835b771e0c","translation":"那就变成命案了…… <page>\n我明白了，好吧……"}
+{"id":"sharedassets0.assets:6446:dialogueText","source_sha256":"b97a9ca57477d83b2dfd2b588b35712669fc255c0e70c33aebe91306456941bb","translation":"谢谢你告诉我……"}
+{"id":"sharedassets0.assets:4792:dialogueText","source_sha256":"022066a1d32b53ef7235bd3fbe8de885e48f9c319240114e59513ad63535cc17","translation":"<ov=none><emotion=talking>好，那…… <page>\n既然能去案发现场……那里一定有东西能证明我爸是清白的。<page>\n我们什么时候去？"}
+{"id":"sharedassets0.assets:6175:dialogueText","source_sha256":"144479e007d81a543c538aceedb1e15d955139537826d4b8ea536f1c336acc58","translation":"我又不是小孩……不过，我想你有你的理由……"}
+{"id":"sharedassets0.assets:8038:dialogueText","source_sha256":"db8a0cd08e70ecf50caa483367b083f8db79e4229ef3fa644d30786dbe8a0896","translation":"只能我去。<page>\n达娜打过招呼，让我进去，但她说你跟案子的关系太近了。他们不会让你在那儿四处查看的。<page>\n说真的，连<i>我</i>能获准进去都已经够破例了。"}
+{"id":"sharedassets0.assets:6539:dialogueText","source_sha256":"daeffeb083efe5c68f26c8e6901fc40a9561a90e37de56d8490abf87eb0005fd","translation":"<i>*叹气*……</i><page>\n你说得对……至少我自己还有事能做。 <page>\n我联系上了一位公设辩护人，对方说应该能帮我们。<page>\n不过我一提到几个以前的案子，对方好像根本不知道我在说什么……希望别摊上个不靠谱的……"}
+{"id":"sharedassets0.assets:7825:dialogueText","source_sha256":"969b30627f509ffd6b96c559e5816165922117ad5126ebbd5fbc7e2d8efce5e7","translation":"只能走一步看一步了……我先去现场，看看能找到什么。"}
+{"id":"sharedassets0.assets:8504:dialogueText","source_sha256":"cf3f3bb064d96a543d947ed742a0d3cdd763e64bbcb4a8ad1dc0c07c6ddafdd5","translation":"她点点头，走近把你抱得紧紧的。<page>\n你发现她尾巴抬起来，慢慢摇了摇。刚才还垂头丧气的，现在多少安心了一点。"}
+{"id":"sharedassets0.assets:2089:dialogueText","source_sha256":"b170d7a61fd522183356f82f475238d8813f505545de2543284dbb19a2898235","translation":"回头见。"}
+{"id":"sharedassets0.assets:2236:dialogueText","source_sha256":"1a3cf796a2462a0fe225a0777c81ac37727fc1e6b31a60f70cefdc0ea264be89","translation":"你只是把达娜的话原样转告卡拉，心里总有些不自在。但你最不想看到的，就是她也被关起来。"}
+{"id":"sharedassets0.assets:2999:dialogueText","source_sha256":"3cb34ef92bdc9b9405ff86702ce66c18726a48e7e26c46ea405e3c16bf3fcaec","translation":"<hide=carla>她亲了一下你的脸颊，转身回了屋。"}
+{"id":"sharedassets0.assets:7532:dialogueText","source_sha256":"f55f0b0aa9e12ce8e2b9bfeb6fa53c02b32afddbb6722e5cf044690cbda56a25","translation":"她往你脸颊上亲了一下，正好公交车从街角转了出来。"}
+{"id":"sharedassets0.assets:1151:dialogueText","source_sha256":"8cb76106ef2931be4fcdf5c7539d7361d9ee625b5d4295511de92fe61e524201","translation":"哦，我的车到了！<page>\n再见！"}
+{"id":"sharedassets0.assets:9461:dialogueText","source_sha256":"1617fbb1a4e62785b4aaf3658859084446952b82bfdcaa7e5db5d034dda35251","translation":"<hide=carla>她上了公交，留下你去忙自己的事。"}

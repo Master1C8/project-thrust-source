@@ -1,0 +1,43 @@
+{"id":"sharedassets0.assets:2524:dialogueText","source_sha256":"bfc617f3e41d96e5d225383bc37c6da8615bf26bb09da72461e8a27f4203940b","translation":"<position=center,0><outfit=green>Czekasz tylko kilka minut. Sammy podchodzi lekko zdyszana."}
+{"id":"sharedassets0.assets:3846:dialogueText","source_sha256":"3437df1764ae82be365c1365b5ffdd6f8847fd1a6c5ec995e14a3c95173cc9ff","translation":"<show=sammy,center><emotion=talking>*Sapnięcie* Hej!<page>\n<emotion=talking>Przepraszam, że tak długo. Musiałam się przebrać."}
+{"id":"sharedassets0.assets:7148:dialogueText","source_sha256":"79418aca391ea8a93a43b7a101172297d2f9ff8baa35083f0b86951dcfd29ce1","translation":"Nie ma sprawy. Czemu się przebrałaś? "}
+{"id":"sharedassets0.assets:10742:dialogueText","source_sha256":"0a755013cc7bad333876ea8bb85f099e60becbfeefc60b5dd202154d2869ed3d","translation":"No chyba nie pójdę na lunch w fartuchu laboratoryjnym?"}
+{"id":"sharedassets0.assets:7516:dialogueText","source_sha256":"b0fd798e7f7224c058bf01aec2fa4bec92b88288cfa39975578431b0c6021176","translation":"A, no tak."}
+{"id":"sharedassets0.assets:4965:dialogueText","source_sha256":"2745ec465e10a4c1634438ffd1d713772944592cf1ab0a1b9cd6dbbcd6f25852","translation":"<i>Iiii</i> zdjęłam sweter. W laboratorium jest zimno jak diabli, ale tutaj go nie potrzebuję!"}
+{"id":"sharedassets0.assets:3023:dialogueText","source_sha256":"9899f9e57f97f5ab624b1bb5955309d1385914050d693ad53541320e1edce3db","translation":"Unosisz ramię i gestem zachęcasz, żeby się go ujęła. "}
+{"id":"sharedassets0.assets:8220:dialogueText","source_sha256":"f50daff7d07f875ab49d7f8b0e76d279648d510b7a3ec8e6707503b361d47ec0","translation":"<position=right,2>A jakże!"}
+{"id":"sharedassets0.assets:5788:dialogueText","source_sha256":"9dc99309b3078062dc172771256d365d550b4f07971f0e183e119ada75ba19d0","translation":"Ojej, co za dżentelmen!"}
+{"id":"sharedassets0.assets:10929:dialogueText","source_sha256":"ca7cbe95040b440bb1634c739c378584c60fc1ff3339f275e5ff656f23d22885","translation":"<position=right,1,sammy><outfit=none><position=left><override=faceaway><emotion=faceaway><music=crinolinedreams>Wchodzicie do restauracji. W powietrzu unosi się zapach pieczywa, serów, sosów i makaronu."}
+{"id":"sharedassets0.assets:9950:dialogueText","source_sha256":"237669c7af38364a681f192331f153c3eca8bb855c2472857fdfc0f82b78999c","translation":"Chichocze, bierze cię pod rękę i pozwala poprowadzić się do środka."}
+{"id":"sharedassets0.assets:9396:dialogueText","source_sha256":"d5a7ce1c8cd932d58c112e874588587b972725e94cb52dae919085cde2f364f4","translation":"<show=summer>Dostrzegasz kogoś z obsługi w pobliżu i wołasz."}
+{"id":"sharedassets0.assets:1267:dialogueText","source_sha256":"47b3fb906c99f83f59277c5359b320ecbd8b7b204e07953a0e7bd02ecfca5874","translation":"Przepraszam, proszę pana, stolik dla dwojga? "}
+{"id":"sharedassets0.assets:3109:dialogueText","source_sha256":"200ff7c444af65a0b93cda3e43cacccfad98e9ca67a5d0699f69eb5d7a1ee23b","translation":"<override=none><emotion=standing>Hm?"}
+{"id":"sharedassets0.assets:7100:dialogueText","source_sha256":"2c901379f22c9b606530f9dfd253548b5dbd0359e87a35582a09272d14142510","translation":"O-och, przepraszam... Proszę pani, stolik dla dwojga. "}
+{"id":"sharedassets0.assets:8326:dialogueText","source_sha256":"28f72800c82abd5052da0cb8958982e0663ad48f315110d6687db1af9a9aebf4","translation":"Jasne, złotko, tędy."}
+{"id":"sharedassets0.assets:965:dialogueText","source_sha256":"98208fcd5bea6e11a9703a6fdfff787ba8bce0f29da3146a00c9518bf6a29c32","translation":"Trudno nie zauważyć, że Sammy promienieje."}
+{"id":"sharedassets0.assets:7685:dialogueText","source_sha256":"078f928de5045336d181749770e7a232161a3a3b6dd3afe1ef74ac0e577bac61","translation":"<call=HideAllChars>Obsługa wskazuje wam stolik i siadacie. Wkrótce po złożeniu zamówienia dostajecie dania."}
+{"id":"sharedassets0.assets:8759:dialogueText","source_sha256":"6bb177127b6ebea91734abbe633d106d0849fe70e7fef37931f374357c9b3eb2","translation":"Aż takie dobre? "}
+{"id":"sharedassets0.assets:8928:dialogueText","source_sha256":"11a23bb25c88cebcfd2d6ca44d10d3a305099d5dcb40e63f45dd907df1a179fe","translation":"O rany, tak! Moje ulubione!"}
+{"id":"sharedassets0.assets:7065:dialogueText","source_sha256":"19699bd79d903d1649dfeb0d4eb9f2417e87f715808b56a8abd1b47f886418c7","translation":"Trudno nie zauważyć, jak bardzo się cieszy i ekscytuje. Może...  aż trochę za bardzo?<page>\n<music=marchofthespoons>Widać, że jej sutki stwardniały... "}
+{"id":"sharedassets0.assets:7065:choices[0].choiceText","source_sha256":"45c7f64a1042d7114f6467465f8034bd5d11e613a78a38dc172e263d2fabe582","translation":"Odezwij się"}
+{"id":"sharedassets0.assets:7065:choices[1].choiceText","source_sha256":"2bb2cf1466cca82328a82f65988fdaa2a53357d973560cc1b9a33571b32e97f9","translation":"Nic nie mów"}
+{"id":"sharedassets0.assets:8062:dialogueText","source_sha256":"ff0c77cecf3f3094b38b34e55ee7fcbd16a5592967f3e27a172168c864c088d6","translation":"Eee... przepraszam, ale, ee... twoja... twoja bluzka."}
+{"id":"sharedassets0.assets:5710:dialogueText","source_sha256":"03cbee28182aac289e6058929d4d7cc96252c13b1bb7e35e828fc7bdfa904588","translation":"Siedzisz cicho, ale co chwilę wzrok i tak ucieka ci na jej wielkie cycki."}
+{"id":"sharedassets0.assets:6753:dialogueText","source_sha256":"b4868104e97d25a2f525a306ee4fe463fad2ee09973a4dbd83025e55ef030dca","translation":"O!<delay=0.5> O nie!"}
+{"id":"sharedassets0.assets:8706:dialogueText","source_sha256":"8d4abfd30d9a2ff6577a4bc6f3c9a3febb2297bece954d631716a5f5136bf9ae","translation":"...właśnie dlatego noszę sweter w pracy. Zimno mi nie przeszkadza... ale..."}
+{"id":"sharedassets0.assets:7924:dialogueText","source_sha256":"76b5fd889f070b458d46d4329bd8d32e85bf5b8aa27f18b431689168b8fedb70","translation":"Zazwyczaj zaglądam tu raz na parę tygodni. Zwykle pakuję sobie jedzenie do... co? Co jest? Poplamiłam się? "}
+{"id":"sharedassets0.assets:3868:dialogueText","source_sha256":"dc8e1af7764583cdf49d8d1a38d787223d6b3323327fb9746246d713c643c97f","translation":"Po sprawie. Zorientowała się, na co się gapisz."}
+{"id":"sharedassets0.assets:8227:dialogueText","source_sha256":"1bc0cccf52a4e8846c1335fd5bb205195564dc84372d0db9f7d39479dc87203c","translation":"O matko! Właśnie dlatego biorę sweter!<page>\nCzemu nic nie powiedziałeś?!"}
+{"id":"sharedassets0.assets:8227:choices[0].choiceText","source_sha256":"2066c1ce5f73e4b4c9dda014efb098ff54607a38f052408adcb5633cf6e8d0fe","translation":"Skłam, że nie zauważyłeś"}
+{"id":"sharedassets0.assets:8227:choices[1].choiceText","source_sha256":"13e9212a532e5957c808a2bab8d1b69dc2ba28647aa8cf74a47c8f0c2324c116","translation":"Przyznaj, że ci się podoba"}
+{"id":"sharedassets0.assets:5403:dialogueText","source_sha256":"2d8fc9e214be1f4479b5beae3201f26f65d433ce9d38e82f6953e7b733455c83","translation":"Zauważyłem dopiero teraz!"}
+{"id":"sharedassets0.assets:3324:dialogueText","source_sha256":"3e27cd1ec6889d27d6240974c6164c358d02de7dcd9f85827836bc6146cbfeaf","translation":"Ja, ee... no, całkiem podoba mi się ten widok."}
+{"id":"sharedassets0.assets:4106:dialogueText","source_sha256":"6752e3be780425338f9e138369af411c6f4d7aa6a0ddac83dc0d0bf46d1346f8","translation":"Co jest, do cholery, człowieku?!"}
+{"id":"sharedassets0.assets:1525:dialogueText","source_sha256":"12c3769978f5d44cd3c64b9948737f004bbeb6d1464f56c5a8c9953a0934de34","translation":"<call=ShowSammy>Ech! Ale wstyd!"}
+{"id":"sharedassets0.assets:1525:choices[0].choiceText","source_sha256":"4f6b7e45145cff5b609493d84eeff40bbd05a15cbcfdbd5c4a5aaca6a871b185","translation":"Zaproponuj jej swoją koszulę"}
+{"id":"sharedassets0.assets:1525:choices[1].choiceText","source_sha256":"bb9d2d9bb7f0371941ffbe5363c663a0aa4809f99a1fcbed5d54c2c85e429a57","translation":"Zaproponuj wyjście"}
+{"id":"sharedassets0.assets:9019:dialogueText","source_sha256":"67253a53cc5d6eee804215032a1b7b9d0d69819fafc290a7c88fea1255405848","translation":"Masz, weź moją koszulę."}
+{"id":"sharedassets0.assets:6335:dialogueText","source_sha256":"6ff144ceab22f575b64ffe16c9bcb62b42aecf1fefcf35cabf5c0adfd54f8017","translation":"Co? Wtedy zostaniesz bez koszuli! Wyrzucą nas stąd!!"}
+{"id":"sharedassets0.assets:6335:choices[0].choiceText","source_sha256":"82d6a0688cc7ad56503c0c5fe4695e4ffbb3545c14480712a1a6da87526a839c","translation":"Nalegaj"}
+{"id":"sharedassets0.assets:6335:choices[1].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"Ustąp"}
+{"id":"sharedassets0.assets:2885:dialogueText","source_sha256":"5dda84c9c6c57d7fad734eab559d350179a53b2cde6966b26311f5cd07308cc1","translation":"To zjemy gdzie indziej. Nie chcę, żebyś czuła się niezręcznie. "}

@@ -1,0 +1,29 @@
+{"id":"sharedassets0.assets:7827:dialogueText","source_sha256":"a1f87787250b52ea211c6b7a716ee582df0ead88ee93ff7f2bb8fde986f4907b","translation":"Selam Sammy, nasılsın?"}
+{"id":"sharedassets0.assets:1614:dialogueText","source_sha256":"317f918f8238c3252b626c355601610f6d6e7d597f70cd626b1725b59b94ebf8","translation":"Uğrayıp bir selam vereyim dedim. "}
+{"id":"sharedassets0.assets:10987:dialogueText","source_sha256":"0ecc6cf1592a6ece23c50b6b9637b9f54b0008fd3a8e7cf1256b2c6d7b77b53f","translation":"Tabii, ne oldu?"}
+{"id":"sharedassets0.assets:6367:dialogueText","source_sha256":"bbcae2c9ea0f51746a2398135e589a34412a4b9c42df7ca19cad864d95667ab7","translation":"Aslında vaktin varsa üstünde çalıştığım bir işte bana yardım edebilirsin."}
+{"id":"sharedassets0.assets:6367:choices[0].choiceText","source_sha256":"b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc","translation":"Yardım et"}
+{"id":"sharedassets0.assets:6367:choices[1].choiceText","source_sha256":"768bbe974f79b87316d3e88734231b8d74c19814963e68f25d0fe1daab6e3a5d","translation":"Yardım etme"}
+{"id":"sharedassets0.assets:3935:dialogueText","source_sha256":"37a883ff7519d84e3c05241941d51f0dec78ab657b0de435600b5154dcae7a25","translation":"Sammy sana sipariş edilecek ekipmanın planlarını, kimyasal malzeme stoklarını ve uygulama planlarını gösteriyor.<page>\n<advancetime>Her konuyu birlikte ele alıyorsunuz. İşiniz bittiğinde Sammy hafifçe rahat bir nefes alıyor."}
+{"id":"sharedassets0.assets:3959:dialogueText","source_sha256":"1630be15076456df1550d8bbc5b60e31663a321a2204dc7f2bb1406e10f32a37","translation":"Ay, teşekkürler (you)."}
+{"id":"sharedassets0.assets:2507:dialogueText","source_sha256":"93ec7bc648bf204bdefdccadd1f5d985ed3f861cea1057dcf7992a578044356b","translation":"Aslında biraz işim var. Bir dahaki sefere olur mu?"}
+{"id":"sharedassets0.assets:2199:dialogueText","source_sha256":"0a426f133ecedc27d2cc257185cb9041ff305f0c4cc9ceb39eace63aa5208bc3","translation":"Ha, tabii. Müsait olunca haber ver."}
+{"id":"sharedassets0.assets:10192:dialogueText","source_sha256":"e6a6ee633634f4fe1cbb010f1a118df7f937a4e3c81e4589d277c38ced3d791a","translation":"Biraz çalışayım diyordum."}
+{"id":"sharedassets0.assets:5205:dialogueText","source_sha256":"942f01543955e05486f69f104534d93a1057aa12c78a3f39a75a50d65f7a6545","translation":"Tabii. Solumda Gen Dizisi Düzenleyicisi'nin terminali var.<page>\nNasıl kullanıldığını göstermemi ister misin?"}
+{"id":"sharedassets0.assets:5205:choices[0].choiceText","source_sha256":"c54cbee211a25e1433eb71998057181fa2c44273dc20445a35263c86a0ca041d","translation":"Olur"}
+{"id":"sharedassets0.assets:5205:choices[1].choiceText","source_sha256":"0e9afc1abce58efdd6728ffd8078bc489d7ba2b6310164af1d956b27e97704db","translation":"Yok"}
+{"id":"sharedassets0.assets:10913:dialogueText","source_sha256":"74e1046287cdb98cbe7ed71a3f418b7ef1603cdd5237fd715a76b47c7ffcf757","translation":"Oh be!<page>\nRakamlara birlikte baktığın için sağ ol. Yazılara odaklanınca gözlerim <vslow><i>çoook</i></vslow> yoruluyor.<page>\nYani gözlük işe yarıyor ama..."}
+{"id":"sharedassets0.assets:10913:choices[0].choiceText","source_sha256":"ee5f630f5f5c6f374fb2a507cff8bc1e2daec581bc7be51f4f9f6193abfcd705","translation":"Gözlük numarasını sor"}
+{"id":"sharedassets0.assets:10913:choices[1].choiceText","source_sha256":"792fbacfe787d67595dd4eb38ac308e14b3bbc810393db56f477a92e5ac8764b","translation":"Rahatlat"}
+{"id":"sharedassets0.assets:10913:choices[2].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"Sert çık"}
+{"id":"sharedassets0.assets:10298:dialogueText","source_sha256":"5a5ef91904439a98a90abdc353f3175dfa84c58ce88e3d49620c2bce27ef532b","translation":"Gözlük numaran kaç? Belki de değiştirmen gerekiyordur. "}
+{"id":"sharedassets0.assets:2439:dialogueText","source_sha256":"9561b3885f1493a366e023ed0668a33a01ddf57cbafe870b67d9f836429de143","translation":"Ah, dert etme. Ben senin yerine bakarım. "}
+{"id":"sharedassets0.assets:1581:dialogueText","source_sha256":"2b2ca371fedf6f5a81265cdf76a3688261363749fbeca7e2380a7895f8a8905a","translation":"İşe yetişemiyor musun? Bu işte iyi olduğunu sanıyordum."}
+{"id":"sharedassets0.assets:10528:dialogueText","source_sha256":"5b85b9f468b78a025b98da54e22c10242546bad1d43e65148aca2c141a37b7f1","translation":"Hah, öyle galiba! Tekrar sağ ol!"}
+{"id":"sharedassets0.assets:9873:dialogueText","source_sha256":"eb2a1f85f36f8de245caa3890b54c488a0010210726f770c5f2365d3275bf5f7","translation":"O işi bitirip diğer görevlerine dönüyor."}
+{"id":"sharedassets0.assets:2737:dialogueText","source_sha256":"3c22315c014866b42417b5d5818264f702fced244629cb9df63035857d1a297a","translation":"Ah! Ne kadar dalgınım."}
+{"id":"sharedassets0.assets:9016:dialogueText","source_sha256":"fb8a7c12491d320ce6c3553f74e1d9f9e0dde8d2fb266b53db973b0598dd9109","translation":"Laboratuvar önlüğünden bir kart çıkarıyor."}
+{"id":"sharedassets0.assets:1894:dialogueText","source_sha256":"bd76f07ee3048aad98ccd28c1a5acf578bb680cb7785b72490e5b07efdf225a7","translation":"Aslında yakın zamanda yeni bir reçete aldım. Ama gözlükçüye gidip yaptırmayı unutup duruyorum."}
+{"id":"sharedassets0.assets:10760:dialogueText","source_sha256":"4ba47fe64c78d0adb4809ae7e105abd9d79fd458b41308d060194ebc5eb28e50","translation":"<i>İyiyim zaten.</i><page>\n...bak, yardımın için sağ ol ama buradan sonrasını ben hallederim."}
+{"id":"sharedassets0.assets:7415:dialogueText","source_sha256":"87aaa403cdc5b3852e2122b9de20fd067ab40e0a0deb17800e0ece4cd3c4ddd1","translation":"Yok, ben hallederim sanırım. Sağ ol!"}
+{"id":"sharedassets0.assets:5848:dialogueText","source_sha256":"b5b77278de86f142263dc670d60cff6b239be94350d0aa9e22a6906a32384ac1","translation":"Peki, yardıma ihtiyacın olursa söyle yeter!"}

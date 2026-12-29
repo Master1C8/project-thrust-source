@@ -1,0 +1,5 @@
+{"id": "sharedassets0.assets:8885:dialogueText", "source_sha256": "2a9b09e13895b650b5cc005f4ff23b1d81817ef9e64a8a93b530539a763a3ebe", "translation": "サウナに入って少しくつろぎますか？"}
+{"id": "sharedassets0.assets:8885:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "はい"}
+{"id": "sharedassets0.assets:8885:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "いいえ"}
+{"id": "sharedassets0.assets:4196:dialogueText", "source_sha256": "0191b37df2aef3d9cdbf7fe4ef008f0158a294bf3a94a16033f3dcd418f4d48f", "translation": "<music=none,3>服を脱いでタオルを手に取り、サウナに入って奥に腰を下ろす。"}
+{"id": "sharedassets0.assets:5200:dialogueText", "source_sha256": "6ea0d210bdf06ce73faff9f0ad4d1f60012a97852d068e674aa2c82094f2fdea", "translation": "<advancetime>くつろいでいるうちに緊張がほどけていく。しばらくして外に出て、シャワーを浴び、すっかりさっぱりして立ち去る。"}

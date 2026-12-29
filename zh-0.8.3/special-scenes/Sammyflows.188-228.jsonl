@@ -1,0 +1,42 @@
+{"id":"sharedassets0.assets:2317:dialogueText","source_sha256":"89a10a8e59c2d08ececf0d05e6400d33954cac4bb1987821a92dde67db470d2d","translation":"啊……我们还是早点回家吧。<page>\n我也想，只是……今天晚上不合适，这里也不合适。 "}
+{"id":"sharedassets0.assets:7417:dialogueText","source_sha256":"9b1503a32c927a60539e191a279d772e3c01fecf35eabbf400c9b5f0e3178e9d","translation":"嗯……是有点想。"}
+{"id":"sharedassets0.assets:3004:dialogueText","source_sha256":"ce4b245d5d788ff31b8ab1edb9463b250f6487128bb622ad214118d7f283bb60","translation":"哦！<page>\n好，没问题！"}
+{"id":"sharedassets0.assets:4771:dialogueText","source_sha256":"8a937d83f0f585244010b2d1862267cb11f2215da8f33ff0d464c14537d164f2","translation":"嘿，我想问问…… <page>\n我中枪那晚，你还记得些什么？当时在干什么？"}
+{"id":"sharedassets0.assets:5263:dialogueText","source_sha256":"93ed20452bc4bd16c319ca9fbb4cb0b1cd9c6012829f453340da8ea57cd2a9cb","translation":"哦……嗯。<page>\n<ov=nervous>其实，我…… <page>\n是我把样品落在外面了……当时是无心的。<page>\n"}
+{"id":"sharedassets0.assets:10162:dialogueText","source_sha256":"d4e9106681fdcc3473a0a87b94eca7f1572e8ab56152ea4f33b76610ad014857","translation":"无心的？"}
+{"id":"sharedassets0.assets:6873:dialogueText","source_sha256":"5168604b0247f5c84d1f5fb973be1302c97364f33e98430823311b66b82ca8a3","translation":"嗯、嗯……那天我有好多额外的工作要做。<page>\n我……我又有点走神。 "}
+{"id":"sharedassets0.assets:8698:dialogueText","source_sha256":"8756f6d680b4c06e46043d44d23be60232f25247f2970db65ab1fa9e5fcdc8a0","translation":"走神……？"}
+{"id":"sharedassets0.assets:5516:dialogueText","source_sha256":"1a7eab8e3c485b6f83547898c9d4349241336dc5d58c638116149276a2ff0ed7","translation":"我老是发呆，想着……呃。<page>\n<i>……我喜欢的人。</i>"}
+{"id":"sharedassets0.assets:7268:dialogueText","source_sha256":"c9c8f3880ab0eeb81f4f863548246ce174079fe9cbd5758e51c171d07fbc308d","translation":"她的脸一下红透了。"}
+{"id":"sharedassets0.assets:4182:dialogueText","source_sha256":"474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a","translation":"哦……"}
+{"id":"sharedassets0.assets:9636:dialogueText","source_sha256":"78de93934363c188d52c141795869f6f3d9cccb7342d9778834caf4b4c09a529","translation":"嗯…… <page>\n不过我想起来之后，马上就给布里奇特打了电话。<page>\n她住得比我近多了，所以我就想打给她。"}
+{"id":"sharedassets0.assets:10201:dialogueText","source_sha256":"2434796429a42bd8a222db38d92ca700639065c250c0786af4d1f0f769e1c9fd","translation":"这也合理。"}
+{"id":"sharedassets0.assets:2811:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"同意"}
+{"id":"sharedassets0.assets:2811:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"不同意"}
+{"id":"sharedassets0.assets:2811:dialogueText","source_sha256":"28980fe514f71ad411cd0b82869eedf89facd8274d58d273d3911aacde6521ea","translation":"不……这不对。<page>\n我要是留了神，你就不会遇上这些事。<page>\n都是我的错。"}
+{"id":"sharedassets0.assets:7430:dialogueText","source_sha256":"50722815a46683b0b0933712f396f7c402dcbb956a3b052a4524aa46d0486ac6","translation":"也许吧……可你别这么责怪自己。只是不小心犯了个错。"}
+{"id":"sharedassets0.assets:1367:dialogueText","source_sha256":"4d0cf65427918a7a5d91076c189f0a3ffcf263cbfc51be66842b6bed578263ed","translation":"不，这事有人提前策划。听起来你也没故意做什么。<page>\n别太苛责自己了。 "}
+{"id":"sharedassets0.assets:9609:dialogueText","source_sha256":"392e8998d7321fc2ec852768da2659e8dc1bca69444f241db20fe0f7fc992da8","translation":"这样啊……谢谢你跟我说这些。我只是想搞清楚发生了什么。<page>\n所以打起精神，你其实帮了我很大的忙。"}
+{"id":"sharedassets0.assets:9034:dialogueText","source_sha256":"d1513f9697dfd2271b570e25f5277ceace2bdb614f6afa8a9bcba1e59589f6d8","translation":"<ov=none><emotion=standing>嗯……<page>\n<ov=none><emotion=talking>好，我试试！"}
+{"id":"sharedassets0.assets:2282:dialogueText","source_sha256":"098e3151eeca4a1e7414601098721368733518ee2e97f3ee72ee5ed1a9ab21fd","translation":"你让萨米继续工作，但感觉提起这件事，反而让她今天心情更差了些。"}
+{"id":"sharedassets0.assets:8918:dialogueText","source_sha256":"1ba469756cdafbd0c2708defea8ba7233665cbd203c32c8fecf115b51c35c32b","translation":"<ov=shocked>(you)！"}
+{"id":"sharedassets0.assets:8815:dialogueText","source_sha256":"c147bbd1092c463e71f5875f667b50b66bcdef8486ec4471b9476bc153684a34","translation":"萨米冲过来，一把抱住你。<page>\n她的胸紧贴着你的上腹，你忍不住有些心猿意马。"}
+{"id":"sharedassets0.assets:2146:dialogueText","source_sha256":"d2897f85d2c8f24692a9ced8a510fc04862f220e433e100d1ae09835fc226e3e","translation":"天哪，出什么事了？<page>\n你还好吗？<page>\n他们告你什——<autoadvance>"}
+{"id":"sharedassets0.assets:3043:dialogueText","source_sha256":"eb205f4a062778b6b5e7a6d8f0907575fe8b5cbf83e3e9d6de33ed63bbc0414f","translation":"哇！萨米！冷静点！"}
+{"id":"sharedassets0.assets:10203:dialogueText","source_sha256":"6c580967a537d16efe51ed0bfc85c07086e3708209b6ce10b2dc8c867c20208d","translation":"<ov=nervous>她涨红了脸，放开了你。"}
+{"id":"sharedassets0.assets:4751:dialogueText","source_sha256":"b2882230722fcde23b41b504a8288d62de7c5476d6c962fdfa1ec412520d1c60","translation":"啊，对不起！"}
+{"id":"sharedassets0.assets:9145:dialogueText","source_sha256":"c5d3103add1aa66137c3f7e48cb9c659d68dd818364aae71a224824d934e1fe5","translation":"没事。<page>\n<i>我</i>没事。<page>\n可能……是场误会吧？<page>\n里头还有些别的事，不过我不想让你跟着操心。"}
+{"id":"sharedassets0.assets:4464:dialogueText","source_sha256":"62ea1b64a7abdc0fc75336a67f19f6cdb03b8e2b3261d62dee0f63851fb6fd39","translation":"我……我还是想知道。<page>\n谁敢欺负我的男人，就别想这么算了。"}
+{"id":"sharedassets0.assets:3064:dialogueText","source_sha256":"cd516ccbec3f68e98768f5309500cc641afb01e616e01b9f173ad43dbdca5208","translation":"哦……好吧。<page>\n有我能帮忙的地方就说一声。<page>\n我能查判例什么的，我做研究可拿手啦！"}
+{"id":"sharedassets0.assets:3504:dialogueText","source_sha256":"77353a27fda665b69d7feaa4c9a9905e95d046daab1b2c701b2858485beda3ae","translation":"嘿，真的没事。<page>\n不过谢谢你。"}
+{"id":"sharedassets0.assets:10511:dialogueText","source_sha256":"f491d4202971c41a91281b31613d90dd07e7d7c53d16d9a585514e19eaa4cd20","translation":"<ov=none>听你这么说，她似乎放松了下来。"}
+{"id":"sharedassets0.assets:1961:dialogueText","source_sha256":"13e70701c8c0fde689f3c50efd7445730b01108312ff14573c9f4627da2662f2","translation":"好吧……反正你要是需要帮忙，我就在这儿。"}
+{"id":"sharedassets0.assets:2882:dialogueText","source_sha256":"5eade94db44f4900dfbf1c7ad0c3fb4579d7a1bba2a875b4aee0a6bf8adf7240","translation":"知道了，谢谢。"}
+{"id":"sharedassets0.assets:9446:dialogueText","source_sha256":"cb28e33a0cccd6380b1a279247e5997316aea07f76578586a06d012a3582464a","translation":"她回去工作，你却发现她偷偷朝你投来几道开心的目光。 "}
+{"id":"sharedassets0.assets:3202:dialogueText","source_sha256":"08096e824e5863c6864b1a85706a91ad5633b256ebeee06c329d2ce6a7ae83f3","translation":"哦，我现在是「你的男人」了，嗯？"}
+{"id":"sharedassets0.assets:8923:dialogueText","source_sha256":"f015fdb33155b1bc187ef108857d2e6dc8ab9b87f33982f098c4a97ef20542dd","translation":"她琢磨了片刻，随即更有底气地踮起脚尖，偷亲了你一下。"}
+{"id":"sharedassets0.assets:5219:dialogueText","source_sha256":"0659968290f21b288804b176de86c479f783555ea066290a239295170663aa5b","translation":"<ov=none><emotion=talking>嗯。"}
+{"id":"sharedassets0.assets:1967:dialogueText","source_sha256":"ae1d9ce04c41b54077bcb10e18d731b34888152ef449d20ce0a59231537f15da","translation":"那，好吧……"}
+{"id":"sharedassets0.assets:5235:dialogueText","source_sha256":"eff5b5e589108fed787000a078dd3c46340903a0591ae710aeccbfdc19b8f98a","translation":"你把经过讲得更详细了些，至少讲到你中毒后……「恢复」之前。你决定还是把那段略过。"}
+{"id":"sharedassets0.assets:10240:dialogueText","source_sha256":"a8ff3eaebab65fbe040ceeb9f1f4abcf9f37d1254d5a76efad455d09fc330949","translation":"……你确定现在没事了？"}
+{"id":"sharedassets0.assets:8608:dialogueText","source_sha256":"8e446af2873bc088fabcffe0cf1f6d9cfb237216012e42ce66428b202743e11f","translation":"嗯，我没事。<page>\n真的，你放心。"}

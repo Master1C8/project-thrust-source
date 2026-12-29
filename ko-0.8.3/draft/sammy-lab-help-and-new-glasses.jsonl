@@ -1,0 +1,88 @@
+{"id":"sharedassets0.assets:7827:dialogueText","source_sha256":"a1f87787250b52ea211c6b7a716ee582df0ead88ee93ff7f2bb8fde986f4907b","translation":"안녕하세요, 새미. 잘 지내요?"}
+{"id":"sharedassets0.assets:1614:dialogueText","source_sha256":"317f918f8238c3252b626c355601610f6d6e7d597f70cd626b1725b59b94ebf8","translation":"그냥 인사하러 들렀어요. "}
+{"id":"sharedassets0.assets:10987:dialogueText","source_sha256":"0ecc6cf1592a6ece23c50b6b9637b9f54b0008fd3a8e7cf1256b2c6d7b77b53f","translation":"그럼요, 무슨 일인데요?"}
+{"id":"sharedassets0.assets:6367:dialogueText","source_sha256":"bbcae2c9ea0f51746a2398135e589a34412a4b9c42df7ca19cad864d95667ab7","translation":"사실 시간 괜찮으면 제가 하는 일 좀 도와주시면 좋겠는데요."}
+{"id":"sharedassets0.assets:6367:choices[0].choiceText","source_sha256":"b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc","translation":"도와주기"}
+{"id":"sharedassets0.assets:6367:choices[1].choiceText","source_sha256":"768bbe974f79b87316d3e88734231b8d74c19814963e68f25d0fe1daab6e3a5d","translation":"도와주지 않기"}
+{"id":"sharedassets0.assets:3935:dialogueText","source_sha256":"37a883ff7519d84e3c05241941d51f0dec78ab657b0de435600b5154dcae7a25","translation":"새미가 주문할 장비와 화학 물질 재고, 시행 계획을 보여 준다.<page>\n<advancetime>둘이서 항목을 하나씩 처리하고, 일을 마치자 새미가 살짝 안도의 한숨을 내쉰다."}
+{"id":"sharedassets0.assets:3959:dialogueText","source_sha256":"1630be15076456df1550d8bbc5b60e31663a321a2204dc7f2bb1406e10f32a37","translation":"아유, 고마워요, (you) 씨."}
+{"id":"sharedassets0.assets:2507:dialogueText","source_sha256":"93ec7bc648bf204bdefdccadd1f5d985ed3f861cea1057dcf7992a578044356b","translation":"사실 지금 바빠서요. 다음에 해도 될까요?"}
+{"id":"sharedassets0.assets:2199:dialogueText","source_sha256":"0a426f133ecedc27d2cc257185cb9041ff305f0c4cc9ceb39eace63aa5208bc3","translation":"아, 그럼요. 시간 날 때 말해 주세요."}
+{"id":"sharedassets0.assets:10192:dialogueText","source_sha256":"e6a6ee633634f4fe1cbb010f1a118df7f937a4e3c81e4589d277c38ced3d791a","translation":"일을 좀 해 두려고요."}
+{"id":"sharedassets0.assets:5205:dialogueText","source_sha256":"942f01543955e05486f69f104534d93a1057aa12c78a3f39a75a50d65f7a6545","translation":"아, 그래요. 제 왼쪽에 유전자 재배열기 단말기가 있어요.<page>\n사용법을 익히게 도와드릴까요?"}
+{"id":"sharedassets0.assets:5205:choices[0].choiceText","source_sha256":"c54cbee211a25e1433eb71998057181fa2c44273dc20445a35263c86a0ca041d","translation":"부탁하기"}
+{"id":"sharedassets0.assets:5205:choices[1].choiceText","source_sha256":"0e9afc1abce58efdd6728ffd8078bc489d7ba2b6310164af1d956b27e97704db","translation":"괜찮다고 하기"}
+{"id":"sharedassets0.assets:10913:dialogueText","source_sha256":"74e1046287cdb98cbe7ed71a3f418b7ef1603cdd5237fd715a76b47c7ffcf757","translation":"후우!<page>\n수치 검토를 도와줘서 고마워요. 글씨에 집중하면 눈이 <vslow><i>너어무</i></vslow> 피곤해지거든요.<page>\n안경 덕은 좀 보는데도…"}
+{"id":"sharedassets0.assets:10913:choices[0].choiceText","source_sha256":"ee5f630f5f5c6f374fb2a507cff8bc1e2daec581bc7be51f4f9f6193abfcd705","translation":"안경 처방에 대해 묻기"}
+{"id":"sharedassets0.assets:10913:choices[1].choiceText","source_sha256":"792fbacfe787d67595dd4eb38ac308e14b3bbc810393db56f477a92e5ac8764b","translation":"안심시키기"}
+{"id":"sharedassets0.assets:10913:choices[2].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"핀잔 주기"}
+{"id":"sharedassets0.assets:10298:dialogueText","source_sha256":"5a5ef91904439a98a90abdc353f3175dfa84c58ce88e3d49620c2bce27ef532b","translation":"안경 처방은 어떻게 받았어요? 그냥 도수를 바꾸면 되는 거 아닐까요? "}
+{"id":"sharedassets0.assets:2439:dialogueText","source_sha256":"9561b3885f1493a366e023ed0668a33a01ddf57cbafe870b67d9f836429de143","translation":"아, 걱정 마세요. 제 눈을 빌리면 되죠. "}
+{"id":"sharedassets0.assets:1581:dialogueText","source_sha256":"2b2ca371fedf6f5a81265cdf76a3688261363749fbeca7e2380a7895f8a8905a","translation":"일을 못 따라가겠어요? 이런 게 특기인 줄 알았는데."}
+{"id":"sharedassets0.assets:10528:dialogueText","source_sha256":"5b85b9f468b78a025b98da54e22c10242546bad1d43e65148aca2c141a37b7f1","translation":"하, 그렇긴 하네요! 또 한 번 고마워요!"}
+{"id":"sharedassets0.assets:9873:dialogueText","source_sha256":"eb2a1f85f36f8de245caa3890b54c488a0010210726f770c5f2365d3275bf5f7","translation":"새미는 그 일을 끝내고 다른 업무로 돌아간다."}
+{"id":"sharedassets0.assets:2737:dialogueText","source_sha256":"3c22315c014866b42417b5d5818264f702fced244629cb9df63035857d1a297a","translation":"아! 내가 왜 이렇게 덤벙대지."}
+{"id":"sharedassets0.assets:9016:dialogueText","source_sha256":"fb8a7c12491d320ce6c3553f74e1d9f9e0dde8d2fb266b53db973b0598dd9109","translation":"새미가 실험복에서 종이 한 장을 꺼낸다."}
+{"id":"sharedassets0.assets:1894:dialogueText","source_sha256":"bd76f07ee3048aad98ccd28c1a5acf578bb680cb7785b72490e5b07efdf225a7","translation":"사실 얼마 전에 새로 처방받았거든요. 근데 안경점에서 안경을 맞춰야 한다는 걸 자꾸 까먹어요."}
+{"id":"sharedassets0.assets:10760:dialogueText","source_sha256":"4ba47fe64c78d0adb4809ae7e105abd9d79fd458b41308d060194ebc5eb28e50","translation":"특기 <i>맞거든요.</i><page>\n…도와준 건 고마운데 나머지는 혼자 할 수 있을 것 같네요."}
+{"id":"sharedassets0.assets:7415:dialogueText","source_sha256":"87aaa403cdc5b3852e2122b9de20fd067ab40e0a0deb17800e0ece4cd3c4ddd1","translation":"아뇨, 혼자서도 할 수 있을 것 같아요. 고마워요!"}
+{"id":"sharedassets0.assets:5848:dialogueText","source_sha256":"b5b77278de86f142263dc670d60cff6b239be94350d0aa9e22a6906a32384ac1","translation":"좋아요, 도움이 필요하면 말해 주세요!"}
+{"id":"sharedassets0.assets:4216:dialogueText","source_sha256":"7869a31579480c7fdc1448defb4ec355594e8223fcadeef40e947177f657a952","translation":"그럼요!<page>\n실험할 새 배열을 만들다 보면 항상 완벽하게 나오진 않아요. 텔로미어 부근 끝부분이 대개 조금 엉켜 있죠.<page>\n유전자 재배열기에 짝이 잘못 맞춰진 염기쌍이 이어져 있어요. T랑 G, A랑 A가 붙어 있는 식이죠.<page>\n짝이 잘못된 부분을 찾아서 고치는 게 할 일이에요. 당연히 T는 A랑, G는 C랑 맞춰야 하고요.<page>\n재배열기에는 어떤 짝이 맞는지 쉽게 확인할 수 있는 기능도 있어요.<page>\n그런데 재배열기는 교체할 때마다 사슬을 한 칸 진행시켜요. 오직 교체할 때만요. 조심해야 해요.<page>\n생각 없이 진행했다가는 오히려 일을 망칠 수 있거든요!<page>\n도움이 되도록 여분의 유전자를 넣어 두긴 하는데, 기계가 하나하나 구별을 잘 못 해서 익숙해지기까지는 운도 조금 따라 줘야 해요."}
+{"id":"sharedassets0.assets:9776:dialogueText","source_sha256":"636559407a204d1944b9d8ad0487d7c8795b5b3d9dc47ac3e87d2dc6d75192fe","translation":"네, 한 번 다시 설명해 주실래요?"}
+{"id":"sharedassets0.assets:10969:dialogueText","source_sha256":"04579413ae31478a00638f92746830d056189f495b4e4a1635e6bed289337787","translation":"좀 복잡해 보이네요."}
+{"id":"sharedassets0.assets:9907:dialogueText","source_sha256":"19b9a736f5f2b774e5a5252e48b91ce287b3873ebcd2dc89ce3909d06eeace6f","translation":"그렇게 들리지만 요령이 붙으면 꽤 쉬워요.<page>\n저도 이제 어렵진 않은데, 일이 너무 많아서 예전만큼 이 일에 시간을 못 내요."}
+{"id":"sharedassets0.assets:5257:dialogueText","source_sha256":"4fcdcc918edf04c009390470f9bc9f35d293d4dfa5fb756f573d8eef30407b94","translation":"그럼 한번 해 볼게요."}
+{"id":"sharedassets0.assets:5622:dialogueText","source_sha256":"853d0afd9c941f2ab62cd22ac74c341b0a2463184d18904870b796628f313cfc","translation":"잘해 봐요!"}
+{"id":"sharedassets0.assets:3864:dialogueText","source_sha256":"cfa5ece71c8fbd27e086ce51e805e4e61014ba90e573af11c3ff047faa6a4cf9","translation":"브리짓을 찾고 있는데, 혹시 봤어요?"}
+{"id":"sharedassets0.assets:2216:dialogueText","source_sha256":"eae2415caa8a0c14f44c29757a5c7de4c4b8ad4c553ac4f09c5ad365fadfc004","translation":"아, 사무실에 안 계세요?<page>\n한잔하고 싶다고 하시는 걸 듣긴 했는데… <page>\n한잔하러 나가신 건가?"}
+{"id":"sharedassets0.assets:3709:dialogueText","source_sha256":"dda173d11580bb574789082f1233f446b43ffde0ef37eb9e656c6f52a9ad929b","translation":"알았어요, 고마워요!"}
+{"id":"sharedassets0.assets:4954:dialogueText","source_sha256":"5222a81fc601666ab617477c06051d387cfc85ed0665f7f898a7632c45214e34","translation":"아, 안녕하세요, (you) 씨."}
+{"id":"sharedassets0.assets:4102:dialogueText","source_sha256":"2384cd9d2a19ab4a312e9c0dd8bedbf114a65f8e3a473934fdfb3df524170608","translation":"재배열기에 소질이 있네요!<page>\n언제 어떻게 하는지 저한테도 보여 줘요."}
+{"id":"sharedassets0.assets:4387:dialogueText","source_sha256":"48b41c263e0f4772e6fc6b8d86ecb01394fa03fe903ec28b01028e7dd8f7449e","translation":"재배열기 때문에 좀 헤매시는 것 같던데요.<page>\n요령을 좀 알려 드릴까요? 필요하면 말해 주세요.<page>\n그건 그렇고…"}
+{"id":"sharedassets0.assets:9584:dialogueText","source_sha256":"9774bd1649fe0d940299881e7aece3af2087efcd1a402afc00ccd6a21c8ffad2","translation":"고마워요. 네, 시간 한번 내죠."}
+{"id":"sharedassets0.assets:7232:dialogueText","source_sha256":"285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe","translation":"그래서…"}
+{"id":"sharedassets0.assets:5011:dialogueText","source_sha256":"3f04e6d6e4e0267c4a8132f66e3fef7757ef10354f241f5faf256f6cca0bf1e3","translation":"안녕하세요, (you) 씨. 잘 지내고 있어요!"}
+{"id":"sharedassets0.assets:9088:dialogueText","source_sha256":"7ae3d232e6fe605839779b5fd5150424052b7a0114fe4626eafee69df603d293","translation":"안녕하세요, (you) 씨. 와 줘서 더 좋네요…"}
+{"id":"sharedassets0.assets:2203:dialogueText","source_sha256":"4705613cbe4086b15e835247d312633dd97032631cbc6dd27e23acd6e4f5db60","translation":"… 호, 혹시 제 대신 받아 주실 수 있을까요?"}
+{"id":"sharedassets0.assets:2203:choices[0].choiceText","source_sha256":"c54cbee211a25e1433eb71998057181fa2c44273dc20445a35263c86a0ca041d","translation":"그러겠다고 하기"}
+{"id":"sharedassets0.assets:2203:choices[1].choiceText","source_sha256":"0e9afc1abce58efdd6728ffd8078bc489d7ba2b6310164af1d956b27e97704db","translation":"거절하기"}
+{"id":"sharedassets0.assets:4312:dialogueText","source_sha256":"d226ed91a4c0c2a115c0b875a4620206dce873c0b2b4627c39bd6d63257f0c28","translation":"아, 다음에 해 드리면 어떨까요."}
+{"id":"sharedassets0.assets:9875:dialogueText","source_sha256":"45a3372b3e0e570923ac540cbb2e0ee48c093b23f7069fd491a693cb421ec693","translation":"네, 기꺼이 할게요."}
+{"id":"sharedassets0.assets:1095:dialogueText","source_sha256":"7cc32ba16a179f31ad058a313d196fa8ee529f29c2a44ef1228a20e5df548888","translation":"아… 그래요, 별것 아니니까요.<page>\n뭐, 여기서부턴 제가 할 수 있을 것 같아요… 고마워요."}
+{"id":"sharedassets0.assets:5072:dialogueText","source_sha256":"5184d31cc84ea3d0aeae1d5fef8a7065305ba4b1e1267be34a0f77905c14f0d4","translation":"아, 고마워요!"}
+{"id":"sharedassets0.assets:7186:dialogueText","source_sha256":"fb9d0244649fb9f9808d3107f19ce9a917563f05afa788f1dcee5530019773ec","translation":"새미는 처방전과 함께 메모를 건넨다. "}
+{"id":"sharedassets0.assets:6145:dialogueText","source_sha256":"2eacbb424ec537d6cf25085b0f5b2d5789756ba0f2f0781e549f3ed517f2fad5","translation":"정말 시간 될 때 아무 때나 가면 돼요.<page>\n저 혼자서는 어차피 기억을 못 할 것 같으니 시간이 걸려도 괜찮아요.<page>\n안경점은 길 따라 조금만 가면 식당 근처에 있어요. 바로 보일 거예요!"}
+{"id":"sharedassets0.assets:5222:dialogueText","source_sha256":"27ac27db8575a594ac19095a4383ca2d08cbe5da6bb8abe20cb0b1043ea29f6b","translation":"최대한 빨리 다녀올게요."}
+{"id":"sharedassets0.assets:1023:dialogueText","source_sha256":"1aa3e33a091b71efb9a63aa6875d498fae13324ea8656fc45823f0d80aff86cd","translation":"새미는 미소를 지으며 콧노래를 흥얼대고 다시 일에 몰두한다. 안경은 네게 맡겨 둔다."}
+{"id":"sharedassets0.assets:4560:dialogueText","source_sha256":"f4a61c998824b572031523a03ab48bd921393c3374d127e7a09e0239db38a5bb","translation":"새미, 가져온 게 있어요!"}
+{"id":"sharedassets0.assets:3056:dialogueText","source_sha256":"15ee1e30884e1a548538dcc2f5b5185838ef77e54b59121d7f510fa6fadbcc64","translation":"음?<page>\n아!"}
+{"id":"sharedassets0.assets:9448:dialogueText","source_sha256":"9b3cb14049805739ae693d70b061134a4b577d075ecca6e2ffe85aae0165fa54","translation":"거의 같은 테지만 렌즈가 말끔한 새 안경을 건넨다. 안경을 본 순간 새미의 눈이 빛나고, 안경을 쓰자 더 반짝인다."}
+{"id":"sharedassets0.assets:8772:dialogueText","source_sha256":"ffa984a6ce01e77e69623180c7f16f4af1a57c41ab2bd4a862fa002e9d1360a8","translation":"정말 고마워요!<page>\n훨씬 또렷하게 보여요!<page>\n벽도, 종이에 적힌 글자도, 그쪽 눈까지…<page>\n어… 더 잘 보이네요!<page>"}
+{"id":"sharedassets0.assets:6558:dialogueText","source_sha256":"a728ba0ee5eb3e79607484d23bb163fb1862cdfad3fec730122af82801648f1e","translation":"새미는 좀 당황해서 눈을 너무 가까이 들여다보지 않으려 애쓰면서도 네 표정을 흘끗 살핀다."}
+{"id":"sharedassets0.assets:6558:choices[0].choiceText","source_sha256":"d52fd17bc5fb4b8f8d0a02a5df092e64ac3f3530f0aa250888166ddb467563cc","translation":"메모에 대해 묻기"}
+{"id":"sharedassets0.assets:6558:choices[1].choiceText","source_sha256":"86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b","translation":"넘어가기"}
+{"id":"sharedassets0.assets:5299:dialogueText","source_sha256":"6e2c78386d183eab52b391b3b2678fc1dda0170b457d8a244585c38f0c6ca248","translation":"그래서, 어… 그 메모 말인데요.<page>\n\"제 남편에게 제 처방 안경을 내주세요\"라고요?"}
+{"id":"sharedassets0.assets:10000:dialogueText","source_sha256":"fd35ff09acd885d8923ecd100a59fa38b97f392fd1ed3c3f1e6e02e6a1f57632","translation":"뭐, 마음에 든다니 다행이에요."}
+{"id":"sharedassets0.assets:4355:dialogueText","source_sha256":"eb157c7b649c31709e718884d9ae2ff660cb7869df185ab01804875ba6398c4b","translation":"네, 네… 정말 좋아요. 다시 한번 고마워요!<page>\n이 새 안경 쓰고 배열 보고서 좀 살펴봐야겠어요."}
+{"id":"sharedassets0.assets:2725:dialogueText","source_sha256":"4b9c80d178d049413651551a44e590fae6bbc3b497bcd9b8fcb3c405c5d2387a","translation":"새미는 살짝 미소를 짓고 다시 일에 몰두한다. 걱정스러운 수치가 눈에 들어오나 보다. <page>\n일할 수 있게 자리를 비켜 주는 게 좋겠다. "}
+{"id":"sharedassets0.assets:4496:dialogueText","source_sha256":"38c4e0a9f8d61b3cfee8f0977678e488bc14bc87c8f0ce1ad3f41e3cd96bb757","translation":"아, 어, 어… 그, 그건 그게… 보통 배우자가 아니면 처방 안경을 안 내주거나, 아, 아니면… 어… "}
+{"id":"sharedassets0.assets:4496:choices[0].choiceText","source_sha256":"be91940b79f469101df9a50544b6873aa5509a12f1f93f1cb5e3be3990d344b3","translation":"받아 주기"}
+{"id":"sharedassets0.assets:4496:choices[1].choiceText","source_sha256":"a9c0b4d28042a51ad874e0207b5f1f17d9ff599e4f55d2cfbe160ae9dd789ce6","translation":"선을 긋기"}
+{"id":"sharedassets0.assets:8277:dialogueText","source_sha256":"033f3d918ad032d4496af4232f36b11e9db370c28fa9a3f599035e018972fcd5","translation":"새미는 쑥스러움에 얼굴이 새빨개진다."}
+{"id":"sharedassets0.assets:1678:dialogueText","source_sha256":"7dec7cd2a6da9239ef6dd3642fc92220fd2366bed6ada56ca7ea2d64b2870d9b","translation":"별로 좋은 방법은 아닌 것 같아요. 사실이 아니라는 걸 알면 곤란해질 수도 있잖아요.<page>\n다음엔 미리 전화해서 제가 대신 받으러 갈 거라고, 배달이라든지 더 정확하게 설명해 둬요."}
+{"id":"sharedassets0.assets:7703:dialogueText","source_sha256":"083ed82c6adb99c2d379a312eb12c285a54fbc98ec3ce5cf5e31ee345b94ab1f","translation":"저기, 괜찮아요. 이해해요.<page>\n그리고… 그렇게 엮이는 게 싫지도 않고요."}
+{"id":"sharedassets0.assets:1076:dialogueText","source_sha256":"6eb538e82e4d2f3ad396805fe7f62b5d7f02788f0395356a19a3f3664c4cfc14","translation":"새미에게 은근하게 미소를 짓자 새미의 얼굴은 한층 더 달아오른다. 털 아래까지 새빨갛다."}
+{"id":"sharedassets0.assets:9242:dialogueText","source_sha256":"25a2e308c706942cf31668d415924a0ea4a0349d9ffbf371cbe5a1ad663b8e10","translation":"저, 저, 저는… 보고서를 마저 봐야겠어요!"}
+{"id":"sharedassets0.assets:6287:dialogueText","source_sha256":"1fca56f86c1bc3dedb227a467beba892111904da18e0716a83e38fec36e849fc","translation":"새미는 얼른 돌아서서 서류를 얼굴 가까이로 들어 글에 집중한다. 네 시선을 피해 붉어진 얼굴을 가린다.<page>\n혼자 진정할 시간을 주는 게 좋겠다."}
+{"id":"sharedassets0.assets:1779:dialogueText","source_sha256":"72a4025b1396f1c38917af03ca125e6c56cd558c6e5c8a53fb7f03c4974868bc","translation":"홍조는 가라앉지만 어색함은 여전하다."}
+{"id":"sharedassets0.assets:7046:dialogueText","source_sha256":"01598dc3be172c82bad2621daf9e4d8cc3dd3a37e66eb6187c791a96ba31d348","translation":"그, 그래요… 미안해요… 저… 다신 안 그럴게요."}
+{"id":"sharedassets0.assets:10537:dialogueText","source_sha256":"a25dc0f4d986cf438fe1000f0d6576a30ec2537df512b4d07a3ca4097cd7405b","translation":"새미는 네게서 몸을 돌려 일에 집중한다.<page>\n조금 혼자 둘 필요가 있겠다."}
+{"id":"sharedassets0.assets:7847:dialogueText","source_sha256":"e4e5c1e727cce5d4d5b02f41689d06a0e39258330cd0f4f5cb5a98949b651002","translation":"새미는 마지막으로 나눈 대화 때문에 여전히 조금 당황한 것 같다. 일단 내버려 두는 게 좋겠다. "}
+{"id":"sharedassets0.assets:5526:dialogueText","source_sha256":"a3db2a81dfbc94c637d9bfa9bb91ce5b7d5c835a9c918e347c05d4910b6c37a8","translation":"후우!<page>\n새 안경을 쓰고 봐도 일이 너무 많네요.<page>\n혹시… 늦게까지 남아서 마무리 좀 도와주실래요?<page>\n어… 사실 내일까지 해야 하는 거라서… "}
+{"id":"sharedassets0.assets:10874:dialogueText","source_sha256":"6c8eb3a7ab80128cf87bc5732f1f4a5f47c89e345e73ba8a74da0b78dc3e3e18","translation":"새미는 일을 이렇게까지 키웠다고 한소리 들을 걸 예상한 듯 얼굴을 찡그린다."}
+{"id":"sharedassets0.assets:10874:choices[0].choiceText","source_sha256":"ac9e2cacfba09524c9ce8f3c7ed4a567ddf99881b99e412423ed7d38a2dfc181","translation":"도와주기"}
+{"id":"sharedassets0.assets:10874:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"핀잔 주기"}
+{"id":"sharedassets0.assets:10874:choices[2].choiceText","source_sha256":"f3a8473b517d425a952a65c64ca3273a4397d776bdd442eed0fb9ed6a22be0a9","translation":"미안하다며 거절하기"}
+{"id":"sharedassets0.assets:5139:dialogueText","source_sha256":"0f57920666de68a822a50caac9ded79adede02f9761a94638e009634901194c6","translation":"새미는 잠시 생각하고 고개를 끄덕인다."}
+{"id":"sharedassets0.assets:8194:dialogueText","source_sha256":"0c402f48ddb605027fbffc43813f9cbfd546e48abdcd170706abdb5b7e034b9f","translation":"어… 아뇨, 미안해요. 일은 좀 더 잘 챙겼어야죠.<page>\n게다가 오늘 저녁엔 볼일이 좀 있어요."}
+{"id":"sharedassets0.assets:5419:dialogueText","source_sha256":"9a9e58854cba631bcdd76e9ab9be761e1ca323b59b23bb6158b3ba98b8de8816","translation":"아, 이런… 오늘 저녁엔 안 돼요.<page>\n그래도 지금 후딱 해치우면 어떨까요?"}

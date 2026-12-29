@@ -1,0 +1,7 @@
+/Project_THRUST_-_EN_LangPack/
+/english-0.8.3/export/
+/extra-text/dist/
+/dist/
+**/bin/
+**/obj/
+**/__pycache__/

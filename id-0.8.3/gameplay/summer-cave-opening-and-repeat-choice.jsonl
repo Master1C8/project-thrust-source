@@ -1,0 +1,15 @@
+{"id":"resources.assets:3238:dialogueText","source_sha256":"74b67a07fc6e723035b81bf711576f68a1ad9b5f007c064563d501d06c8b3de7","translation":"Summer bersandar di dinding gua, santai sekali."}
+{"id":"resources.assets:2551:dialogueText","source_sha256":"36654c5b5f5725000162a03828d965e81c5f7a2ab069a3ad25194946d0eaac55","translation":"Dia tersenyum penuh arti saat kamu duduk di dekatnya."}
+{"id":"resources.assets:3178:dialogueText","source_sha256":"f32c80d9427027e87364f4d9b35b02306950019467a278a8cef157d67d3ac389","translation":"Duh, aku <i>bosan banget</i>!"}
+{"id":"resources.assets:2643:dialogueText","source_sha256":"570cc9a47f773d04d8bb5ea186062b05a214f639759d489c5bf0e5d164872e35","translation":"Kelihatan dia sengaja mendramatisir keluhannya. Dia cuma menyindir sambil menunggu kamu yang mulai."}
+{"id":"resources.assets:2643:choices[0].choiceText","source_sha256":"0cf656dc4ef41e7af03e67eadf344664fb4ec94924d94777d76f7a60cfccebf8","translation":"Ajak Bercinta"}
+{"id":"resources.assets:2643:choices[1].choiceText","source_sha256":"ced89368422af36e9182143dd00715e0b67770c28865b00a14de92de5c023811","translation":"Tolak Bercinta"}
+{"id":"resources.assets:3334:dialogueText","source_sha256":"285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe","translation":"Jadi..."}
+{"id":"resources.assets:3236:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"Hm?"}
+{"id":"resources.assets:2594:dialogueText","source_sha256":"045b06ff9751eb50a5aff19f1d867ec1835c931d83a1cef8dfeec62e09e306c0","translation":"Nggak, aku cuma, eh... lagi mikir enaknya ngapain sambil nunggu..."}
+{"id":"resources.assets:2568:dialogueText","source_sha256":"bc90cf5f1ccce7b305854f69ef976e9dde55052137910b8c21cfd2b4a3f89c70","translation":"<music=none,2>Ah, ya, kita bisa ngewe.<page>\nItu lumayan seru."}
+{"id":"resources.assets:2513:dialogueText","source_sha256":"1c1cea0e45b53b92f46f5d7b92f7f91275988f4b5164a71424fb38bb404ac177","translation":"Oh, benar, kita bisa—<autoadvance><page>\nTunggu, <i>apa???</i>"}
+{"id":"resources.assets:3248:dialogueText","source_sha256":"f95276c3cae01c3567ae39710e652f215cc4f2acef5b427fc6a064f7050639f9","translation":"<music=marchofthespoons>Hah, santai, Sob. Cuma seks kok.<page>\nLagian kamu udah lirik-lirik aku sejak pertama kali kita ketemu."}
+{"id":"resources.assets:3259:dialogueText","source_sha256":"e5d86de8dd292704ee81abbd58b67c915e95d35ad976c483462ccb13ff8cf894","translation":"Oh, eh... iya, sih. Maaf."}
+{"id":"resources.assets:2661:dialogueText","source_sha256":"18f2216bfef19b8850d090629c8a783d4b33d0a2455e3cb120e1e94c0cca222b","translation":"Santai aja, Sob.<page>\nAku juga lirik-lirik kamu kok."}
+{"id":"resources.assets:2517:dialogueText","source_sha256":"e5c3b1c4897c96a7124587da8050720f8e5f1949452fbe0c77b8e1923de56d9b","translation":"Serius??"}

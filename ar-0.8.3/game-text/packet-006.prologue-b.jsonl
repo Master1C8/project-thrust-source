@@ -1,0 +1,42 @@
+{"id":"sharedassets0.assets:1496:dialogueText","source_sha256":"1b30577592b4ceb813b72f1b8701265e07a1b79030b5f7465a2d02ac7593acac","translation":"هل لديك أيّ خطط؟"}
+{"id":"sharedassets0.assets:1496:choices[0].choiceText","source_sha256":"3015d791d13408e2b143a1d4127e9d8c3f1ab8057f8610cbe16ea452003e8ba5","translation":"الغداء مع سامي"}
+{"id":"sharedassets0.assets:1496:choices[1].choiceText","source_sha256":"6e88ac9670a1df56371bf99234110c74494d26907c474880eb441709e21a8dea","translation":"«الغداء» مع ميل"}
+{"id":"sharedassets0.assets:1496:choices[2].choiceText","source_sha256":"69ed7485e45bccc3624602269d11f215972634017ec29c77ecfa05d67cdb1740","translation":"ليست لديّ خطط"}
+{"id":"sharedassets0.assets:2118:dialogueText","source_sha256":"aa7037a7a1bf4d442a83ff41ad9afc39870d2a8a43736aabc67ea779bd32d221","translation":"أهلًا."}
+{"id":"sharedassets0.assets:2366:dialogueText","source_sha256":"566bfabad781137e381584672e65392917374ce58a21b36450e855a412a59d34","translation":"ميل دعتك؟ انتبه لنفسك، فهي جامحة."}
+{"id":"sharedassets0.assets:2624:dialogueText","source_sha256":"817ab5013585d3709066794ec27f3dac9160b9b53a3855700e71983dc84fc1fc","translation":"<call=HideAllChars><music=none>تأخذ المال وتحاول العثور على مكان لطيف لتناول الطعام قرب المختبر."}
+{"id":"sharedassets0.assets:2670:dialogueText","source_sha256":"9a0bc66452143c8edfaef257b9180bd9549d0edb3d54961fb2d93f99cfcb9c59","translation":"نكتة عن السناجب...؟ آه! ها! الجوزة! فهمت! والله لم أقصدها!"}
+{"id":"sharedassets0.assets:3728:dialogueText","source_sha256":"8977063aa10a1b00d05bb2b348da70304c7c5140787c2eeef89d920dfcfcce6d","translation":"حقًا؟ يبدو ذلك جميلًا. اعتني به جيّدًا يا سامي."}
+{"id":"sharedassets0.assets:3777:dialogueText","source_sha256":"009795e9c38f837be5461f315232290310e3f67b68123492add2f496b6a73383","translation":"عليّ أن أنهي بعض الأمور هنا. ألقاك هناك؟ "}
+{"id":"sharedassets0.assets:3914:dialogueText","source_sha256":"24c12a470e0cc964c5c97fd6fdff2633662e8453d6cf51d8a4b53f5f0208256b","translation":"لا أصدّقكِ."}
+{"id":"sharedassets0.assets:3940:dialogueText","source_sha256":"9ae526014cc0569b952816e1fab80cfff08e500778ab54c7d196ac55ca08e07f","translation":"<emotion=talking>اسمع، أنا مشغولة الآن. أوشكت على إنهاء تسلسل أختبره، وأفضّل ألّا يقاطعني أحد...<page>\n<emotion=faceaway>...تشرفت بلقائك..."}
+{"id":"sharedassets0.assets:5179:dialogueText","source_sha256":"53e221149c78439e13aaa110102503242689e79b61c77b875dfe7a316aabea2f","translation":"همم؟ آه، لا أظنّ ذلك. هكذا تتصرّف عادةً مع الوجوه الجديدة. لا تقلق. عندما بدأت العمل هنا، مرّ أسبوع وهي تكاد لا تكلّمني."}
+{"id":"sharedassets0.assets:5211:dialogueText","source_sha256":"81e7410f15fc26f9986feb70453639916a5f9e5edcabf400f3850b96e231c319","translation":"<advancetime=1>تتبادلان المزاح قليلًا قبل أن تعود بريدجيت وهي تبدو منزعجة."}
+{"id":"sharedassets0.assets:5342:dialogueText","source_sha256":"27aabe6c8240d9f9ff58be10b43aa257bb536d7ec46053134629644bc69a61ea","translation":"أوف، حسنًا. قلقت للحظة. "}
+{"id":"sharedassets0.assets:5345:dialogueText","source_sha256":"b44e36024e477d6a494b5c472fa95be7be76509006a96504730fbf5d6b7b7ee4","translation":"<call=HideAllChars><music=none>تغادر المختبر وتتّجه نحو المطعم."}
+{"id":"sharedassets0.assets:5443:dialogueText","source_sha256":"f70deb6427b823e3fc696810e693aa1bc6a2dd3a170b639a88a62c9d865d8a77","translation":"أجل، كانت سامي تذكر مطعمًا إيطاليًا رائعًا هنا بالقرب منّا."}
+{"id":"sharedassets0.assets:5835:dialogueText","source_sha256":"e6d364b7c7deeb81ae97cb01b8f1dc50bd2c0b15f037b5e4f7505f074add5518","translation":"أ-أجل يا سيدتي!"}
+{"id":"sharedassets0.assets:6222:dialogueText","source_sha256":"988c931ee3e614b40850325c155cfcb9ceda2050b0fefb2c898000d7dce1140f","translation":"إيما باحثتنا في علم الأحياء الجزيئي. هي هادئة، لكنها رائعة (وفاتنة أيضًا)!"}
+{"id":"sharedassets0.assets:6380:dialogueText","source_sha256":"4d906a1bc86261f315923b1e27af8314ace985f1edbfa35f1a5fc9ee5c6367a2","translation":"<call=ShowBridgette><position=right,1,sine>آه، أهلًا يا رئيستي. هل كلّ شيء بخير؟"}
+{"id":"sharedassets0.assets:6397:dialogueText","source_sha256":"5bd0fdeeec818ffd429a2b73d561474404c87928d2d1a643bdb3076d8cd20937","translation":"لحظة، أمم، هل أنتِ متأكّدة؟؟"}
+{"id":"sharedassets0.assets:6416:dialogueText","source_sha256":"9ebc5d5829d4ce8efa350fd6cea50b78b74adced4420d999ad6ac625e0fec20b","translation":"<show=mel,center><music=pleasantporridge>تطلّ شابّة فجأة من خلف مكتب الاستقبال."}
+{"id":"sharedassets0.assets:6887:dialogueText","source_sha256":"dd7d0fc9171549dfe49bfd24bc1138d6274a92c3521a687b2022f2d48c911f7d","translation":"بالتأكيد!"}
+{"id":"sharedassets0.assets:7421:dialogueText","source_sha256":"25958323046edb6cea4b7a0efca7a8d5f0ec425f4ac00a6e4b25cd03849e92a9","translation":"بالتأكيد!"}
+{"id":"sharedassets0.assets:7654:dialogueText","source_sha256":"52c3a863725a069211abd9929f32c2ff68bc4f9c7222421e4e0fcf485331f3a0","translation":"أممم... أجل، دعتني ميل قبل قليل."}
+{"id":"sharedassets0.assets:7868:dialogueText","source_sha256":"552825444a2ced59c590e1248406a02e65cae37137e08dcb8a58697de835f401","translation":"تناولك $200 نقدًا، وهو أكثر بكثير مما يكفي لوجبة جيّدة."}
+{"id":"sharedassets0.assets:7969:dialogueText","source_sha256":"617dfd85be4d1a092f5c046dafa3e83d3772dd7c93c973a0a1e46d575bed2f83","translation":"...هل كانت تلك نكتة عن السناجب؟"}
+{"id":"sharedassets0.assets:8063:dialogueText","source_sha256":"81c76fb0c7829eaa7f124eea0277d522f44e12a4d4406371c3e43f7a8d8bb3e7","translation":"<call=HideAllChars>تعود إلى البهو بحثًا عن ميل."}
+{"id":"sharedassets0.assets:8148:dialogueText","source_sha256":"975e368a8b0101860ab60574e243dbf078803b292470e72c6cb5f80a23048c7a","translation":"<hide=emma><position=center,1,sine><emotion=talking>أممم... آسفة على ما حصل. إنها رائعة فعلًا حين تألفك، لكنها أشبه بجوزة يصعب كسرها. "}
+{"id":"sharedassets0.assets:8148:choices[0].choiceText","source_sha256":"7ce845b513bfdb24304d4e1332ca15146377668ffc3a985b3fdd81682fb61830","translation":"بدت منزعجة"}
+{"id":"sharedassets0.assets:8148:choices[1].choiceText","source_sha256":"f61212ee28c7b1319206194c7d8089714c3b3e92360a8b15fad88dfd81897503","translation":"لا بدّ أنها مشغولة"}
+{"id":"sharedassets0.assets:8148:choices[2].choiceText","source_sha256":"7ada53fb87d549aba3eac32b1470d19379167181884a8077c6507f5efde71e09","translation":"أكانت نكتة عن السناجب؟"}
+{"id":"sharedassets0.assets:8169:dialogueText","source_sha256":"59559dcc68137fec01d159bce48381a028cdd1c97e4774f5ed6c3cd2b38d087c","translation":"هذا رائع. ومريح جدًا أيضًا."}
+{"id":"sharedassets0.assets:8768:dialogueText","source_sha256":"5963ea8908a1157be2ba8e4a6d4ba5c0940c85d542924037693897ba1e02d26f","translation":"همم... لا، ليست لديّ خطط. "}
+{"id":"sharedassets0.assets:9068:dialogueText","source_sha256":"ec6939748c9ee60323bef9915e434b5bfe58caf00e54109af4a014eba3aedd7b","translation":"طبعًا، اعتبرها مكافأة صغيرة في بداية عملك. استمتع بغدائك!"}
+{"id":"sharedassets0.assets:9451:dialogueText","source_sha256":"1aeca6434ea76410e8ec7482283f3655cac729dd3ebd429c008945fe4139ed3e","translation":"هل قلت شيئًا في غير محلّه؟ هل السبب أنني بشري؟ "}
+{"id":"sharedassets0.assets:9843:dialogueText","source_sha256":"17a4a31a38f915070541c9cae3fbf8bf8b5beed39aadc3b12a8782d5f6aab3e5","translation":"تسلسل جديد؟ لا بدّ أنه مهمّ؟"}
+{"id":"sharedassets0.assets:9883:dialogueText","source_sha256":"ae1173c59632ca630c558d471bb033548d34f0167c27683db49a08d285828ba1","translation":"سأحاول قدر استطاعتي."}
+{"id":"sharedassets0.assets:9973:dialogueText","source_sha256":"e38767cf7314d0ac48a3deff088bdae7afc22a71f49533b7def2591e671f2626","translation":"أظنّ أنني سأبذل جهدي لمساندتها... أو على الأقلّ سأبتعد عن طريقها."}
+{"id":"sharedassets0.assets:10541:dialogueText","source_sha256":"8b55089de0f5c4d2810e5b5915c29dbb34fcf6103a45d4cd391466e409bd180e","translation":"أجل. أسلوبنا الحالي يستهدف سلاسل محدّدة من الحمض النووي لإظهار الصفة التي تتيح التهجين. تعمل إيما عليه بجدّ شديد في الآونة الأخيرة. أعني أننا نعمل كلّنا بجدّ، لكنها تتعامل مع الأمر على أنه تحدٍّ شخصي."}
+{"id":"sharedassets0.assets:10878:dialogueText","source_sha256":"3a136cfad18e0abd0a31b79c2d99849c1406d0a668ba3d3e37e67d49a461fe15","translation":"يا للخسارة. آسفة، كنت أنوي دعوتك إلى الغداء لنتحدّث أكثر عن دورك، لكن يبدو أنني سأضطرّ إلى تأجيل ذلك. تفضّل، خذ شيئًا طيّبًا على حسابي."}
+{"id":"sharedassets0.assets:10951:dialogueText","source_sha256":"b56463e62d1f454e49d30a5bfb65b313452c0254dd2af00820deda2157a39e6e","translation":"لسبب ما، يبدو أن مجرّد وجودك يزعجها."}

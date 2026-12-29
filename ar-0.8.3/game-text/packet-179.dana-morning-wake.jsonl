@@ -1,0 +1,24 @@
+{"id":"sharedassets0.assets:2534:dialogueText","source_sha256":"6c3599456cdf470555e37d4ab41b1746f9608a32d507eed7b193efcb047f0091","translation":"<show=dana><emotion=talking>في المرّة القادمة، هلّا أيقظتني بدل أن تتصرّف بغرابة؟"}
+{"id":"sharedassets0.assets:2948:dialogueText","source_sha256":"e036ca4e37adab5f580ab9a1965a83284b79f9d9ecaa20096729b0d3af4d9ed7","translation":"أنا، آه..."}
+{"id":"sharedassets0.assets:2948:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:2948:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:3068:dialogueText","source_sha256":"19c4df063f8523937c4bb756158aadabee591048179780f84f013c3d532630c5","translation":"يعني أنك صادفت أن انتصبت هكذا وكنت واقفًا هنا لحظة استيقاظي؟<page>\nيمكنني أن أسامحك على إطالة النظر، لكنني لا أطيق أن تكذب بشأن ذلك."}
+{"id":"sharedassets0.assets:3471:dialogueText","source_sha256":"03d0c6e7cd470678f1bb9588412e9197da240bac97e63cb47393e090fefe4453","translation":"تنهض وترتدي ملابسها فيما تقف مكانك محرجًا."}
+{"id":"sharedassets0.assets:4179:dialogueText","source_sha256":"22c9fa3396ee8a444354b9fc5f617b95ed6f7a8b4b4cc2a6c5b5638b23e853eb","translation":"لا؟<page>\nأنا فقط... أتعلمين...<page>\nأقضي بعض الوقت هنا."}
+{"id":"sharedassets0.assets:4730:dialogueText","source_sha256":"d34b0fe0e8eb8af688aca77274fc32272750cf83f7687d2755441e620d82f303","translation":"تعضّ شفتها وينزلق بصرها مجدّدًا إلى ما تحت خصرك. "}
+{"id":"sharedassets0.assets:5334:dialogueText","source_sha256":"c02276f5903540d00e0acc9970e2faa42ee5c201cd066d0e6877d249d345d4fe","translation":"تدرك أنها منزعجة، فتقرّر أن تتركها وشأنها."}
+{"id":"sharedassets0.assets:5355:dialogueText","source_sha256":"29fba722e8b7d69c09ef01dd9fd256cdcc690d3bf949190c41227b9d49d101c0","translation":"يزول المرح عن ملامحها ويحلّ محلّه الضيق."}
+{"id":"sharedassets0.assets:5691:dialogueText","source_sha256":"6f24921cfc107d083657a49bcfda9e20fc9a205ab9f3b9f93cfbf007991fcf89","translation":"هه.. أجل، حسنًا. "}
+{"id":"sharedassets0.assets:7883:dialogueText","source_sha256":"700aa0c4a7b577e495ef7881adffca2de9a556aa18f11f5b05d64240671924af","translation":"أجل... حسنًا."}
+{"id":"sharedassets0.assets:8018:dialogueText","source_sha256":"794b95fe103b6cac40a48186a2570a4b426a8be2d9695fa4bb5c39f916bba02d","translation":"<show=dana><emotion=talking>في المرّة القادمة، قل الحقيقة وحسب.<page>\nلا أحد يحبّ الكذّاب."}
+{"id":"sharedassets0.assets:8349:dialogueText","source_sha256":"016135fcc0220e274212d73c613d8ea0b51bc5a0915a4699ab67824c3d52f9b1","translation":"...حسنًا."}
+{"id":"sharedassets0.assets:8680:dialogueText","source_sha256":"9d4f98f4073af3ef4004496ae6ae3a66874b48042521b93dc673583870b2f3a0","translation":"آه... لا، آسف. لا أرتاح لذلك..."}
+{"id":"sharedassets0.assets:8933:dialogueText","source_sha256":"a9c6bd5f82518ec989f37e0644fbd1e65fcaa541c0aa400df1b0fcbfa81cf39b","translation":"تقرّر أن تتركها في موقع الحراسة. ورغم نبرتها المازحة، تفضّل ألا تتمادى. "}
+{"id":"sharedassets0.assets:9008:dialogueText","source_sha256":"74d5e9b0f3b64943a0f2141d72fad8f74cb4480a54acfda02b709544bb566065","translation":"وفّر كلامك."}
+{"id":"sharedassets0.assets:9216:dialogueText","source_sha256":"c6cadda73d89682681341fa5973915f0673519273f1967f586402d41c194d04d","translation":"اسمعي، انتظري، ليس الأمر-<autoadvance>"}
+{"id":"sharedassets0.assets:9294:dialogueText","source_sha256":"1731e9bd3aa3e77a5cdf989249edb73012044ec3534368872e2ee91c9c5ed2a0","translation":"أنت رأيت جسدي....<page>\nهل يمكنني أن أرى جسدك؟"}
+{"id":"sharedassets0.assets:9294:choices[0].choiceText","source_sha256":"1d50c0e8f246b88599956b07d5ace37682d58ce94d412910463ccae2f5624127","translation":"أرها"}
+{"id":"sharedassets0.assets:9294:choices[1].choiceText","source_sha256":"e43a5f8abe7cba617ffed99fcd65a29fcd80085b92c197e3d2992cb871a2f90d","translation":"لا ترها"}
+{"id":"sharedassets0.assets:9763:dialogueText","source_sha256":"605cddf28acb1df6d3f67d0d3cda65d65996e98c33a5e5c0d07c77e934d1a933","translation":"تلمح ابتسامة خفيفة على وجهها وتلاحظ أنها بالكاد تلتقي بعينيك."}
+{"id":"sharedassets0.assets:9916:dialogueText","source_sha256":"441fb1f9664b7a5712d21f4d7381676407b246fdd0f23a3a9f80cc3af066629a","translation":"أنا... أجل. نعم.<page>\nمن الصعب ألا أنظر."}
+{"id":"sharedassets0.assets:10383:dialogueText","source_sha256":"8b9570c12da6365f2648b7ef81f681eba3cf1124c22d8d8b1f80384524038937","translation":"تطلق نفخة ساخرة وهي تنهض وترتدي ملابسها."}

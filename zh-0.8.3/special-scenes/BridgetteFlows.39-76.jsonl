@@ -1,0 +1,45 @@
+{"id":"sharedassets0.assets:7474:choices[0].choiceText","source_sha256":"2da186d578f2cd83ce5c326b0465473153f1ec81147b5514e4ce1e8aa5a14551","translation":"热情附和"}
+{"id":"sharedassets0.assets:7474:choices[1].choiceText","source_sha256":"6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795","translation":"表示理解"}
+{"id":"sharedassets0.assets:7474:dialogueText","source_sha256":"4b206ba577087e685d589c9834a86722d96c03e53312c502c6471f42f71f1b5e","translation":"就这些<i>破事……</i>"}
+{"id":"sharedassets0.assets:5488:choices[0].choiceText","source_sha256":"e62b36f7ba9dc6b25e2b0140241f67c9af6eb257d869ea597a71f29897ee9893","translation":"那可太好了"}
+{"id":"sharedassets0.assets:5488:choices[1].choiceText","source_sha256":"166b26ab559bf68d8c5e8df9409fed02dde6050ca688e6f9b2fc9eb818c9b337","translation":"改天再说"}
+{"id":"sharedassets0.assets:5488:choices[2].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"不去"}
+{"id":"sharedassets0.assets:5488:dialogueText","source_sha256":"e517e59a5f63ea936fb34f32c679ce70a4b4bae52b2822a85dd80c6e983433ea","translation":"<ov=none><emotion=talking>哎，要不要出去喝一杯？<page>\n我知道城南有间很不错的小酒馆，现在已经开门了。"}
+{"id":"sharedassets0.assets:8536:dialogueText","source_sha256":"a7b2dac8b90d0457e21e350b85452f00c50c8094f8b3cb72e4eb8a9d82616554","translation":"喝一杯确实能让人放松点。 "}
+{"id":"sharedassets0.assets:10825:dialogueText","source_sha256":"e0679480fc19df41c58f23e64831561b736c05bbc5f977d031219cb9e085e455","translation":"这时候喝一杯，听着确实挺不错。"}
+{"id":"sharedassets0.assets:10019:dialogueText","source_sha256":"5c8ceb9be80f7ebca519f309bce201e65c1170b701dc80f47a4a0d5b327c9e99","translation":"她愁眉苦脸地盯着文件看了一会儿，忽然又打起精神，抬眼看向你。 "}
+{"id":"sharedassets0.assets:4670:dialogueText","source_sha256":"2d733cb441a49130b0a274670affc7f182582418fc04756be3bf4f394f299dc8","translation":"听着不错，不过我现在有点忙，改天吧。"}
+{"id":"sharedassets0.assets:8598:dialogueText","source_sha256":"d1cb0774e3be4e9e92082458c5bb8b1a471c8b947df76955f744534518d1711d","translation":"太他妈好了，我正想喝一杯呢。 "}
+{"id":"sharedassets0.assets:2071:dialogueText","source_sha256":"a5122939f775e44e21ef7edbb2a8bc6116d1a3bc4ff1ba264579e6cc8b80cafc","translation":"呃……不了，我没什么兴趣。"}
+{"id":"sharedassets0.assets:1259:dialogueText","source_sha256":"9fbd20e2039e7248747652ec79eecb53f840dc8fcb2aa15345f4a01e18f0ba8b","translation":"哦……好吧。<page>\n哪天改了主意，想去喝一杯，你知道在哪儿找我。"}
+{"id":"sharedassets0.assets:4448:dialogueText","source_sha256":"f41b7ed261dda1f721dcb28499aadd809c0824ff0c33da0f57dd5bd207ddc0ff","translation":"<emotion=worry>她被你的热情惊得眉毛一扬，转眼又笑了出来。"}
+{"id":"sharedassets0.assets:5508:dialogueText","source_sha256":"411ffd4e60c36e1016790d35a59beee202230266d544313151344288cb753048","translation":"哟，这位先生想喝酒了！"}
+{"id":"sharedassets0.assets:4250:dialogueText","source_sha256":"a6469de73baa58946cfce0c90b1e88c9b1fa73d939ad722f09062256c8b31b3f","translation":"等我把这堆乱七八糟的东西收拾一下，我们就走。我开车。"}
+{"id":"sharedassets0.assets:7106:dialogueText","source_sha256":"c98e16a40b35dbb0e0539cb417c62c56eb6fb9ae84b4e3a5308c5844a935f148","translation":"没问题，想喝的时候跟我说一声，我开车带你过去。 "}
+{"id":"sharedassets0.assets:3749:dialogueText","source_sha256":"6c55edac3f05680d3697eba705323e0fd38eaa58ca08c78f1e7778bd58aec3c5","translation":"看来开发者还没加这种内容。 "}
+{"id":"sharedassets0.assets:7158:dialogueText","source_sha256":"9c44ea7f8b19e303df7b546b46e33666dec6d3c044d6897ee56f5d1983c7dca3","translation":"真是个混蛋！"}
+{"id":"sharedassets0.assets:5304:dialogueText","source_sha256":"0e23b67c3774c838339b225015817282bab5d2c17774f0f02cf1e3460249fee4","translation":"是啊，说不定不久以后就有新内容了！"}
+{"id":"sharedassets0.assets:1631:dialogueText","source_sha256":"a3c0377f7e44cab4f92ff9e81f85cdd2f03eb81a7db2b06ecf36386773b030b1","translation":"<ov=worry>(You)！<page>\n你怎么样？检查过了吗？"}
+{"id":"sharedassets0.assets:1944:dialogueText","source_sha256":"1fe18e578f915277b980eea1c96c9ce1255e9c4bc08ea8dcf15e3755665a54d8","translation":"嗯，检查过了。<page>\n简单说，我没事。"}
+{"id":"sharedassets0.assets:1741:dialogueText","source_sha256":"5fdd89f93bf435b9a59dd1e01356802653c977c420b591fbe62c325c72ee5e0d","translation":"她明显松了口气，仿佛肩上的重担一下子卸了下来，脸上的神色却依然凝重。"}
+{"id":"sharedassets0.assets:2060:dialogueText","source_sha256":"a18f69cfacfff1721ad26fc10deb25c11d210e397fb395f5eaca4b138b19892f","translation":"你……你没事真是太好了。<page>\n要是你有个什么三长两短，我真不知道该怎么办…… <page>\n总之，检查结果怎么说？"}
+{"id":"sharedassets0.assets:8836:dialogueText","source_sha256":"44d955c6965c4bc380e4f474a7571d91a1abed6332320766b617116f176be417","translation":"嗯，酒精会让我一下子睡过去。也不是什么严重的问题，就是……困得厉害。<page>\n在酒馆里我还以为自己只是要眨眨眼，结果一下子就不省人事了。"}
+{"id":"sharedassets0.assets:5564:choices[0].choiceText","source_sha256":"081449b1c5b823c5bb561ba0058f0787fca6d34c4fccc4b3d2b0259ec2548e76","translation":"提到咖啡因"}
+{"id":"sharedassets0.assets:5564:choices[1].choiceText","source_sha256":"fbb7b6a380ba3a0b54c88caa088283744f6d1861b2516b76a2f3ffdb9ea6919f","translation":"先不告诉她"}
+{"id":"sharedassets0.assets:5564:dialogueText","source_sha256":"f828582b71468e48927f5724776a2f5945e4081a88b082ec2e92a9d1debcc919","translation":"是啊，当时把我吓了一跳……<page>\n还有别的吗？"}
+{"id":"sharedassets0.assets:10362:dialogueText","source_sha256":"4162ea0181dff10daee1cabd22fbb8acbfdf29356b3fcc39607d51932e27e729","translation":"嗯，还有一个影响……<page>\n咖啡因会让我，呃……兴奋起来？"}
+{"id":"sharedassets0.assets:3509:dialogueText","source_sha256":"09e6f28ef84b22d6ef8a14a1dd9a44bb7032f43f029b54f1ed2b889c145223d8","translation":"呃，没什么了。"}
+{"id":"sharedassets0.assets:2375:dialogueText","source_sha256":"10d675424e9b7e317f7959399dfe313ee7a03c0235bea3feb6f31a72c4b02ece","translation":"总的来说，我算是走运了。"}
+{"id":"sharedassets0.assets:6675:dialogueText","source_sha256":"dd299816608658c7158e2223bf0773e9a407f985109340b1833e44c878f1c0e5","translation":"兴奋……<page>\n你的意思是，像催情药那样？"}
+{"id":"sharedassets0.assets:7248:dialogueText","source_sha256":"5326dc1fbca78749b75c8bc8913f076818fd5ad514abde976facb16d689fab80","translation":"呵……嗯，差不多……"}
+{"id":"sharedassets0.assets:10986:dialogueText","source_sha256":"e469212a1919047c3d03832ad18e9500efa69cb6a9b092cdbca9c75e9cddb073","translation":"哦、哦……"}
+{"id":"sharedassets0.assets:7139:dialogueText","source_sha256":"7046eb6603a7bd8c34a337b1a99035d103028faed921ceb96c2fabcbbc6cae40","translation":"她几乎藏不住心思。这个消息，还有背后的意思，都在她脑子里打转。<page>\n可她的脸色沉了下来。"}
+{"id":"sharedassets0.assets:1446:dialogueText","source_sha256":"47c8e982ab6419c5799b41f51ce111fdd311a49391fec8bb4d565ce0a38c2dc8","translation":"这……可不是什么好事。<page>\n咖啡因这种东西又那么常见……<page>\n……对不起。"}
+{"id":"sharedassets0.assets:10300:dialogueText","source_sha256":"20ada80e30f7eab610a27e7c22b9ae95720b8bc79d9dde4c9daf34436bb1346d","translation":"嘿，没事的。"}
+{"id":"sharedassets0.assets:10566:dialogueText","source_sha256":"6cf61357a8cada7db4e61fef46c5c33534e05fbf423c6abf4dd0ca06b083c916","translation":"尽管你一再宽慰，她看起来还是很担心。"}
+{"id":"sharedassets0.assets:6359:dialogueText","source_sha256":"4b5251da493cf226175689d8a20c316d9ff3dca39c244587b1bb498000dbe03a","translation":"(you)，你没事我真的很高兴。<page>\n这件事上还有什么我能帮忙的，请一定告诉我。"}
+{"id":"sharedassets0.assets:5274:dialogueText","source_sha256":"086de833fb56aef5473b4d93e14f44848fccdb77e05cb9b492ead5ce33465262","translation":"没问题，“布里奇”。 "}
+{"id":"sharedassets0.assets:6992:dialogueText","source_sha256":"a316b76fc40596bac7a7127a362a23c117a377db28e6e3478461726217e69a78","translation":"<ov=none>听见你叫她的昵称，她的神情缓和了一些，又埋头处理起桌上的文件。"}
+{"id":"sharedassets0.assets:8209:dialogueText","source_sha256":"9b612bcae30ae11862a5009ae05b0638925b1e304791c068bd330aa6bbe2e9ab","translation":"<vfast>哦，那可太他妈好了！</vfast><page>\n<emotion=worry>哎——……我是说，呃……<page>\n好啊，听上去很不错！"}
+{"id":"sharedassets0.assets:1272:dialogueText","source_sha256":"60a7090556900cde60b49cc7e0a58d0a18107263c699d5140c7ff8a88ff9d96d","translation":"哦，(you)！ "}
+{"id":"sharedassets0.assets:5829:dialogueText","source_sha256":"285d51177cb2618fe768121d47440311b748aafe48e02cebb310bc92a44e16fe","translation":"那么……"}

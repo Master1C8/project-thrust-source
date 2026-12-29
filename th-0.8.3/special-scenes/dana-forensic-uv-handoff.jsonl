@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:10306:choices[0].choiceText","source_sha256":"e9b0c34f435782de5f72f8f998f6356fa05d275413a167147867faf449b672ab","translation":"พร้อมลุย"}
+{"id":"sharedassets0.assets:10306:choices[1].choiceText","source_sha256":"fce40201765d5a21a9f79daf1dd33e8eb5427413da1d97b830a0f8a11199ce7f","translation":"ไม่อยากรับงาน"}
+{"id":"sharedassets0.assets:10306:dialogueText","source_sha256":"08e6bdbc428c6530c11487d4921b09167dd266eb3ed949652e6a4c78c3a6950a","translation":"ไม่ใช่เรา <i>คุณ</i>ต่างหาก"}
+{"id":"sharedassets0.assets:7059:dialogueText","source_sha256":"506eb2ed00ecb77c3c8c8cf6af5ea11ef7384107f98b72d2d95fcbf64659e612","translation":"ผมเหรอ?? เอาจริงเหรอ??"}
+{"id":"sharedassets0.assets:10580:dialogueText","source_sha256":"0f8b0307d319a74d6260ec8cbf0643ffa65721cd9874e3c68772dfe4189820c0","translation":"แต่งตั้งผมเป็นผู้ช่วยเลยครับ คุณตำรวจ"}
+{"id":"sharedassets0.assets:7995:dialogueText","source_sha256":"84448ee2b59f87dbdc0e4af2dcde98a6d6a866870287001182f9bdc3ffa988b3","translation":"ใจเย็น ๆ พ่อคนต๊อง"}
+{"id":"sharedassets0.assets:7408:dialogueText","source_sha256":"38194566bfe122b5a7a126592d3f4f7509a25a9aa488ee31cfef7dca1379079a","translation":"เลิกโอดครวญได้แล้ว ฉันต้องเฝ้าอยู่ที่นี่ จำได้ไหม?"}
+{"id":"sharedassets0.assets:5726:choices[0].choiceText","source_sha256":"c6402106c8212060a327a1f37524a814dd135a068ae74ac965f20aa69b9f1a6c","translation":"ยื่นมือถือให้"}
+{"id":"sharedassets0.assets:5726:choices[1].choiceText","source_sha256":"3aef55314d67c48fa707263909244aa4a2273125dd7f1372e184dc06282ce4ae","translation":"ไม่ยื่นมือถือให้"}
+{"id":"sharedassets0.assets:5726:dialogueText","source_sha256":"c0f460bb1b5ca24014f1c14cc34515f607e46d57bb80bbc64c6747c1445263f3","translation":"เอ้า ส่งมือถือคุณมาให้ฉันหน่อย"}
+{"id":"sharedassets0.assets:9621:dialogueText","source_sha256":"949e0922c62bc03f1dbf9a3af875f851d3f2ac3ca1ca6a230856a171d580d852","translation":"คุณยื่นมือถือให้เดนา เธอหยิบอุปกรณ์แบบหนีบออกมา สวมครอบกล้องแล้วเสียบเข้ากับช่องชาร์จ<page>\nจากนั้นเธอพลิกมือถือกลับมาตั้งค่าแอป แล้วหันตัวไปอีกทางไม่ให้คุณเห็นหน้าจอขณะพิมพ์รหัสอะไรสักอย่าง<page>\nครู่หนึ่งเธอก็คืนมือถือให้คุณ อุปกรณ์ที่ติดอยู่ส่องแสงสีม่วงออกมา"}
+{"id":"sharedassets0.assets:1328:dialogueText","source_sha256":"3dcf0fd037d3e449f0dd6631e0ee4d11051752565ca4f4f757c8c8cd4200c447","translation":"นี่คือ<i>ไฟยูวีตรวจหลักฐาน</i> แล้วก็แอปที่ใช้ควบคุมมัน<page>\nปกติใช้กันเฉพาะในกรม แต่ฉันให้สิทธิ์คุณเข้าใช้แล้ว<page>\nใช้ส่องหารอยประทับ ของเหลว อะไรทำนองนั้นได้<page>\nอะไรที่ดู... <i>ผิดที่ผิดทาง</i>\n"}
+{"id":"sharedassets0.assets:4088:dialogueText","source_sha256":"ffe2b73fb3db60176986d42fc5bb7474d80eb93a4b1b3876136bd7abc8e53a3e","translation":"นั่นแบล็กไลต์เหรอครับ?"}
+{"id":"sharedassets0.assets:10756:dialogueText","source_sha256":"fd29c67250f0f92a26fdf0a0291b9a23ff1ed04a572b9296f47bfca3ffd7d2ea","translation":"อ้อ จะเมมเบอร์ตัวเองให้ผมนี่เอง"}
+{"id":"sharedassets0.assets:3237:dialogueText","source_sha256":"5d8a995a6fa7cf7c577cc9d49ca9e00d4aee4d0bcd5e2ad5caff27e2a8097276","translation":"ทำไมครับ?"}
+{"id":"sharedassets0.assets:5823:dialogueText","source_sha256":"a20cc0a3637eb7963974fc02fe38b3cbaf6c2cc399964f77d7dad803ee779b09","translation":"เพราะฉันบอกให้ส่งไง <page>\nหรืออยากให้ฉันจับข้อหาขัดขวางการปฏิบัติหน้าที่?"}
+{"id":"sharedassets0.assets:5652:dialogueText","source_sha256":"156087f3163e32694520b0c66ed71fda1153daaef55e674b01d45aba46d2785d","translation":"ให้ตายสิ <i>พอเลย</i>"}
+{"id":"sharedassets0.assets:2477:dialogueText","source_sha256":"7bbf9059cb7222c2031c95c1237d53df6dd15773ff624e21d00b43a2613565fc","translation":"โธ่ ก็ได้ ๆ"}
+{"id":"sharedassets0.assets:1829:dialogueText","source_sha256":"ca6c836e2a39642e5fb50544e118189a8b0be85a481f45f67cbe55a4b677786a","translation":"ของเหลวเหรอครับ?"}
+{"id":"sharedassets0.assets:10745:dialogueText","source_sha256":"d0edff84ab244a4d6de965a30672d6f6633103eb3c270b7d4193bd91ceb5d633","translation":"ฉันจะเอาด้ามปืนฟาดคุณ<i>จริง ๆ</i>นะ"}
+{"id":"sharedassets0.assets:10407:dialogueText","source_sha256":"39aace26478b925acfe32a42cfe0089aa01c22754e98612b2df40a46b1c34177","translation":"มันต้องมีหลักฐานอะไรสักอย่างอยู่ในสำนักงานสิ ว่ามีคนเข้าไปตรงที่ไม่ควรเข้า หรือไปยุ่งกับของที่ไม่ควรแตะ<page>\nลองสำรวจดูหลังเลิกงาน แล้วเจออะไรก็มาบอกฉัน"}
+{"id":"sharedassets0.assets:4542:dialogueText","source_sha256":"ad4ff18237de2737a3880356f160908cf5d52760183f9b905804bce707f70307","translation":"โอเค เข้าใจแล้วครับ<page>\nคุณจะให้ผมใช้เจ้านี่ส่องหาเบาะแสใช่ไหม?<page>\nแล้วผมต้องเริ่มจากตรงไหน?"}
+{"id":"sharedassets0.assets:10184:dialogueText","source_sha256":"72e7f07c52b4cc35cf9fa5e5dea6d32cd8a13b3f36cd1e02f87d33aa27e6cb2a","translation":"โอเค เดี๋ยวผมไปดู เจออะไรแล้วจะมาบอกครับ"}

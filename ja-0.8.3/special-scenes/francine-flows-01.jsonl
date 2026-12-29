@@ -1,0 +1,50 @@
+{"id": "sharedassets0.assets:8040:dialogueText", "source_sha256": "b92d7512385bc4f6d3e835f816a2240f4ae80328b439fd34d92671a4cc82d4e9", "translation": "<ov=none>クリップボードに何か書き込んでいる女性が目に留まる。近づくと、彼女はこちらに気づいた。 "}
+{"id": "sharedassets0.assets:1074:dialogueText", "source_sha256": "c957f9c306d7ccfbaf21d930415cbeac26c1cf972798e610e4a73b7105c51d1a", "translation": "<ov=none><emotion=talking>こんにちは！<page>\n本日はセラサイにどのようなご用でしょうか？"}
+{"id": "sharedassets0.assets:1074:choices[0].choiceText", "source_sha256": "3c8842f9d7c4e067d996dae962e59b8f335671fa2d97066d495352bfa75d8c74", "translation": "ブースについて"}
+{"id": "sharedassets0.assets:1074:choices[1].choiceText", "source_sha256": "3874aa1af0675681dfa85cbb0dff13846562965cb2a85d27df2141e1bf1aaab4", "translation": "フランシーヌについて"}
+{"id": "sharedassets0.assets:1074:choices[2].choiceText", "source_sha256": "b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f", "translation": "やっぱりいい"}
+{"id": "sharedassets0.assets:9497:dialogueText", "source_sha256": "09279bb9a4ed4b307e6d0d2e8b660f59f5273ff0e3250fe510ff6564bea3570a", "translation": "こんにちは。何を―― <autoadvance>"}
+{"id": "sharedassets0.assets:3601:dialogueText", "source_sha256": "d88688877563f0363f16b15623cdfe81758b09361f1088b48d411672fb564d0c", "translation": "<music=marchofthespoons><emotion=talking>こんにちは、お客様！<page>\nセラサイが誇る出生促進技術の、最新の進歩についてご存じですか？"}
+{"id": "sharedassets0.assets:9766:dialogueText", "source_sha256": "df5f34f0b646a08ffd93ad3334ed245e9842e0bc577562c2201082105f8331bc", "translation": "いきなり会社の宣伝を始めたので、一瞬、呆気に取られる。 "}
+{"id": "sharedassets0.assets:6412:dialogueText", "source_sha256": "0eb70d3e268b347707495b9e27191322b75568fd1caa2630c0b09e4300ba0b44", "translation": "え……い、いや、知りません。"}
+{"id": "sharedassets0.assets:5465:dialogueText", "source_sha256": "a1db1580c894c55f19c85e0f1002e013a16a1cc8eada5c1ab90ab0d6e6f7b995", "translation": "<emotion=talking>それはちょうどよかったです！<page>\n私はセラサイのフランシーヌと申します。地域社会に貢献しながら、ご自身のお悩みも解消できる、画期的なサービスをご案内しています。"}
+{"id": "sharedassets0.assets:4668:dialogueText", "source_sha256": "18dd4b638f390bdebc45b58b47435ce9dfa4d0f6cb0b7565ceeca82a4a24ea78", "translation": "広場にある小さな建物が見えますか？"}
+{"id": "sharedassets0.assets:2831:dialogueText", "source_sha256": "e79e4b011a14791257d673ac8eb80302c8b13ce1a3ab9d27696419a971524c18", "translation": "ええ。あれは、何かのお店ですか？"}
+{"id": "sharedassets0.assets:6473:dialogueText", "source_sha256": "17b25dde345078c25530e16b5063b841500f1124882a1788dd2c9186cf226b20", "translation": "いいえ、お客様！　あれはセラサイが特許を取得した発情緩和ブースです。プライバシーも守られますよ！<page>\nセラサイは発情に対処する難しさを理解し、公共サービスとしてブースを提供しています。<page>\nご利用の意思のあるお二人が両側から入室し、お互いにストレスを解消していただけます。<page>\nご興味がおありでしたら、利用登録を承ります。利用条件をお読みになって同意し、免責同意書に署名していただくだけです。"}
+{"id": "sharedassets0.assets:9662:dialogueText", "source_sha256": "9088d4bdb8a2a50a413ae3c813a29dd52eb99d1663c11c62bc3df3d93f4849a8", "translation": "待って……それってセックスするためのものですか？"}
+{"id": "sharedassets0.assets:8827:dialogueText", "source_sha256": "583d23dac81302b5dc3f8bd16cb34a9eb246343d3dc6ffe19d50ddb15405f2b0", "translation": "<emotion=angry>彼女は顔をしかめて目をそらす。明らかに苛立っている。"}
+{"id": "sharedassets0.assets:2167:dialogueText", "source_sha256": "70a64e7dc0f7c39597d5470bc10b74bf56528ee8479c5e2a12c498b773ba0be0", "translation": "お客様、このブースはストレスと発情を緩和するためのものです。<page>\nそのような下品な言い方をされたいのであれば、ええ、確かに……<i>そういうこと</i>のためですね。<page>\n<emotion=talking>と、とにかく、私ども、ええと……<i>セラサイ</i>は利用登録を歓迎しております。もちろん完全無料です。<page>\n今後もご利用いただくには、利用規則と法律を守っていただく必要があります。<page>\nご登録なさいますか？"}
+{"id": "sharedassets0.assets:1241:dialogueText", "source_sha256": "a7455e704254bc467b8789260d8e2f14d8e866fcbd73d66f31fb5bfaf745a838", "translation": "完全無料？<page>\nうーん、じゃあお願いしようかな。"}
+{"id": "sharedassets0.assets:10928:dialogueText", "source_sha256": "028d254c0f00d27ff5df613eb76189406eda6d97c3d4b5f210bd24ea7837dc0e", "translation": "<music=none,10>ありがとうございます！<page>\nこちらが利用条件です。免責同意書と登録用紙に署名する前にお読みください。"}
+{"id": "sharedassets0.assets:10928:choices[0].choiceText", "source_sha256": "d40cf3279129460060934cdf6800ba06e22407a9679fcf333983666865c5ca25", "translation": "利用条件を読む"}
+{"id": "sharedassets0.assets:10928:choices[1].choiceText", "source_sha256": "bde54c3e0c47195cebd11eebbb0a24e8ce7820554afd6d240a4af7adcb91cc2a", "translation": "読まずに署名する"}
+{"id": "sharedassets0.assets:8173:dialogueText", "source_sha256": "ad2e85ab29ed1daf178a4806ad198f7f302a67f40622e360af63f6d99af6934f", "translation": "文章にざっと目を滑らせる。<page>\n「どうのこうの、法律は守ること、うんぬんかんぬん、年齢制限あり」。<page>\n「以下略、あとくされなし」。<page>\nそこだけ少し引っかかったが、詳しく読む気にはならない。<page>\n名前を署名して、クリップボードをフランシーヌに返す。 "}
+{"id": "sharedassets0.assets:6798:dialogueText", "source_sha256": "00a92dbc1e40b8d8d4cd6a92f0ad25bd08f1ca83dab05eeaaab86784da4ddf14", "translation": "おおむねありきたりな規則だが、「出す側」が保護されているのは意外だった。<page>\n無料だし、登録することにしてクリップボードをフランシーヌに返した。"}
+{"id": "sharedassets0.assets:3673:dialogueText", "source_sha256": "eb81673837adc42b8602752a3ad32f0f2739e56a3719b9bc8d928a562a80a4b4", "translation": "はい、全部書きました。"}
+{"id": "sharedassets0.assets:5000:dialogueText", "source_sha256": "1b41d1b7c2bcbd8c91f0f199ee90b506209bba529aba8374360c0d1102c90f37", "translation": "ん……立派に出してくれそう。"}
+{"id": "sharedassets0.assets:9721:dialogueText", "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e", "translation": "え？"}
+{"id": "sharedassets0.assets:1639:dialogueText", "source_sha256": "a683c65e7a22e26c6dcb81909ac5beaa02374cab730ddcdd47752e6b41e58a7d", "translation": "あ、失礼しました。記入内容を確認しているだけです。<page>\nええと……はい、どうぞ。"}
+{"id": "sharedassets0.assets:1484:dialogueText", "source_sha256": "6562ea1646b7ea17e53a36e78fff05bc08a9d9ab3a7126b46e70a6f29cc9878f", "translation": "ID番号とバーコードのついたカードを手渡される。"}
+{"id": "sharedassets0.assets:6884:dialogueText", "source_sha256": "82f1b7a0792b6b937bab8d90117a01189346fab5415453306089cf5e78401c56", "translation": "こちらが仮の利用カードです。<page>\nID番号は登録済みですので、いつでもブースをご利用いただけます。バーコードをかざすだけです。"}
+{"id": "sharedassets0.assets:6254:dialogueText", "source_sha256": "55c679ec5fcc5a936a324a13ffb914dfdacdb693be3eed8069b7022050f3cf4e", "translation": "よかった。ありがとう、ええと……フランシーヌさん、ですよね？"}
+{"id": "sharedassets0.assets:1624:dialogueText", "source_sha256": "5b9e9587d5ee93927bc056a330aba7bff1525751aa0da0646d5e9348c89f6b3e", "translation": "<emotion=shocked,Francine>なぜか、彼女は一瞬体をこわばらせた。"}
+{"id": "sharedassets0.assets:9095:dialogueText", "source_sha256": "66fb53e8d66437273b09cabc79d7071d4c330c7a8e8606c38d65c6500f51266e", "translation": "<emotion=shy>は、はい。フランシーヌです。<page>\nどういたしまして、お客様。"}
+{"id": "sharedassets0.assets:6978:dialogueText", "source_sha256": "079c017e170b06794f5d0d34837145df8430227b01fea9b5219115d4743ea5ec", "translation": "<hide=francine>彼女はうなずくと、ほかの利用希望者を探しにそっと離れていった。 "}
+{"id": "sharedassets0.assets:3934:dialogueText", "source_sha256": "d493fc0b64d5b274189b4d21783b3e49d4be10e828283e303f07e7e5317c5423", "translation": "こんにちは。ブースのことが気になって……"}
+{"id": "sharedassets0.assets:1147:dialogueText", "source_sha256": "757dd75dca1ed1d40043e47bed4e9c59233524c94de2c678bfda5df17ad34121", "translation": "やあ、フランシーヌ。元気？"}
+{"id": "sharedassets0.assets:5109:dialogueText", "source_sha256": "c7934cef73af7f228f5b1c16172114a0cf30e9b3ebc6b492fea53fc11e51cc55", "translation": "ああ、用はないよ。その辺をぶらついてるだけ。"}
+{"id": "sharedassets0.assets:10529:dialogueText", "source_sha256": "8acd3d21a9bd854b1b6a2023b6796991ec0c31d9a77c0ce3089ebe156659f843", "translation": "<emotion=shocked,francine>自分に話を振られると思っていなかったらしく、彼女の体がこわばる。 "}
+{"id": "sharedassets0.assets:1330:dialogueText", "source_sha256": "fd9bbcb99a6a83c58df8eb63dfa1d9c522b1db9918034feb920a21d700d16a9c", "translation": "<ov=shy>あ、えっと、元気……元気です。<page>\nあの……今日はブースをご利用の予定ですか？"}
+{"id": "sharedassets0.assets:1330:choices[0].choiceText", "source_sha256": "23db860e293a4d6611a979ea24b4c4946b48628749ea5daff37f57d5924775a6", "translation": "使う（下品に）"}
+{"id": "sharedassets0.assets:1330:choices[1].choiceText", "source_sha256": "908af9f65e435ff45f31320f2f56faccf3522e44f633764bf500f3f6f44be192", "translation": "使う（丁寧に）"}
+{"id": "sharedassets0.assets:1330:choices[2].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "使わない"}
+{"id": "sharedassets0.assets:9200:dialogueText", "source_sha256": "b07f620e6ec7fb6e1ef13bad5fdea3dddbb85485ac8bb980747d7764066f737a", "translation": "もちろん。どっさり出しに行くよ。何をとは言わないけどな。"}
+{"id": "sharedassets0.assets:5562:dialogueText", "source_sha256": "3781e80d8ebfd0c6da02a8ddbfaeec935298f5d3d4a34398e71dbf10e681efc5", "translation": "はい。今日は特にストレスが溜まったので、お困りの方がいれば、力になれたらと思いまして。"}
+{"id": "sharedassets0.assets:1630:dialogueText", "source_sha256": "fd3bf4961a637dd1ba0cfb4866228ceb4c47d6a820e23fd36bda65141bf148ad", "translation": "ああ、いや。<page>\n今日は使わない。"}
+{"id": "sharedassets0.assets:2722:dialogueText", "source_sha256": "82e4887bb188bd0f157572ce5d4c61d81ec46b2e3557c81e862a43868d96808e", "translation": "<ov=none><emotion=angry>うっ……<page>\n勝手にして、<i>下品なやつ</i>……"}
+{"id": "sharedassets0.assets:8327:dialogueText", "source_sha256": "ca5fe5bc3f89f6047e20c4a0f9efcfc0766a34b1a3e2fc8df9e0bace423ca342", "translation": "なんて？ "}
+{"id": "sharedassets0.assets:4623:dialogueText", "source_sha256": "1f1cfd3a14f20a452d6471b78886b71d3afef7f458e92a4753bdeab1dc4d7124", "translation": "<emotion=shocked,francine>聞き返されて初めて、悪口が声に出ていたことに気づいたらしい。"}
+{"id": "sharedassets0.assets:5673:dialogueText", "source_sha256": "2e9753b43ae735b1005c21a04148da7279428c85cf3bf253bdfd3247ec61a04e", "translation": "えっと、セ、セラサイのブースをどうぞお楽しみください。よ、よい一日を！"}
+{"id": "sharedassets0.assets:8027:dialogueText", "source_sha256": "0042f2d242f77cb37cbc6f30c43ea85cd2fdd15c5fa65ff54abfd0ab72961053", "translation": "<ov=none><emotion=talking>なるほど。セラサイがお役に立てて何よりです。<page>\n<i>許可さえ出れば、あたしだって使ってみたいのに。</i>"}
+{"id": "sharedassets0.assets:6690:dialogueText", "source_sha256": "b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228", "translation": "ん？"}
+{"id": "sharedassets0.assets:6974:dialogueText", "source_sha256": "3499db5ff7508a008fa6cac6baf94e8dbb106f43ab5b5d1d153dbabdc9d4e6d3", "translation": "<emotion=shocked,francine>つい空想を口に出してしまったことに、彼女は気づいていなかった。"}

@@ -1,0 +1,32 @@
+{"id":"sharedassets0.assets:1591:dialogueText","source_sha256":"2c5b75d070dea383b1397778b265af70fdfcdfb178a77c30ad663f098d1e3866","translation":"هاه، حسنًا."}
+{"id":"sharedassets0.assets:1713:dialogueText","source_sha256":"70b95fbd7916ff252a575b8031d13c018f4c3a7250295ed1212f4433d0b7be00","translation":"تراها تغفو وأنت على وشك المغادرة، فتقبّل جبينها ثم تخرج."}
+{"id":"sharedassets0.assets:1748:dialogueText","source_sha256":"e997e6380edc055bb1ead1e9539ae439c8916d0f0b54ec8ae357cb6f283bbfdf","translation":"تتحرّك ببطء وتستوعب طول قضيبك مرارًا، وتفركك بوركيها كلّما أوغلت فيها، وتئنّ من الحماس."}
+{"id":"sharedassets0.assets:1764:dialogueText","source_sha256":"3a45a0aa09b3936c54b758a28ae64f0f25efeebf50004e2ca3bedea5f3f161bf","translation":"ها قد جئت... سيدي المحقّق.<page>\nهل جهّزت لي أداتك؟"}
+{"id":"sharedassets0.assets:2127:dialogueText","source_sha256":"e927c347f6c443307bae1f7dc7c51a1a72689dfe6b13f0683bf4c0b1a24bd62d","translation":"<show=carla>شكرًا لأنك مررت عليّ... استمتعت كثيرًا."}
+{"id":"sharedassets0.assets:2168:dialogueText","source_sha256":"153a53ca53f23bb64b3490dadce737a9b50e1493877e6a3831d319516c1c0dcd","translation":"آه، قبل أن تذهب، تفضّل..."}
+{"id":"sharedassets0.assets:2500:dialogueText","source_sha256":"08e0b315f1bf0bb4aa5a0479d58724e43e9c8e955b5b1c45c53ddb8a964756ed","translation":"مم... كان ذلك مذهلًا...<page>\nأفقد صوابي دائمًا حين تفعل..."}
+{"id":"sharedassets0.assets:2668:dialogueText","source_sha256":"c52898625450f514d4daa6b1b6afe298340323c8fcf229b8b0bd5395e34bb379","translation":"<advancetime>تتناوبان على الاستحمام، فما بقي لكما من طاقة للعب أو التزاحم في الحمّام.<page>\nبعدها تتكوّر إلى جوارها في السرير وتنامان نومًا هنيئًا."}
+{"id":"sharedassets0.assets:2793:dialogueText","source_sha256":"a587866c0d643f067e4f2bf08eda13beda66a6363612df1b4da066d4b3d836d4","translation":"هاها، كفّ عن ذلك!<page>\nستجعلني أبتلّ من جديد...<page>\nلا أمانع لكن... أفّ، أنا <i>منهكة.</i>"}
+{"id":"sharedassets0.assets:2832:dialogueText","source_sha256":"d575c5b60db2a4cf50b6f3f4ae7bf47d96d6f6b061ed745763adaf4af170e7e1","translation":"<call=NextDaySkipEvents>في صباح اليوم التالي تستيقظ وتستعدّ للمغادرة."}
+{"id":"sharedassets0.assets:3907:dialogueText","source_sha256":"1179321ca45b219927a150cbc6b03c90075cfd9d59481384b5ad9d78059db862","translation":"حسنًا، لكن لنستحمّ أوّلًا."}
+{"id":"sharedassets0.assets:4921:dialogueText","source_sha256":"98994d24ef0ddd7c8cc1ab848846ea3e850f7317906896769cfb425cf0bfc0a4","translation":"أجل، بالتأكيد."}
+{"id":"sharedassets0.assets:5310:dialogueText","source_sha256":"e4e75b4532da0a27f2db510622d07eb8b1cafe59ecd564f6ce56ad7b57123fa4","translation":"همم، ما رأيك أن تبيت هنا؟<page>\nأعرف أن أبي موجود الآن، لكن... يسرّني أن تبقى."}
+{"id":"sharedassets0.assets:5310:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:5310:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:5467:dialogueText","source_sha256":"1d6166942e01980f192a63de0c3d83c78cd0b998c9188600b3cf3fc435b5d86d","translation":"آآه... أجل، بالطبع."}
+{"id":"sharedassets0.assets:5807:dialogueText","source_sha256":"16cc9d2189e4c8ee6b2a326cbb1cdbb516cbbce118c48b5f71b3cfb3ce85f382","translation":"أودّ ذلك، لكن عليّ أن أذهب."}
+{"id":"sharedassets0.assets:6406:dialogueText","source_sha256":"ccf7569e6a0cbc167bc9ad5282e17e267c3144bbeb4ead4d8ae4228bd50304b8","translation":"تضع مفتاحًا في يدك."}
+{"id":"sharedassets0.assets:6674:dialogueText","source_sha256":"43f3301ba4e34416f37d167cbcceb1b948bfc57fb33652254fa65e7862551421","translation":"همم... حسنًا، تفضّل بالاغتسال، أحتاج إلى أن <i>أغطّ</i>. <i>في النوم</i>."}
+{"id":"sharedassets0.assets:7294:dialogueText","source_sha256":"da78a040015e659f122d41c10fee7312209bda4195ae718db472f14f9dda5901","translation":"أجل، وأنا كذلك."}
+{"id":"sharedassets0.assets:7419:dialogueText","source_sha256":"8f7ac69ab933ecc4b91fd2dac875bcca4ac92aa5548699edde5a42b4eb1fa3f3","translation":"تفعل ما تقوله، فتصبح مؤخّرتها قبالة وجهك مجددًا وهي تستعدّ لامتطائك."}
+{"id":"sharedassets0.assets:7548:dialogueText","source_sha256":"66fc0010c1dcb44b658350628ebba60c87cebc3fffea387d7065187a6c720c36","translation":"<i>أوووه</i>... هذا هو..."}
+{"id":"sharedassets0.assets:7629:dialogueText","source_sha256":"a613b2a7db2dc396e2b1d0b3b6463a44697d89e6dbc060c5e6916603e3b2cb0a","translation":"شكرًا على استضافتي."}
+{"id":"sharedassets0.assets:7926:dialogueText","source_sha256":"71926dc5b2b64e7c78e2da675ae47de342bbe90374d2098298692136db7c19b9","translation":"آه، شكرًا!"}
+{"id":"sharedassets0.assets:8107:dialogueText","source_sha256":"857a2b294d195f30ca6baa184190583f2593758c3aba51b6788e982aa6bee731","translation":"إن أردت أن تمرّ عليّ يومًا."}
+{"id":"sharedassets0.assets:8359:dialogueText","source_sha256":"153a53ca53f23bb64b3490dadce737a9b50e1493877e6a3831d319516c1c0dcd","translation":"آه، قبل أن تذهب، تفضّل..."}
+{"id":"sharedassets0.assets:8723:dialogueText","source_sha256":"857a2b294d195f30ca6baa184190583f2593758c3aba51b6788e982aa6bee731","translation":"إن أردت أن تمرّ عليّ يومًا."}
+{"id":"sharedassets0.assets:8872:dialogueText","source_sha256":"f80f25bd375eece215e8e2fefc30bc78fdad7f4d25166175345e68ee93f6768e","translation":"<hide=carla>تقبّلك قبلة سريعة ثم تعود إلى غرفتها."}
+{"id":"sharedassets0.assets:9211:dialogueText","source_sha256":"ccf7569e6a0cbc167bc9ad5282e17e267c3144bbeb4ead4d8ae4228bd50304b8","translation":"تضع مفتاحًا في يدك."}
+{"id":"sharedassets0.assets:9959:dialogueText","source_sha256":"29b59cd57b10b140ad6d02859bd20d2c05a1ccffcdcdba968cacbf945ff8b538","translation":"جيّد، استلقِ!"}
+{"id":"sharedassets0.assets:10807:dialogueText","source_sha256":"6225b7b6032456c57e0c9497991d1244cc2f49fa475bdbb052584e93d0d285c6","translation":"تستحمّ وتعود إلى ارتداء ملابسك المعتادة."}
+{"id":"sharedassets0.assets:10865:dialogueText","source_sha256":"71926dc5b2b64e7c78e2da675ae47de342bbe90374d2098298692136db7c19b9","translation":"آه، شكرًا!"}

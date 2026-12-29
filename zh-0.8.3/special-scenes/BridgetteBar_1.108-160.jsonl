@@ -1,0 +1,32 @@
+{"id":"sharedassets0.assets:5195:dialogueText","source_sha256":"013a30ae4d3ddd860b2195f76c03636524dfd1f280a5178a42b0d7d93a55186b","translation":"布里奇特正要开口，脸上却忽然浮现出一阵难过。"}
+{"id":"sharedassets0.assets:7593:dialogueText","source_sha256":"706110a9c7a16b935ab22d934cf02378599713cd3e4def718517dcaf9d235c4d","translation":"哎，别这样，你又不可能事先知道。<page>\n说到底，我们连这到底跟血清有没有关系都还不知道。"}
+{"id":"sharedassets0.assets:7583:dialogueText","source_sha256":"61a392016e07ca709942969f03c9071a8ed5560f8cd2cee5026374ff280b428a","translation":"也许吧……可你又没法事先料到，对吧？"}
+{"id":"sharedassets0.assets:10249:dialogueText","source_sha256":"369202978bcc3161a00c7173bfffd6ca3f55d84a2fe36dab4d30124f9df92458","translation":"你说得对，我们是不知道。"}
+{"id":"sharedassets0.assets:3720:dialogueText","source_sha256":"644e298d89f966a7dfe74254b405f2a711c668fbd45fcfdaf0939bca56f25a11","translation":"没错。"}
+{"id":"sharedassets0.assets:8356:choices[0].choiceText","source_sha256":"649e926730a7d42e6eabe67af8ab481c2d6b53485d30c4a023b26a8f103beb52","translation":"表示反对"}
+{"id":"sharedassets0.assets:8356:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"同意检查"}
+{"id":"sharedassets0.assets:8356:dialogueText","source_sha256":"ff5423bda51f7527b82e68d02b9e51aae849938ac21d6fae61cf2d1bf2a84b61","translation":"……所以你要回 TGI 继续工作，得先去医院再做一次全面检查。<page>\n我想弄清到底为什么会这样，还有什么需要留意的。"}
+{"id":"sharedassets0.assets:5033:dialogueText","source_sha256":"0927ee5c9c402c2cd6679562365406b7498a179bb33fa2967dbba9f61654a621","translation":"我想你说得对。搞不好还有什么更严重的反应，我还不知道呢。"}
+{"id":"sharedassets0.assets:8903:dialogueText","source_sha256":"20a77e6f78ea0a8a42283c1aed9a421270c7a3ac16e87f7a2618c63968d8fc14","translation":"嘿，别这样，我又不会上班时喝酒。<page>\n你看，我一点事都没有。就是以后不能喝酒罢了。"}
+{"id":"sharedassets0.assets:3041:dialogueText","source_sha256":"44a8338098da1a91415c3c60dc67f6fc4f08ad7279a09c7d5edce0c563701d12","translation":"问题不只在这儿。我们根本不知道还会有什么反应。<page>\n要是你喝一罐能量饮料，心脏就停跳了呢？？<page>\n没必要冒这个险。"}
+{"id":"sharedassets0.assets:5623:dialogueText","source_sha256":"c29724c63e51067d97d7327d22136f632e90eb37ab89474c28b5ba129d974364","translation":"啊……我想你说得对。"}
+{"id":"sharedassets0.assets:2453:dialogueText","source_sha256":"670e9fe595b5a9b9f88299c6f9eb8181bc55914b4d062b8b1db29a13b7c8e1b7","translation":"那就好。<page>\n拿到结果以后，回办公室来告诉我。"}
+{"id":"sharedassets0.assets:2166:dialogueText","source_sha256":"03cadf5bcacb465ce3feb94abee10a8abff305e7a1eb5b275a7ede770696f5d4","translation":"好，好。<page>\n我会来跟你说的。"}
+{"id":"sharedassets0.assets:9370:dialogueText","source_sha256":"f2448625f4d7d9f589dd0ab9469e140d5d69e935a948b9ee843438b37e292816","translation":"谢谢。<page>\n我先走了，你尽量再休息一会儿，以防万一。"}
+{"id":"sharedassets0.assets:8852:dialogueText","source_sha256":"067c1e9bcb59edf82e89bfa77c5fdc4a17c7493fc83214ece55fd5705122d8e0","translation":"<hide=bridgette><position=center,dana>布里奇特离开了你的房间。你听见她简短地跟达娜道了别，随后门开了又关上。<page>\n安静了片刻，你的卧室门响起了敲门声。<page>\n你还没来得及想是谁要进来，对方就自己推门进来了。<page>\n<show=dana>达娜走进来，目不转睛地盯着你。"}
+{"id":"sharedassets0.assets:10677:dialogueText","source_sha256":"268c8f0aa70d45ce4590b17e51067c88cf708661be8308314042210ae855dc3e","translation":"她伤着你了吗？"}
+{"id":"sharedassets0.assets:2261:dialogueText","source_sha256":"e0e0cb5684c4236d41a0b4cd273859c076e2354258c25e03c682bef9cc066c2a","translation":"……<i>啊？</i>"}
+{"id":"sharedassets0.assets:6256:dialogueText","source_sha256":"f1f1090ee3250077ae177e6cef63bcdc3090948082b799e6d3e12ba26bcfaf36","translation":"她昨晚把你带回来，却没说清楚是怎么回事。<page>\n你们俩之间到底发生了什么？<page>\n她有没有强迫你？<page>\n你可以跟我说。"}
+{"id":"sharedassets0.assets:6977:choices[0].choiceText","source_sha256":"599dd63b59b3e9a05bbbc3cf362e697bba8dba514129fb26e01e0ba620e2b83f","translation":"吃醋了？"}
+{"id":"sharedassets0.assets:6977:choices[1].choiceText","source_sha256":"f150bff831456b2d1fec9311699b1b0e7bd7cb2b0e28ac4fa94e722075cdebe8","translation":"没有，我没事"}
+{"id":"sharedassets0.assets:6977:dialogueText","source_sha256":"f2cc793fe6765f3042adfdc9dda9e4c7571e8adea302078b07a31831dc9101b6","translation":"她有些反常地坐立不安，简直像是在……"}
+{"id":"sharedassets0.assets:1130:dialogueText","source_sha256":"29c8005918b322f5c8df7921fcad5f8d248206925a1199c83a4f0ae065020029","translation":"什么？<i>没有</i>，我没事。她没对我做什么。"}
+{"id":"sharedassets0.assets:8452:dialogueText","source_sha256":"68020fa38ce57175e217728d05fe05439399981906998f5a8d5651ca6bbe8ddf","translation":"你……你是不是<i>吃醋了？</i>"}
+{"id":"sharedassets0.assets:9077:dialogueText","source_sha256":"c3a944584a01267fc3532f738fbb1b4ae03a3ce41823f7d03739fc6cda231bc4","translation":"那就好。要是有人想侵犯你，告诉我就行，我来收拾他们。"}
+{"id":"sharedassets0.assets:7962:dialogueText","source_sha256":"783dce64c127fab33eec05db6fb448fe6ad331cbfe9d7f77369741ddaaa538f3","translation":"我还以为自己是嫌疑人呢。"}
+{"id":"sharedassets0.assets:4356:dialogueText","source_sha256":"88209166929d2c6319b1b9941a9df4458be58652bd799067a04084198e0c79b2","translation":"看你平时进进出出的样子，我已经打消这个念头了。<page>\n你笨手笨脚的，哪有本事偷东西或者搞什么阴谋。 "}
+{"id":"sharedassets0.assets:5178:dialogueText","source_sha256":"f6fbc30d801ee0099d6451c6b2aef7af0444a74e1b91c75976c988d8f4ec9a44","translation":"哇，那可真谢谢你了。"}
+{"id":"sharedassets0.assets:2150:dialogueText","source_sha256":"08e5f2d62e1993bb293d5040d34775f423de9ec926fdf7aaa351d4ce04c4f09e","translation":"不客气。<page>\n我现在回岗位。记住，要是看到什么可疑的人或事，就来告诉我。"}
+{"id":"sharedassets0.assets:8514:dialogueText","source_sha256":"b089072500c439a201731ff7226ef4e4ec96eb53615f2d167f64cc80b556350e","translation":"当、当然没有。<page>\n我得确保你的安全，这是我的工作。<page>\n所以，她有没有强迫你？<page>\n你想不想提告？"}
+{"id":"sharedassets0.assets:6817:dialogueText","source_sha256":"47ec8da5219ce5055dec98cf14c38a3afc3eaf1e24ada148a2b2ce2517ea6a84","translation":"<hide=dana>她没再打扰你，关门出去了。你又有些困，决定再多睡一会儿。<page>\n<settime=12>等你醒来，已经是中午了。<page>\n不过多睡了这么一会儿，你现在精神抖擞，浑身是劲儿。"}
+{"id":"sharedassets0.assets:2103:dialogueText","source_sha256":"25cb34e538f50f1b33dcf8a18c502d2c25c1980e4b4db3aba04f5a864fffd6f1","translation":"好了，该起来做事了。"}

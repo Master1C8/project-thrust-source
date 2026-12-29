@@ -1,0 +1,19 @@
+{"id": "sharedassets0.assets:10406:dialogueText", "source_sha256": "cd0a9fcac1b2d212642662b826842fc8a9de475a0a452f60e8643f22ba2d2f47", "translation": "Е-е... гей, привіт."}
+{"id": "sharedassets0.assets:4357:dialogueText", "source_sha256": "a9c151a8253cb6c9865195f499aaf8ae4d19a94103c2b7d58e2d086212175d17", "translation": "Байкерка ледь ворушиться. Лише трохи розплющує одне око, щоб глянути у твій бік, а тоді знову розслабляється."}
+{"id": "sharedassets0.assets:10444:dialogueText", "source_sha256": "efa4a6e2125a812cf8b5a76a3440e5ed8187a4b647e8576d48db1a80deec33aa", "translation": "Замовкни. Я поспати намагаюся!"}
+{"id": "sharedassets0.assets:10444:choices[0].choiceText", "source_sha256": "31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8", "translation": "Продовжити розмову"}
+{"id": "sharedassets0.assets:10444:choices[1].choiceText", "source_sha256": "86df8f93eec75472bc9c8f2bda139c0c0e78eebb1443dc1e38cb971053235b5b", "translation": "Насварити її"}
+{"id": "sharedassets0.assets:10444:choices[2].choiceText", "source_sha256": "a50992bc4cd26798930049c580ac68e609e7973881386d4188fdb548d092e7d4", "translation": "Дати їй спокій"}
+{"id": "sharedassets0.assets:6880:dialogueText", "source_sha256": "3ff09cc10e4f6a4a3bc6170880ff703abf0f3b5913b32f4cf66b9c501ac1b2bd", "translation": "Я (you). А як тебе звати?"}
+{"id": "sharedassets0.assets:3909:dialogueText", "source_sha256": "27dc2b520810cf0f5aa40d6927d221d793c42670a01c52120a248c1df8fa07af", "translation": "Та бляха ж...<page>\nЩо? Чого тобі? Чого ти до мене лізеш?"}
+{"id": "sharedassets0.assets:8593:dialogueText", "source_sha256": "f8996c9a74d7a2bcae37a1096e79e1c8e3e9d9d853eeee4c2b68569ab922327c", "translation": "Просто хочу з кимось побалакати.<page>\nЗгаяти час, познайомитися.<page>\nМоже, навіть заприятелювати?"}
+{"id": "sharedassets0.assets:6245:dialogueText", "source_sha256": "83198be5a327de67c68e1e39765ca4929079b097a7fa43fa6f1e500f32e45a4f", "translation": "Схоже, вона трохи над цим замислюється."}
+{"id": "sharedassets0.assets:9913:dialogueText", "source_sha256": "ab5a00f35e625b09dc82125c2ff5657fb397299cdc6db2c23f3979dde6e99a86", "translation": "Жара."}
+{"id": "sharedassets0.assets:2865:dialogueText", "source_sha256": "b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748", "translation": "Га?"}
+{"id": "sharedassets0.assets:3298:dialogueText", "source_sha256": "a2b37dca9dfe4e44463a5b69ad8917c10d6e05ec50d2dabc6c70f7da9565cbb0", "translation": "Мене так звати, бовдуре."}
+{"id": "sharedassets0.assets:3551:dialogueText", "source_sha256": "e74c3532c256a849d83bdb6729b3d92f9dc4995bb1e6f44c15e3fc13ffb406dd", "translation": "А, ну...<page>\nПриємно познайомитися."}
+{"id": "sharedassets0.assets:3213:dialogueText", "source_sha256": "9cbb3ef55b7125bf2d1720f35d08c1e2a45e9f1ca0e87bb4cd21792cbca48e56", "translation": "Байдуже."}
+{"id": "sharedassets0.assets:1653:dialogueText", "source_sha256": "9ff3dc6bb9dd7682392de2ac9ee96e8a4a2b6ca47cc2da4f3406ef0a830a2e9e", "translation": "То, е-е, за що ти тут?"}
+{"id": "sharedassets0.assets:7525:dialogueText", "source_sha256": "1b215034b4a7ea498e266794b765095d943c7c49645e92d355d6da8f41ec8726", "translation": "За перевищення швидкості."}
+{"id": "sharedassets0.assets:7525:choices[0].choiceText", "source_sha256": "e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a", "translation": "Не повірити"}
+{"id": "sharedassets0.assets:7525:choices[1].choiceText", "source_sha256": "1c331772e395a1c2835059eb1c1affbb9d30894e04ca138c91ed6dc63e01bbdb", "translation": "Захопитися"}

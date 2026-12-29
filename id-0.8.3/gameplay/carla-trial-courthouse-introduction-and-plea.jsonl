@@ -1,0 +1,15 @@
+{"id":"sharedassets0.assets:6522:dialogueText","source_sha256":"19ed7fe653bb9d34cfdcce3fc33d7a50f249d2e9396e257388a8b497ead02091","translation":"<position=right><show=yates><position=left,carla><outfit=proper,carla><show=carla>Wah, wah, ini dia yang ditunggu-tunggu!<page>\nApa kabar, sayang?"}
+{"id":"sharedassets0.assets:3930:dialogueText","source_sha256":"198b32b07ec6bc63c8ed8a42afc28d70f1985d99aa943c563b3e222049920a3a","translation":"Baik, terima kasih.<page>\nAh, Victor, ini, eh..."}
+{"id":"sharedassets0.assets:3930:choices[0].choiceText","source_sha256":"acd8f66440162511efe9b24a2677bab20518f44d6f233b08e9387d9747601f18","translation":"Teman"}
+{"id":"sharedassets0.assets:3930:choices[1].choiceText","source_sha256":"88330e460cb91f5244ab10e06c5b197091e0a6567e0b87f8a201eb69ebcf9fc9","translation":"Pacar"}
+{"id":"sharedassets0.assets:1867:dialogueText","source_sha256":"594c7baba3724649161243b84ebc15b528df51895236369ffee457e97a89076e","translation":"Temannya. Saya (you). Senang berkenalan dengan Anda."}
+{"id":"sharedassets0.assets:6792:dialogueText","source_sha256":"f660400451966297898989c4a5ba9fc8d98667dc9ffd4efd31b72697e9be2b5b","translation":"Pacarnya. Saya (you). Senang berkenalan dengan Anda."}
+{"id":"sharedassets0.assets:8973:dialogueText","source_sha256":"29c37b61ba29f52424c2c060c4e00e9e980fb9de8216f7c29185edbcbcb45d17","translation":"Iya, boleh."}
+{"id":"sharedassets0.assets:2974:dialogueText","source_sha256":"b293e48d6bd0c69a65036be24fa910532f10c0e8433f551c250a1b06fc642b59","translation":"<ov=angry><i>Apa?</i>"}
+{"id":"sharedassets0.assets:2115:dialogueText","source_sha256":"309342072552fff87fe368c5598f9bade7a6649b33fab9a824dd3de9fb06bae0","translation":"Itu... Anda bercanda, kan?"}
+{"id":"sharedassets0.assets:5152:dialogueText","source_sha256":"20766ad404744a132a43404dda6db2bb27d3035a7cc506967b368b146b46c6e5","translation":"Tapi... <i>Ayah tidak melakukannya!</i><page>\nBagaimana dengan bukti yang kita bicarakan?"}
+{"id":"sharedassets0.assets:8886:dialogueText","source_sha256":"4892432fb2387f62aec3e87d5906e35e310fe05c9957f5075bda0b0288f50f37","translation":"<i>Ah</i>, buktinya bagus, tapi semua tergantung juri.<page>\nKita harus meyakinkan mereka, dan itu bisa sulit. Orang biasanya tidak bisa menerima kekerasan begitu saja, kan?"}
+{"id":"sharedassets0.assets:3432:dialogueText","source_sha256":"38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f","translation":"Tidak."}
+{"id":"sharedassets0.assets:5648:dialogueText","source_sha256":"b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748","translation":"Eh?"}
+{"id":"sharedassets0.assets:4064:dialogueText","source_sha256":"40d9d767e10630bc00bcf2856092876a60938f32d4fbacdd27755c5736c7bd77","translation":"<ov=none, carla>Mendengar itu, ekspresi Carla sedikit melunak."}
+{"id":"sharedassets0.assets:6252:dialogueText","source_sha256":"ed5613f47d6200b749d5a7b2117fd226fa81312f7dd3d1e5e9210eafa3bfa64b","translation":"Baik, ayo masuk."}

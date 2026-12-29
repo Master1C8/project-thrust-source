@@ -1,0 +1,15 @@
+{"id":"resources.assets:3290:dialogueText","source_sha256":"edd5483c54d12dd332a2e4d10a12d5ef2891165a38d86257443548f7a262c189","translation":"<show=summer>Kamu masuk ke restoran dan menghampiri pramusaji itu.<page>\nDi tanda pengenal di dadanya tertulis \"Summer\"."}
+{"id":"resources.assets:2601:dialogueText","source_sha256":"5084c5daee4ceb0471b13dd7e31d0ffbc0464354397644d68b610bcda0ab2580","translation":"Meja untuk satu orang, Mbak. "}
+{"id":"resources.assets:2541:dialogueText","source_sha256":"8ced86f28a4dd8d478915c0b77d3a7c1de23c7b42bb6c4970507bee5e7c852cc","translation":"Baik, silakan ikut saya."}
+{"id":"resources.assets:3163:dialogueText","source_sha256":"60e432816d7cf90d5fbe276d62eb57b337584771e6aabb0e443ffe1d3bea9ef4","translation":"Dia mengantarmu ke meja kecil untuk dua orang di bilik dan meletakkan daftar menu di hadapanmu. <page>\nDia berhenti sejenak saat hendak mengeluarkan daftar menu kedua."}
+{"id":"resources.assets:2523:dialogueText","source_sha256":"927f79fde15b9954da545b8069a951b33573094cc292ce6e749d8a3c7904c006","translation":"Ada orang lain yang akan menyusul? "}
+{"id":"resources.assets:2653:dialogueText","source_sha256":"7777dd9059f860b50ca168477375b2a7dd71ade1bb0ef530ec7bd2b6020f2b6f","translation":"Oh, eh, nggak. Saya sendiri hari ini, terima kasih."}
+{"id":"resources.assets:2470:dialogueText","source_sha256":"fd8b07b3f01328682428b6f4133767d26fdcd38d0372181a0259ce3c6d8d063f","translation":"Hmm. Baik, silakan lihat menunya dulu. Nanti saya kembali untuk mencatat pesanan."}
+{"id":"resources.assets:2560:dialogueText","source_sha256":"b7a859930939644422e96b7548fb9b08fc529b6396aac9b6d94d049bef1ff007","translation":"<hide=summer>Setelah beberapa saat, kamu memesan. Tak lama kemudian, makananmu datang.<page>\nHidangannya lezat. Kamu pasti akan mampir lagi... kalau tagihannya nggak terlalu mahal.<page>\n<show=summer>Di tengah makan, pramusajimu kembali. Tentu saja pas mulutmu lagi penuh."}
+{"id":"resources.assets:3239:dialogueText","source_sha256":"9b8b1d1575444c857896b8698c96156b392bbe71789062150fed9c82eee3f614","translation":"Bagaimana makanannya?"}
+{"id":"resources.assets:2515:dialogueText","source_sha256":"20a3a282b8683a3c30486c78cd1121f97d97b943b031f43a1f53b1f235fc9d81","translation":"Enak sekali! Terima kasih!"}
+{"id":"resources.assets:2484:dialogueText","source_sha256":"c5391f815e715ae141c0d6e85002bf92a3787ac6de2ba291ecabe67571372f6a","translation":"Dia menghela napas dan duduk di seberangmu. "}
+{"id":"resources.assets:3158:dialogueText","source_sha256":"75603010f711f6008778f466197a9752d94b1712a5ab263f471de68ff435939c","translation":"Keberatan kalau aku ikut duduk? "}
+{"id":"resources.assets:3158:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"resources.assets:3158:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}
+{"id":"resources.assets:3158:choices[2].choiceText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"Apa?"}

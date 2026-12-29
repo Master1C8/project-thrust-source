@@ -1,0 +1,61 @@
+{"id":"sharedassets0.assets:9469:dialogueText","source_sha256":"f2563734615555595b432538bae93a374ca81539b7f97d50c7133df408c0398c","translation":"때마침 물때가 맞아 바위 틈을 지나 해변 끝의 숨은 곶에 다다를 수 있다."}
+{"id":"sharedassets0.assets:7734:dialogueText","source_sha256":"bca8250e9df676682955dd9eaeb53d9b304cb2d8e3a72958a3265213f25c5caf","translation":"몇 분 동안 경치를 보며 쉬다 보니 물이 첨벙거리는 소리가 들린다."}
+{"id":"sharedassets0.assets:10736:dialogueText","source_sha256":"2c932bf74d2865da2962a8f193016dfa8a398f78d9730522a2151518d428ae06","translation":"여긴 너 혼자인 것 같다."}
+{"id":"sharedassets0.assets:1279:dialogueText","source_sha256":"3d574368ae1fd3e8426cd99bd4ceb3c39f5b083d72244e74ad334bc922aa3b77","translation":"늘씬한 <i>알몸의</i> 여성이 물 밖으로 미끄러져 나와 네 앞의 바위 위로 올라온다."}
+{"id":"sharedassets0.assets:7012:dialogueText","source_sha256":"5bc1c7c0816bf3b62378758ec69bd5c6efd1010d89872bd2728dc60b4fbdc0a5","translation":"밸러리가 물 밖으로 미끄러져 나와 네 앞의 바위 위로 올라온다."}
+{"id":"sharedassets0.assets:2819:choices[0].choiceText","source_sha256":"ea41abe045db190f060c2b69d66e8bd65483d296aa53e9991ba230574ccba3d3","translation":"의아해하기"}
+{"id":"sharedassets0.assets:2819:choices[1].choiceText","source_sha256":"5ddbb89a3343587241056ff5899ead47a7b452974307b2e23c5ec730d507700c","translation":"깜짝 놀라기"}
+{"id":"sharedassets0.assets:2819:choices[2].choiceText","source_sha256":"93018be273e653440fa8b52406d97722004db459c78561d2bdee488741393868","translation":"말 걸기"}
+{"id":"sharedassets0.assets:2819:dialogueText","source_sha256":"d451d2a79e0a1f87270b313ca7d9e589359cb3d2aa906594529dcbc0535fd0f3","translation":"안녕하세요!"}
+{"id":"sharedassets0.assets:10260:dialogueText","source_sha256":"aab17de353b813ac152a6e9bd9adee6738fc427a92f902c2d50c0bf8a9ca06b7","translation":"어… 안녕하세요?<page>\n왜 옷을 안 입고 계신지 물어봐도 돼요?"}
+{"id":"sharedassets0.assets:6955:dialogueText","source_sha256":"dcd69592ca3fc38252bf29b79695b41d95d9bb1d7e26b0e328f266bf8a887056","translation":"<i>뭐야, 씨발!?</i><page>\n대체 왜… 씨발, <b>누구</b>—<page>\n…네??"}
+{"id":"sharedassets0.assets:9053:dialogueText","source_sha256":"b529239429e338cc73e164050d1f937564a33c83f1039e79d5a693b3ecd2b4cf","translation":"<i>그쪽도</i> 안녕하세요."}
+{"id":"sharedassets0.assets:1989:dialogueText","source_sha256":"0911722a4c765ac8febf5ee7b42a60f9714c27ba0b43ba3c56b3815b1f1418c9","translation":"여성이 너를 위아래로 훑어보며 킥킥 웃더니 물갈퀴 달린 손을 내밀어 악수를 청한다.<page>\n무례하게 굴고 싶지 않아 손을 잡고 흔든다. 그러면서 가슴이 훤히 드러난 것을 눈치챈다."}
+{"id":"sharedassets0.assets:1322:dialogueText","source_sha256":"f76a703d4b26e79e4e04020a003873d1788136608ee03ec5d5bf9fcbfc525bed","translation":"음, 저 이 곶에 살아요. 그러니까 여긴… 그쪽이 불쑥 들어온 제 침실인 셈인데요…<page>\n…아니면 옷방이라도 되고요.<page>\n물고기 여자들을 많이 아는 건 아니죠?"}
+{"id":"sharedassets0.assets:5083:dialogueText","source_sha256":"bc34953f5cc6daf5273e20fda2aec615231fda1dc0bc2658f997ec692b67307e","translation":"음, 뭐, <i>한 명</i>은 알아요.<page>\n그래도 그 사람은 알몸으로 다니진 않는데요…<page>\n어, 아무튼 <i>안녕하세요</i>."}
+{"id":"sharedassets0.assets:4263:dialogueText","source_sha256":"2e167a1c0129f7ac7bb01bcfb5b2383716c298af8f332305437d0e659f0b9240","translation":"반가워요, 저는 밸러리예요."}
+{"id":"sharedassets0.assets:1558:dialogueText","source_sha256":"3794366690f2a4454c9df9fe01e6124f52bd9ab24f35b11f5ee64f9bff70bdea","translation":"(you)예요. 어, 저도 반가워요!"}
+{"id":"sharedassets0.assets:9855:choices[0].choiceText","source_sha256":"39c32394761c042bafddebed718e62ebeaa15c090f7ab5ec3f30038a04f8fc5f","translation":"둘러보러 왔다고 하기"}
+{"id":"sharedassets0.assets:9855:choices[1].choiceText","source_sha256":"8e05e1aafe93c9138a616f797eb7ea0fe38dff56dcfc76ad8470a8d86614d6a5","translation":"재미를 찾아 왔다고 하기"}
+{"id":"sharedassets0.assets:9855:dialogueText","source_sha256":"abdc344b453a249410f4eb87c48f8ab6e3f091881b99d4a271c749735189f100","translation":"그래서 무슨 일로 제 곶에 오셨어요?"}
+{"id":"sharedassets0.assets:1294:dialogueText","source_sha256":"44707e8f8cd0b90d8a7378674026a916327e783bd2c552bb5b27b777190ee06a","translation":"<i>안녀엉!</i><page>\n어떻게 지내요?"}
+{"id":"sharedassets0.assets:2504:dialogueText","source_sha256":"4b20785a809f36a8b70f962e32df012932da349ba372a257c8ec50490d12fb2d","translation":"제 간식 또 가져왔어요?"}
+{"id":"sharedassets0.assets:10477:dialogueText","source_sha256":"81824bac578b80767611bca80742cf5234ff09a5d0612295e303b46f9476726a","translation":"제 제안을 다시 생각해 봤어요?"}
+{"id":"sharedassets0.assets:7999:choices[0].choiceText","source_sha256":"17bd1e46c4e0741c6087d2529cb944885182b8e1647d8dd0144c5cada1f9f2fa","translation":"그냥 들르기"}
+{"id":"sharedassets0.assets:7999:choices[1].choiceText","source_sha256":"e88b054e8e7e32176d1066ed3df61bfb1395727f976ffbc70bf9135a4279f3ed","translation":"샅샅이 빨아 달라고 하기"}
+{"id":"sharedassets0.assets:8996:dialogueText","source_sha256":"b9d59ceebc2e91fc4b68a48ed9c5e643d2189d712632f27904cba5f8525109de","translation":"이 시간대에는 여기까지 올 수 있다는 걸 알아냈거든요.<page>\n경치가 아름다워요."}
+{"id":"sharedassets0.assets:3218:dialogueText","source_sha256":"cf1266f67efcdd7bde3354ba64e48a30569ef5478f546a1c6c1707e6336f3dec","translation":"이 근처에 재밌게 노는 걸 좋아하는 예쁜 여자들이 있다던데요.<page>\n제가 맞게 들었나 봐요."}
+{"id":"sharedassets0.assets:1900:dialogueText","source_sha256":"9542cc50a6e7f65c4785e3cf45010b0efff670135ba9cbd05042732319344969","translation":"노을과 잔잔한 파도를 가리켰지만 밸러리는 자신을 두고 한 말로 받아들이는 듯하다."}
+{"id":"sharedassets0.assets:2611:dialogueText","source_sha256":"44e8c1523c9508aca69605d2243dbc13eb49d517aee56900999f0c8d818e64fd","translation":"밸러리가 살짝 얼굴을 붉히고 웃으며 한 손으로 제 옆구리를 쓸어내린다."}
+{"id":"sharedassets0.assets:2822:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"받아들이기"}
+{"id":"sharedassets0.assets:2822:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"거절하기"}
+{"id":"sharedassets0.assets:2822:choices[2].choiceText","source_sha256":"71aaea0dce185f2f8d901628ab4d7f72028f3fce82b3b1115c6e80a4fb2505ff","translation":"어떤 재미인지 묻기"}
+{"id":"sharedassets0.assets:2822:dialogueText","source_sha256":"f6405904f4a370a5c08c03dc9c0ff3fcda4762db7fe8a681815e92e93520e9da","translation":"음…<page>\n이렇게 잘생긴 남자가 오늘 찾아올 줄은 정말 몰랐네요.<page>\n우리 좀 재밌게 놀아 보는 건 어때요?"}
+{"id":"sharedassets0.assets:2993:dialogueText","source_sha256":"064e6de3bd3a73dfb9e8b5fd0b1c562bbe5fb52f3e959226aac8645e766261a1","translation":"어… 그럼요, 좋아요!"}
+{"id":"sharedassets0.assets:4273:dialogueText","source_sha256":"af1b82efd5049de05207b81b2eea595b311e7deb9e3abedaebeacb3986f00ac9","translation":"아… 어, 미안해요. 제가, 어…<page>\n중요한 일이 있어 가 봐야 해요."}
+{"id":"sharedassets0.assets:1293:dialogueText","source_sha256":"0a7279fc865b5f9c0149bf5ccb47f6ffd4432ee4a52b25dd937d5c8eb0a2eb35","translation":"그, 어… 어떤 재미요?"}
+{"id":"sharedassets0.assets:2879:dialogueText","source_sha256":"ebd91ae5a02fa9e7702136fd94971411fdc5574ca7616e2224a97de4b2763ce1","translation":"음, 제가 좀 배가 고파서요…"}
+{"id":"sharedassets0.assets:6677:dialogueText","source_sha256":"a107f18d48a9ecceb8074cf3834b8f847353b67e61a9c24447eb9ca993a28381","translation":"밸러리가 손을 뻗어 네 허벅지를 관능적으로 쓸어 올린다."}
+{"id":"sharedassets0.assets:1578:dialogueText","source_sha256":"f66f876f23ae7944db1f9197e7d6d12d145ed492574aafa0e8b4b11cca87846c","translation":"간식을 조금 맛봐도 될까요?"}
+{"id":"sharedassets0.assets:10589:dialogueText","source_sha256":"1fcd2924039666a76f85afdc4c432e3eaaf7475158085dd869aa2dcbf2148758","translation":"아… 처음 만난 사이치고는 정말 붙임성이 좋으시네요."}
+{"id":"sharedassets0.assets:7657:choices[0].choiceText","source_sha256":"a646209eb52ab69eea88f2d9b61476daca485adb91262a4627fd2b187e7e5975","translation":"입으로 해 달라고 하기"}
+{"id":"sharedassets0.assets:7657:choices[1].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"거절하기"}
+{"id":"sharedassets0.assets:7657:dialogueText","source_sha256":"cd087e5fdc47bae3e6334fb315768cb209e0cc0184f2a6ccac92225829e5c79b","translation":"밸러리가 큰 입술을 혀로 재빨리 핥으며 네 사타구니로 시선을 내린다."}
+{"id":"sharedassets0.assets:3761:dialogueText","source_sha256":"fb60c0717159a8947f90cbcbbd5743caf66f354633ad1bb586a3f95ec52917b7","translation":"아아…"}
+{"id":"sharedassets0.assets:10216:dialogueText","source_sha256":"ced40c023acb2e21ecaf15774c9de224756518968a62a5855e08dff80d3ea88d","translation":"밸러리는 조금 상처받은 듯하지만 담담하게 받아들인다."}
+{"id":"sharedassets0.assets:4264:dialogueText","source_sha256":"f2eafa4d32a45aeb0b7b84bbb5a64f6bb60b4e38af3e43189450c030815bfcba","translation":"다음에 하면 되죠…<page>\n그럼 제가 그만 붙잡고 있을게요!"}
+{"id":"sharedassets0.assets:3751:dialogueText","source_sha256":"729e73e33078f7106fcd711e22565630c0381364868aff27901886b88675c6b1","translation":"밸러리가 탐스러운 입술로 입맞춤을 날리고 물속으로 미끄러져 들어간다. 수면 아래로 빠르게 멀어지며 잔물결 몇 줄기만 남긴다."}
+{"id":"sharedassets0.assets:7412:dialogueText","source_sha256":"4f520e0757d190ad69c020a98fa6a11b5015fcafc47cefbf2f13407d1417273d","translation":"좋았어!"}
+{"id":"sharedassets0.assets:3968:dialogueText","source_sha256":"7a61b27f4d3d029908c2eb44b6f40af577cbe5ee215541d258cc75e26f08155c","translation":"밸러리가 손을 뻗어 네 바지를 살며시 잡아당긴다. 욕구가 커지며 이미 굳어 가고 있던 자지가 툭 튀어나온다."}
+{"id":"sharedassets0.assets:2697:dialogueText","source_sha256":"15f97f0758b8bf59e409918b815bba770a21f7b9365a2081788face64ae9503b","translation":"<music=keepingthepace>어머, 와!"}
+{"id":"sharedassets0.assets:8764:dialogueText","source_sha256":"02c41403142ec5b362cbf3be40261c21d491622ffdef3c5960c63b1ba2cc7272","translation":"두툼한 입술을 자지 옆에 대고 주욱 핥으며 입을 맞춘다."}
+{"id":"sharedassets0.assets:1629:dialogueText","source_sha256":"af2e95d19e6ebb63f0f43f9feeac17206d777257fc32c09054af9fef66de23bd","translation":"<music=keepingthepace>아… 나왔다!"}
+{"id":"sharedassets0.assets:10934:dialogueText","source_sha256":"ab1af91dfc03bc5179fd49d96106a4a2ea9d23c761b1c4fe3160ca17c28068c4","translation":"으음… <i>*쪽*</i>… 그렇긴 하죠…<page>\n하지만 우리 종족은 거의 뭐든 먹을 수 있어요.<page>\n짭짤한 정액이면 정말 별미고요!"}
+{"id":"sharedassets0.assets:2152:dialogueText","source_sha256":"821b217a5610a238033df3dc3ac373c6effda688c8aa76b59da4549c1be1e5c3","translation":"뭐라고 말을 더 하기도 전에 밸러리가 너를 거의 통째로 삼킨다.<page>\n깊이 밀어 넣으며 가슴으로 불알을 들어 올린다. 혀가 신들린 듯 자지를 훑는다."}
+{"id":"sharedassets0.assets:7285:dialogueText","source_sha256":"98d3d094dc3225059d9bc86233c6b56595188cf4214872f988544c26b7704418","translation":"으음… 씨, 정말 잘하시네요."}
+{"id":"sharedassets0.assets:8179:dialogueText","source_sha256":"d7e792edf2b0dfc05b4f40fe6f27c9574cc206a0327fdef0329363384783f782","translation":"아 <i>*쪽*</i>, 고마워요~!"}
+{"id":"sharedassets0.assets:1221:dialogueText","source_sha256":"bf82d50b7bd1a09244bda15864678250204f2f324a04ee6f64ed21050efcfb33","translation":"아, 씨발!"}
+{"id":"sharedassets0.assets:3513:dialogueText","source_sha256":"f18bde791f22eb6f9b1115c66339ee99c6ac94ad171359fa793c9120435b8027","translation":"밸러리가 고개를 위아래로 움직이며 신음하자 자지에 진동이 느껴진다.<page>\n감각이 끝내줘서 빠르게 절정에 다가간다.<page>\n네가 움찔거리기 시작하자 곧 터질 걸 눈치채고 속도를 줄인다."}
+{"id":"sharedassets0.assets:5280:dialogueText","source_sha256":"6fa30f06ebb01a5cc0bf7baaae3f14e6949b208daf5b403bf9df589ecca58fa4","translation":"갑자기 앞으로 몸을 밀더니 입을 더 크게 벌려 불알까지 입속에 머금는다."}
+{"id":"sharedassets0.assets:4759:dialogueText","source_sha256":"8df667b52d79b36ed2683542aa1618327ec6e2e2aa3cffaaa0124a0c890900b8","translation":"전처럼 재빠른 움직임으로 불알까지 입에 넣어 네 것을 완전히 삼킨다."}
+{"id":"sharedassets0.assets:3510:dialogueText","source_sha256":"e61d872584d5b4dd9a8e8c3c982dbd4e9dfe09880c69aaf7fda2ec8ba6d76fef","translation":"아!<page>\n뭐, 뭐야, 씨—<autoadvance>"}

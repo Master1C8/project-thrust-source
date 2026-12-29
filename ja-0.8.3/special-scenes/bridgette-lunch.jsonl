@@ -1,0 +1,62 @@
+{"id": "sharedassets0.assets:4225:dialogueText", "source_sha256": "8d9ffe714b6bbd5f0c31de736ca9c395ee57e15795620fa9970db820de9e01b2", "translation": "<music=none>ブリジットが身支度を整えると、二人は近くのレストランへ向かう。 "}
+{"id": "sharedassets0.assets:5708:dialogueText", "source_sha256": "0890fbacdac221a45451d93574ca4aef4cfcff340a644bc4c5f1bf6ad5d8d88e", "translation": "<music=CrinolineDreams><position=right><show=bridgette>できたてのパスタとステーキの香りがどっと押し寄せ、たちまち口の中に唾がわく。"}
+{"id": "sharedassets0.assets:8253:dialogueText", "source_sha256": "2058cd58bae9ed1eae9cfd2c879f316cf7bcc5178685d772dcdca4a56745153d", "translation": "やあ、サマー。元気？"}
+{"id": "sharedassets0.assets:9706:dialogueText", "source_sha256": "abd767ea169436b7a351cd76f8db6f042f9be0632b495a06e69028cde75f9898", "translation": "いらっしゃいませ、オーロ・ロッソへようこそ。担当のサマーです。お二人ですか？"}
+{"id": "sharedassets0.assets:10363:dialogueText", "source_sha256": "9e50a161f4e929b442c60ac55c028627b5884fb8275681935e1d6886ac988fab", "translation": "二人でお願いします。"}
+{"id": "sharedassets0.assets:6378:dialogueText", "source_sha256": "2c9abd51781360a5834bb80ef81249f09ca6825018ddfc56a476936e1169ecff", "translation": "元気だよ。そっちは？"}
+{"id": "sharedassets0.assets:4025:dialogueText", "source_sha256": "21e71dc22d3323f166c1398cbc402bbef2aa6c1766ba1ebc1e5981f1661697ff", "translation": "<position=left><ov=none><emotion=standing><show=summer>サマーが弾むような足取りで案内に来る。\n"}
+{"id": "sharedassets0.assets:8958:dialogueText", "source_sha256": "7442b54c39610b2d8702bdfee6316adaa905209b84d6b99385c0646061bfca24", "translation": "<ov=none><emotion=standing><show=summer>女性の店員が案内に来る。"}
+{"id": "sharedassets0.assets:7372:dialogueText", "source_sha256": "c7e4d935386dd45cb661abacb531071ee3e48f6dfd729c4e9db68178ff41d3cb", "translation": "今回は上半身裸で走り回ってないんだね。"}
+{"id": "sharedassets0.assets:7576:dialogueText", "source_sha256": "a5a967e9c693e651872450240c2525678abc0b38426d179856bf0ed8149a8eb1", "translation": "<emotion=worry>上半身裸？？"}
+{"id": "sharedassets0.assets:2820:dialogueText", "source_sha256": "a52f9cf3746f37794638219fdef13cb92ab56c1ae0b299d4b924f0d3affdcfd4", "translation": "いやあ、話すと長くてさ。はは。<page>\n今日は脱がないよ。指切りしてもいい。"}
+{"id": "sharedassets0.assets:1644:dialogueText", "source_sha256": "3ad03952b7c5cf8c2f17dfe676ae9ba6925e98d7227c057638d44a21df1adbb4", "translation": "そう、頑張ってくれたの！<page>\nでも、それだけのために来たって言ったら嘘になるかな。<page>\n一日中ポーターハウスステーキが食べたくて。"}
+{"id": "sharedassets0.assets:4009:dialogueText", "source_sha256": "e069275ab7d26a644457114aea9757a46d8bbeb29033501445f561ce345f0f7b", "translation": "えー、残念。<page>\nで、ご用は？"}
+{"id": "sharedassets0.assets:9857:dialogueText", "source_sha256": "c962129508d7a1ad961bc376ac40162863d4681b2ad60be85445c6329d083280", "translation": "はい、お願いします。"}
+{"id": "sharedassets0.assets:10355:dialogueText", "source_sha256": "497f53ba84c9cd079bcc26640a03cde065cb79b114c9cd68dd2b39fba58f57ff", "translation": "文句なしだよ。上司のおごりだからね。"}
+{"id": "sharedassets0.assets:6375:dialogueText", "source_sha256": "c973638518e994a1136cc5b10b692046c55f0e69933f37a1d4a21e8a2a9086fd", "translation": "あなたはブリジットを手で示し、紹介する。 "}
+{"id": "sharedassets0.assets:3439:dialogueText", "source_sha256": "4a9f35e23a0a2a5233ba27daf6e21945a2a810f846e40bfc23bc0c70218cd134", "translation": "いいじゃん！　頑張ったご褒美だね。"}
+{"id": "sharedassets0.assets:4074:dialogueText", "source_sha256": "40d6faffe149c75b8d184e1e437c3738aa3baf65d4aa0839163aa28fa56ddf53", "translation": "メモしとくね。二人の席を用意するよ。"}
+{"id": "sharedassets0.assets:4823:dialogueText", "source_sha256": "20243df78c5dd9f5080c64f3e3690b1740cb4b7a7976f910f4c086b80ec6b233", "translation": "<hide=summer><position=center>サマーはいい席に二人を案内し、注文を通しに行く。"}
+{"id": "sharedassets0.assets:2698:dialogueText", "source_sha256": "de17512414b9661728b0cc9e155555042cd62ef04eec747c64f61d9dbe29c39f", "translation": "料理を待ちながら（ほかに何か高いものをおごってもらえないかとメニューを眺めていると）、ブリジットがちらちらこちらを見ているのに気づく。"}
+{"id": "sharedassets0.assets:2698:choices[0].choiceText", "source_sha256": "b043bc132eb01b8d26d993e41226a4f4e55a40a6845aef0c7d604555917d7784", "translation": "どうしたのか聞く"}
+{"id": "sharedassets0.assets:2698:choices[1].choiceText", "source_sha256": "07940131062e5c85a8a80d9ff1ea0706deb8a6b79121a93907f68ea3abaaeb86", "translation": "気にしない"}
+{"id": "sharedassets0.assets:8725:dialogueText", "source_sha256": "51fe045df3a83bd6676cfe13a853b98d5192a55308bb30855fea7cd656e93518", "translation": "どうかしました？ "}
+{"id": "sharedassets0.assets:3088:dialogueText", "source_sha256": "9bd04c1a2cc5bc1654a470bea21032b3b9932b4156073da09aba4858d7fe0dd2", "translation": "え？<page>\nああ……<emotion=worry>ううん、大丈夫。"}
+{"id": "sharedassets0.assets:2546:dialogueText", "source_sha256": "9a871b860df864d688099a629d2c1acf85b9843b91aab5d2a39f3338c48b822f", "translation": "お会計が気になるなら、高いもの見るのやめますよ。"}
+{"id": "sharedassets0.assets:4352:dialogueText", "source_sha256": "00791c0d1a50a4d3af7f9833e500cb7cefd80467d48aabe66bb3b2df22204c73", "translation": "ははっ！　そうじゃないよ。<page>\nこのところ、いろいろあったなって考えてただけ。<page>\nTGIにとってもプロジェクトにとっても、本当に頼りになったよ。"}
+{"id": "sharedassets0.assets:9035:dialogueText", "source_sha256": "3d0c62135aaa2eba524c28edd7d53695dc17b5726bb80e7a1b23e45f8fcd6d0b", "translation": "<position=left>彼女は身を乗り出して、あなたの手にそっと手を重ねる。<page>\n<show=summer>ちょうどそこにサマーが料理を運んできて、ブリジットはさっと手を引っ込める。 \n\n"}
+{"id": "sharedassets0.assets:4280:dialogueText", "source_sha256": "647ab3c5cd783c241f9a706489017811acd2755d97c2b42e6faa7fc58814ae03", "translation": "お待たせ！　ごゆっくりどうぞ！"}
+{"id": "sharedassets0.assets:10029:dialogueText", "source_sha256": "804c9255246f1155d3c15fa88e36220b99faaa273959318ce24a614a04595db0", "translation": "<hide=summer>ブリジットはさっそく食べ始める。"}
+{"id": "sharedassets0.assets:1094:dialogueText", "source_sha256": "cb3c30b8285d0fb8b239f5b35a444e05c1730d416a7a9135d89a543e800a3850", "translation": "<position=left>しばらくして、サマーが二人の料理を運んでくる。"}
+{"id": "sharedassets0.assets:6500:dialogueText", "source_sha256": "193095e83057000d54cceb3078498004bb46341fd182df3c6dbc8830eeed6b80", "translation": "ああ、やっと来た！<page>\n"}
+{"id": "sharedassets0.assets:7175:dialogueText", "source_sha256": "bfa317a097e90f302600c3dad7e622c14ca13787ba5344a9f96c00132c9afe24", "translation": "彼女は嬉しそうに頬張り、小さく踊る。<page>\n胸まで揺らしていなければ、ただ可愛らしいだけだっただろう。<page>\n"}
+{"id": "sharedassets0.assets:7175:choices[0].choiceText", "source_sha256": "664ad3a5ba2c0f140bbfc92cbf5b806ebf2856f7eb7115ad026615189c297466", "translation": "そのまま見つめる"}
+{"id": "sharedassets0.assets:7175:choices[1].choiceText", "source_sha256": "10fbc0adc03f9aba7524bdb0cc04b5e6d9afb984c8a2c752dbeef44225d70e06", "translation": "仕事上の節度を守る"}
+{"id": "sharedassets0.assets:9486:dialogueText", "source_sha256": "9fdf9a88ec970a717afeab7726539a30542ccda1b066abe62f8539231f5b9cbb", "translation": "やがて彼女はあなたの視線に気づくが、驚いたことに、小さなダンスは続けたままだ。<page>\n少し動きを緩め、頬が赤く染まる。<page>\nナイフを入れて次の一切れを切り始める。その動きは大げさで、胸が大きく揺れる。"}
+{"id": "sharedassets0.assets:3704:dialogueText", "source_sha256": "c2992df4d7f6441eaf91a0a7e4c4ea75e324d56ebf5baf95afb61c2e26343c48", "translation": "ステーキ、本当に好きなんですね？"}
+{"id": "sharedassets0.assets:10991:dialogueText", "source_sha256": "9673afa117c34337a7e206b37fec083042e4c52e37428c138b6c30ba22eaf37a", "translation": "<slow>……味見したいなら……</slow><page>\n<slow><i>あなたもステーキを頼めばよかったのに。</i></slow>"}
+{"id": "sharedassets0.assets:2860:dialogueText", "source_sha256": "017a0e94cfff70007f81a4159a472390dfdf65fc1b392e69331db316719ceb2e", "translation": "彼女は軽くウインクして、もう一切れ口に運ぶ。<page>\n<i>何から何まで</i>計算ずくかはわからないが、偶然でないことは確かだ。<page>\nあなたをその気にさせている。"}
+{"id": "sharedassets0.assets:2860:choices[0].choiceText", "source_sha256": "23a27e1f697f781c06b865012ce1a9e612313f220f9fdc7caad4597cc6375717", "translation": "口説き返す"}
+{"id": "sharedassets0.assets:2860:choices[1].choiceText", "source_sha256": "5baf666c00858f9c4e7acf7507b7b5e3738afd606467b397d2eca1f4b5ae6572", "translation": "食事に集中する"}
+{"id": "sharedassets0.assets:3900:dialogueText", "source_sha256": "e78d9038f32632fc721bc369979a80f4a6854f6542a3964b7e96dc6ea2a44802", "translation": "今の俺、食べたいのは料理だけじゃないです。"}
+{"id": "sharedassets0.assets:7708:dialogueText", "source_sha256": "0853239b1814319e4f271f85d5a1adfbdbd1a579dd0de456618026487cdd13ee", "translation": "彼女は驚いて目を見開き、ゆっくりと閉じる。<page>\n<music=none>何か言おうとしているようだ。あ、まずい……やらかした。<page>\n<vfast>絶対やらかした、うわ、やば――</vfast><autoadvance>"}
+{"id": "sharedassets0.assets:8377:dialogueText", "source_sha256": "de8166afbad9c05a5d670cfcccaa9084f0c062eefd5873afd997850bd5cc3572", "translation": "<vslow><i>んんっ</i>……</vslow><page>\n<music=keepingthepace>ひ……一口ならあげてもいいかも。"}
+{"id": "sharedassets0.assets:3747:dialogueText", "source_sha256": "941ed62d7a07f0c706c1e3470fd739b7fd27887c403d9b95d32ccbb6d2173e4c", "translation": "彼女はどもりながら言い、頬を真っ赤に染める。<page>\nこういう駆け引きはどうやら得意じゃないらしい。"}
+{"id": "sharedassets0.assets:9557:dialogueText", "source_sha256": "a239e3f2f0344887f373892f16098aaf812584c3ec65850de3dd73f292d30287", "translation": "<music=none>あの……ス、ステーキをね。"}
+{"id": "sharedassets0.assets:4967:dialogueText", "source_sha256": "1a967c3f8586165378d15ef7f4505aaf632801a44b7b0e6be284fd0baa6f4093", "translation": "<music=CrinolineDreams>自分で作った空気を和らげようと、彼女はおずおずと一切れ差し出す。"}
+{"id": "sharedassets0.assets:4967:choices[0].choiceText", "source_sha256": "509a06402492643a7d5db7af9d02db97325bf50bb14c09cf790011ba69229f4b", "translation": "安心させる"}
+{"id": "sharedassets0.assets:4967:choices[1].choiceText", "source_sha256": "046877921a5c18087a5de0752aea219f6c641eca48c0908baf9c02e4821037b4", "translation": "一切れもらう"}
+{"id": "sharedassets0.assets:10524:dialogueText", "source_sha256": "2ef49e758ca43d08dc3b1fb99f0d714d34aa102410401cda357f7fe920bba5f0", "translation": "彼女の目を見ながら食べようと身を寄せるが、その前に彼女は引っ込めて自分で食べ、きまり悪そうに目をそらす。すっかり緊張してしまったようだ。"}
+{"id": "sharedassets0.assets:1079:dialogueText", "source_sha256": "e51d5c49fc8cdad6945cc1440cadf3fa39da3babd9c803d7e82f87a6707ffda1", "translation": "ごめんね。あの……仕事上の節度に欠けたね…… "}
+{"id": "sharedassets0.assets:2355:dialogueText", "source_sha256": "9b5ff4907229f82dfaccfa3f5c64d3a8cb07b5c8e4ec8aa3cae15429ec471fbc", "translation": "大丈夫ですよ。<page>\nほら、厳密にはもう俺は部下じゃないですし。仕事仲間が二人で食事してるだけですよ。"}
+{"id": "sharedassets0.assets:3667:dialogueText", "source_sha256": "df799fde5543990461525da9d9f292f56a3bd0dabb21966716f7132f24a09a11", "translation": "肩の荷が下りたように彼女の力が抜け、長く息を吐く。 "}
+{"id": "sharedassets0.assets:1628:dialogueText", "source_sha256": "41424becbeae82a1b1464b3344edf5b160874c0af1aa0d0242bb5b2941c80e5c", "translation": "<position=center>そうね。なんでこんなに慌ててるんだろう。ただ……仕事仲間と楽しく食事してるだけなのに。"}
+{"id": "sharedassets0.assets:8239:dialogueText", "source_sha256": "8c8039a2597b135e09931ceaf70239fbdad1362d8a20af8f31da8f743ea62fcb", "translation": "二人は食べ物の話をあれこれする。<page>\n肉食の種族がどう適応したか、ここ数世紀で多くの種族がどれほど安全になったか。<page>\n中には闇市で手に入れた本物の肉にこだわる、とんでもない連中がいることも。<page>\n幸い、話が陰惨になる前に二人とも食べ終わる。大筋では意見も合うようだ。"}
+{"id": "sharedassets0.assets:2717:dialogueText", "source_sha256": "c5efbeab3c2d7eb27777b7eb9b21faee0324b9d51e0380614d44b26027092e8d", "translation": "彼女は落ち込んだ様子で、目を合わせようとしない。あなたに腹を立てているというより、自分に腹を立てているようだ。"}
+{"id": "sharedassets0.assets:1310:dialogueText", "source_sha256": "d210987d5c0edadede5fee94170f13ef1ad9436ec072ef0b8085dd9e7c04cc67", "translation": "<music=none>そのあとはわりと穏やかに過ごし、彼女が会計を済ませて二人で店を出る（クーポンを持っていたとは、抜け目がない！）。"}
+{"id": "sharedassets0.assets:8577:dialogueText", "source_sha256": "6c015a2eab20cf3c2136a5dbf49fdb8d0323b499627464795b4ef626539322a8", "translation": "まだ少し寂しそうだ……もっと……別の何かを望んでいるのだろうか？"}
+{"id": "sharedassets0.assets:3393:dialogueText", "source_sha256": "de528489590f2afe2bf0437fa6c8b13cdfe945a2ba137063646200a8f2a7369b", "translation": "今日は付き合ってくれてありがとう。<page>\n楽しかった。"}
+{"id": "sharedassets0.assets:2483:dialogueText", "source_sha256": "1ab362b86f781e24948f0b6c791da230572f6ae61b6e6cb565c2b41a5485c61d", "translation": "おごりなら断らない主義ですから……たいていは。"}
+{"id": "sharedassets0.assets:6535:dialogueText", "source_sha256": "be67a3840d6f211944ffd0e22a5ac9f2b6a401b3356817eefb32e6ff61b5fb44", "translation": "二人で笑い合い、彼女が携帯を確認する。"}
+{"id": "sharedassets0.assets:2207:dialogueText", "source_sha256": "f450285c025e811e941a23d3173550cd479ee3467b1036b48363787440e63e8e", "translation": "ああ、しまった！<page>\n大事な電話を取り損ねた。<page>\nごめん、(you)。仕事に戻らないと。<page>\nこのあとは楽しんでね！"}
+{"id": "sharedassets0.assets:5281:dialogueText", "source_sha256": "3744dff0e3659f1d6245494aaf9858ae8a8daf3f197ab5947b13272b78060f1b", "translation": "<hide=bridgette>「そちらも」とあなたは声をかける。彼女はお役所仕事という魔物と戦うためにTGIのオフィスへ戻っていく。<page>\nいら立った様子を見せながらも、歩いていく彼女の尻尾が嬉しそうに左右に揺れている。"}

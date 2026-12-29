@@ -1,0 +1,11 @@
+{"id":"sharedassets0.assets:8214:dialogueText","source_sha256":"991f766c8864d628f4d15bd8b4bc476bf4fda807a9708c5e9b1a8f6b15bebec4","translation":"<music=none>Kau masuk ke ruang tamu dan melihat Dana tidur telanjang bulat di sofamu."}
+{"id":"sharedassets0.assets:8620:dialogueText","source_sha256":"fe49f55dfd99e801098da7b228e616d1d961f95eff7ec15cd51d9c1f089d5cd6","translation":"<music=marchofthespoons>EHHH, INI APA-APAAN?"}
+{"id":"sharedassets0.assets:3392:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"Hm?"}
+{"id":"sharedassets0.assets:1115:dialogueText","source_sha256":"2d0453437c94633a6d2895104771d339c262a884f1cf0e877f72060d4663a354","translation":"Dia terbangun lalu bangkit dengan santai, memungut pakaiannya dan berpakaian sementara kau memalingkan muka."}
+{"id":"sharedassets0.assets:8076:dialogueText","source_sha256":"a975082d32d18b3c434a021bed03f73431e74bbfb8baf3b9289c845cc9c440c8","translation":"<show=dana><emotion=talking>Selamat pagi."}
+{"id":"sharedassets0.assets:2776:dialogueText","source_sha256":"b9e9f3fb4b64745026fce48163cc4771e8fd1c3453017e986b71b9c0c70d3ecb","translation":"Selamat pagi!? Kenapa kamu tiduran telanjang di sofaku!?"}
+{"id":"sharedassets0.assets:6385:dialogueText","source_sha256":"872768be0bec4e7a52cc99ef26b09267b3f6c07cd41d29822c2e87b335a795a4","translation":"Aku lagi tidur. Kamu bodoh, ya?"}
+{"id":"sharedassets0.assets:7333:dialogueText","source_sha256":"bcd24540afcc8608c3460e24cff2519e976f1fbea62821679e7bd96797271491","translation":"Argh! Bukan- Maksudku, KENAPA kamu <b><i>telanjang??"}
+{"id":"sharedassets0.assets:8609:dialogueText","source_sha256":"4a95f041797c8d6caed4deb78bf6ba71356d413813c44953352ae0ef5db848e0","translation":"Oh. Aku memang tidur telanjang.<page>\nAda masalah?"}
+{"id":"sharedassets0.assets:8609:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Ya"}
+{"id":"sharedassets0.assets:8609:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Tidak"}

@@ -1,0 +1,9 @@
+{"id": "sharedassets0.assets:10281:dialogueText", "source_sha256": "9da4111290ab263dfe19d13b9ee2b5803f0a0ee44c43631c35a1955dd0208a53", "translation": "Уже пізнувато. Мабуть, краще зайти іншим разом. "}
+{"id": "sharedassets0.assets:3727:dialogueText", "source_sha256": "c87f2da72821939e1c49a25f132884b7195e0085e12db0609d5c16e3ed680fd1", "translation": "Спершу таки треба поговорити з Дейною... Не варто йти до Карли, поки я нічим не можу допомогти."}
+{"id": "sharedassets0.assets:3098:dialogueText", "source_sha256": "7ef2b723f52ca6d6719b9177ba2f423afc725352996045f2ad17ee9965c7c367", "translation": "<outfit=home,carla><show=carla>Ти стукаєш у двері, й Карла виходить."}
+{"id": "sharedassets0.assets:10993:dialogueText", "source_sha256": "0a5eec951559cfad019c6cd18d60f9b5c5c5021cf7eedaa0ed43b658a1f43ea0", "translation": "Привіт, (you)."}
+{"id": "sharedassets0.assets:10446:dialogueText", "source_sha256": "f85e5eea0c33e25a17a593f49442ab8679dd11acf2b02483870732df12c17742", "translation": "Привіт, (you). Що нового?"}
+{"id": "sharedassets0.assets:10446:choices[0].choiceText", "source_sha256": "9c6063b0a3de56ca61947d168d4a3ee9b1b282e982d1c94e9c3e440536fc6b5e", "translation": "Зняти напругу"}
+{"id": "sharedassets0.assets:10446:choices[1].choiceText", "source_sha256": "5b6d831cc3fece492edc455273c8ef7145ed39635ca21553f067da3cda202add", "translation": "Новини у справі"}
+{"id": "sharedassets0.assets:10446:choices[2].choiceText", "source_sha256": "19a10fb6be4018ea6e832382488276593dd956e5dd2f8fa40f9f624986cc0e67", "translation": "Як навчання?"}
+{"id": "sharedassets0.assets:10446:choices[3].choiceText", "source_sha256": "895f267486700e72f0762218046b5f0039a02de9d1716b1df3ab5075c692347b", "translation": "Спитати, як вона тримається"}

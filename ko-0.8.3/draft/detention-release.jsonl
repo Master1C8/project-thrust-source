@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:3099:dialogueText","source_sha256":"978f70c6bd075db378ab031aba6b25570c0af7e3ee45ca2be37e0f56f4c1127a","translation":"<hide=dana>데이나가 경찰서의 다른 직원들과 서둘러 절차를 밟고 나서, 당신을 데리고 나온다. "}
+{"id":"sharedassets0.assets:10318:dialogueText","source_sha256":"e1c2f02586a1d30aa7ae66cf76b97fd20e55c6bb2a8f10fdc93d4e28990a4c02","translation":"<advancetime><show=dana>절차가 끝나자 두 사람은 밖으로 나간다. 데이나가 당신을 자기 순찰차로 데려간다."}
+{"id":"sharedassets0.assets:10926:dialogueText","source_sha256":"e7a475233047e77aed82a2c26fceb245bb98c6a59a414ae4078ab2175bc1f5bc","translation":"다 미안해요. 이게 씨발 어떻게 된 건지 아직 알아보는 중이에요.\n"}
+{"id":"sharedassets0.assets:3739:dialogueText","source_sha256":"dbddfe5c4b7713699de24954aefd7e6500439e787e7bd3d9c30bf7cc562721d2","translation":"들고 있던 가방에 손을 넣어 감자칩 한 봉지를 건네준다."}
+{"id":"sharedassets0.assets:2070:dialogueText","source_sha256":"fc1d7a40c77888697e0b577d70780a939376cd2da805e17c6c5cc7aa9226100f","translation":"여기요… 오기가 간식을 가져다주려다 걸렸대요. 아무것도 못 먹고 버티셨을 것 같아서요."}
+{"id":"sharedassets0.assets:8111:dialogueText","source_sha256":"1ddc6c6e88782a8b24541425499e9378046d6ad199c7b1866c0275b244821e07","translation":"아… 고마워요."}
+{"id":"sharedassets0.assets:6833:dialogueText","source_sha256":"8ca4393be7c45f55a9665818f8c28568014c842d9e7798431e7ae60a5bf4317c","translation":"(you) 씨… 몇 가지 솔직하게 털어놓아야 할 것 같아요.<page>\n제가… 이야기할 적당한 때를 한 번도 못 찾아서…<autoadvance>"}
+{"id":"sharedassets0.assets:3333:dialogueText","source_sha256":"3cdf6027ea7d39ee5107745735f9225e7bd278449d7ccafb664a127a61ad2a0c","translation":"데이나가 진절머리가 난다는 듯 길게 한숨을 쉰다."}
+{"id":"sharedassets0.assets:3422:dialogueText","source_sha256":"461765b5632f5c00d6c5c0708e1b16717123dfc610b3e967052cc7bf01a2a77c","translation":"무전기에서 요란한 소리가 나 말을 끊는다. 반대쪽에서 리드 경관을 부른다."}
+{"id":"sharedassets0.assets:10787:dialogueText","source_sha256":"2fb2936b5a1750b7d64b1dc4b5d1dd78cf996186124943746db3655f1d02adbf","translation":"<i>빌어먹을!</i>"}
+{"id":"sharedassets0.assets:7602:dialogueText","source_sha256":"97051dac29ff096f16e27c41d569cbc7c7f7a27e43d35fefeb646b28e4cdf615","translation":"<hide=dana>허리춤에서 무전기를 낚아채더니 당신에게서 조금 떨어져 큰 소리로 응답한다. "}
+{"id":"sharedassets0.assets:5451:dialogueText","source_sha256":"4fa5943c6bc3979333455389aee6cc731fa944e3f68541845e67b24e674fe486","translation":"무슨 얘기를 하는지는 안 들린다. 그나마 바깥 날씨는 좋다.<page>\n하지만 공기는 서늘하고 햇살은 따스한데도 압도적인 공포를 떨쳐 낼 수가 없다.<page>\n이대로 어느 순간 심장이 그냥… <i>멎을 것 같다</i>."}
+{"id":"sharedassets0.assets:9241:dialogueText","source_sha256":"afca05989e8c0af44aff8f0f9968d40d21bf41e0b3dd4586a66477dbdba24971","translation":"<show=dana>데이나가 더 짜증이 난 얼굴로 돌아온다."}
+{"id":"sharedassets0.assets:9172:dialogueText","source_sha256":"81585e69e209f71f042884ae31bef51ac1607bdfc1fa876b1fa3d5b78f41575d","translation":"(you) 씨한테 계속 사과해야 하는 게 정말 싫어요.<page>\n방금 호출을 받아서… 집까지는 혼자 가셔야 해요.<page>\n브리짓도 무슨 일이 있었는지 알고 있어요. 오늘은 집에서 쉬라고 했어요.<page>\n저도 그게 좋겠다고 생각해요…<page>\n좀 진정하고 쉬세요. 뭔가 더 알게 되면 연락할게요. 알겠죠?"}
+{"id":"sharedassets0.assets:9172:choices[0].choiceText","source_sha256":"75f24140a22ba3d6987eb263ab5967d3a5f9a01fe89897abdf7b131ee7818814","translation":"걱정된다고 말하기"}
+{"id":"sharedassets0.assets:9172:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"동의하기"}
+{"id":"sharedassets0.assets:4449:dialogueText","source_sha256":"59b8557d1c2f5c4580e21280d4717c1ee39b8b95a5ce19a439224f57e0af4033","translation":"좋아요, 따라오세요."}
+{"id":"sharedassets0.assets:4162:dialogueText","source_sha256":"6ffad1e04210af74923d77e55de7331b2376918d4e2aaa0500f9bac7e95c7ed4","translation":"저… 데이나, 오늘 들은 얘기 때문에 안심이 안 돼요.<page>\n제가 집에 도착할 때쯤이면 거기 와서 지켜 주실 수 있어요?"}
+{"id":"sharedassets0.assets:4693:dialogueText","source_sha256":"c8ad58b205bc1c90e5dcb626db8e6be24874a60f035bb1c14aae4a26b1331bbc","translation":"네… 알겠어요."}
+{"id":"sharedassets0.assets:4311:dialogueText","source_sha256":"b32cb6ece80fb271dce7724c38b708177a9352f0e17ca4d9e0dc313d4b393621","translation":"저… 네, (you) 씨. 그래요, 곧 따라갈게요.<page>\n거기 있을게요."}
+{"id":"sharedassets0.assets:3428:dialogueText","source_sha256":"bdaa6f04894233a8efa02c5387e57fdffe7559736a3f475786fda1ea7d56eba5","translation":"뜻밖에 데이나가 당신을 끌어안는다. 평소의 딱딱한 태도가 풀어지는 것과 함께 당신의 걱정도 누그러진다.<page>\n<hide=dana>데이나는 더 말없이 경찰서 안으로 돌아가고, 당신은 혼란스럽기 그지없는 하루를 홀로 보내게 된다."}
+{"id":"sharedassets0.assets:8686:dialogueText","source_sha256":"7c7a275d5a2c37c3d8fd4bd79e224570a649579e19ced063226149c2f1e58381","translation":"집에서 봐요.<page>\n이 동네 버스 시간표대로라면 아마 제가 먼저 도착할 거예요."}

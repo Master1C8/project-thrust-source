@@ -1,0 +1,55 @@
+{"id":"sharedassets0.assets:4679:dialogueText","source_sha256":"3c1afde4463a37fcb0d1ea4d76e30e763774db580ce010c913e6b698cc709547","translation":"<show=dana>안녕하세요."}
+{"id":"sharedassets0.assets:1254:dialogueText","source_sha256":"6a3bb2818c21623a106b841e74f8daf4623dba1343f5d9a81ed5b6cd0717de0c","translation":"별일 없어요?"}
+{"id":"sharedassets0.assets:5097:dialogueText","source_sha256":"176abfb540fd71aa5f6edb16fc509fece4c5153dfe52402cd6b1bf46e822414c","translation":"날씨 좋네요."}
+{"id":"sharedassets0.assets:4863:dialogueText","source_sha256":"c7e26ad3b851ff7c8d44ff626ce88ac3dbb293f2f947d38b32650db02270b425","translation":"무슨 일이에요, 범죄자님?"}
+{"id":"sharedassets0.assets:4863:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"그냥 들르기"}
+{"id":"sharedassets0.assets:4863:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"근무 위치에 관해 이야기하기"}
+{"id":"sharedassets0.assets:4715:dialogueText","source_sha256":"6c0af1bf558297e2775b69d72778a77ea6ba68985bd1dc05170104554639034f","translation":"어디서 근무하실 건지 얘기하고 싶었어요."}
+{"id":"sharedassets0.assets:8690:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"그래요?"}
+{"id":"sharedassets0.assets:8690:choices[0].choiceText","source_sha256":"632fe0aa9b9c3bf29dc62dc06b6d0910d78b626c6851b45599e992bf839a67d9","translation":"밖에 있어 달라고 하기"}
+{"id":"sharedassets0.assets:8690:choices[1].choiceText","source_sha256":"ab68a5b84cb20cfc37fcfcfcb6ff0115379a49920f3341416cfdc0214c2913e1","translation":"안으로 들어오라고 하기"}
+{"id":"sharedassets0.assets:3130:dialogueText","source_sha256":"1777592eed9122af67dcd2fd64a8d2c61c22256244c29d36bbb7f0849ccd1f0d","translation":"음, 됐어요. 별일 아니에요."}
+{"id":"sharedassets0.assets:8955:dialogueText","source_sha256":"08f5da51b48b505e2a864087900fb3a2f847a3893f4f2f3cabafa20a70f06d7a","translation":"그러세요. 사고 치지 마시고요."}
+{"id":"sharedassets0.assets:4419:dialogueText","source_sha256":"cef7da3ad0614194471a4218d3d4e191f50d668ff43af039f4f10228481afad2","translation":"안으로 들어오는 게 좋겠어요. 추운데 밖에 서 계실 필요 없잖아요."}
+{"id":"sharedassets0.assets:5240:dialogueText","source_sha256":"5be5f37c148465050faf794eb0e413fc22d213dae52e15b43dbae8fcab663a27","translation":"좋네요. 그러면 당신을 더 잘 지켜볼 수 있겠어요."}
+{"id":"sharedassets0.assets:1325:dialogueText","source_sha256":"3b46a2a6b6c2ea60e00b0d75f4527ee8ae309f1e213f226a403cf9f93befa3c3","translation":"수상한 움직임이라도 보셨는지 궁금해서요."}
+{"id":"sharedassets0.assets:10908:dialogueText","source_sha256":"edb3ee5324e0d77f6b51c012625bd9f077637caab00dddaae771dc1192eef9f0","translation":"당신 말고요?<page>없어요."}
+{"id":"sharedassets0.assets:4384:dialogueText","source_sha256":"695ed2e19b8972178ea5d49683ec7e30a332cf841d60f4723e0fc74c1c2dbd6f","translation":"아, 그럴 줄 알았어요. 뭐, 대화 즐거웠어요."}
+{"id":"sharedassets0.assets:9705:dialogueText","source_sha256":"c0ee663faca1a3ae4b64c4b7d99983e53620f8766971f8ee484deb6bd5c36e84","translation":"네네. 사고나 치지 마세요."}
+{"id":"sharedassets0.assets:6202:dialogueText","source_sha256":"831a475aa4679784b83df364064d6d6da61b1c95ee048ab157ca5c9d87e0f98b","translation":"불량배 집을 지키고 있는 처지에 이 정도면 별일 없죠."}
+{"id":"sharedassets0.assets:8510:dialogueText","source_sha256":"56b7ffdb520adadcc356bc3798e9825d2c22f9b7b9146a753ae70c4d4b4ef4f0","translation":"제가 한 말에 살짝 피식 웃는다.<page>\n생각만큼 까칠한 사람이 아닐지도 모른다."}
+{"id":"sharedassets0.assets:8055:dialogueText","source_sha256":"3e17dbf90bd4ae6beacf2beb43dbec4bed66870bf0c2feebdda2a40eae3d5be4","translation":"뭐가 필요해요?"}
+{"id":"sharedassets0.assets:8055:choices[0].choiceText","source_sha256":"785c2b5068bac1c1baa43725743bd4a2d47f2f24fcf634a8506f343004760a2c","translation":"잠깐 집에 들렀다고 하기"}
+{"id":"sharedassets0.assets:8055:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"근무 위치에 관해 이야기하기"}
+{"id":"sharedassets0.assets:3575:dialogueText","source_sha256":"a71525cd8aabbfc30492bcc2ad0a139afcb22f926219c36a1ae92838469dfc5b","translation":"그냥 잠깐 집에 들른 거예요. "}
+{"id":"sharedassets0.assets:3956:dialogueText","source_sha256":"5058db5547fd5f62bd686c9fe6f299b1bdb73ba2c059a2b2a055689c8cffe417","translation":"정말 미쳤네요."}
+{"id":"sharedassets0.assets:7322:dialogueText","source_sha256":"5557dc931833243015bc68ab605716b887531ef48c3a70b1498f1992c54509fd","translation":"<i>그럴듯한 핑계네요.</i>"}
+{"id":"sharedassets0.assets:8527:dialogueText","source_sha256":"a994fab94389a1559d6895a3db6422099ca0ad9cfd8ba84772b07facf7d5b59a","translation":"살짝 웃는 걸 보니 이제는 그냥 당신을 놀리는 것 같다. "}
+{"id":"sharedassets0.assets:3943:dialogueText","source_sha256":"fcb34fa1a0e2efb6af4f62dc86d91b02f6de48a71b6f42da0c766dfee7daf9b2","translation":"사고 치지 마세요."}
+{"id":"sharedassets0.assets:6656:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"그래요?"}
+{"id":"sharedassets0.assets:6656:choices[0].choiceText","source_sha256":"2ab16f6c57ef22481b248b90f8325471f7ce753073e9956dff419d0662325f98","translation":"안에 있어 달라고 하기"}
+{"id":"sharedassets0.assets:6656:choices[1].choiceText","source_sha256":"080563acaaff435a6a866012e7194db61d735759d95dc89151fdf14cbdf4e547","translation":"밖으로 나가라고 하기"}
+{"id":"sharedassets0.assets:8488:dialogueText","source_sha256":"6c0af1bf558297e2775b69d72778a77ea6ba68985bd1dc05170104554639034f","translation":"어디서 근무하실 건지 얘기하고 싶었어요."}
+{"id":"sharedassets0.assets:3107:dialogueText","source_sha256":"3e9094a765e939bbc8f4dfbbd1e9d02d125f06d969c2049c26abb65f2f4845fd","translation":"아, 됐어요. 지금 계신 데가 좋아요. "}
+{"id":"sharedassets0.assets:9286:dialogueText","source_sha256":"29a5d100989d60620da36b555bda6f66104f665670f726bbd4a3a89842c4e089","translation":"당연하죠.<page>\n…이제 더 이상 제 정신 빼놓으려 하지 마세요.<page>\n당신을 지켜보고 있으니까요."}
+{"id":"sharedassets0.assets:10109:dialogueText","source_sha256":"0b125f7feb345a03793df020ef80848537de7f8d0b70f1fa27d477977d665d18","translation":"밖으로 나가 주세요."}
+{"id":"sharedassets0.assets:9450:dialogueText","source_sha256":"cba970688b91f44f8cdf909e750dd7297f1a640ef4cff5c1000905d940e6c799","translation":"그럼 다시 문을 지키면 되겠네요?<page>\n좋아요. 그렇다고 감시가 느슨해질 거라 생각하지는 마세요."}
+{"id":"sharedassets0.assets:2553:dialogueText","source_sha256":"c1390f9141c64b0f8ea9ad8a33045dc51a9bb14049b53e907b93577430a80859","translation":"명심하죠."}
+{"id":"sharedassets0.assets:7367:dialogueText","source_sha256":"0ea206e7a1feb044ba011dc3272eff14f42096b063ab2e5427231fcb7f5c26a0","translation":"<hide=dana>데이나가 안으로 들어가 거기서 자리를 잡는다."}
+{"id":"sharedassets0.assets:10563:dialogueText","source_sha256":"09148a5d9472d23cbdc3d30be8ae4f44c5a7b1e017ae2c486ffb88c9f0c25372","translation":"<hide=dana>데이나가 밖으로 나가 현관 옆에 자리를 잡는다."}
+{"id":"sharedassets0.assets:10390:dialogueText","source_sha256":"507d407d89c2d93e3e0e260e4f1477339c0155ce9233c7b965b178ad84576ca0","translation":"<show=dana>수사는 어떻게 돼 가요?"}
+{"id":"sharedassets0.assets:10390:choices[0].choiceText","source_sha256":"3e05e9f7aaa047cefd91a8b0deca34cb70a4ad9e5984af3a4d25a0c155422152","translation":"조언 구하기"}
+{"id":"sharedassets0.assets:10390:choices[1].choiceText","source_sha256":"c939327ca16dcf97ca32521d8b834bf1de16573d21deda3bb2a337cf403787a6","translation":"잘된다고 하기"}
+{"id":"sharedassets0.assets:3812:dialogueText","source_sha256":"86aebe0c27440b908564c716a03e4d5ba5d61cafb0527afddf2f62c2e03699d5","translation":"잘돼 가요. 뭘 찾으면 알려 드릴게요."}
+{"id":"sharedassets0.assets:9979:dialogueText","source_sha256":"67fe9ad2f0ae015748782bb915a3d69de513fc8f211eea2272a8c07d69dec8d5","translation":"도움을 좀 받고 싶은데, 제가 뭘 해야 하죠?"}
+{"id":"sharedassets0.assets:4625:dialogueText","source_sha256":"118a1a61efb7083371973134dcecc3d62c24c87d0c582bace7ef16f1d6882865","translation":"좋아요. 이 일을 빨리 알아낼수록 제가 당신 아파트에 달라붙어 있을 이유도 빨리 없어지겠죠."}
+{"id":"sharedassets0.assets:4625:choices[0].choiceText","source_sha256":"9b8d774d20a21cf3d8d5350d5a8f75ca55c29fa059cfaee5d566d1e225aee0c9","translation":"상관없다고 말하기"}
+{"id":"sharedassets0.assets:4625:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"동의하기"}
+{"id":"sharedassets0.assets:8943:dialogueText","source_sha256":"57b2ed2f875ea8ebf90517d1f5462f073440b6b21d420492647d14c3f82a0816","translation":"흠, 모르겠어요. 곁에 있으니까 은근히 좋은데요."}
+{"id":"sharedassets0.assets:9465:dialogueText","source_sha256":"2fdb811c6b494abd7eb5a8401cfbe1187fc2754d71e0cdac01d9563c02720aed","translation":"네. 계속 해 볼게요."}
+{"id":"sharedassets0.assets:2742:dialogueText","source_sha256":"93447761874c65affa7f710a138a7e782dda65db3143aa05a3dfa49855d4a782","translation":"저 꼬시려 하지 마세요, 범죄자님."}
+{"id":"sharedassets0.assets:2369:dialogueText","source_sha256":"042a559db71b17f4c2516ac80c093a3bee97cac0ffcb9155314872c9ceef0456","translation":"희미하게 미소 짓고 눈을 찡긋한다."}
+{"id":"sharedassets0.assets:10704:dialogueText","source_sha256":"7cc57c5c3563b705e91638b8518ca9904fcd42cc7f1c1b9e43ba3f461e166750","translation":"그렇게 하세요."}
+{"id":"sharedassets0.assets:8859:dialogueText","source_sha256":"d852f75de44cfb9147af2e66ec02841fa8ac1566b9765e460e7f122c7e1f8efa","translation":"무뚝뚝하게 고개를 끄덕인다."}
+{"id":"sharedassets0.assets:4210:dialogueText","source_sha256":"69c0bd5adac736f3961a3ff054ac4326486daa67404ac412f0d955edc39e4197","translation":"그런 것 같아요."}
+{"id":"sharedassets0.assets:5084:dialogueText","source_sha256":"8af38762423ee23ddfa6060f6d4daaafd47314f21740d17837bcb265ebcc4925","translation":"동료들한테 진술을 받으세요. <page>\n이미 몇 가지 정보는 확보했지만, 말을 바꾸는지 확인하고 싶어요.<page>\n모두와 이야기하고 나면 제게 진술을 가져오세요."}

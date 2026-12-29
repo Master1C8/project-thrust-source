@@ -1,0 +1,12 @@
+{"id":"sharedassets0.assets:2691:dialogueText","source_sha256":"01d6ac56d367ae3d307ca67d9b04c1fbfe73be8b4e3d32ae5eee22588698a8c0","translation":"いかにも、私がヘラーですが。どうしてお分かりに？"}
+{"id":"sharedassets0.assets:2734:dialogueText","source_sha256":"4a1851dab012b1c89d862e570fa3b5f7ebd2d47d8b8d9a3da6c27d1ca9644e50","translation":"ああ、そういえば誰かよこすと言ってましたね…… <page>\n<ov=proud>でも、ご心配なく。私一人で対処できます。<page>\nこっちはばっちりですから、あなたはほかを当たってください。"}
+{"id":"sharedassets0.assets:4446:dialogueText","source_sha256":"599264eed7d342c597e9b3df64f6cd82380a404e57c74818d4fb8c10c61f98d3","translation":"こんにちは。ヘラー捜査員ですか？"}
+{"id":"sharedassets0.assets:5777:dialogueText","source_sha256":"34cf019a9f30770c92902462f6d00d1b60d7da3579c0acfafc50e2f5821549db","translation":"<ov=proud,heller>ヘラーは得意げに胸を張る。まるで天下を取ったかのようだ。"}
+{"id":"sharedassets0.assets:5777:choices[0].choiceText","source_sha256":"d39ef4685a665421070e99a31f73505daeed44751bc47ed206650f0ae93f45c1","translation":"丁寧に言う"}
+{"id":"sharedassets0.assets:5777:choices[1].choiceText","source_sha256":"ab2d26c76f10adc68dcc302eccb44d3277912caf24e9015e14e14a51c468e66a","translation":"ずけずけと言う"}
+{"id":"sharedassets0.assets:3652:dialogueText","source_sha256":"b1dbe951f858bda0e7a00324e1a333e88f1c95acf653c0dd863caa73e6e99b1e","translation":"<ov=none,heller>分かります。でも、せっかく来たんですから手伝いますよ。"}
+{"id":"sharedassets0.assets:10664:dialogueText","source_sha256":"08450d9b8fea316046457bd9a879d5f24e085f6d2dd6e2432702eed4c58b7c56","translation":"そうですか。それでまだ事件が解決してないんですか？<page>\nデイナから、あなたは仕事でよくしくじるって聞いたときは信じたくなかったんですがね。まあ、クビになるかどうかはこの事件の結果次第でしょう。"}
+{"id":"sharedassets0.assets:8458:dialogueText","source_sha256":"66c6b03da233521b67baa396948a25f3a4b456bac9fee2d1e2b365def0c46d8d","translation":"ええ、ええ、どうぞどうぞ！<page>\nあの、その……何か質問があれば私に聞いてください。"}
+{"id":"sharedassets0.assets:1627:dialogueText","source_sha256":"83b94b66e81d05a3d7b4bcf03cbc2f031669b15ce88619f68eea6ebc2ab3427c","translation":"<ov=nervous,heller>自分がクビになるかもしれないと気づいたとたん、彼の態度が一変する。"}
+{"id":"sharedassets0.assets:9723:dialogueText","source_sha256":"cd59768e0babfb797707376cc7d467d10a7d6ebf796851717d6bf58c63bfec93","translation":"<i>ま、まあまあ</i>、そう結論を急がないでください。デイナに後がないと言われたのは確かですが、<i>そこまで</i>切羽詰まってるわけじゃ……<i>ないですよね</i>？"}
+{"id":"sharedassets0.assets:2099:dialogueText","source_sha256":"f211ad168c8e3622054b0c72ede32fa43daec97e7bec387eb4f8089508cd5fa5","translation":"さあ、どうでしょう。協力して、現場に入れてくれますか？"}

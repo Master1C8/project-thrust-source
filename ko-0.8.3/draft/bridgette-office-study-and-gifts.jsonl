@@ -1,0 +1,103 @@
+{"id":"sharedassets0.assets:5344:dialogueText","source_sha256":"4c1ede3ae218753697b54a3109d0b1fc42a5088e468397992dbd559770eca787","translation":"아, 네!<page>\n애비 씨는 준비됐고 시간도 돼요.<page>\n오늘 만나 볼래요? 지금 불러올 수 있어요."}
+{"id":"sharedassets0.assets:5344:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:5344:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:1686:dialogueText","source_sha256":"25da1dee013c4b64f4cff65757de9aeeaeddc259028b7b726be3189ebcf91ed3","translation":"물론이죠. 앞장서 주세요."}
+{"id":"sharedassets0.assets:6322:dialogueText","source_sha256":"c48b5b861fc271da6ab89196934ab6680b2020e352682e6e7cfbf38a18fffaab","translation":"좋아요. 애비한테 전화하고 그쪽으로 가죠."}
+{"id":"sharedassets0.assets:3103:dialogueText","source_sha256":"16020523bad6cb44ab4b1849aec2880115a6d135fbca38b6c849d35b1d3b3a3c","translation":"으음… 아뇨, 미안해요.<page><page>\n아직 다른 사람은 없는데… 그래도…"}
+{"id":"sharedassets0.assets:8285:dialogueText","source_sha256":"aaa06563a534051e56bc8afcf2e0451494a356e1874fa4d040ef28e39e6f02b6","translation":"브리짓은 혀로 이를 훑으며 살짝 미소를 짓는다."}
+{"id":"sharedassets0.assets:1929:dialogueText","source_sha256":"d103c06c8cddf1319f56d0f34691366d48cd387d142e740654b40b47b850986f","translation":"우리 실험실에 다시 가 볼까요?"}
+{"id":"sharedassets0.assets:1929:choices[0].choiceText","source_sha256":"9e50b8e48f012f1f0693e8b27ca7d375087013955e64a31257ca2f75954ff7d0","translation":"완전 좋죠"}
+{"id":"sharedassets0.assets:1929:choices[1].choiceText","source_sha256":"0e9afc1abce58efdd6728ffd8078bc489d7ba2b6310164af1d956b27e97704db","translation":"아니요"}
+{"id":"sharedassets0.assets:2050:dialogueText","source_sha256":"1fc4f21e46367810b132b1ebe4e47f42d0e276cba55e85ad146d74e8bacf48ab","translation":"어… 네, 함께 참여할 수 있는 사람이 있긴 해요…"}
+{"id":"sharedassets0.assets:6893:dialogueText","source_sha256":"b10b17e1cb5e00e1a816e49454293b7ed2214d0e50741ac26ead9a6954882649","translation":"…정말 괜찮아요?"}
+{"id":"sharedassets0.assets:6639:dialogueText","source_sha256":"0e72fc1dbeb4027d5fcba23cb58248962ff7d2bf68939d2311ced14dd4d10c6a","translation":"<music=none>사실은…<page>\n<ov=none><emotion=talking>참여할 수 있는 사람이 <i>있어요</i>.<page>\n방에 가서 기다려요. 그쪽으로 보낼게요."}
+{"id":"sharedassets0.assets:6639:choices[0].choiceText","source_sha256":"c223da60e152adf2e81d1cb7c9ee16f8af056bf13b632acd8ab8f1d5084a9f8e","translation":"말리기"}
+{"id":"sharedassets0.assets:6639:choices[1].choiceText","source_sha256":"bd00fc929b46fd2dc668931da026c5b98e82ac47417262a039173b43ddcd1133","translation":"브리짓 말대로 하기"}
+{"id":"sharedassets0.assets:3969:dialogueText","source_sha256":"da66f6ad87583161d27a965fceb5190552cfee14de7615cbc9248e0d2a87e27b","translation":"저기… 사람이 있어도 꼭 지금 할 필요는 없어요.<page>\n다른 날 올 수도 있어요… 시간을 더 드리면<autoadvance>"}
+{"id":"sharedassets0.assets:8342:dialogueText","source_sha256":"b2dc638af5a715a9917652238dc0ddb6b34297efda1441c428fa39aa5c01783a","translation":"알겠어요…"}
+{"id":"sharedassets0.assets:10211:dialogueText","source_sha256":"6075ce7e0d47c2e6a9e88a08a03c5698dd96fbf280f37f9739dc635974100102","translation":"프로젝트에 한 약속은 지켜야죠, (you) 씨.<page>\n지금 그쪽으로 가 주세요."}
+{"id":"sharedassets0.assets:1672:dialogueText","source_sha256":"b25b01f016abe0eba4d347b144a52f360f86a688acbab2bdcf9604ca195a3d80","translation":"브리짓은 웃는 표정을 유지하지만 눈에 얽힌 감정이 보인다."}
+{"id":"sharedassets0.assets:6719:dialogueText","source_sha256":"531ddb47e71dcac0afe092b5ff6ceeb34494ac0f090d4ecfe00a30c2a4c12cec","translation":"네, 괜찮고말고요.<page>\n여기서 기다려요. 전부 준비할게요."}
+{"id":"sharedassets0.assets:8984:dialogueText","source_sha256":"2d6355bf19cc8f220aa462a0504e59741a63ed213e67d9ab2f12b9befc459e0a","translation":"<hide=bridgette>시키는 대로 하지만 이 일이 브리짓을 괴롭게 하는 게 마음에 걸린다."}
+{"id":"sharedassets0.assets:2925:dialogueText","source_sha256":"0970713d264b2eac0f22b251111a3afe34d89423ca791d9a1d401dcfc059ea0a","translation":"아, 완전 좋죠. 거기서 만날까요?"}
+{"id":"sharedassets0.assets:3331:dialogueText","source_sha256":"395ce51d8be1226d5794d05c8d2a940618a93dfb3640a7ac6a9a9b25e99a1bf8","translation":"으음… 다음에 하면 어떨까요."}
+{"id":"sharedassets0.assets:5732:dialogueText","source_sha256":"97a64874c35f0e4fe51fe1c9ebb2125b566250ec0e9e3d026f5db3a79923a418","translation":"그럼요!"}
+{"id":"sharedassets0.assets:8145:dialogueText","source_sha256":"8b5e5f51a8950834481ae8443524374c4fa10bd5edcbf4dafe9145e2e87d0eb0","translation":"<position=center><ov=none><outfit=none><show=bridgette><emotion=standing>안녕하세요, 팀장… <i>우와</i>.<page>\n브리짓…"}
+{"id":"sharedassets0.assets:5853:dialogueText","source_sha256":"ccffee499f9c15fa1f25d5c8fac0533e0dfff0508731ecdb97ecd47cdd0c6c24","translation":"네가 자기 배만 쳐다보는 걸 알아차린 브리짓이 작게 웃는다."}
+{"id":"sharedassets0.assets:7815:dialogueText","source_sha256":"4cf7b653da282f12eccd0d45879d8d7208439590540285e8c9d4a4ad02bf836c","translation":"네, 배가 잔뜩 불렀어요.<page>\n…그리고 정말 행복해요.<page>\n꼭 비행선처럼 보이겠지만요."}
+{"id":"sharedassets0.assets:7114:dialogueText","source_sha256":"9ded272c1e950efaf0fb46efb8c94cc583bc4c7954e59adb4c93584662eeb1b0","translation":"아름다워요. "}
+{"id":"sharedassets0.assets:10581:dialogueText","source_sha256":"805e7ece3ed24591c4085e87f7bea58fa92c319e39131ffc02530b32839b96d9","translation":"<emotion=worry>(you) 씨…<page>\n<emotion=talking>어쩜 말을 그렇게 잘해요!<page>\n그건 그렇고… 들어올 때 무슨 할 말이 있는 것 같던데…"}
+{"id":"sharedassets0.assets:6267:dialogueText","source_sha256":"cbd1e6a230b0172b50111c97331d193a815cf792e176ed715d92c325fa1925ee","translation":"아… 알았어요.<page>\n다른 건 있어요?"}
+{"id":"sharedassets0.assets:6267:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:6267:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:4788:dialogueText","source_sha256":"70d6ca60a8de50293b8bb08f0e86917a6b314d7cffeaa2aa2d4f0a2e63af4efd","translation":"어, 네, 사실…"}
+{"id":"sharedassets0.assets:9020:dialogueText","source_sha256":"451fb701894650b42b5e03efef122c15b8b9576a4da8af00683460efbabddc90","translation":"<ov=worry>아… 있잖아요, 저도 그 생각을 했는데…<page>"}
+{"id":"sharedassets0.assets:4818:dialogueText","source_sha256":"0b502cb0a119f68188a298f4a3c90b950116a2347c3195ca16f936b53dadfab1","translation":"저기… 어… 제가 묻지 말 걸 그랬나 봐요.<page>\n우리… 이제 그냥 동료보다는 조금 더 가까운 사이고, 제가… 아시잖아요, 다른 여자랑 있는 걸 보면 속상하겠죠."}
+{"id":"sharedassets0.assets:8718:dialogueText","source_sha256":"93f819d80c9c49c41e73699f218ed4f806c19e5d13b51c08e415b68df661ed2e","translation":"브리짓은 불안하고… 걱정이 많은 눈치다.<page>\n다른 여자와 있는 널 보는 심정 때문이겠지… 특히 같이 데이트까지 한 뒤니까."}
+{"id":"sharedassets0.assets:9006:dialogueText","source_sha256":"cb813f1a8c20ffae0564d8c0eac44a837a53ae3320efdb12a49489c5e3c662b1","translation":"브리짓은 조금 기운이 빠지는 듯 의자에 축 늘어진다."}
+{"id":"sharedassets0.assets:7438:dialogueText","source_sha256":"51fca976c478b16c13aa8ab9779c6a747b15d99f1bdfdfd19c26b3b6094de5a7","translation":"(you) 씨…<page>\n새로 온 사람은 없어요."}
+{"id":"sharedassets0.assets:8740:dialogueText","source_sha256":"af8e10876482316476ae805be513850a83982fa27eb0c2fcfb004e7e2e1d8217","translation":"브리짓은 그렇게 말하면서 네 눈을 못 보고 의자에서 몸을 비튼다…<page>\n지금… <i>거짓말을 하고 있어??</i>"}
+{"id":"sharedassets0.assets:5841:dialogueText","source_sha256":"07f1600679f1f7d67342e0cb9baa764da3809304ed27ccb80bbfde3616073bd4","translation":"브리짓…"}
+{"id":"sharedassets0.assets:5841:choices[0].choiceText","source_sha256":"6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795","translation":"이해하기"}
+{"id":"sharedassets0.assets:5841:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"나무라기"}
+{"id":"sharedassets0.assets:8919:dialogueText","source_sha256":"6107c8e7e5bccd2eba2f33c389f5dacd565e1e6c32d6334bab6067bfc684df09","translation":"전 프로젝트에… 책임이 있어요.<page>\n하지만… 이해해요.<page>\n<i>\"새로 온 사람이 없으면\"</i> 제가 할 수 있는 일도 없죠.<page>\n하지만 있다면… 제 의무를 다해야 해요."}
+{"id":"sharedassets0.assets:2205:dialogueText","source_sha256":"6f2313f8fa363cffd9a8809e511e1dbf4601efb6adf2322fe1d9de6fd4af1816","translation":"…못 믿겠어요.<page>\n저를 혼자 차지하려 들면 안 돼요…<page>\n브리짓은 프로젝트에 책임이<autoadvance>"}
+{"id":"sharedassets0.assets:8344:dialogueText","source_sha256":"e681a43633fae6b187537ab2e518ae45124a2fac66ba9982ad5ae69f36285642","translation":"<b>젠장!</b><page>\n나도 알아요!"}
+{"id":"sharedassets0.assets:1775:dialogueText","source_sha256":"6775a2eb70553418af3033d880a78ca0feaf6c038efdb4f6eb997fbdb8c4a9e9","translation":"갑자기 소리치는 바람에 움찔한다."}
+{"id":"sharedassets0.assets:10351:dialogueText","source_sha256":"8ea2af8111a7d62cfa29a3b908a9fc13ab1d43d3fb6a4357bc0b2639bd785f82","translation":"이놈의 프로젝트…<page>\n책임질 게 이렇게 많은데…<page>\n지금까지 여기서 건진 좋은 거라곤 당신을 만난 것뿐이나 다름없어요. "}
+{"id":"sharedassets0.assets:5291:dialogueText","source_sha256":"cc52e46a675a1b5f2e4f64982a76b992377872df8f453c43c643d9cd22ce50c5","translation":"브리짓은 잠깐 멈칫하더니 자기가 무슨 말을 했는지 깨닫고 얼굴을 살짝 붉힌다.<page>\n너는 입을 다물고 생각을 정리하게 둔다. 그러자 갑자기 브리짓의 태도가 달라진다.<page>\n깊게 숨을 들이마시자 얼굴에서 모든 감정이 사라진다."}
+{"id":"sharedassets0.assets:2875:dialogueText","source_sha256":"198291e5b18a9b99afc6ed418b17651edc5fca6131bbaff7da842b6716badffc","translation":"지금의 단호한 표정을 보니 조금도 뜻을 굽힐 생각이 없는 게 보인다. 알아들었다."}
+{"id":"sharedassets0.assets:7791:dialogueText","source_sha256":"f1c4d43ea39cb133a169d2b5ba4c2d1d46c2d5ece7d170b7f50e1d61cb83c6d9","translation":"<hide=bridgette>실험실로 가서 문손잡이를 잡는다."}
+{"id":"sharedassets0.assets:9309:choices[0].choiceText","source_sha256":"26c8ec891eddad77e8d444986cb2328387e8f6d381f8fed5a999707b4241ea46","translation":"한잔할래요?"}
+{"id":"sharedassets0.assets:9309:choices[1].choiceText","source_sha256":"6f0f6b5b473459b43887b5c6b151b714ae512cb53554a5431bc380503a845a60","translation":"또 소풍 가기"}
+{"id":"sharedassets0.assets:9309:choices[2].choiceText","source_sha256":"76900f1bfd16c8d4dd3d25e6f46638d7165aee23883ccea6bfe071c514421769","translation":"뒤로"}
+{"id":"sharedassets0.assets:10488:dialogueText","source_sha256":"0fa8e39af25c74887206c7de0881de9dd825e5ddc13ea817e3ec937a64758adf","translation":"저기, 생각해 봤는데요…"}
+{"id":"sharedassets0.assets:9301:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"음?"}
+{"id":"sharedassets0.assets:9028:dialogueText","source_sha256":"9cc03734d71bcf309c9a50454be23b3176ce83cf746d4100fa682abee37da433","translation":"그 언덕 꼭대기에 다시 가 볼래요?"}
+{"id":"sharedassets0.assets:1402:dialogueText","source_sha256":"75914f7bd618dd123fecd244f24718151d8b28f05684e261f9c70e4c26a53e0c","translation":"아니, 됐어요. 사실 다른 게 궁금해서요…"}
+{"id":"sharedassets0.assets:2135:dialogueText","source_sha256":"2d751e272b4b8cf3024cf1dbacd4d7ac6fdf8fe6aa994b32f6fad1324ad24e4f","translation":"아!<page>\n네, 좋아요!<page>\n준비할게요… 조금 걸릴지도 모르니까 잠시 후에 로비로 와요."}
+{"id":"sharedassets0.assets:3805:dialogueText","source_sha256":"4db30f4a0f40d350ea3c28d4d8ef3e0612d74296e8655255eb6481e441f3bb69","translation":"좋아요!"}
+{"id":"sharedassets0.assets:5065:dialogueText","source_sha256":"74cfbbc77a82c50729068070f2a24b9cc6058f2d05f02b1adc2c84764e371ad3","translation":"<hide=bridgette><advancetime>사무실에서 조금 시간을 보내다가 정문 쪽으로 돌아간다."}
+{"id":"sharedassets0.assets:5042:dialogueText","source_sha256":"35a06de9762a34425312a825f9697f5afb7e739db3064b0849af5a125e884119","translation":"선물이 있어요."}
+{"id":"sharedassets0.assets:2989:dialogueText","source_sha256":"dfe3702a1d82abd3e35b15dc30e55b3b0a69c326978718c8af4ce997af23ea90","translation":"어머? 저한테요?"}
+{"id":"sharedassets0.assets:9168:dialogueText","source_sha256":"9625bb816f98f010ca0d09712129634ff230bbc34357f204fb18e5b22bb0fca7","translation":"꽃을 꺼내자 브리짓의 눈이 반짝인다."}
+{"id":"sharedassets0.assets:6360:dialogueText","source_sha256":"854d098e1014e0bbb74554242f625801cab698865ffd97f73c5fc6cbb2afd0f9","translation":"이런 게 있으면 하루 버티는 데 도움이 될까 해서요."}
+{"id":"sharedassets0.assets:6748:dialogueText","source_sha256":"53ad19b30d36131a15dec98599317895d47d0f10e221a9ea616c8ade50ac54f7","translation":"어머, 정말 예뻐요!<page>\n고마워요, (you) 씨!"}
+{"id":"sharedassets0.assets:5549:dialogueText","source_sha256":"fba3f194012d7503da8fa5d689c74a2635068e750f279f74448a7a93a161b32a","translation":"브리짓이 꽃을 받아 비어 있는 꽃병에 꽂고 손님이 앉는 자리 근처에 잘 보이게 놓는다."}
+{"id":"sharedassets0.assets:1211:dialogueText","source_sha256":"e21f503a620370c29ef8b45bbca1ef30cffba169493c653eb1eb98b144f8f7a8","translation":"됐어요, 이제 다들 볼 수 있겠네요!"}
+{"id":"sharedassets0.assets:3814:dialogueText","source_sha256":"0f5cda61b394efb90e601346300cb85f48d3d920eb77a28c46d9e244675765c1","translation":"마음에 드셔서 다행이네요."}
+{"id":"sharedassets0.assets:2992:dialogueText","source_sha256":"78df7d2585ff01a0478728bd2fa2e5d9c2f0c77e8081fc2f8ce52c43f57ed06a","translation":"마음에 들어요…"}
+{"id":"sharedassets0.assets:7744:dialogueText","source_sha256":"00cf7f93f25b4066a668f84c903b3ef67a9d618f42aa8dc136c417f84f3e1950","translation":"아, 네, 정말 좋아요!<page>\n정말 고마워요!<page>\n다른 얘기하고 싶은 것도 있어요?"}
+{"id":"sharedassets0.assets:7744:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:7744:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:6278:dialogueText","source_sha256":"70d6ca60a8de50293b8bb08f0e86917a6b314d7cffeaa2aa2d4f0a2e63af4efd","translation":"어, 네. 사실…"}
+{"id":"sharedassets0.assets:1020:dialogueText","source_sha256":"16bf0867e668fc425897763fd7f6fbd9b4c0241a032ee8b21ac7b0eeb29c9cac","translation":"아뇨, 마저 일하세요."}
+{"id":"sharedassets0.assets:8185:dialogueText","source_sha256":"121d3c248f1d139e120280aadcceb1f11060f2735c888c7becedd53c06d4f2c4","translation":"브리짓은 함박웃음을 짓고 눈앞에 펼쳐진 서류에 다시 집중한다."}
+{"id":"sharedassets0.assets:3844:dialogueText","source_sha256":"9eec05088e5ace6e7844c0e743edc28770400f26bb3c442e14f237a54c63e031","translation":"브리짓은 바짝 다가와 입을 맞춘다. 처음에는 머뭇거리다가 어느새 진심으로 입술을 포갠다.<page>\n잠시 후 문득 정신을 차리고 물러나 헛기침한다. "}
+{"id":"sharedassets0.assets:3733:dialogueText","source_sha256":"069174ab4b108889971247c09280c246d5459b6d38e597f70bd12fe2ccf685b4","translation":"*<i>흠흠</i>*… 이만 다시 일해야겠어요.<page>\n다시 한번 고마워요, (you) 씨."}
+{"id":"sharedassets0.assets:2334:dialogueText","source_sha256":"5285a10b5122fc2e2051cd59ab82be78d82a64f4f28dfd0fb29a77f620657406","translation":"언제든지요, 브리지."}
+{"id":"sharedassets0.assets:10869:dialogueText","source_sha256":"f0ab031112ff528bb3a686c66a5d437475e7b22e2722e8100ea500faa142b13a","translation":"이것 좀 받아 주실래요…"}
+{"id":"sharedassets0.assets:8637:dialogueText","source_sha256":"d308d3ead6cf9def51c44cd5a26c1143ef8e31625c76ffba0504f8ef554b68c1","translation":"저기, 드릴 게 있어요."}
+{"id":"sharedassets0.assets:5464:dialogueText","source_sha256":"3a91cf9962784d99296a3b679a06c02a002df5f8a52f857281e98eff0185b2b8","translation":"쿠키 상자를 꺼내서 열어 보인다."}
+{"id":"sharedassets0.assets:4644:dialogueText","source_sha256":"7e8237ab32b2f5791c25d5dcf986f29e4167492ea882ba7462f8d152f77f058d","translation":"어머! 맛있겠는데요!<page>\n먹어도 돼요?"}
+{"id":"sharedassets0.assets:8354:dialogueText","source_sha256":"33677e574292d88205d85b825347fce7deb4661d6b103dba402a08fdefa44c2f","translation":"당연하죠. 전부 브리짓 거예요."}
+{"id":"sharedassets0.assets:7321:dialogueText","source_sha256":"478c94d7c587ccba41fc1128fdd770783d981c3423c66bf84f9c0bbaf123e660","translation":"아, 와! 고마워요!<page>\n오늘 별로 먹은 게 없어서 좀 배고팠거든요."}
+{"id":"sharedassets0.assets:7833:dialogueText","source_sha256":"6138cf5c76c77ddfac8b7da119c410020f32a60f08f1630a80e0b199bf10f361","translation":"브리짓이 손을 뻗어 하나를 조금 베어 먹더니 갑자기 나머지를 와그작 먹어 치운다."}
+{"id":"sharedassets0.assets:9808:dialogueText","source_sha256":"82e404504f532bdf7fe383f643d8a109be6cc63af9ae5e8d62cce877896ddc6b","translation":"<i>으음!</i><page>\n넘 마시써!"}
+{"id":"sharedassets0.assets:8083:dialogueText","source_sha256":"bd53848d98bb3639da1bf470b7c84952bea1f9248f0317dcbe73662680ee9328","translation":"먹으면서 말하려다 입을 가리고 키득댄다. 나머지를 삼킨 뒤 말을 잇는다. "}
+{"id":"sharedassets0.assets:10953:dialogueText","source_sha256":"71a7f52087a0391c4f9599079855dc8a6c48e2f688f2e9db5812ac2fc75a1635","translation":"헤, 미안해요. 너무 맛있어서요!<page>\n고마워요, (you) 씨!"}
+{"id":"sharedassets0.assets:1650:dialogueText","source_sha256":"87b89c5b37a7f2906fb88212ec4b0a457c65e65c220799f91d932d3d0330ec2a","translation":"브리짓은 친근하게 너를 안아 준다."}
+{"id":"sharedassets0.assets:8199:dialogueText","source_sha256":"c82d2f68c270ee45100fc12925a74042f4da82a87c5f338cb90e01860df6a70b","translation":"그쪽도 먹어 봐요!"}
+{"id":"sharedassets0.assets:2501:dialogueText","source_sha256":"64ba7787b76200bb8627e43c7ef84e826e4de307bfab4b8fe704dddae2981b94","translation":"아, 그러고 싶은데 먹는 걸 좀 조심해야 해서요.<page>\n그래도 맛있게 먹어요."}
+{"id":"sharedassets0.assets:1464:dialogueText","source_sha256":"a05a431f5e401062afaf021973b99e15d3a5d6cf5ad0ae0ef4d51ae12599b84d","translation":"으음, 그럴게요!"}
+{"id":"sharedassets0.assets:6906:dialogueText","source_sha256":"84bb80f75f80a78efbaaf656f8e6120ed735301075610209e58de72c765950cb","translation":"브리짓은 쿠키를 즐겁게 먹으며 다시 일에 집중한다."}
+{"id":"sharedassets0.assets:2314:dialogueText","source_sha256":"f6132f09957537eaba47d74cc3212323560335a3f856d911a0bdb8178d50d05c","translation":"향초 상자를 꺼낸다.<page>\n브리짓이 기쁜 얼굴로 살펴본다. "}
+{"id":"sharedassets0.assets:1577:dialogueText","source_sha256":"1b6899ff22ebe6febb476e4c853c3551039d114a489eebdee175fd60c0187302","translation":"으음, 향초예요?"}
+{"id":"sharedassets0.assets:7994:dialogueText","source_sha256":"dd3497e3e9ee6ad184c6f43d6283d791b145ffa587a5eada2bc851ef4575fa41","translation":"네, 좋아하실 것 같아서요."}
+{"id":"sharedassets0.assets:6198:dialogueText","source_sha256":"4f3e4b2ef9aca6f0cd37fcf1c05b597b2662c661f3b8be14c46cb5dd9c5c6147","translation":"아!<page>\n음, 사실 평소엔 초를 켜거나 그러진 않아요.<page>\n제 운이라면 불을 내고 말걸요."}
+{"id":"sharedassets0.assets:10740:dialogueText","source_sha256":"dac034f9263ff448186e37ec1e4a4dd6efdac80163c7951f5cd38d355cbce1b6","translation":"아… 그럼 괜찮아요, 굳이 안<autoadvance>"}
+{"id":"sharedassets0.assets:1645:dialogueText","source_sha256":"68a9dce377800c335c96006502f4b512515c18c3b5b008c8dba5b397a47d05f9","translation":"아니에요, 마음에 들어요!<page>\n그냥 더 조심하면 돼요.<page>\n정말 고마워요, (you) 씨. 집에 가면 꼭 써 볼게요."}
+{"id":"sharedassets0.assets:7490:dialogueText","source_sha256":"42dbbe3d7373f4a4c3c6bf0a900d1b7c866f6877fb65bb8204c27148e3e45fb3","translation":"아, 알았어요. 좋아요!"}
+{"id":"sharedassets0.assets:10465:dialogueText","source_sha256":"f5e3e84410029a3055232b20420170df0fb39fe41a0119b39d2e2c79936dc495","translation":"브리짓은 너를 안아 주고 집에 가져가려고 향초 상자를 가방 안에 넣는다."}
+{"id":"sharedassets0.assets:2403:dialogueText","source_sha256":"c9f6c3e725cd7098a5c586ec87dabb8ee12ac1c9731ce54f02f0db95b63b85ef","translation":"서류 작업 때문에 좀 바빠서 이만 일로 돌아갈게요. 필요한 거 있으면 말해요."}
+{"id":"sharedassets0.assets:2511:dialogueText","source_sha256":"95b8c94c123129ca994c64b0f8c5f43f11a9b3c8a4475d36321ab724cf68a849","translation":"네, 그럴게요."}

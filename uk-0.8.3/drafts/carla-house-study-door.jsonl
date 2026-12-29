@@ -1,0 +1,10 @@
+{"id": "sharedassets0.assets:5363:dialogueText", "source_sha256": "6b9d870a9f20029933bba046860c35dec2121f787854925aef432a5e38ab0142", "translation": "Може, спочатку домовитися з Карлою, коли ще можна зайти? Не варто приходити без запрошення."}
+{"id": "sharedassets0.assets:5522:dialogueText", "source_sha256": "601dc028428e9a6bdc6c57b22e5040f7d5da8de0eec09b350c56e272c36705e2", "translation": "Карли зараз немає вдома. Мабуть, варто зайти пізніше. "}
+{"id": "sharedassets0.assets:9233:dialogueText", "source_sha256": "d939af6f0cc03d57017444888605cfdc288e5f7f0bc6ae578be3c146baf76981", "translation": "Ти стукаєш у двері Карли й чекаєш, поки хтось відчинить."}
+{"id": "sharedassets0.assets:10691:dialogueText", "source_sha256": "2359a54427941567efc7908a46e844a86becb50fb6aa091810de7c76e2ced362", "translation": "<show=carla>О, привіт, (you).<page>\nГотовий допомогти мені з навчанням?"}
+{"id": "sharedassets0.assets:10691:choices[0].choiceText", "source_sha256": "5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f", "translation": "Готовий"}
+{"id": "sharedassets0.assets:10691:choices[1].choiceText", "source_sha256": "60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061", "translation": "Хоча, якщо подумати..."}
+{"id": "sharedassets0.assets:3862:dialogueText", "source_sha256": "6bd632db2abc9ead9c8c89c5d35cf3dec8f07f305efb11d932ba28dc50e53ee6", "translation": "Авжеж!"}
+{"id": "sharedassets0.assets:2122:dialogueText", "source_sha256": "ab0a54d0311482924ad69899f406216ac99740d5d07858a609d9727045ed0388", "translation": "Чудово, заходь!"}
+{"id": "sharedassets0.assets:989:dialogueText", "source_sha256": "ca6a83a20f3232786838c79181f9aa0801c486ca02ec2f2e03c249a37083a3af", "translation": "Ой, я ж дещо забув. Вибач, ще зайду."}
+{"id": "sharedassets0.assets:5330:dialogueText", "source_sha256": "0eff7e99d9f1e1c8b544129318876d4caa1a007cb4b8d9cafa9a20cf1a110fd0", "translation": "А, добре, нічого страшного."}

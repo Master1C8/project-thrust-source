@@ -1,0 +1,39 @@
+{"id":"resources.assets:3188:dialogueText","source_sha256":"d3d5f3dbc3315554c785465dcda78397b2fdbecb007d1e00e4fee1172cde2930","translation":"走吧，小个子。 "}
+{"id":"resources.assets:3269:dialogueText","source_sha256":"bb3060f7be8246645b33a9ec5467d3b9418faacb7a521620da3e5d4fa3aa8c4c","translation":"呼！嗯……我……<i>*喘气*</i> 感觉太好了！<page>\n我已经好久没这么跑过了……靠，上次是什么时候我都不记得了。"}
+{"id":"resources.assets:3241:dialogueText","source_sha256":"591ca6ef685ad88160026ba30e48a918451a03806dba1746c203d8c53524a565","translation":"太棒了！<page>\n你愿意的话，现在每天都能这么练了……而且我可以很有把握地说……<page>\n你的康复训练圆满完成了！"}
+{"id":"resources.assets:3285:dialogueText","source_sha256":"6cae9561e9bb528ae8c897db38f7e7442925eeb8b0ca9a0f1b5ca2d543046f0b","translation":"什么？真的？"}
+{"id":"resources.assets:3279:dialogueText","source_sha256":"4c9d4c0ca33bf7e29df37a60898e18355c5afcdffcf2540874e612fc151e8496","translation":"对啊，哥们儿！"}
+{"id":"resources.assets:3245:dialogueText","source_sha256":"2d9c9d7d91c7d1acecf3cc2b634071c2aab553d999d480afffaa54355701e32a","translation":"她走到你身旁，把手搭在你腹部。在你冲刺完调整呼吸时，她感受着你腹部的起伏。<page>\n她的手轻轻按了按那一处，几根略细些的手指探进了你的裤腰。"}
+{"id":"resources.assets:3300:dialogueText","source_sha256":"ac78f9c3f6f9973dee4d6e2444111fc16c2675a0a82fde7ab9116af211576117","translation":"嗯哼……有疤的地方也恢复了，你这儿的肌肉已经完全有力了。<page>\n我真替你高兴！"}
+{"id":"resources.assets:3314:dialogueText","source_sha256":"d8e9383f4f64798a9b9bb2542b42d01fe54fb7062f9799d06d94bba030fa7f82","translation":"啊……谢谢！<page>\n没有你我可做不到。 "}
+{"id":"resources.assets:2512:dialogueText","source_sha256":"a3a39db14f217f0ff4fe2493fdd50bab1ecb9149201dafa3341bb29c8b56c2cd","translation":"她的手又往裤腰里伸了一点，指尖快够到你的肉棒根部了。"}
+{"id":"resources.assets:2579:dialogueText","source_sha256":"795eae33d84210b9303e49567f7e09e53bb9bc9d551e8e15ef46850fbd5801e4","translation":"我有个主意……<page>\n你练了这么久，值得一点特别的奖励，好好放松放松。"}
+{"id":"resources.assets:3318:dialogueText","source_sha256":"6189c848726140b1d28ed4960fadb93f9e61c7e6189741aed6fb5d3be0115818","translation":"什、什么……呃……是什么？"}
+{"id":"resources.assets:3333:dialogueText","source_sha256":"39203db05cd5cf807cd29726b915c633095c2bb2cdcdc1b8f3b985be257d71c9","translation":"她朝健身馆另一头的走廊示意了一下，就在桑拿房旁边。"}
+{"id":"resources.assets:2585:dialogueText","source_sha256":"9093ce074dc2cb89785e7a86cdb8ecc2f7aae24495e4bac5e1ea3504edea55ca","translation":"我们有几间按摩室，平时没什么人用。<page>\n你可能不知道，我受过专业按摩训练。 <page>\n像你这么特别的小家伙，正好可以来个……<i>深层</i>组织按摩。"}
+{"id":"resources.assets:2644:choices[0].choiceText","source_sha256":"a9b2c01fe25fd606e57be10234e4f580d1021b26d7833398b6917db153fe24cd","translation":"接受「按摩」"}
+{"id":"resources.assets:2644:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"离开"}
+{"id":"resources.assets:2644:dialogueText","source_sha256":"3d952ece43641066aa1f1d6bf2c3d851496a5408265470312a5e76da5d5d77f3","translation":"她一边加重语气，一边握住你的肉棒。<page>\n你差点就在健身馆正中间硬得一柱擎天。"}
+{"id":"resources.assets:2542:dialogueText","source_sha256":"e764fbde87b27a5cf22c42980322b562c12f64ef1a07ed84c425faf98b336b2b","translation":"啊……还是……今天就算了吧。 "}
+{"id":"resources.assets:3274:dialogueText","source_sha256":"a664dbaa73ae1a817f8cb1a75e86d9b1f44bcf5bd6b1f0abe87714fd168c5d9d","translation":"全听专业人士的，内丽娜。来吧。"}
+{"id":"resources.assets:3352:dialogueText","source_sha256":"474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a","translation":"哦……"}
+{"id":"resources.assets:2525:dialogueText","source_sha256":"a7823225b938d1e44d2680a0f09cf1ba2dbbd4a97463376565850893152806cf","translation":"她收回手，退了一步。你看得出她有些失望。<page>\n不过她脸上仍堆着大大的笑容。"}
+{"id":"resources.assets:2676:dialogueText","source_sha256":"b17bf97a2ffbfd3ee0cf12ca2f6ef631880540cb702ca448bac0a9076df6b597","translation":"那就下次吧，小个子。<page>\n今天先好好休息，你也该歇歇了。"}
+{"id":"resources.assets:3254:dialogueText","source_sha256":"b2fcca9265fce8a45daacdcecc9ca67b84af57bd18b761d61367915ddab4a543","translation":"好。"}
+{"id":"resources.assets:3179:dialogueText","source_sha256":"96a54ac15f253d9e0e7b7d9691ab94c6d6d0bb1d1bc47c1eaf76fcdabadb33ff","translation":"她咯咯一笑，在你头顶亲了一下，领着你去了按摩室。"}
+{"id":"resources.assets:3192:dialogueText","source_sha256":"f295587fa238015fb2fe1249661d31cb9cd1450963957133e7b4258df622ffee","translation":"毕竟我是城里最好的教练嘛。<page>\n而现在，最好的教练建议你去桑拿房放松一下。 <page>\n这回不许顶嘴！不给肌肉一点恢复时间，它可好不利索。"}
+{"id":"resources.assets:2660:dialogueText","source_sha256":"6286fb5ad4349c741e93e4216fc4ffce99595780e00b0e32e8c4535ce4e71266","translation":"好好好，我明白了。<page>\n我这就去蒸桑拿。 "}
+{"id":"resources.assets:2468:dialogueText","source_sha256":"7b268e914e0b43f36a4287f28d03d2bc29f5193dea5daa1728f5fda59d256510","translation":"真乖！"}
+{"id":"resources.assets:2536:dialogueText","source_sha256":"cd99ce7c752c14831b6e5de982cf921eb60966c71e77741f530aebac1977ec7c","translation":"嘿，谢了。痛痛快快跑一场，真舒服。"}
+{"id":"resources.assets:3199:dialogueText","source_sha256":"ee24a8ee3e6612176d0c86fefdf7aabaae126dc5f3c901a6e099ba05005653de","translation":"真的很感谢你一直帮我。"}
+{"id":"resources.assets:2616:dialogueText","source_sha256":"4faa7e40b1e631202e47953556775ea4497e5ae34f67c883243708ce55750b1f","translation":"嗯哼，知道还有什么特别舒服吗？"}
+{"id":"resources.assets:2508:dialogueText","source_sha256":"77b065703f7d82ee1ab632d969b1957ce2692ef3961f7e84b73af278efb9959b","translation":"再来一回销魂的深层组织按摩。"}
+{"id":"resources.assets:3235:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"答应"}
+{"id":"resources.assets:3235:choices[1].choiceText","source_sha256":"59ce526bdfd13815004abe12b80854f0dfdb40ffdede986a9b866d2406514dcc","translation":"改去蒸桑拿"}
+{"id":"resources.assets:3235:choices[2].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"离开"}
+{"id":"resources.assets:3235:dialogueText","source_sha256":"30e51d2b9ace7c0424289734211df34e31e1e676ec0fbff9a81fe8c3127f646e","translation":"她给你揉了几下肩膀，又歪头朝按摩室的方向示意。 "}
+{"id":"resources.assets:3280:dialogueText","source_sha256":"43ea91c87695f01674c85d0fdf87c4a9adecd38b107216b07ad31fab33b5736d","translation":"嗯，要不还是去蒸桑拿吧。 "}
+{"id":"resources.assets:2514:dialogueText","source_sha256":"0121e09939567e9e6dff70a3140c030d54c9dc9ed0c60fa65abc2547c234012f","translation":"也不错，冠军。走吧！"}
+{"id":"resources.assets:3270:choices[0].choiceText","source_sha256":"a9b2c01fe25fd606e57be10234e4f580d1021b26d7833398b6917db153fe24cd","translation":"接受「按摩」"}
+{"id":"resources.assets:3270:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"离开"}
+{"id":"resources.assets:3270:dialogueText","source_sha256":"49729cfb30b0244b876fae0f0e2a980d93c7b016071f396c1abb5c6c96363486","translation":"我之前可能说过，桑拿房旁边有几间按摩室。<page>\n要是我没说过……我<i>可是</i>受过专业按摩训练的。<page>\n像你这么特别的小家伙，正好可以来个……<i>深层</i>组织按摩。"}

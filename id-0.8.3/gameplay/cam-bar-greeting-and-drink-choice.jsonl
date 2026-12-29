@@ -1,0 +1,5 @@
+{"id":"sharedassets0.assets:9713:dialogueText","source_sha256":"7223f1eebc953f8d6beaa7e085ad3c8896adee7b6467fd5db1c3b18f2d2fa12a","translation":"<show=cam>Hei, Cam."}
+{"id":"sharedassets0.assets:5505:dialogueText","source_sha256":"1601aa76866317ff758f57ef3d9d463adf6cf3397c06ad73ff1946beacefe6c2","translation":"Hei, (you).<page>\nMau minum?"}
+{"id":"sharedassets0.assets:5505:choices[0].choiceText","source_sha256":"49780701dc2d7cc65cb60e61a79e282a7f062cadaf32890796c36723f277f236","translation":"Nggak, Makasih"}
+{"id":"sharedassets0.assets:5505:choices[1].choiceText","source_sha256":"d02760b2baebd0960ecc614e33c4dcbe6c0d61e17dbdb60aed4d778f192b81f4","translation":"Nggak Bisa"}
+{"id":"sharedassets0.assets:5505:choices[2].choiceText","source_sha256":"496b16e2c83d09c112c2d030e29a9c9b2d43de7bc1c337a13305d5aeceb90b3f","translation":"Minuman Racikan Khusus"}

@@ -1,0 +1,10 @@
+{"id": "sharedassets0.assets:5563:dialogueText", "source_sha256": "497e668111a88b591d8040dbd9a210ba7babd64e30801cd2bac4b5753ed68098", "translation": "<music=none>Ти заходиш до вітальні й бачиш, що Дейна знову спить гола на твоєму дивані."}
+{"id": "sharedassets0.assets:5563:choices[0].choiceText", "source_sha256": "edd0e1142c340087a7328baa5ef638ba66cdcd218ec871f36b948d62024f7cae", "translation": "Розбудити її"}
+{"id": "sharedassets0.assets:5563:choices[1].choiceText", "source_sha256": "2c131ea5b72fbe60753aee9d212bf0f1e2a18a3c0442e8e47a74880ab7b56118", "translation": "Поспостерігати за нею"}
+{"id": "sharedassets0.assets:5563:choices[2].choiceText", "source_sha256": "fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3", "translation": "Піти"}
+{"id": "sharedassets0.assets:2888:dialogueText", "source_sha256": "83314498ca90d1bdaa7b3ffc7b56f114fdd1cd0355100f1ea34b61a24d12d059", "translation": "<i>*Кхм*</i>"}
+{"id": "sharedassets0.assets:9093:dialogueText", "source_sha256": "6199f73780ee6d57a50f21b37e862491d61fe6f45e8331141baf6bd58ddf3208", "translation": "Гм?<page>\nОй, вибач, мабуть, я проспала. Зараз одягнуся."}
+{"id": "sharedassets0.assets:4030:dialogueText", "source_sha256": "2d0453437c94633a6d2895104771d339c262a884f1cf0e877f72060d4663a354", "translation": "Вона прокидається й незворушно підводиться, збирає одяг і вдягається, поки ти відвертаєшся."}
+{"id": "sharedassets0.assets:10909:dialogueText", "source_sha256": "a975082d32d18b3c434a021bed03f73431e74bbfb8baf3b9289c845cc9c440c8", "translation": "<show=dana><emotion=talking>Доброго ранку."}
+{"id": "sharedassets0.assets:9057:dialogueText", "source_sha256": "98a6dd139946814ece4d040bce705ba56628c744acf8661f6509103789c35213", "translation": "...Доброго.<page>\nЕ-е, мені вже пора. Гарного дня."}
+{"id": "sharedassets0.assets:2761:dialogueText", "source_sha256": "ad07d6332e53ce93257de772b999587327865d2229da69424b9319019f536f27", "translation": "Хм, гаразд. І тобі."}

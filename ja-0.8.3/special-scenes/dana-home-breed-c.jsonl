@@ -1,0 +1,45 @@
+{"id":"resources.assets:3162:dialogueText","source_sha256":"6fd0d59e29d625229acf5d4b5638547ac02a160bc9b354339de458b9edb42a02","translation":"ご……ごめ……"}
+{"id":"resources.assets:3167:dialogueText","source_sha256":"9ab388f1eb5e4bc1a2083ef8610da1019a56ddfbfa5c3e90e7d5ed9f5409743c","translation":"何か言おうにも、何もかも出し尽くして声が出ない。<page>\n動こうとすると、デイナがそっと胸に手を置いた。"}
+{"id":"resources.assets:3319:dialogueText","source_sha256":"86de72845a90c23622f06b45ae2c6444d6e91e4907142ef54dd4733d03089943","translation":"あっ、動か……動かないで……<page>\nもう少しだけ……このままでいたい。"}
+{"id":"resources.assets:2474:dialogueText","source_sha256":"2e4b194b7a40cab49ae27e6b1a3f2ccdbd4941809983faef13387c8f91a9dd81","translation":"<music=none>返事はおろか、どう思うか考える間もなく疲労にのまれ、再び意識が闇に沈んだ。"}
+{"id":"resources.assets:2478:dialogueText","source_sha256":"9cd8826794908d2b1a11d61f1d6ff83e0f3e66f69329a39cecf4d55e4d1c4d60","translation":"<settime=2200>また夢ひとつ見なかった。だが今度は誰かに世話をされている安心感があり、もうだめかと思うあの不安もすっかり消えていた。<page>\n意識が戻っても目は閉じたまま。疲れで、見えない重しを乗せられたようにまぶたが重い。<page>\n動こうとしても、弱々しく両腕をばたつかせるのが精いっぱいだ。<page>\nそのとき、すぐ隣でベッドがきしんだ。<page>\n逃げなきゃ、と反射的に目を見開くと……"}
+{"id":"resources.assets:3337:dialogueText","source_sha256":"1375f3c0971d8cf7d85bc20d04f6423b491bd70b82fcf66e700ccb9c43e1684d","translation":"やあ……"}
+{"id":"resources.assets:3243:dialogueText","source_sha256":"a26204a36d34bb84dc74f96b5301c7ef460d7de82d8412009c0ed1bda07a217b","translation":"シルクのシーツよりも柔らかい、優しい声だった。"}
+{"id":"resources.assets:2516:dialogueText","source_sha256":"c2763d1b982d8bb83b16be3945726575e78c7fba3e148a3884e494aeacc053e2","translation":"<i>しーっ……</i><page>\n大丈夫。一日中眠ってたよ……<page>\nずいぶん楽しんじゃったね、あたしたち。"}
+{"id":"resources.assets:2566:dialogueText","source_sha256":"38a0c28410152f057d61ab38c84c77784e1aa63a8e48e871e43b72d052680dce","translation":"デイナ……なに……いつ……ど――<autoadvance>"}
+{"id":"resources.assets:2647:dialogueText","source_sha256":"585bcff9075470d7554bc447b4786332d9f37d11274cd902741d15da6c9fe812","translation":"誰が――<autoadvance>"}
+{"id":"resources.assets:2545:dialogueText","source_sha256":"c8be1af5da5f27f9afb2f20aee1fb1c620faa77f5b5a310197bdb4cbb51ba4cb","translation":"部屋を見回そうとすると、点滴台があって、管が自分の腕につながっているのに気づく。<page>\n脱水にならないよう、生理食塩水が入っている。"}
+{"id":"resources.assets:2650:dialogueText","source_sha256":"afd9769ead8616572c2fec70384bd488af0167938db540845869bbd99b6d4cac","translation":"病院の友達。ここに来てもらった。<page>\n下手に動かしたくなかったし……まだ何かあるんじゃないかと心配でね。<page>\n片づけを手伝ってくれて、水分を入れとけば大丈夫だって言ってたよ。"}
+{"id":"resources.assets:2632:dialogueText","source_sha256":"33d224e44b2790aa9b77be4fcaf9c9a7e21ba8162cf6f81b72a5682e4c46cc39","translation":"口が乾いたまま、つばを飲み込む。"}
+{"id":"resources.assets:2535:dialogueText","source_sha256":"55a2b9cffb18d3e4b5fe92d41eff3b38f17a1527bf1586b2b7e598cc50480961","translation":"なんで君が……"}
+{"id":"resources.assets:2546:dialogueText","source_sha256":"dcf520c1d4144c72176a782dfbc5e919175edb207216fe67dbbbed6c05c4fa9c","translation":"あんたのベッドにいるの？ ……裸で？<page>\nまず、さっきも言ったけど……心配だから、すぐそばにいたいの。"}
+{"id":"resources.assets:3265:dialogueText","source_sha256":"de20638dcf6b36e3cffe63720d6038a9864aba7239d560b48610e71cfaa36383","translation":"あたしが裸で寝るってことは、もう知ってるでしょ。……そういうこと。"}
+{"id":"resources.assets:2622:dialogueText","source_sha256":"38c8a5b060ca2cdba3557872639c02520e943d2f34faa6c2db28ef0e08adb90c","translation":"もう一つは、まあ……あたし、裸で寝るんだよね。"}
+{"id":"resources.assets:3276:dialogueText","source_sha256":"8336165ce2d4e8ebf821e9eb2640838eb2a386f78154caefff5a3e218b979921","translation":"ずっとそばにいてくれたのか……昼も夜も？"}
+{"id":"resources.assets:2473:dialogueText","source_sha256":"638e987b1a546b05fa07f8f5edeb54a72c8722339cc6ed5dc548f6c3dd920c9c","translation":"少し照れくさそうに一瞬視線をそらしたが、彼女はうなずいた。"}
+{"id":"resources.assets:3233:dialogueText","source_sha256":"a591ddac0a534784512556071c3d4a1701db8864e3abe1fcb611f3865e866f30","translation":"あのさ……<page>\nさっきのこと、全部正直に話したわけじゃなかった。"}
+{"id":"resources.assets:2549:dialogueText","source_sha256":"c98e2453125d38ed8c3696b99fa661ed9801ad9399b4447a63dc6f32af965a92","translation":"何のこと？"}
+{"id":"resources.assets:3173:dialogueText","source_sha256":"38951e1e7d918738f1edd8ba0abd5f81a5eeb1659ec00d581f8a65c5b0647eaf","translation":"さっき、その……夢中になってたとき、発情してるって伝えたかったって言ったじゃん。<page>\nそれはほんと。というか……<i>ほんとだった</i>んだけど…… <page>\nでも……言いたかったのはそのことじゃない。<page>\nその……担当を替えてもらおうかと思ってるって言いたかった。<page>\nあんたの警護から外してもらうんだ。"}
+{"id":"resources.assets:3173:choices[0].choiceText","source_sha256":"0d0515450720e20b2edfd2e826495670e04b9dbacd8b1ecbe9ae7d5cb0c96481","translation":"驚く"}
+{"id":"resources.assets:3173:choices[1].choiceText","source_sha256":"6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795","translation":"理解を示す"}
+{"id":"resources.assets:2675:dialogueText","source_sha256":"fe668e3e59c7981319e5f49ff7c277dedce4af3017a4876725c4a054807f71db","translation":"だって…… <page>\nあんたをデートに誘いたいって、ずっと思ってたから。……二人が<i>付き合う</i>なんて、職務上あるまじきことだし、下手したら違法だからね。"}
+{"id":"resources.assets:2453:dialogueText","source_sha256":"80951bcd467aaf66d3ffbff4668b709565be514a92fd03b5228c85291bc2158f","translation":"えっ？ 違う！ そういうことじゃないって！"}
+{"id":"resources.assets:3293:dialogueText","source_sha256":"6dccf6755a855c8a1828674c5b06de916d5f4efc959e10a3434337d74fb9b17c","translation":"えっ？ なんで！？"}
+{"id":"resources.assets:3294:dialogueText","source_sha256":"21c3add3d4de60dc45a7f6e32d3e3d4df8d62608d6d560c8432abc6aa83faad0","translation":"まあ、分かる気はする。俺は散々君をいらつかせたし、大嫌いな相手に発情のせいでのぼせ上がるなんて、まっぴらだよな。"}
+{"id":"resources.assets:3139:dialogueText","source_sha256":"4829aa6ff0e8098ba63da88b536f86d253d004436118267272761c3d53408552","translation":"<i>ああ……</i>"}
+{"id":"resources.assets:2500:dialogueText","source_sha256":"dcd4b9e1594e69131fd46cb48b01b219747ce62a6ef23c244ec1bcfd55f4469c","translation":"うん……<page>\nでも、昨日と今日のことがあって…… <page>\nもう、あんたから離れられるわけないんだ。<page>\n隠し通せるようにするしかない。<page>\nあ、あんたも、その……こうやって一緒にいたいなら。"}
+{"id":"resources.assets:2500:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"一緒にいたい"}
+{"id":"resources.assets:2500:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"やめたほうがいい"}
+{"id":"resources.assets:2500:choices[2].choiceText","source_sha256":"1b0e609790e24f119cce76041158daddc4e37581623e42d447ba953c56a59776","translation":"付き合うつもりはない"}
+{"id":"resources.assets:3347:dialogueText","source_sha256":"8564bf4bb131733aa7e2870e0e33480f12be4b9512a44bbe922e65aa3c2d9252","translation":"俺は……うん、一緒にいたい。すごく。"}
+{"id":"resources.assets:2530:dialogueText","source_sha256":"8a962e06a4bd6cacf03dd51b2ab20f63b3ac983e5106e4485c7b78637440ff5f","translation":"いや……まだ危ないと思う。<page>\n担当を替えてほしいわけじゃない。ただ、えっと……<page>\nもうこういうことはやめたほうがいいかも。<page>\n俺のせいで君のキャリアが台無しになるなんて、それだけは嫌だ。"}
+{"id":"resources.assets:2635:dialogueText","source_sha256":"117aad02fb686245aeb6719afe3bcec74f6073399a0c13a5b49e3abab633d7b3","translation":"いや…… <page>\nあのさ……<page>\nしてくれたことには感謝してるよ。<page>\n命を救ってくれたも同然だし、本当にありがたく思ってる……<page>\nでも、<i>俺たちが</i>付き合うっていうのは考えられない。<page>\n分かってくれるといいんだけど。"}
+{"id":"resources.assets:3226:dialogueText","source_sha256":"b5451822a27856a44fbd38e4d453d49405b0ee6ce60972530872df1f90de5bb6","translation":"そう言うと、彼女がひどく落ち込んだのが分かった。"}
+{"id":"resources.assets:3213:dialogueText","source_sha256":"4ccd80cb74a8b82cb518f524da9a3f02040da6b4a062d4e9584f5d53d1be6d86","translation":"<i>ああ……</i><page>\nそう……うん。<page>\nまあ、起き上がらないで、また寝な。もっと休んだほうがいい。"}
+{"id":"resources.assets:3359:dialogueText","source_sha256":"abfea30f39ea96440990a0d30e9edaf48c66a1dc6fb249e141cc951a812c35e5","translation":"分かった……君は？"}
+{"id":"resources.assets:2501:dialogueText","source_sha256":"9a45fbf11985e9247f07614f0f56733f2fff9d7a0ba92c6260c908f6e375cf44","translation":"あたし？<page>\nあたしもまた寝るよ。<page>\nあんなこと言われたくらいで、この寝心地のいいベッドから出ていくと思ったなら、まだまだあたしのこと分かってないね。"}
+{"id":"resources.assets:2534:dialogueText","source_sha256":"3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac","translation":"でも……"}
+{"id":"resources.assets:3164:dialogueText","source_sha256":"207259f51fde62e5ec3d959958c46b0888b6a21a19ca570554e72240e590fbf1","translation":"……でも？"}
+{"id":"resources.assets:3324:dialogueText","source_sha256":"2e11637829ac40e172ecc8647d7de1fc0041479b397fbd0b3bb6fbda33314335","translation":"彼女は少し目を見開いた。いつもの顔つきに隠れがちな、ほのかな喜びが見て取れた。"}
+{"id":"resources.assets:2464:dialogueText","source_sha256":"4884ad70be942537a8e97a53fcc2d6eb11fba9574bea2578b1618457dcf8bcbc","translation":"もっと大きいベッドに買い替えなきゃな。"}
+{"id":"resources.assets:3268:dialogueText","source_sha256":"37cf27b6f75e0023b3bf6b70b4fabe93b26503c247b65c499d76a44bc90ef7f2","translation":"彼女はにやりと笑い、不意打ちでキスをしてきた。<page>\n一度、また一度と重ねるうち、今度は舌がするりと口の中に入ってくる。<page>\n抱き寄せようとしたが、ひどい目に遭ったせいでまだ筋肉が痛み、少し声が漏れた。"}

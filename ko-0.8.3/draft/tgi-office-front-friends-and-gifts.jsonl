@@ -1,0 +1,52 @@
+{"id":"sharedassets0.assets:9476:dialogueText","source_sha256":"d52c49ab77d6558a28244c113e9da9d97b8a0e4c2e34a685f4036c9f67bacb0d","translation":"<position=right,sammy><position=left,august><show=sammy><show=august>…그래서 언제 한번 꼭 들러 볼 거예요."}
+{"id":"sharedassets0.assets:8150:dialogueText","source_sha256":"09fed366cda74d04205ee3be27a9e3e6e6260855b14bb747a450f8e2de866c12","translation":"아, 그래, 좋네."}
+{"id":"sharedassets0.assets:7275:dialogueText","source_sha256":"3e731757676e9aa23c6fad75b55b5f5b9abdb2089cce5ad889f5b2e01a7e5a6c","translation":"안녕하세요, 두 분. 무슨 얘기 중이에요? "}
+{"id":"sharedassets0.assets:4925:dialogueText","source_sha256":"b6e60e285ce66a3281ccea0a8ff4452d87870a50495d7d33b8db3626048a2284","translation":"아, 아키악 경관님한테 매그놀리아 가게 얘기를 하고 있었어요."}
+{"id":"sharedassets0.assets:7960:dialogueText","source_sha256":"5fc86d68b7c6c50915e0a0b4031798b9a33b55d13bcb883c513a6c4244eeacb3","translation":"그냥 어거스트라고 불러도 돼, 새미. 오기라고 해도 되고."}
+{"id":"sharedassets0.assets:10777:dialogueText","source_sha256":"63e69eeaad7006e2350030cb68faeb9f00892ac653d927c9c378a2927c1c483c","translation":"헤, 미안해요. 제가 가끔 너무 격식을 차려요."}
+{"id":"sharedassets0.assets:5448:dialogueText","source_sha256":"ae8764d3850498d9a0d107ed35dd61479135cfd8fef88965a69a1d65a5fd6b9e","translation":"매그놀리아 가게가 뭐예요?"}
+{"id":"sharedassets0.assets:6404:dialogueText","source_sha256":"c1cf03b39acc970847c1f2e76c31a42a1d35fe2e19d67f5703cf6ab4ff4dcb65","translation":"그 있잖아, 어, 선물 가게 같은 데. 맞지?"}
+{"id":"sharedassets0.assets:1012:dialogueText","source_sha256":"cdc7ebc001250566f659d99ecbb0365b1647e0de3b1af6fc98a49682b82c5806","translation":"맞아요!"}
+{"id":"sharedassets0.assets:10916:dialogueText","source_sha256":"f465c898a3845b1e5c36db0e43565e1ec86fe945258c75a2d9c2729344f7bd8c","translation":"그래, 새미가 거기 가서 너한테 뭘 하나 사 주려고 한다고…<autoadvance>"}
+{"id":"sharedassets0.assets:1152:dialogueText","source_sha256":"4e72653cc31a12b51fa4cb8429b6c8b26bfb504a830b6f82f52c532e9db4adb5","translation":"<ov=shocked>어어, 벌써 시간이 이렇게 됐네. 쉬는 시간 끝났으니 돌아가야겠어요!"}
+{"id":"sharedassets0.assets:1978:dialogueText","source_sha256":"239d1c04ac4f5bd4f6de7f9a4c571e6667a9aee602ed47a223ce9aeac1141f9b","translation":"<hide=sammy>새미가 재빨리 건물 안으로 도망치듯 돌아간다. 남겨진 당신과 어거스트는 갑작스러운 퇴장에 어리둥절해한다."}
+{"id":"sharedassets0.assets:5047:dialogueText","source_sha256":"d9411a77e98d974b977f0821dd1f0a427d47cce8ee3d736dadaf10c9d45b2acb","translation":"<position=center,2,august><i><vslow>그, 그렇군요…</vslow></i><page>\n그 가게가 어디라고 했지?"}
+{"id":"sharedassets0.assets:7555:dialogueText","source_sha256":"ee220269e819980cb2ce74e664e804b1d2cbd97e6f9d19f9ee4bea2c5a8d9b25","translation":"아, 어, 도심 서쪽 광장이라고 했던 것 같은데?"}
+{"id":"sharedassets0.assets:3734:dialogueText","source_sha256":"548c9d221645d1922969ead9d08f4f0e6eb11566c53ee72208beea2060b10ddb","translation":"흠… 좋아, 괜찮네. 나도 한번 들러 볼까.<page>\n잘 지내, 오기."}
+{"id":"sharedassets0.assets:2521:dialogueText","source_sha256":"226d7501fe817e60f86800c7a4b5c66328808ea239511e9e076876e00e3c4638","translation":"그래, 너도 잘 지내, 친구."}
+{"id":"sharedassets0.assets:3561:dialogueText","source_sha256":"f527acea2676741c7556674c12b1210013db762caa125ea22c8c710da3c03bca","translation":"<position=right,sammy><position=left,august><show=sammy><show=august>…안 주고 싶으면 안 줘도 돼. 그래도 네가 걔 친구니까 얘기해 줘야겠다 싶었지."}
+{"id":"sharedassets0.assets:4738:dialogueText","source_sha256":"5bd6acb6484d39e203ea3b273c903fd5f1070c4527511b216d379f23939be2d0","translation":"<ov=shocked><i>친구요?</i> 저를 친구라고 했어요??\n"}
+{"id":"sharedassets0.assets:10639:dialogueText","source_sha256":"4e1419d9e8f3743b5528275718dc7759139ead88f54d7f87df34e5e0db2b7e4e","translation":"두 분 안녕하세요. 끼어들어서 미안한데 누구 얘기예요?"}
+{"id":"sharedassets0.assets:10360:dialogueText","source_sha256":"47cedd2d2125b180985fd397b19154e98247086357b6fd58ccf79c51842fa2ce","translation":"<ov=none><emotion=talking>안녕하세요, (you) 씨."}
+{"id":"sharedassets0.assets:9473:dialogueText","source_sha256":"3fb4df0b9a99aa0dd18f993e37f82711c9f9115d6eadc447a382272590565379","translation":"어, (you), 내 여동생 서머 말이야.<page>\n…그리고 맞아, 새미. 서머가 너를 친구라고 했어.<page>\n둘이 친한 거 아니야?"}
+{"id":"sharedassets0.assets:8580:dialogueText","source_sha256":"f48bf86882dab47b8f0cf762fba15c404b50bf27df8394138aa8fca41a5774b2","translation":"그러니까, 오로 로소로 점심을 자주 먹으러 가서 늘 만나긴 하고요…<page>\n그리고 서머가 매번 제 테이블에 들러 수다도 떨고 그날 있었던 일도 서로 얘기하는데…<page>\n전 그냥 수많은 손님 중 한 사람인 줄 알았어요. "}
+{"id":"sharedassets0.assets:4303:dialogueText","source_sha256":"36570ed4ecf8799a20ceb5c8d7687ecad9e379140075d273cf1fcb62e2eae10d","translation":"아니지. 걔는 친해질 생각이 없는 사람이랑은 그렇게 말 안 섞어.<page>\n사실 나랑 밀린 얘기를 나누다 보면 보통 네가 어떻게 지내는지도 말해 주던데."}
+{"id":"sharedassets0.assets:7222:dialogueText","source_sha256":"65bee64d3453d57c1a5e5b48c965cfb75d825203ea86abbf01b59e2f619063c2","translation":"<ov=nervous>세상에, 제가 너무 나쁜 사람처럼 느껴져요!"}
+{"id":"sharedassets0.assets:3081:dialogueText","source_sha256":"17475fc14fb51a4d82dc835b9c057d8c61ec1f93a66b44f9c9514591e83f52b2","translation":"응? 왜요?"}
+{"id":"sharedassets0.assets:8929:dialogueText","source_sha256":"4b1d1b690a2391ab15ffe9e98e5507f621cf63f1442fb4d50e235419dec434a6","translation":"저는 직장 밖에서 서머를 알아보려고 한 적이 없는데, 서머는 저를 친구라고 생각했잖아요…<page>\n제가 선을 넘고 싶지 않았거든요…"}
+{"id":"sharedassets0.assets:2073:dialogueText","source_sha256":"6ccc94e935614b4ea35e9f0879a81fdea833920c8bf966e4d50da6c2f78a4906","translation":"이봐, <i>진정해</i>, 샘. 걔도 네가 일하느라 엄청 바쁘다는 것쯤은 알아. 알겠지?<page>\n별일 아니야. 친구가 되고 싶지 않아도 괜찮아. 걔는 그런 거 신경 안 써."}
+{"id":"sharedassets0.assets:9963:dialogueText","source_sha256":"4c105c826df12d4cda8529dd113d726b66c121e7f0be67236616504a24ab8544","translation":"<ov=shocked>아뇨, 친구 하고 싶어요!<page>\n<ov=none><emotion=talking>정말 멋지고 자신감 있고 느긋하고…<page>\n<emotion=talking>같이 놀자고 해야겠어요!"}
+{"id":"sharedassets0.assets:1824:dialogueText","source_sha256":"34465fe5c173b8e71ce171480757e979f36af0e38e9da36af06c23252d22e62e","translation":"뭐, 곧 그날이 다가오니까, 그때 같이 지내 보기 좋겠네."}
+{"id":"sharedassets0.assets:6732:dialogueText","source_sha256":"fa3e4ca44a938a55cd388152931069c1bca103b5c7cc124444a539875fab96db","translation":"그날이라니요?"}
+{"id":"sharedassets0.assets:7846:dialogueText","source_sha256":"582c1ccdc538e8b28f591827afae71e0b37de9f109c123ec4084344f80fadc14","translation":"오기 말로는 곧 서머 생일이래요.<page>\n저는 <i>꼭</i> 선물을 줄 거예요!"}
+{"id":"sharedassets0.assets:8540:dialogueText","source_sha256":"d1d7c41a4df4ac4b8c005a18241d1118f76298653b6607e22b3882746d55507d","translation":"흠, 저도 뭔가 찾아봐야겠네요."}
+{"id":"sharedassets0.assets:8991:dialogueText","source_sha256":"89c2e356bbab215aa879a2dcb677f477b25cbc2ae24aaf6dc5a1ac03c063682b","translation":"아, 그래. 너도 요새 서머랑 꽤 친하게 지낸다며."}
+{"id":"sharedassets0.assets:10671:dialogueText","source_sha256":"19f112030d9e3749e5d5eaf1ada7b4caafcd4add13b77392596f8c1174f8e515","translation":"네??"}
+{"id":"sharedassets0.assets:5792:dialogueText","source_sha256":"10f94de1ad827c07c84e967373590bf600f822a96dcf5d9f9352d68f21dfc2b6","translation":"아… 헤…"}
+{"id":"sharedassets0.assets:9692:dialogueText","source_sha256":"9252b1876f0d14c98fe03c6c3d7f519fa702ffb09497306fe019ffc3f0cf6280","translation":"그래, 둘이 뭐, 서핑도 하러 다니고 그래."}
+{"id":"sharedassets0.assets:7641:dialogueText","source_sha256":"64009e6df1766a3a4253d569f8a2ecd4baaf11c3fda16733061abcf95ff1929f","translation":"<ov=shocked>세상에, 서핑도 해요?!<page>\n세상에, 서머<i>도</i> 서핑을 해요!?<page>\n<ov=none><emotion=talking>저도 사람들 좀 더 만나야겠어요!"}
+{"id":"sharedassets0.assets:10713:dialogueText","source_sha256":"eb0f7fa47d2c739b0d31656b1bbfaef1338ec2b95d82eedd892039160467a97c","translation":"하하, 네, 둘이 서핑해요.\n"}
+{"id":"sharedassets0.assets:7362:dialogueText","source_sha256":"a005ad5be68ac6ebd17536f9d5a3a257ad3f36d903194f00fd20d3e2c5d319f1","translation":"아, 저 이제 들어가 봐야겠어요. 반응이 어떻게 됐는지 확인해야 해서요."}
+{"id":"sharedassets0.assets:7913:dialogueText","source_sha256":"107d22d3ee313a544b00787bde46e91af10191682b7b2625f26dd9eda3d9402f","translation":"그래요, 또 봐요, 새미."}
+{"id":"sharedassets0.assets:3262:dialogueText","source_sha256":"c330978d116519d7b4de4d0bfba4c80063ebaf26415c437121c09753427bc6ed","translation":"또 봐요!"}
+{"id":"sharedassets0.assets:10768:dialogueText","source_sha256":"885b20dfd0297939a5b2bea9c7858a88fd29b2e0657e2155ef49bf48c2d5b766","translation":"<hide=sammy><position=center, august,2>새미가 종종걸음으로 사무실 안으로 돌아간다."}
+{"id":"sharedassets0.assets:7919:dialogueText","source_sha256":"51e84ed9dfbd2ac737d8dba6bc3ef7fe9e064190e534a81c77412978078c1bc7","translation":"그러니까, 서머 생일이 코앞이야. 꼭 뭘 사 줘야 하는 건 아니야. 걔 그런 거 신경 안 쓰거든. 그래도 선물에 \"싫어\"라고 못 하는 며칠 안 되는 날이지."}
+{"id":"sharedassets0.assets:4931:dialogueText","source_sha256":"905fea0895e8298bd85de7e7d9732e27fd560a2192521dbfcf3ee075f3b0d7d7","translation":"알겠어. 고마워, 오기."}
+{"id":"sharedassets0.assets:8129:dialogueText","source_sha256":"966db3cd2d94fe0cf744359648b12d09b3425e957b91f57e57084ebcf94d316a","translation":"뭘 그런 걸 가지고, 친구."}
+{"id":"sharedassets0.assets:8052:dialogueText","source_sha256":"b92a36432a08b266f719160c0661d724a3eaacc7dc12e8da7bb909df751cebde","translation":"<position=right,sammy><position=left,august><show=sammy><show=august>…그러고 쉬는 시간에 같이 아이스크림을 사 먹었어."}
+{"id":"sharedassets0.assets:8492:dialogueText","source_sha256":"e2ee44e2467b0e5a6a0071b8fc1db9a101f1a4435c02e815844f5ba3880bbc81","translation":"즐거운 생일 저녁이었겠네요!"}
+{"id":"sharedassets0.assets:4432:dialogueText","source_sha256":"1f1110291155f29029301569a8f52c5750047e31540fb56f3d39fd05998e1644","translation":"안녕하세요, 두 분. 잘 지내요?"}
+{"id":"sharedassets0.assets:990:dialogueText","source_sha256":"1681c982ce8c05c0afe3cf5a2cc45e6c2d077673873ba4156bcd78c5b311696f","translation":"헤, 파티라기보다 그냥 저녁 식사였지."}
+{"id":"sharedassets0.assets:7794:dialogueText","source_sha256":"34de0f1f258019ef5ba10caac277f383ad0ae31baaf822fab60a8a02f2bcf125","translation":"아, 어쨌든 재미있었다던데요. 저도 갔으면 좋았겠지만, 또 재고 정리하느라 꼼짝 못 했어요.<page>\n그 망할 삼각 플라스크를 어디 뒀는지 맨날 까먹거든요!"}
+{"id":"sharedassets0.assets:4523:dialogueText","source_sha256":"cf510f77d8fd6b32695af9679f756331d19081398782f3582e29c5f0a7ab9247","translation":"아… 그래도 서머가 즐거웠다면 제가 완전히 망쳐 놓은 건 아니었나 봐요."}
+{"id":"sharedassets0.assets:8368:dialogueText","source_sha256":"bdeee41bd7b351bfbff486ea90b29bfc2a3e05727d601962ff21d95c81eacd9e","translation":"응? 무슨 뜻이야?"}

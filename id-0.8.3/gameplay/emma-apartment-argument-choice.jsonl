@@ -1,0 +1,8 @@
+{"id":"sharedassets0.assets:4535:dialogueText","source_sha256":"ace126b910a9a2d93b081cf3157a0717d1618f29399844f66fd7d07d01d287a1","translation":"Emma mendorongmu menjauh dan beranjak ke lemari lacinya. Dia mengambil satu set pakaian bersih lalu memakainya."}
+{"id":"sharedassets0.assets:9494:dialogueText","source_sha256":"3c21f1c423e06f796fc97866bd9d62b0f6a9298068272bda09e210784c972612","translation":"<outfit=casual><ov=upset><show=emma>Begitu selesai, dia melipat tangan di dada dan menatapmu seolah kepalamu ada dua."}
+{"id":"sharedassets0.assets:3243:dialogueText","source_sha256":"4edff302d03a5ab7f245e5582240a6f907bdceae03f5130afe45c9478a501a05","translation":"Ehh... kamu nggak apa-apa?"}
+{"id":"sharedassets0.assets:10246:dialogueText","source_sha256":"c8cf551be197b87085fb4b698f896981ceb1086da9458893d88db36b3e87516e","translation":"Kamu <i>beneran</i> goblok.<page>\nKeluar sana. Pakai bajumu, ambil barangmu, terus pergi."}
+{"id":"sharedassets0.assets:8672:dialogueText","source_sha256":"41a22504da651ab728a3e2d315502c65b9c8b940fc2d6585a3871462f20c9b1f","translation":"Emangnya aku salah apa, sih?"}
+{"id":"sharedassets0.assets:2903:dialogueText","source_sha256":"5ef01f1ef3346857c1a892a645f332c6a28d87a78bb8bca192c0996f81705732","translation":"Kamu udah buktiin kalau niatmu cuma main-main.<page>\nNggak nyangka aku sempat percaya kamu <i>beneran</i> suka sama aku..."}
+{"id":"sharedassets0.assets:2903:choices[0].choiceText","source_sha256":"d1c3af12e56039432e95c0190b7457968b7682586a7093bb77db0e616a535b87","translation":"Aku suka"}
+{"id":"sharedassets0.assets:2903:choices[1].choiceText","source_sha256":"4d5817ac36684eaab90f2581b30cda59992a3d137b6791f1b19fa23d0aa04aa6","translation":"Aku nggak suka"}

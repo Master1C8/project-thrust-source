@@ -1,0 +1,17 @@
+{"id": "sharedassets0.assets:3585:dialogueText", "source_sha256": "408925373c8cac1c8d4e2302d22a52bc7be3397599c27df5f504f599940eb86c", "translation": "<show=lilly>Ти стукаєш, і двері відчиняє Ліллі."}
+{"id": "sharedassets0.assets:4285:dialogueText", "source_sha256": "af546905b206e54f376ea2b929cd482041163ea3f2c3d060920a45b4122b6214", "translation": "<ov=annoyed>Гей, якого хріна?"}
+{"id": "sharedassets0.assets:7819:dialogueText", "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e", "translation": "Га?"}
+{"id": "sharedassets0.assets:10396:dialogueText", "source_sha256": "be13a6acdf834d5eced850e38c5bf2853e2c64c6ec656105e7abbc000955e522", "translation": "Джіджі досі ходить як живий труп. Ти вже із цим розібрався?"}
+{"id": "sharedassets0.assets:6964:dialogueText", "source_sha256": "329742969a689e63baade197dc4bef97b000b0d0d4253244b2ad6ecdc69ca53a", "translation": "Слухай, я пробував із нею поговорити, та не дуже знаю, що робити."}
+{"id": "sharedassets0.assets:7373:dialogueText", "source_sha256": "02336b14abeef2cec1f55908cfc5b75b622c8744f7e17cecb3b4bb575eb8a52d", "translation": "Серйозно? Підбадьор її!\n"}
+{"id": "sharedassets0.assets:9840:dialogueText", "source_sha256": "a445a155c6b190dddf1a1405b312d85aa79d895d3f3e4a75d135fc9f34f2dd58", "translation": "Я... не зовсім знаю як."}
+{"id": "sharedassets0.assets:8944:dialogueText", "source_sha256": "764d034465511d80e0385bc5ea8b5e43bb36a12384e2145b7008ff6fadb0c589", "translation": "Та бляха, чувак, я теж не знаю...<page>\nМоже, поклич її кудись чи ще щось. На неї боляче дивитися."}
+{"id": "sharedassets0.assets:10830:dialogueText", "source_sha256": "ec31914a0eeaac4f188516535fa590132f855e475297787bf3d1e2e056548f6f", "translation": "Добре, зрозумів... Вона вдома?"}
+{"id": "sharedassets0.assets:3379:dialogueText", "source_sha256": "e71bcb28917e402dda22b51e7c2acc89078b79fa9b107014160c722a83cc9669", "translation": "<ov=none><emotion=talking>Так, секунду."}
+{"id": "sharedassets0.assets:10200:dialogueText", "source_sha256": "af9675eedf74eb63d326a89aed3ac47306b473cea837d6eff354df02c8d52935", "translation": "<hide=lilly>Ліллі йде всередину, а ти чекаєш.<page>\nТи ладен заприсягтися, що чуєш, як вона підбадьорює Джіджі. Раніше вони, як ти пам’ятаєш, геть не так спілкувалися."}
+{"id": "sharedassets0.assets:9933:dialogueText", "source_sha256": "d1f7a4756ae8ba7148b166b5dad4540a823e83d0a7997e2ca21db595a698cc4a", "translation": "<ov=sad,gigi><show=gigi>Незабаром до дверей підходить Джіджі. Вигляд у неї кепський."}
+{"id": "sharedassets0.assets:4467:dialogueText", "source_sha256": "e7db37f3b50f2c3b4232c1bda32b77fbc51be97d20fdb0f8bab3580b2274357f", "translation": "Привіт, Джіджі. Як ти?"}
+{"id": "sharedassets0.assets:6752:dialogueText", "source_sha256": "aa57fa16fe7fea20500f5d0764150f5096922643014acc3a71212b4dc7930b32", "translation": "Привіт, любий. Ой, та я нормально.<page>\nТрохи втомилася, ото й усе."}
+{"id": "sharedassets0.assets:6752:choices[0].choiceText", "source_sha256": "03877405d80cac3abe21e16150544a7538d7127d5cb66338ec874b44df0bd95b", "translation": "Запитати, як вона почувається"}
+{"id": "sharedassets0.assets:6752:choices[1].choiceText", "source_sha256": "323258cae4585d2b415e47be388360c9bbed73ef7e555c0f7c9deaa9179576fc", "translation": "Запропонувати кудись сходити"}
+{"id": "sharedassets0.assets:6752:choices[2].choiceText", "source_sha256": "fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3", "translation": "Піти"}

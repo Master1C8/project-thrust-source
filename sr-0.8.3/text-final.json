@@ -1,0 +1,34 @@
+{
+  "text": {
+    "locale": "sr",
+    "thread": "01a2b1bb-d36a-7d70-8d6e-0e663889fdf3",
+    "source_index_sha256": "4b0f4c9140d076f0f4356992c9c2d278a16eeb78e4f77bab2dbf0c3d534f2ed5",
+    "glossary_sha256": "5e111c564ad9a328a0182e319c5096099fc4ed57a8a1a7362c7bfca6906972be",
+    "final_artifact_sha256": {
+      "draft.jsonl": "c51bffd792c665ff5be0698220070299312fefc079dd6203fdddcfd4a2ab2898",
+      "pending-bindings/draft.jsonl": "460cda371568693b2f6eaf1e09ad3dc9b4917b7ab5bbf4c2ee1c6b3c8fc62dec",
+      "extra-ui.tsv": "3b2903389b2875f2183e98a989d58e6a0234c5ee68cd11cae6ed4982188687cd"
+    },
+    "bound": 11358,
+    "pending_bindings": 276,
+    "extra_pairs": 28,
+    "unique_pairs": 11662
+  },
+  "scope": "Final text only. Preserve the last applied author corrections. No further author cycles.",
+  "author_review": {
+    "state": "stopped_during_recheck",
+    "plan_sha256": "48aee79c207213ce886f3a1c1390e12da2b0af4765516dd60b8c838000b40a54",
+    "packet_hashes_digest": "6cc9c40a68867b9178fb1df19ab7bbeb06919ee89b584a7370ef56e074685990",
+    "packets": 148,
+    "read": 2083,
+    "planned": 4918
+  },
+  "unadjudicated": 49,
+  "independent_review": "pending",
+  "runtime": "unrun",
+  "visual": "unrun",
+  "build": "unrun",
+  "final_step": 180,
+  "stop_event_sha256": "c4db41146d2fd5aea577815b7bc2525288a69b70c98f0c55b33586e07234d67b",
+  "proposals_sha256": "644c7219f528a318c2198d31a316377946376a07a60533e1ccfaa6407017ba95"
+}

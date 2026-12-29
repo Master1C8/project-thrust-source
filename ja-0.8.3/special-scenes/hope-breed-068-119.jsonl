@@ -1,0 +1,62 @@
+{"id": "sharedassets0.assets:8455:dialogueText", "source_sha256": "1cdf3836a540cd7d2a3095f34aefd5b7cfc2a0231765b94947146519c9652f5c", "translation": "ああ、完璧！<page>\nこれだけあれば、きっと元気な赤ちゃんができるわ……<page>\nそれで、あなたも味わってみる？ "}
+{"id": "sharedassets0.assets:9290:dialogueText", "source_sha256": "8d5733c0082f78c8f73ad85940d8c196c0fbf59068b9d74396777d0c81285b9c", "translation": "<music=none>……<i>え？</i>"}
+{"id": "sharedassets0.assets:4440:dialogueText", "source_sha256": "5341590bd961c4fe24eed12e2cc0841deda3bd06eff335b63568f4bd88414343", "translation": "今度は私を舐めていいのよ。あなたみたいな単純な男はこういうのが好きだって読んだわ。<page>\nさあ、ご褒美を受け取りなさい。子どもを授けてくれたお礼だもの、これくらいはね。"}
+{"id": "sharedassets0.assets:4440:choices[0].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "結構です"}
+{"id": "sharedassets0.assets:4440:choices[1].choiceText", "source_sha256": "e59764a0871608b04f7d1a4a00d305100734cdd4a2105e1dbcf7233738d9a51b", "translation": "本当に結構です"}
+{"id": "sharedassets0.assets:5460:dialogueText", "source_sha256": "0af64b49323e213dcf7a3914357badab3fa87d0c8615fa6d45cbc00f591577ee", "translation": "えっと……ブリジット、もう……<i>終わりだよね！？</i>"}
+{"id": "sharedassets0.assets:9601:dialogueText", "source_sha256": "2d2f84decfce56ff14e361437969c358183cef9d4b2f5a36b26d8104d22ea08c", "translation": "あら？　お遊びはおしまい？<page>\n残念ね。ちゃんと種が根づくように、もう一回乗っておきたかったのに。<page>\nDさんともう一回くらい、あなたも別に――"}
+{"id": "sharedassets0.assets:3807:dialogueText", "source_sha256": "96e108ebabff6134ec55920a0c6c69103739dbd725760b3b4fc9d88c8ff4d516", "translation": "<vfast>お会いできて光栄でした、では失礼します！</vfast>"}
+{"id": "sharedassets0.assets:2661:dialogueText", "source_sha256": "d331539fb62c0da3d27c2eacccd51e524d079260080be47bad69904d41ca2196", "translation": "服をひっつかんでドアから飛び出し、廊下を歩きながら着替えてブリジットのオフィスに戻る。"}
+{"id": "sharedassets0.assets:2575:dialogueText", "source_sha256": "5243e6502063345b8ce414d7f58663d48886f5feecd438c53b02f398f84aec18", "translation": "<hide=bridgette><i>何だったんだよ、あれぇ？</i>"}
+{"id": "sharedassets0.assets:4465:dialogueText", "source_sha256": "b6cfcef6fc5ec992d84a7ecd5b80092948d152b5bbb140fe6dc64a129cb4a1e9", "translation": "ブリジットのオフィスに戻り、机の向かいの椅子にどさっと座る。いったい今のは何だったのか、ぼんやり考える。 <page>\nどれだけ金持ちになれば、<i>あそこまで</i>現実離れできるんだろう。 "}
+{"id": "sharedassets0.assets:10844:dialogueText", "source_sha256": "536d7a13363d5490722019dad7849b0096eb49353e5e1de673cc48b8f8607a17", "translation": "(you)？"}
+{"id": "sharedassets0.assets:8629:dialogueText", "source_sha256": "d2ebc760a8f8c81c31db3c6ca7ac78d4a4e53b32ee6f7076d81b5d782d39b929", "translation": "<emotion=ov,bridgette><show=bridgette>ブリジットが戻ってきた。明らかに心配そうな顔をしている。"}
+{"id": "sharedassets0.assets:10968:dialogueText", "source_sha256": "dc6781f80846411de4c70f18ca93213e3f5b3eba07f208068e57fd7f05908f9f", "translation": "(you)、大丈夫？"}
+{"id": "sharedassets0.assets:10968:choices[0].choiceText", "source_sha256": "a28ffdd7cf5f07f158e487acbd659173b1146582219536272193be641e7d1376", "translation": "安心させる"}
+{"id": "sharedassets0.assets:10968:choices[1].choiceText", "source_sha256": "6411c9ac67ca5c823e36054b606488be7a4018e86625ca1cc2570afd8308763f", "translation": "腹を立てる"}
+{"id": "sharedassets0.assets:7554:dialogueText", "source_sha256": "3878fd2657f0ffc332b4beb25677bda76f0766df5c7a1ffb1ef3ad29d7038a4f", "translation": "俺は……うん、たぶん大丈夫かな。<page>\nホープ、すごかったね。<page>\nこれが趣味のプレイじゃないって、分かってたのかな？ "}
+{"id": "sharedassets0.assets:3303:dialogueText", "source_sha256": "b48d46ce90b1b4f221a2b23683858b2576b2afcfd5c87f0ce7cb4905cfffc47f", "translation": "いや、大丈夫じゃない。<page>\nあの人……ホープだっけ？<page>\nいったいどこで見つけたんだよ。<page>\nまるで高級娼館にでも来たみたいだった。"}
+{"id": "sharedassets0.assets:6537:dialogueText", "source_sha256": "aeb5d7ec10772cb8e6e90610d2e97d9fee4cd48359cf1752b59106165ade7da0", "translation": "ごめんなさい、(you)。参加希望者は一人ずつ審査してるの。<page>\nお金を払ったと言ってたから……誰かに賄賂を渡して、最初の審査の一部をすり抜けたんだと思う。<page>\nどういう手順なのか、あなたがなぜここにいるのか……参加者があんなに、その……<i>何も知らない</i>なんて、本来あり得ないの。<page>\n二度とこんなことは起こさないって約束する。"}
+{"id": "sharedassets0.assets:6537:choices[0].choiceText", "source_sha256": "6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795", "translation": "理解を示す"}
+{"id": "sharedassets0.assets:6537:choices[1].choiceText", "source_sha256": "e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a", "translation": "疑問をぶつける"}
+{"id": "sharedassets0.assets:6537:choices[2].choiceText", "source_sha256": "b2a914355061367c20184d5de58525800809aada7e0d1f78f253ee1e5c80745d", "translation": "俺の審査について聞く"}
+{"id": "sharedassets0.assets:9664:dialogueText", "source_sha256": "bec106167e1c14ddb85742c6cddd7a20ee61b055e47b8fb0971d232880434560", "translation": "審査？　俺はそんなの受けた覚えないけど。"}
+{"id": "sharedassets0.assets:9505:dialogueText", "source_sha256": "93f7223c6d4ec405b80cbce623eda56befde3e79a48f6ac560930f44009e8b35", "translation": "いいんだ……まあ、笑い話にはなるよ。<page>\n「あのぶっ飛んだ金持ちの女に、終わったあと舐めろって言われたこと、覚えてる？」"}
+{"id": "sharedassets0.assets:3770:dialogueText", "source_sha256": "ea52b5958808d8987c9c2c8aa8c1bca2206cfb83ad42271ee691de8e63888593", "translation": "本当に？<page>\nガラスの向こうにいたときは、そこまで気にしてるようには見えなかったけど。"}
+{"id": "sharedassets0.assets:8969:dialogueText", "source_sha256": "8357539c11b59d059d16b48a92bddfa714d634c7f3c83632682595d2fae430fa", "translation": "そうね、<i>あなた</i>には必要なかったの。<page>\n男性の被験者はあなただけだもの。<page>\n……(you)、本当にごめんなさい。こんなことは二度と起こさないから。"}
+{"id": "sharedassets0.assets:8969:choices[0].choiceText", "source_sha256": "6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795", "translation": "理解を示す"}
+{"id": "sharedassets0.assets:8969:choices[1].choiceText", "source_sha256": "e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a", "translation": "疑問をぶつける"}
+{"id": "sharedassets0.assets:1348:dialogueText", "source_sha256": "a8126567de041a9f97d9f0f23ace5cef7c1ed8e34080dd3548aef508f8ab01be", "translation": "ブリジットは俺と目を合わせられず、床を見つめる。<page>\nしばらくすると、彼女が拳を強く握り、怒りに震えているのに気づいた。"}
+{"id": "sharedassets0.assets:2372:dialogueText", "source_sha256": "9cda5d67bb110cb7dd18ad42d358bf3aedf2dbd5bb7eb0e4c40eb00a561f982f", "translation": "そうね。<page>\n<ov=fight>いつまでもビクビクしてんじゃないわよ、私！"}
+{"id": "sharedassets0.assets:5028:dialogueText", "source_sha256": "d3cb299d2644467232d077560d653befb6cce1382ecc3ff1f594f75678ce2b37", "translation": "<music=Breakdown>突然の豹変にぎょっとした。<page>\n怒りをあらわに尻尾を激しく振るさまには、ものすごい迫力がある……<page>\nちょっと……<i>ドキッとする</i>ほどだ。"}
+{"id": "sharedassets0.assets:7167:dialogueText", "source_sha256": "01970a2212f934dc1338a1e762c0e4377756e6cfd9404ca7b0ec94c9da9f6df3", "translation": "今度誰かがあんなことをしたら……ぶっ飛ばしてやる！"}
+{"id": "sharedassets0.assets:6283:dialogueText", "source_sha256": "57e79030ea4abead7b5ab4cba378e7470c2334e57e5dd7e180da270ffd5f7b8b", "translation": "……(you)……"}
+{"id": "sharedassets0.assets:3787:dialogueText", "source_sha256": "6680f61f22e2e743ee6d76979fc17672755827c9214ee135b1ca001ac30ce9f7", "translation": "ブリジットは床に視線を落とした。冗談で気を楽にしてやるつもりだったが、あまり効かなかったらしい。"}
+{"id": "sharedassets0.assets:10332:dialogueText", "source_sha256": "0750985a7d0b666510db6237cd2d57d13b0230692020efbec9c8cac85db9f513", "translation": "<ov=fight>くそっ！"}
+{"id": "sharedassets0.assets:5414:dialogueText", "source_sha256": "711f523f041d063e3b05b835294a054cefb11eb7e2995ad1d69d8388fff65d0b", "translation": "オーギーが……それを許すとは思えないけど。"}
+{"id": "sharedassets0.assets:6925:dialogueText", "source_sha256": "28c51dd7716226bfc249234940a06b02d232d9a97578d46a15cc58a16ba6fa59", "translation": "止められるものなら止めてみなさいよ。<page>\n(you)、もううんざりなの。何か起きるたびに、私は何もせずにただ見てるだけ。<page>\nこれからはそうはいかないわ。"}
+{"id": "sharedassets0.assets:10468:dialogueText", "source_sha256": "7a9959fe96a818db18c8c76d38e40d6c8f3bf43e19a3d951675b5c956e97033d", "translation": "えっと……うん、いいんじゃない？"}
+{"id": "sharedassets0.assets:8873:dialogueText", "source_sha256": "3e09a72e980443d3fc0e884f6a2ba4314553dc909e585da0c455bf5c6d03012c", "translation": "なんと言えばいいのか分からない。こんなに感情をあらわにするブリジットを、少なくとも職場では見たことがない。"}
+{"id": "sharedassets0.assets:8081:dialogueText", "source_sha256": "db7c938ed26b6a280bce16305af0bf52cfd4eb90041c5c3fc74a0407f3994b09", "translation": "まず最初に、(you)……"}
+{"id": "sharedassets0.assets:10512:dialogueText", "source_sha256": "30e69cde983af15659ee61d8fe7704a92bbcb39ea468771ee9d335866a3f3ce8", "translation": "意を決して口を開いた彼女の言葉は、まるで命令みたいに響いた。 "}
+{"id": "sharedassets0.assets:8198:dialogueText", "source_sha256": "b987185ad0d0bbe11bbd51c7d89812376293fb906e4643b98c38f9b831e0ad3b", "translation": "デートしましょう！<page>\nちゃんとしたデートよ！<page>\n同僚としてランチに行ったり、長い一日のあとに飲んだりして、お茶を濁すのはもうおしまい。<page>\nわ、私からあなたをデートに誘いたいの！"}
+{"id": "sharedassets0.assets:9938:dialogueText", "source_sha256": "bd15602b221bd2d55a38f3428ded3d6ac438dcdba426dfaa555aa228a41cf9c0", "translation": "今までのためらいを吹き飛ばすような突然の宣言に、驚いてまばたきする。"}
+{"id": "sharedassets0.assets:3797:dialogueText", "source_sha256": "c90255520c3c7524b3f49659d7314438e1c4dea5a1d0cc97280e6e688de83b57", "translation": "いや、でも……プロジェクトはどうするの？　バレたら？"}
+{"id": "sharedassets0.assets:5498:dialogueText", "source_sha256": "db71a73bd40c38dc625edb6e647e080cdf70e02cd5d372e02f31c4605ceecbcd", "translation": "もう知ったことじゃないわ！"}
+{"id": "sharedassets0.assets:10378:dialogueText", "source_sha256": "11a4055b002ae4c7f3a55889ea5cdd102872730b210e63e26b54561588dcc570", "translation": "興奮しているのは明らかだ。ひとまず落ち着かせようと両手を上げる。冷静になれば話もできるかもしれない。"}
+{"id": "sharedassets0.assets:5567:dialogueText", "source_sha256": "a0f1fd88d88caf0dd94809f2b10aa4fd7e198f4d093996eb86782684dfe78008", "translation": "待って、落ち着いて。よく考えてみてくれ。<page>\n俺たち、いい感じなのは分かってるけど……"}
+{"id": "sharedassets0.assets:9283:dialogueText", "source_sha256": "0ef0e1ac81ea7f29cd19670a40ae93b05da78624316bbad4556fa57e29e0f1ce", "translation": "(you)……"}
+{"id": "sharedassets0.assets:5741:dialogueText", "source_sha256": "60dcb910ff34e2374b6801a482230e8647f110dfca7fa7023faba15e2708a1cb", "translation": "<ov=worry,bridgette>怒りが収まり、彼女は長いため息をついた。"}
+{"id": "sharedassets0.assets:4995:dialogueText", "source_sha256": "62d2953d7cd6c62fc988e359024395ece2f8d1376b1ef491bee7aff84dec681a", "translation": "そうね……<page>\n<ov=fight>でも、あなたを諦める気はないわ。<page>\nちゃんとデートに誘いたい気持ちは変わらないの。<page>\nバレたら……何とか考える。<page>\nホープだけが規則をすり抜けて、おとがめなしなんておかしいでしょ。<page>\nねえ、どう？<page>\n"}
+{"id": "sharedassets0.assets:4995:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "行く"}
+{"id": "sharedassets0.assets:4995:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "断る"}
+{"id": "sharedassets0.assets:1154:dialogueText", "source_sha256": "c51ec025394413bfad10320c649c389f488fe5640ba2110d059325e3a0afa0d7", "translation": "え、あ……うん！<page>\nもちろん。喜んで行くよ。"}
+{"id": "sharedassets0.assets:2414:dialogueText", "source_sha256": "8d6de9da2ce4a30ff0836a9584ed00a533c903d1660fb9f657ebda871696017a", "translation": "ブリジット……<page>\n無理だよ。行けない。"}
+{"id": "sharedassets0.assets:9810:dialogueText", "source_sha256": "fbf107464bac0b3b5eb32233fe96e9315e2aff64b51641deafcdd949c7b98259", "translation": "<ov=none><emotion=talking>やった！"}
+{"id": "sharedassets0.assets:10139:dialogueText", "source_sha256": "7f4a2570c1deb2b2ae979388309f091488ea84848114d6566a53ee45a219268c", "translation": "<music=none><ov=worry>……<page>\n<music=Breakdown><ov=fight>諦めないからね……あなたと私のこと！"}
+{"id": "sharedassets0.assets:9918:dialogueText", "source_sha256": "529ca6abdd52e10c9acc8c80f87d0e428c53c64c215ba3dd4c7bb11257ee7874", "translation": "準備は私がするから。いつさらいに行ってもいいように心の準備をしといてね？"}
+{"id": "sharedassets0.assets:7368:dialogueText", "source_sha256": "fd4b39b3275e5e88dc342e6cf48d5265aa09a980852d0ddbf05998fc49474eab", "translation": "ああ……うん。"}
+{"id": "sharedassets0.assets:7518:dialogueText", "source_sha256": "7ed7e71940e72d22a8666065471b15cc31dba68e3f6dd47bf84309af51d3f7ce", "translation": "分かった、分かった。<page>\n気をつけておくよ。"}
+{"id": "sharedassets0.assets:6764:dialogueText", "source_sha256": "9e6aa3e06ce9685872603b00f86ae5085bc837a1770c70764620bbe899f47260", "translation": "<music=none><ov=worry>……えっと……<page>\n今はその……報告書を仕上げなきゃ。ほら、あの件のね。"}
+{"id": "sharedassets0.assets:8701:dialogueText", "source_sha256": "5be778f3fe9c24460ee6c091a609376a1f945200d9680011398a48d53c8898ae", "translation": "ああ、うん。じゃあ、邪魔しないようにするよ。"}
+{"id": "sharedassets0.assets:7502:dialogueText", "source_sha256": "c3bc2c1efa07ceb6c3c26f5d0e30cc2800f01f6a1d51b492b5b12c3f7e235b26", "translation": "<ov=none>いつもありがとう！"}

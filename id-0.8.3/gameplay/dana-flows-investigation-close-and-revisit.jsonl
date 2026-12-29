@@ -1,0 +1,11 @@
+{"id":"sharedassets0.assets:7718:dialogueText","source_sha256":"c5ea78a4c8d52fbd4c0b49e4bd864c77afe36601572ccc96356dd39f06530066","translation":"Oke. Iya.<page>\nMakasih."}
+{"id":"sharedassets0.assets:3179:dialogueText","source_sha256":"d86e465b1deb9274b0d56fdf3c0e9558f24f30dc053a3429e5e0b8bb99309c0a","translation":"Dia melepas rangkulannya dan membiarkanmu melanjutkan kegiatanmu."}
+{"id":"sharedassets0.assets:8478:dialogueText","source_sha256":"42e67e52710601ab6fc9e9b81ab90d969209fbaa766fa627e80e0683279f4ccf","translation":"<show=dana><emotion=talking>Hai, (you). <page>\nAku masih menunggu kabar dari teman-temanku di kantor polisi."}
+{"id":"sharedassets0.assets:2826:dialogueText","source_sha256":"0fb15fc5ce93252510a566f235ae00f5ae18e3219d320b27f82cc9d5cbc4bf83","translation":"Makasih sudah membantu."}
+{"id":"sharedassets0.assets:6515:dialogueText","source_sha256":"e187b83de1c865ddf55d61cd06b1b86c08123255cc4c17d7627e080fe3b2b172","translation":"<show=dana><emotion=talking>Hai, (you). <page>\nApa kabar?"}
+{"id":"sharedassets0.assets:1504:dialogueText","source_sha256":"66d562a33ec6a5f9cbd321ec0f0c379e557635c9e5852be12d43cb14ff6fd926","translation":"Baik. Kamu?"}
+{"id":"sharedassets0.assets:10467:dialogueText","source_sha256":"9235e51e94e4b6c6b82d532ac935b453e7eafb31a515a7ec2c5893e2eb6f4f48","translation":"Baik juga."}
+{"id":"sharedassets0.assets:6905:dialogueText","source_sha256":"f53d50b5f65870cd95a7878e3bfe60ef5e6d2308498491a7dee2bc51c5f4229b","translation":"Dia mengedipkan sebelah mata kepadamu."}
+{"id":"sharedassets0.assets:4994:dialogueText","source_sha256":"6f812e8c88ff1bcfa38cdb5f38b7b0c413952d6b745cde0df33d9e353cf755c5","translation":"Ada lagi yang kamu perlukan?"}
+{"id":"sharedassets0.assets:4994:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"Cuma mampir"}
+{"id":"sharedassets0.assets:4994:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Soal tempat jagamu"}

@@ -1,0 +1,41 @@
+{"id":"sharedassets0.assets:10406:dialogueText","source_sha256":"cd0a9fcac1b2d212642662b826842fc8a9de475a0a452f60e8643f22ba2d2f47","translation":"Eee... hej, cześć."}
+{"id":"sharedassets0.assets:4357:dialogueText","source_sha256":"a9c151a8253cb6c9865195f499aaf8ae4d19a94103c2b7d58e2d086212175d17","translation":"Motocyklistka porusza się, ale tylko odrobinę. Uchyla jedno oko, zerka w twoją stronę i znowu się rozluźnia."}
+{"id":"sharedassets0.assets:10444:dialogueText","source_sha256":"efa4a6e2125a812cf8b5a76a3440e5ed8187a4b647e8576d48db1a80deec33aa","translation":"Zamknij się. Próbuję spać!"}
+{"id":"sharedassets0.assets:10444:choices[0].choiceText","source_sha256":"31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8","translation":"Mów dalej"}
+{"id":"sharedassets0.assets:10444:choices[1].choiceText","source_sha256":"86df8f93eec75472bc9c8f2bda139c0c0e78eebb1443dc1e38cb971053235b5b","translation":"Zrugaj"}
+{"id":"sharedassets0.assets:10444:choices[2].choiceText","source_sha256":"a50992bc4cd26798930049c580ac68e609e7973881386d4188fdb548d092e7d4","translation":"Daj jej spokój"}
+{"id":"sharedassets0.assets:6880:dialogueText","source_sha256":"3ff09cc10e4f6a4a3bc6170880ff703abf0f3b5913b32f4cf66b9c501ac1b2bd","translation":"Jestem (you). Jak masz na imię?"}
+{"id":"sharedassets0.assets:5079:dialogueText","source_sha256":"aeb7a31c85d332cd83fade48bd550d7497dd7621ad6a55d0a1e139a5f270758b","translation":"Hej, spanie też nie jest specjalnie pożyteczne.<page>\nTak przy okazji, jestem (you)."}
+{"id":"sharedassets0.assets:10412:dialogueText","source_sha256":"30e4ec2f6e64148cee6ce4bbfe8445c701962e913d914a6eca0546f21cdd0c04","translation":"Och... eee... przepraszam."}
+{"id":"sharedassets0.assets:6723:dialogueText","source_sha256":"3861c6a87118060482a53bf84843b742b93c36ab8825d545c9b9ccbd845f141e","translation":"Pff... <i>frajer.</i>"}
+{"id":"sharedassets0.assets:3909:dialogueText","source_sha256":"27dc2b520810cf0f5aa40d6927d221d793c42670a01c52120a248c1df8fa07af","translation":"O kurwa, daj spokój...<page>\nCo? Czego chcesz? Czemu mi zawracasz głowę?"}
+{"id":"sharedassets0.assets:8593:dialogueText","source_sha256":"f8996c9a74d7a2bcae37a1096e79e1c8e3e9d9d853eeee4c2b68569ab922327c","translation":"Chcę tylko z kimś pogadać.<page>\nZabić czas, poznać kogoś nowego.<page>\nMoże się zaprzyjaźnić?"}
+{"id":"sharedassets0.assets:6245:dialogueText","source_sha256":"83198be5a327de67c68e1e39765ca4929079b097a7fa43fa6f1e500f32e45a4f","translation":"Chyba przez chwilę się nad tym zastanawia."}
+{"id":"sharedassets0.assets:9913:dialogueText","source_sha256":"ab5a00f35e625b09dc82125c2ff5657fb397299cdc6db2c23f3979dde6e99a86","translation":"Zhara."}
+{"id":"sharedassets0.assets:2865:dialogueText","source_sha256":"b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748","translation":"Co?"}
+{"id":"sharedassets0.assets:3298:dialogueText","source_sha256":"a2b37dca9dfe4e44463a5b69ad8917c10d6e05ec50d2dabc6c70f7da9565cbb0","translation":"Tak mam na imię, gamoniu."}
+{"id":"sharedassets0.assets:3213:dialogueText","source_sha256":"9cbb3ef55b7125bf2d1720f35d08c1e2a45e9f1ca0e87bb4cd21792cbca48e56","translation":"Jak sobie chcesz."}
+{"id":"sharedassets0.assets:3551:dialogueText","source_sha256":"e74c3532c256a849d83bdb6729b3d92f9dc4995bb1e6f44c15e3fc13ffb406dd","translation":"Ach, no dobrze.<page>\nMiło cię poznać."}
+{"id":"sharedassets0.assets:2551:dialogueText","source_sha256":"9cbb3ef55b7125bf2d1720f35d08c1e2a45e9f1ca0e87bb4cd21792cbca48e56","translation":"Jak sobie chcesz."}
+{"id":"sharedassets0.assets:2035:dialogueText","source_sha256":"9cbb3ef55b7125bf2d1720f35d08c1e2a45e9f1ca0e87bb4cd21792cbca48e56","translation":"Jak sobie chcesz."}
+{"id":"sharedassets0.assets:7525:dialogueText","source_sha256":"1b215034b4a7ea498e266794b765095d943c7c49645e92d355d6da8f41ec8726","translation":"Za przekroczenie prędkości."}
+{"id":"sharedassets0.assets:7525:choices[0].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"Okaż niedowierzanie"}
+{"id":"sharedassets0.assets:7525:choices[1].choiceText","source_sha256":"1c331772e395a1c2835059eb1c1affbb9d30894e04ca138c91ed6dc63e01bbdb","translation":"Okaż podziw"}
+{"id":"sharedassets0.assets:1653:dialogueText","source_sha256":"9ff3dc6bb9dd7682392de2ac9ee96e8a4a2b6ca47cc2da4f3406ef0a830a2e9e","translation":"To, eee, za co siedzisz?"}
+{"id":"sharedassets0.assets:9575:dialogueText","source_sha256":"6766b84d3828ef83ed1d42e6cacfa78dc3ddeb83ccae6a38181642bc1b3cede4","translation":"Co?<page>\nJakim cudem trafia się do aresztu <i>tylko</i> za przekroczenie prędkości?"}
+{"id":"sharedassets0.assets:8100:dialogueText","source_sha256":"0e8a33e1a13a4ef377ca5e868d456fcad46c939d24f16c17f8c1947edaab395b","translation":"Choleeera, musiałaś nieźle <i>lecieć</i>, skoro cię za to zamknęli."}
+{"id":"sharedassets0.assets:2846:dialogueText","source_sha256":"18d877ed598f470631c7a071759d6a6edf3d542d8e2c2f13baa844affb03a618","translation":"Haha, no, stary..."}
+{"id":"sharedassets0.assets:7982:dialogueText","source_sha256":"55d6b7dd5fe6e176d04c1b803c8b7472ffe07d67cb9b1970b1b5201ad9abf13a","translation":"Pff... cóż..."}
+{"id":"sharedassets0.assets:5118:dialogueText","source_sha256":"54d5981fed820679d28f87fbefe7655541d371aa1cfd86c5102eccc07756754e","translation":"Jak cię złapią na 200 km/h przy ograniczeniu do 120, to się robi gorąco."}
+{"id":"sharedassets0.assets:5118:choices[0].choiceText","source_sha256":"86df8f93eec75472bc9c8f2bda139c0c0e78eebb1443dc1e38cb971053235b5b","translation":"Zrugaj"}
+{"id":"sharedassets0.assets:5118:choices[1].choiceText","source_sha256":"9298c8f4b3ffb73d86ee1d20f7c954236e534e60c2cfc10adb3c3c35c8365b1d","translation":"Odpowiedz spokojnie"}
+{"id":"sharedassets0.assets:5118:choices[2].choiceText","source_sha256":"5834dab085442471c0d3afce28c44c9e3d1bd37953df59e392a0014e12661e3e","translation":"Pochwal"}
+{"id":"sharedassets0.assets:7440:dialogueText","source_sha256":"a2e9ab961a731b5cff60deb8a320b35899449401d1a7e825e9add4ebe9dcb8b0","translation":"Cholera!<page>\nTo następnym razem lepiej się rozglądaj za glinami."}
+{"id":"sharedassets0.assets:9204:dialogueText","source_sha256":"925e85208d3f9a61c64b693587b0c526bb3dbf2db356971eac8307c4d35de719","translation":"To... trochę ryzykowne.<page>\nNie tylko dlatego, że cię złapali, ale wiesz...<page>\nPrzy takiej prędkości mogłaś zrobić sobie krzywdę.<page>\nNie próbuję ci prawić morałów. Wyobrażam sobie, że świetnie się bawiłaś, i pewnie sam bym się tak bawił, tylko...<page>\nChyba po prostu się cieszę, że jesteś tutaj, a nie w jakimś wraku."}
+{"id":"sharedassets0.assets:2918:dialogueText","source_sha256":"6d93aa08b71009e56944206e55616da747a83c1615b9b91b0d7d9c1526c5db3b","translation":"To szaleństwo. A gdyby ktoś przez ciebie ucierpiał?<page>\nAlbo ty sama?"}
+{"id":"sharedassets0.assets:9652:dialogueText","source_sha256":"9636a5be40535b8cc3ccff92aeff13712b93dd04c9bb5e07da782383a7ec1b5e","translation":"Odpierdol się.<page>\nDrogi były puste. Ryzykowałam tylko ja, a ze swoim życiem robię, co chcę.<page>\nJasne?"}
+{"id":"sharedassets0.assets:3924:dialogueText","source_sha256":"7f2a119743c48eedd700b9fbe0fba5e10c75196c9fb3ca09a3411eb204cf8164","translation":"Przez chwilę panuje ogłuszająca cisza. Uchyla jedno oko, zerka na ciebie i zaraz znowu je zamyka."}
+{"id":"sharedassets0.assets:3533:dialogueText","source_sha256":"2e45f0a536bbc568cd41e754e4cacc81dfd7084bcfb05fe93d33785f342b886b","translation":"Eee... jasne, jak chcesz."}
+{"id":"sharedassets0.assets:5110:dialogueText","source_sha256":"5c27bcf712ca8ec2819003be8b42b60142a1ef688b9f8d3acc833472a8214450","translation":"Heh, tak, zapamiętam."}
+{"id":"sharedassets0.assets:1340:dialogueText","source_sha256":"fe2cf15e2bddd5b82e1e4390a73e409cd602935c5d734f6ec769d7c06a68487f","translation":"Jasne, jak chcesz"}
+{"id":"sharedassets0.assets:5749:dialogueText","source_sha256":"1432cb56cfb153563787d759a84cde69edddef81e182bbd4e03133fb78bcf548","translation":"Zanim zdążycie porozmawiać dłużej, słyszysz, jak na końcu korytarza otwierają się drzwi."}

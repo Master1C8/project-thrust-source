@@ -1,0 +1,21 @@
+{"id":"sharedassets0.assets:4433:dialogueText","source_sha256":"46d51b25f416faa6930cdd479b7c2a5a263b48ab9eaa8d78986aba7177a0da5d","translation":"<show=dana><emtion=talking>Kumusta ang imbestigasyon?"}
+{"id":"sharedassets0.assets:5798:dialogueText","source_sha256":"5fecc67f5fda6c847a1c079901dd65b7ce7c7c83ad7b9177a986eb89641d1510","translation":"Iniabot mo sa kaniya ang mga larawang kinunan mo."}
+{"id":"sharedassets0.assets:10693:dialogueText","source_sha256":"cf3505a04205cedad90ca69bb0bd8b77ad8613f415f797d6c4112a09da59beff","translation":"Grabe... "}
+{"id":"sharedassets0.assets:9896:dialogueText","source_sha256":"857a06dca2d73be14c8a98a15206371a0aa845f4068cf9d0c924e8d26e05c5ba","translation":"...ang husay ng ginawa mo!<page>\nHindi ko akalaing ganito ka kagaling."}
+{"id":"sharedassets0.assets:6463:dialogueText","source_sha256":"fc0d0f5e137d38fbea73d196e3a7a1b66a3f1f66ecb3432c45a80ec575b6f897","translation":"Baka dapat magpulis na lang ako."}
+{"id":"sharedassets0.assets:4091:dialogueText","source_sha256":"314ac0f5412b2ce109f2542d375efe0e4a72588c89ec6c608a0b197505902ab1","translation":"Huwag mong sirain ang sandali.<page>\nSusubukan kong dalhin ito sa presinto kahit may panganib.<page>\nIpapasuri ko ang mga bakas sa ilang kaibigan ko roon."}
+{"id":"sharedassets0.assets:1571:dialogueText","source_sha256":"050ca15977803e2c4312402cc7be3b0f6e6e34e8737727964966c58b934190c8","translation":"Magagawa mo 'yon kahit mga larawan lang ang meron ka?"}
+{"id":"sharedassets0.assets:1788:dialogueText","source_sha256":"9784102a6d0fbdca0b56f96f37dd4fc614c4f07e5f0462eb99dfb90441e83c4c","translation":"May kapansin-pansing mga peklat sa kamay. May mapagsisimulan na tayo.<page>\nIpapasa ko ang mga ito.<page>\nAt... teka..."}
+{"id":"sharedassets0.assets:7409:dialogueText","source_sha256":"91b059c41d93459fa5f5210c8fae0088c3901e2eaa4f8f35505b194575288251","translation":"Ipinatong niya ang braso sa balikat mo. May di-inaasahang lambing sa tingin niya."}
+{"id":"sharedassets0.assets:4942:dialogueText","source_sha256":"997c47f30ad6be53977cc7c1f486bd4d8159d548b02b5b2c5fbfdb8e017e623d","translation":"Mahuhuli natin kung sino man ang may gawa nito. Sige?"}
+{"id":"sharedassets0.assets:7718:dialogueText","source_sha256":"c5ea78a4c8d52fbd4c0b49e4bd864c77afe36601572ccc96356dd39f06530066","translation":"Sige. Oo.<page>\nSalamat."}
+{"id":"sharedassets0.assets:3179:dialogueText","source_sha256":"d86e465b1deb9274b0d56fdf3c0e9558f24f30dc053a3429e5e0b8bb99309c0a","translation":"Binitiwan ka niya at hinayaang magpatuloy sa mga gawain mo sa araw na iyon."}
+{"id":"sharedassets0.assets:8478:dialogueText","source_sha256":"42e67e52710601ab6fc9e9b81ab90d969209fbaa766fa627e80e0683279f4ccf","translation":"<show=dana><emotion=talking>Uy, (you). <page>\nNaghihintay pa rin ako ng balita mula sa mga kaibigan ko sa presinto."}
+{"id":"sharedassets0.assets:2826:dialogueText","source_sha256":"0fb15fc5ce93252510a566f235ae00f5ae18e3219d320b27f82cc9d5cbc4bf83","translation":"Salamat sa tulong."}
+{"id":"sharedassets0.assets:6515:dialogueText","source_sha256":"e187b83de1c865ddf55d61cd06b1b86c08123255cc4c17d7627e080fe3b2b172","translation":"<show=dana><emotion=talking>Uy, (you). <page>\nKumusta ka?"}
+{"id":"sharedassets0.assets:1504:dialogueText","source_sha256":"66d562a33ec6a5f9cbd321ec0f0c379e557635c9e5852be12d43cb14ff6fd926","translation":"Ayos lang. Ikaw?"}
+{"id":"sharedassets0.assets:10467:dialogueText","source_sha256":"9235e51e94e4b6c6b82d532ac935b453e7eafb31a515a7ec2c5893e2eb6f4f48","translation":"Wala naman akong dapat ireklamo."}
+{"id":"sharedassets0.assets:6905:dialogueText","source_sha256":"f53d50b5f65870cd95a7878e3bfe60ef5e6d2308498491a7dee2bc51c5f4229b","translation":"Kinindatan ka niya."}
+{"id":"sharedassets0.assets:4994:dialogueText","source_sha256":"6f812e8c88ff1bcfa38cdb5f38b7b0c413952d6b745cde0df33d9e353cf755c5","translation":"May iba ka pa bang kailangan?"}
+{"id":"sharedassets0.assets:4994:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"Bumisita Lang"}
+{"id":"sharedassets0.assets:4994:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"Tungkol sa Puwesto Mo"}

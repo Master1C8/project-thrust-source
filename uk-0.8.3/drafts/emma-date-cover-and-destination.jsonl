@@ -1,0 +1,24 @@
+{"id": "sharedassets0.assets:1873:dialogueText", "source_sha256": "afc72716cbb471260d8829aad89493f6cd340a3be136f0b0213aacb1c4eb5d9d", "translation": "У квартирі, здається, завелися комахи.<page>\nНе через мене, це, е-е... із сусідньої квартири."}
+{"id": "sharedassets0.assets:2962:dialogueText", "source_sha256": "aba3a50683771ace0248a8fce7fde8b63cc69e71c737bb10b6bb3b9c996a2f62", "translation": "Тобі аж ніяково від власної відмовки."}
+{"id": "sharedassets0.assets:1271:dialogueText", "source_sha256": "71916d3427c79c1541fbe4dcdc23722361ab24d6171c59b32dbed9346c0048c4", "translation": "Ой, жах який. Співчуваю.<page>\nТо я саме вчасно, га? Навряд чи тобі хочеться стирчати вдома, поки в тебе таке коїться.<page>\n"}
+{"id": "sharedassets0.assets:8116:dialogueText", "source_sha256": "bd93ada8d15f5bb21727b6e29a1ef39599fa8c541f954cea6eb9fb9ce667a157", "translation": "А, ну так, мабуть.<page>\nТо куди підемо?"}
+{"id": "sharedassets0.assets:2090:dialogueText", "source_sha256": "f7f46aaac31be856efd1c633e4ebcd9d46f80a406bacdae922954619edbda2ab", "translation": "Мою квартиру... прослуховують."}
+{"id": "sharedassets0.assets:1919:dialogueText", "source_sha256": "c2972f0ff483fb2d1292029631c895cbd9a1f4595ca3b5abc0e460e1db7930f9", "translation": "А, це через те, що ти під наглядом, так?"}
+{"id": "sharedassets0.assets:9320:dialogueText", "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e", "translation": "Га?"}
+{"id": "sharedassets0.assets:3448:dialogueText", "source_sha256": "b7542079e2a5ef49ef1970e756bc2f714488e04703ccda14da270e460d6b7f3f", "translation": "Ну от же, поруч із тобою поліцейська.<page>\nТи ж досі під охороною, так?"}
+{"id": "sharedassets0.assets:1659:dialogueText", "source_sha256": "a2bada3b1be8f91d923a4e176aa324e5ec893f8fe080c0e53ca62fbd7bbd98a3", "translation": "А, так, саме так!<page>\nПросто я не знав, що вони, е-е, так ґрунтовно за це взялися."}
+{"id": "sharedassets0.assets:7135:dialogueText", "source_sha256": "667ad08dff89f8a7171daf9443a2826b3b1a230343d4034aca0e15a18ff95280", "translation": "То, е-е, ти хотіла кудись сходити?"}
+{"id": "sharedassets0.assets:4098:dialogueText", "source_sha256": "6a24b53c0520b64a3503bfca660dd7c975fb0a6d89982e40f65d8a52b18204a4", "translation": "Я думала сходити в ресторан біля роботи."}
+{"id": "sharedassets0.assets:5484:dialogueText", "source_sha256": "aea3665a7d1c4b48f5416f5c2ea05f063c5c53ed793ab8fb46ed057da42f56ef", "translation": "В італійський?<page>"}
+{"id": "sharedassets0.assets:4998:dialogueText", "source_sha256": "2f81fc0e68b79cc6dcc93fb785c670493bdbd7471869949313a277ec3f0a34f2", "translation": "Так! Семмі його розхвалює й кликала мене туди на обід, але я так жодного разу й не пішла.<page>\nАбо ти хочеш кудись іще?"}
+{"id": "sharedassets0.assets:4998:choices[0].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:4998:choices[1].choiceText", "source_sha256": "dbd4fa01fdf2a0742253dc30b52e4d361a6da55abc3f542617690c94dcf84a76", "translation": "Бар «У Кема»"}
+{"id": "sharedassets0.assets:7206:dialogueText", "source_sha256": "bc5c23b04fb5e739dad5572b17c2906f361f8b465e7e44db08acb189cf454419", "translation": "Ні, чудова ідея. Ходімо!"}
+{"id": "sharedassets0.assets:9637:dialogueText", "source_sha256": "de6ab89e870d2869eaecdb630673a5bd57c290d5c12c91ab73020f5426145324", "translation": "<hide=emma>Ви разом спускаєтеся сходами, йдете до головної вулиці й доходите до автобусної зупинки."}
+{"id": "sharedassets0.assets:7442:dialogueText", "source_sha256": "3c5f49ea83677282e5f2162386e9cdf0fb3f1f44351a613dde9ab8c7b8cae06e", "translation": "<show=emma><emotion=talking>То як ти опинився в TGI, (you)?"}
+{"id": "sharedassets0.assets:7442:choices[0].choiceText", "source_sha256": "69420422cf58e62480aec40a88f44ea9f3e07b461daff65b0f70d9af231a5cf0", "translation": "Розповісти відверто"}
+{"id": "sharedassets0.assets:7442:choices[1].choiceText", "source_sha256": "c85362185bd99d0bfb37ace6205a43f657080a627790505b3d42bcaa9c53143a", "translation": "Відповісти загадково"}
+{"id": "sharedassets0.assets:4080:dialogueText", "source_sha256": "763065c09e841a50ea35f2d2422b28648e6187fe9f7ba49c5e97448bc720ea5f", "translation": "Хм-м, взагалі-то так.<page>\nТи бувала в барі «У Кема»?"}
+{"id": "sharedassets0.assets:7370:dialogueText", "source_sha256": "710d7442f10233d8adb3cb1b2f43d89db40e912002dced883fdc4520c58d9881", "translation": "У Кема? Ні, не бувала. "}
+{"id": "sharedassets0.assets:9613:dialogueText", "source_sha256": "f2c500a14508b23da8ff7bc9a6386951eaad3c58295ea8150810eaa4fc8ca8d6", "translation": "Там своя атмосфера. Ходімо, доїдемо автобусом. "}
+{"id": "sharedassets0.assets:5174:dialogueText", "source_sha256": "1976e7477a26b6802bad7bcaa8915ab5ac8cd493ee46a065ae282e58ac75015d", "translation": "Авжеж!"}

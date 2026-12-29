@@ -1,0 +1,52 @@
+{"id":"sharedassets0.assets:8161:dialogueText","source_sha256":"75464afd303f5f2336acd852a7cc3ef15785e4491335a4fa75ef0c036808955a","translation":"네, 좋아요. 이야기할 사람이 있으면 좋죠."}
+{"id":"sharedassets0.assets:9127:dialogueText","source_sha256":"e65cab3c1f5d1945c4332e5f2c6436b501ea3ff4bcd948f0572f49dea7e6d098","translation":"네, 그렇게 할게요. 그냥 너무 힘들었어요."}
+{"id":"sharedassets0.assets:8028:choices[0].choiceText","source_sha256":"be2d3a867c2a5ae535f3f40cb03d5ae226ad363675a15acc3a8ff0915c94fd65","translation":"재밌겠다고 하기"}
+{"id":"sharedassets0.assets:8028:choices[1].choiceText","source_sha256":"917c313d6e4af372fbd0bf00c2633904d2b9e5984c5284492d77b7e5a8c757c8","translation":"시시하다고 하기"}
+{"id":"sharedassets0.assets:8028:dialogueText","source_sha256":"13ab92dd8b3fc4cb2e1e2fe69c4131b5b633a968cae640585655f49012863a59","translation":"음… <page>\n예전엔 영화에 푹 빠져 있었어요.<page>\n그러니까 아빠랑 편히 앉아서 제가 자야 할 시간까지 밤새 영화를 보곤 했죠.<page>\n이제는 그럴 시간이 없지만요."}
+{"id":"sharedassets0.assets:1861:dialogueText","source_sha256":"a3337771783e0f7e316079f57689e7b5da350d6d901167f070da1342382d8103","translation":"와, 정말 재밌었겠어요!"}
+{"id":"sharedassets0.assets:5232:dialogueText","source_sha256":"2b576df85640a8a20a790eeb8afaf2ce1c0cd0c8a89886da03c4bdf36b570cb5","translation":"와, 어… 그렇군요. 시간 낭비 같기도 한데요."}
+{"id":"sharedassets0.assets:2920:dialogueText","source_sha256":"f89c9745f4c9926da9ade68115c3f40bc04f5de924a6683fe102a227bcb15e5a","translation":"네, 그랬죠…"}
+{"id":"sharedassets0.assets:2626:dialogueText","source_sha256":"5dbeccd99950e2016a2bf5093173830450c69783510f3f986cb93b65f22a3930","translation":"네, 뭐, 그건 그냥… <page>\n…그쪽 생각이잖아요."}
+{"id":"sharedassets0.assets:1251:dialogueText","source_sha256":"e5956e8ea2015b9c03e89d186eece83728e74a70e4e71d73026b31b005280368","translation":"칼라가 먼 곳을 바라본다. 잠시 다른 생각에 잠겼다가 다시 네게 시선을 돌린다."}
+{"id":"sharedassets0.assets:5740:dialogueText","source_sha256":"35884cc6dac05ee774df6d1aa8fc75869e8061f271a69797b42c5ce16696209a","translation":"물어봐 줘서 고마워요."}
+{"id":"sharedassets0.assets:10303:dialogueText","source_sha256":"2ee8541f8a7b1511d7e2867e8368a288fe22daf4a8c75f6e03eed06cccb913fb","translation":"미안해요. 그냥 화면만 보고 있는 것보다 더 좋은 시간 보내는 법이 있다고 생각해서요."}
+{"id":"sharedassets0.assets:4566:dialogueText","source_sha256":"04fb31dced0a1db0ceb8063d480baf7bf9a0ebe5f3ed2937ecdadadbf7039ebe","translation":"뭘 하느냐보다 누구와 함께하느냐가 더 중요하다고 생각해요."}
+{"id":"sharedassets0.assets:3597:dialogueText","source_sha256":"44934ce2a883e9cc5d46bf8ae23d72314ee4759120ca2e0fe7fb3abd5643c866","translation":"음… 일리 있네요."}
+{"id":"sharedassets0.assets:8652:dialogueText","source_sha256":"371df082d5684612492d4fc3ac09a4cc8d9225ad63662626757d8a593f69f1d8","translation":"사실 좋아요! 지치고, 힘들고… 그래도 좋아요. 원하는 대로 잘 풀리고 있거든요."}
+{"id":"sharedassets0.assets:7638:dialogueText","source_sha256":"2cfcd9467bd976a5cb4d6b4e552739d278c7a7f9b4b9f30df5a69996fd99c9b5","translation":"그게 뭔데요… "}
+{"id":"sharedassets0.assets:10204:dialogueText","source_sha256":"fa812ceb3ca9096f505289ec31d92fdc3faa77c935413f608cec375d4a051e6e","translation":"대학이요? 아빠 은퇴요… 아, 그게 다 <i>왜</i> 그런지 얘기 안 했네요…<page>\n어릴 때 엄마가 돌아가셔서 아빠와 둘이 지냈어요.<page>\n아빠가 먹고사는 건 물론이고 제 대학까지 보내 주려고 정말 열심히 일해요… 그래서 저도 보답하고 싶어요. 좋은 직장에 들어가 아빠가 더는 일 안 해도 되게요."}
+{"id":"sharedassets0.assets:1982:dialogueText","source_sha256":"53fedc4296eacb54d04dac81f4d395fdfb0fcec175f0eb1858b7e1e5aff3c368","translation":"와, 그건… <page>\n아버지를 정말 사랑하는군요?"}
+{"id":"sharedassets0.assets:7787:dialogueText","source_sha256":"776361205ded308c65c45980d175a1f8301e9dd41252d56fbfbb68e83e644f29","translation":"아빠는 제 영웅이에요.<page>\n저도 아빠의 영웅이 되고 싶어요.<page>\n네, 그래서 이 모든 일을 하는 거예요. 지치긴 하지만 아빠는 저를 부양하느라 뼈 빠지게 일했어요. 저도 아빠를 위해서라면 기쁘게 그렇게 할 거예요."}
+{"id":"sharedassets0.assets:5206:dialogueText","source_sha256":"5e187a256ebf1cbf78f9364ea582941e0e82c66216eae4627dcda8b7f63612bd","translation":"좋네요… 그럼 미래는요? 그러니까 그다음에요. 취직하고 아버지 걱정도 덜면 뭘 할 생각이에요?"}
+{"id":"sharedassets0.assets:6700:dialogueText","source_sha256":"205f81b0ee24702d102bfcbd8cbeacb326f57507f703b233039bb378cb034d9e","translation":"으음…"}
+{"id":"sharedassets0.assets:1500:choices[0].choiceText","source_sha256":"25e3778c7beed9ab368fd4f943119bf59988b13f5557fd93bd6cb85183d9ab47","translation":"이해한다고 하기"}
+{"id":"sharedassets0.assets:1500:choices[1].choiceText","source_sha256":"3bea0ee70db3981a49adb90d3c8b4d873f3323459fe8c55abf230e0c69f1d1e6","translation":"너무 집착한다고 하기"}
+{"id":"sharedassets0.assets:1500:dialogueText","source_sha256":"5f9ca5f28cf305d2d5a71ab395dda4e4980b6570ce8fc51345096a6a819c731b","translation":"그러고 보니 거기까지는 생각해 본 적이 없네요.<page>\n좋은 남자든 여자든 만나서, 잘 맞으면 우리만의 삶을 꾸리겠죠.<page>\n우선은 아빠가 편하게 지낼 수 있게 해 주고 싶어요. 그럴 자격이 있는 분이니까요.<page>\n그때까지는 거기에 집중할래요."}
+{"id":"sharedassets0.assets:6943:dialogueText","source_sha256":"e8b4be35462e976626e09a7146307efbd0aa0be416079c6240d8000fcd0b7364","translation":"칼라가 그 말을 곰곰이 생각하며 얼굴을 조금 찌푸린다."}
+{"id":"sharedassets0.assets:2322:dialogueText","source_sha256":"c2f02d2cb376e61b924fdf4686629c4cff15c035062892ed42116848010207a0","translation":"그럴 만하네요. 그사이에 좋은 사람을 만날 수도 있잖아요?\n"}
+{"id":"sharedassets0.assets:2656:dialogueText","source_sha256":"fec7652978dc9edd0e5c4160f1001b6736d60aaae06f1d4bae13f9fdc531ad69","translation":"좀 집착하는 것 같아요. 그 일에 대해 아버지는 어떻게 생각해요?"}
+{"id":"sharedassets0.assets:10685:dialogueText","source_sha256":"86396aa881d84e3e522508b16993fee3d831847cd130f2b82bf24564d81751ec","translation":"아하, 그러시군요. 수작이 제법인데요. 그래도 그쪽, 한 서른 살쯤 된 거 아니에요?<page>\n그렇게 나이 차이 많이 나는 사람은 안 만나요. 미안해요.\n"}
+{"id":"sharedassets0.assets:7545:dialogueText","source_sha256":"b2de779b3a09699c0bbc2b59644ddf9b9a617922b72fda848fefa42fcb0c2dc4","translation":"<i>뭐라고요!?</i> 저 스물셋이에요!<page>\n그리고 제 얘기 한 게 아니고요. "}
+{"id":"sharedassets0.assets:6188:dialogueText","source_sha256":"150d132184bdd8185c27854643b65a41181136d9db774b5551f6f8219e5d2e60","translation":"아, <i><slow>그러시겠죠오.</i></slow><page>\n그리고 스물셋일 리가 없는데요. TGI에서 일한다고 하지 않았어요? 그 나이에 거기 들어갈 자격을 갖추려면 대학을 엄청 빨리 마쳐야 하잖아요."}
+{"id":"sharedassets0.assets:4554:dialogueText","source_sha256":"37d35f7a7d5fa0bf16cc45780cdd4aaabbb5bbd784ac4867920ff217ee13f4e4","translation":"생화학 석사예요.<page> 고등학교 졸업하자마자 4+1 과정에 들어갔어요.<page>\n사실 지난달에 막 졸업했어요."}
+{"id":"sharedassets0.assets:5643:dialogueText","source_sha256":"b82b3931338ce6638f7a7c5991877d19465ae395c08566f5ac8cf27c1e41b4cc","translation":"와, 씨, 대단한데요! 제 마음에 쏙 드는 욕심 많은 우등생이네요!"}
+{"id":"sharedassets0.assets:4680:dialogueText","source_sha256":"5fe82202f6feb98b8672d31db891c5a2c22d5dc56529959e12c3540e5c818cd4","translation":"둘이 함께 웃지만 칼라가 조금 다른 눈으로 너를 보는 게 느껴진다…<page>\n갑자기 좀 더 눈여겨봐도 될 사람으로 보이나 보다."}
+{"id":"sharedassets0.assets:1400:dialogueText","source_sha256":"9475dcf9cee2c41ee52aa2d3205c835c64eeb2aee564c311dced01854cbe69f9","translation":"제가 원하는 일이라면 아빠는 지지해 줘요."}
+{"id":"sharedassets0.assets:7672:dialogueText","source_sha256":"ca1ccae539af40f77c2dc255f4de867de8e8066de694d70fbff4ad6822f4fd34","translation":"그 모든 걸 아버지를 위해 하고 있다는 건 <i>아세요?</i>"}
+{"id":"sharedassets0.assets:2417:dialogueText","source_sha256":"92b4f2cbb05c98775d56d42a0fd168bd05658ae29009a28b15efaabd209f6f91","translation":"뭐, <i>모르시죠</i>… <page>\n그래도 아빠는 제가 아빠 걱정할 시간에 좋은 남자 만나 제 가정을 꾸리길 바라세요."}
+{"id":"sharedassets0.assets:2066:dialogueText","source_sha256":"51c3e2a2b8aec59f455153d30e8cc5819ff902506609bfd24322f70d4531d0f1","translation":"뭐, 그쪽 같은 사람이요? 에이, 한 서른 살쯤 된 거 아니에요?<page>"}
+{"id":"sharedassets0.assets:1689:dialogueText","source_sha256":"bd690a3e2ba1fe4fd82aab9beed79efa5f2c1eb9da4fd1472b879aa4c31eea8d","translation":"칼라는 잠시 네 눈을 잘 마주치지 못한다."}
+{"id":"sharedassets0.assets:4474:dialogueText","source_sha256":"5dd0861abcd1121dcb44583f5b81d7d411acb5083a4e45d385feb5fbe1db0010","translation":"일리 있네요. 좋은 남자를 찾아보는 것도 <i>좋을</i> 것 같은데요."}
+{"id":"sharedassets0.assets:993:dialogueText","source_sha256":"9d87f1c5c9e51f7719d1b88b96b439c6a1f4e6ebdcbd8df68c932a5d2fd28ed5","translation":"좋은 아침이에요, 칼라."}
+{"id":"sharedassets0.assets:3828:dialogueText","source_sha256":"eb38589225cd588017221077ffa3f829bc1c3c6e7901b209d99126f85c4dd135","translation":"아… 글쎄요…<page>\n집에 부르려면 조금 더 친해져야 할 것 같아요.<page>\n기분 나쁘게 듣진 말아요."}
+{"id":"sharedassets0.assets:9767:dialogueText","source_sha256":"f663d949aa8edf27cc30cc2763bac791868596077a3a59dd1a58d842c8831387","translation":"괜찮아요. 할 수 있는 게 있으면 도우려는 것뿐이에요. "}
+{"id":"sharedassets0.assets:7398:dialogueText","source_sha256":"afe6c8486b6dcb914bf9ad22a2df4d50a53d4417e3dd8baf4ab55b98a565f19e","translation":"고마워요. 정말요. "}
+{"id":"sharedassets0.assets:2460:dialogueText","source_sha256":"391546d15b459bc3ae00b16234dee1a02904ccd3d10e45f112a88ddb26b532c5","translation":"공부 얘긴데… 댁에 가서 과제 하는 걸 도와드릴까요?"}
+{"id":"sharedassets0.assets:10155:dialogueText","source_sha256":"f0f093b8b425da1550e108e37c1c751d39a8baa5b17e1156aba0e0338bd82d60","translation":"아, 네, 안 그래도요.<page>\n시간 되시면 오늘 저녁에는 도움이 필요하긴 해요.<page>\n여기요…\n"}
+{"id":"sharedassets0.assets:10394:dialogueText","source_sha256":"78e6340dcae82cc2dffc2dbbbb08c9af8c0bc0dd753008ef46938533bbe5b66e","translation":"네, 좋아요!<page>\n…그런데 뭘 공부하는 거예요?"}
+{"id":"sharedassets0.assets:3579:dialogueText","source_sha256":"b998eabb75bb9613219504faf38d255adb6d7fe5dfa71241cea92e522feaab6e","translation":"칼라가 주소와 전화번호를 적은 작은 메모를 건넨다."}
+{"id":"sharedassets0.assets:1606:dialogueText","source_sha256":"2096e57b245954fa087fbed40a9c06be7d44af13e7d64b23e6c4512561ab1ffd","translation":"법이요. 최대한 빨리 변호사 시험에 합격하고 싶거든요.<page>\n당장 볼 수 있는 건 아니지만 수업 내용은 그쪽이에요.<page>\n그렇게 머리 좋은 분이 겁먹을 만큼 어렵지는 않았으면 좋겠네요."}
+{"id":"sharedassets0.assets:4889:dialogueText","source_sha256":"a02f52723a2553b90e764da13b7b98756c1584c4abd78e8365188b296a70eac5","translation":"전혀요. 법조인처럼 생각해 볼게요."}
+{"id":"sharedassets0.assets:8569:dialogueText","source_sha256":"f7acfa195cfe66584661f9c59331aaf82255c003b26259429fc6062fce8d15cc","translation":"좋아요. 그럼 그쪽은 경험이 많아요, 그…"}
+{"id":"sharedassets0.assets:10150:dialogueText","source_sha256":"43fe7352acd8331af8354880b216fb2d9527bbaddd971caf94a93d104d877f09","translation":"칼라가 익살스러운 미소를 짓는다."}
+{"id":"sharedassets0.assets:8795:dialogueText","source_sha256":"e9a757f344be00ea63b8eefb38fe32f3a4ed2f2a51b53680c5288ce17f7b0f29","translation":"네, ‘공부’하는 데 손이 좀 필요하겠어요.<page>\n오늘 밤에 올래요? "}

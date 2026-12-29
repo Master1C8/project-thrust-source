@@ -1,0 +1,9 @@
+{"id":"sharedassets0.assets:7206:dialogueText","source_sha256":"bc5c23b04fb5e739dad5572b17c2906f361f8b465e7e44db08acb189cf454419","translation":"Nggak, kedengarannya enak. Ayo!"}
+{"id":"sharedassets0.assets:4080:dialogueText","source_sha256":"763065c09e841a50ea35f2d2422b28648e6187fe9f7ba49c5e97448bc720ea5f","translation":"Hmm, sebenarnya ada sih.<page>\nKamu pernah ke Bar Cam?"}
+{"id":"sharedassets0.assets:7370:dialogueText","source_sha256":"710d7442f10233d8adb3cb1b2f43d89db40e912002dced883fdc4520c58d9881","translation":"Cam? Belum pernah. "}
+{"id":"sharedassets0.assets:9613:dialogueText","source_sha256":"f2c500a14508b23da8ff7bc9a6386951eaad3c58295ea8150810eaa4fc8ca8d6","translation":"Suasananya asyik. Ayo, kita naik bus ke sana. "}
+{"id":"sharedassets0.assets:5174:dialogueText","source_sha256":"1976e7477a26b6802bad7bcaa8915ab5ac8cd493ee46a065ae282e58ac75015d","translation":"Boleh!"}
+{"id":"sharedassets0.assets:9637:dialogueText","source_sha256":"de6ab89e870d2869eaecdb630673a5bd57c290d5c12c91ab73020f5426145324","translation":"<hide=emma>Kalian berdua menuruni tangga, menuju jalan utama, lalu sampai di halte bus."}
+{"id":"sharedassets0.assets:7442:dialogueText","source_sha256":"3c5f49ea83677282e5f2162386e9cdf0fb3f1f44351a613dde9ab8c7b8cae06e","translation":"<show=emma><emotion=talking>Jadi, (you), kenapa kamu masuk TGI?"}
+{"id":"sharedassets0.assets:7442:choices[0].choiceText","source_sha256":"69420422cf58e62480aec40a88f44ea9f3e07b461daff65b0f70d9af231a5cf0","translation":"Jawab terus terang"}
+{"id":"sharedassets0.assets:7442:choices[1].choiceText","source_sha256":"c85362185bd99d0bfb37ace6205a43f657080a627790505b3d42bcaa9c53143a","translation":"Jawab samar"}

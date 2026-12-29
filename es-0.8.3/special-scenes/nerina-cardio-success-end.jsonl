@@ -1,0 +1,18 @@
+{"id":"resources.assets:3254:dialogueText","source_sha256":"b2fcca9265fce8a45daacdcecc9ca67b84af57bd18b761d61367915ddab4a543","translation":"Claro que sí."}
+{"id":"resources.assets:3179:dialogueText","source_sha256":"96a54ac15f253d9e0e7b7d9691ab94c6d6d0bb1d1bc47c1eaf76fcdabadb33ff","translation":"Se ríe, te planta un beso en la coronilla y te lleva a las salas de masaje."}
+{"id":"resources.assets:3192:dialogueText","source_sha256":"f295587fa238015fb2fe1249661d31cb9cd1450963957133e7b4258df622ffee","translation":"Bueno, es que soy la mejor de la ciudad.<page>\nY ahora la mejor te recomienda que te relajes en la sauna. <page>\n¡Y esta vez no se discute! Si no les das tiempo para recuperarse, los músculos no te van a sanar bien."}
+{"id":"resources.assets:2660:dialogueText","source_sha256":"6286fb5ad4349c741e93e4216fc4ffce99595780e00b0e32e8c4535ce4e71266","translation":"Vale, vale, lo entiendo.<page>\nMe voy a la sauna. "}
+{"id":"resources.assets:2468:dialogueText","source_sha256":"7b268e914e0b43f36a4287f28d03d2bc29f5193dea5daa1728f5fda59d256510","translation":"¡Buen chico!"}
+{"id":"resources.assets:2536:dialogueText","source_sha256":"cd99ce7c752c14831b6e5de982cf921eb60966c71e77741f530aebac1977ec7c","translation":"Je, gracias. Sienta bien poder pegarse una buena carrera."}
+{"id":"resources.assets:3199:dialogueText","source_sha256":"ee24a8ee3e6612176d0c86fefdf7aabaae126dc5f3c901a6e099ba05005653de","translation":"De verdad que te agradezco toda la ayuda."}
+{"id":"resources.assets:2616:dialogueText","source_sha256":"4faa7e40b1e631202e47953556775ea4497e5ae34f67c883243708ce55750b1f","translation":"Mmm, ¿sabes qué más sienta de maravilla?"}
+{"id":"resources.assets:2508:dialogueText","source_sha256":"77b065703f7d82ee1ab632d969b1957ce2692ef3961f7e84b73af278efb9959b","translation":"Otro masaje sensual en los tejidos profundos."}
+{"id":"resources.assets:3235:dialogueText","source_sha256":"30e51d2b9ace7c0424289734211df34e31e1e676ec0fbff9a81fe8c3127f646e","translation":"Te masajea un poco los hombros mientras señala de un cabezazo las salas de masaje. "}
+{"id":"resources.assets:3235:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Aceptar"}
+{"id":"resources.assets:3235:choices[1].choiceText","source_sha256":"59ce526bdfd13815004abe12b80854f0dfdb40ffdede986a9b866d2406514dcc","translation":"Ir a la sauna"}
+{"id":"resources.assets:3235:choices[2].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Irte"}
+{"id":"resources.assets:3280:dialogueText","source_sha256":"43ea91c87695f01674c85d0fdf87c4a9adecd38b107216b07ad31fab33b5736d","translation":"Mmm... Igual podríamos ir a la sauna. "}
+{"id":"resources.assets:2514:dialogueText","source_sha256":"0121e09939567e9e6dff70a3140c030d54c9dc9ed0c60fa65abc2547c234012f","translation":"No es mala alternativa, campeón. ¡Vamos!"}
+{"id":"resources.assets:3270:dialogueText","source_sha256":"49729cfb30b0244b876fae0f0e2a980d93c7b016071f396c1abb5c6c96363486","translation":"Igual ya te lo he dicho, pero tenemos unas salas de masaje al lado de las saunas.<page>\nY si no te lo había dicho... <i>sí</i> que soy masajista titulada.<page>\nA un chico tan especial como tú le vendría bien un masaje en los tejidos... <i>profundos</i>."}
+{"id":"resources.assets:3270:choices[0].choiceText","source_sha256":"a9b2c01fe25fd606e57be10234e4f580d1021b26d7833398b6917db153fe24cd","translation":"Recibir un «masaje»"}
+{"id":"resources.assets:3270:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Irte"}

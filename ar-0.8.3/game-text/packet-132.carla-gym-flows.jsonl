@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:1986:dialogueText","source_sha256":"8c4da217cb5ef38f6bdf8380ccf5e0c3d0311d344d9f94e5ed1c710024b55531","translation":"لا تستطيع أن ترفع عينيك عنها وهي تؤدّي تمارين التمدّد، فقوامها المثالي يكاد يكون معروضًا أمامك.<page>\nتنتبه إلى نظراتك لكنها لا تقول شيئًا، وتواصل الحديث وقد ارتسمت ابتسامة صغيرة على وجهها."}
+{"id":"sharedassets0.assets:2393:dialogueText","source_sha256":"b472a97ab676380fe3230b8362bfbf54abe226ca4b0ad71230308d4a34b0fab8","translation":"وأنا أيضًا. أمستعدة للبدء؟"}
+{"id":"sharedassets0.assets:2400:dialogueText","source_sha256":"6cf0a6b11a7b0ecb0b7fc3c40fd679773ebf00e1d602042c2fd9dae4591e0676","translation":"أيعجبك ما ترى؟"}
+{"id":"sharedassets0.assets:2400:choices[0].choiceText","source_sha256":"7f19669b9f45fd76bb3ef98e2547325492ce8293ec3e80a214d4cce4afa760e8","translation":"اعترف"}
+{"id":"sharedassets0.assets:2400:choices[1].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"أنكر"}
+{"id":"sharedassets0.assets:2558:dialogueText","source_sha256":"d36e52c1d0d61950460f9ad29506729252261e665fbc9adb0f3dd2e71e5ff890","translation":"في الواقع، أردت أن أؤنسكِ قليلًا.<page>\nقلت بما أننا هنا معًا، يمكن أن نتمرّن سويًّا."}
+{"id":"sharedassets0.assets:2645:dialogueText","source_sha256":"e14c35aed0a7ff0c728f1b495587104faed5ef850f48fa695ddebad9fc6ccca0","translation":"لا، كنت أمرّ من هنا فحسب."}
+{"id":"sharedassets0.assets:3459:dialogueText","source_sha256":"f1e5a998caa23b8eee70d1de55ddebb049ceab705b333461a9cf2df3f3f7ccb2","translation":"بكل تأكيد، هيّا بنا نتعرّق قليلًا!"}
+{"id":"sharedassets0.assets:3516:dialogueText","source_sha256":"8e9a524d01947186c6900dbdeb50a6e8b187d56646d1acea9290541a470d844c","translation":"لا، من الأفضل أن ألتزم بتفاصيل البرنامج مع مدرّبتي.<page>\nلا أريد أن أفسد شيئًا."}
+{"id":"sharedassets0.assets:3633:dialogueText","source_sha256":"e83c4208dfe453c2ebb78aac659b5b51e2fa4e18198707a6bab7cc78d9fb1176","translation":"آه، (you)، أهلًا!<page>"}
+{"id":"sharedassets0.assets:4291:dialogueText","source_sha256":"2c3185be96a29150151afac76d796a03f2f22999c7265374102c589cfe3500d2","translation":"سأضع ذلك في بالي، شكرًا!"}
+{"id":"sharedassets0.assets:4430:dialogueText","source_sha256":"2416896796e9f7fd10d884d8f6180a498078f4bb3255701e8205ff99606798de","translation":"لم أتوقع أن أراك هنا."}
+{"id":"sharedassets0.assets:5262:dialogueText","source_sha256":"ea54c25d138f2d1902f61261bfba0f64a8efaa9f318c3cd1e5b8b36b0eccba64","translation":"أجل، جئت لأستعيد عافيتي!"}
+{"id":"sharedassets0.assets:5317:dialogueText","source_sha256":"e83c4208dfe453c2ebb78aac659b5b51e2fa4e18198707a6bab7cc78d9fb1176","translation":"آه، (you)، أهلًا!<page>"}
+{"id":"sharedassets0.assets:5553:dialogueText","source_sha256":"3d4c0c62dce300db5998a9f1bc60110392311e0da1a19fe06ab415fa35927fc1","translation":"تقف خلفها مستعدًّا لأخذ الأثقال من يديها إن لاحظت أن شيئًا ليس على ما يرام.<page>\nتجد التركيز صعبًا. الأثقال ليست ثقيلة عليها ولا تبدو عليها علامات الإجهاد، لكنّها تقرفص أمامك وذيلها يتأرجح ملامسًا خصرك فيشتّت انتباهك تمامًا."}
+{"id":"sharedassets0.assets:6694:dialogueText","source_sha256":"a65f1a130f18bd2c1a1ce347488263c4ca160ed13b7c967ebef3fdd82e869858","translation":"<hide=Carla>تبدآن ببعض تمارين الإحماء وأنتما تتجاذبان أطراف الحديث."}
+{"id":"sharedassets0.assets:7416:dialogueText","source_sha256":"b2804349472361ca7f3de1d572589ba6672971d14041f5c4a7ca2f5fa56aa5af","translation":"أجل، هيّا بنا!"}
+{"id":"sharedassets0.assets:7894:dialogueText","source_sha256":"80290ed742fdfb724c76b903e7e3a4e02e7427fbc71f902b500e20ab6031ef8c","translation":"آه، حسنًا.<page>\nسأبقى هنا قليلًا إن أردت الانضمام إليّ."}
+{"id":"sharedassets0.assets:8276:dialogueText","source_sha256":"2be2da908daa8df3bd718f4d90cc141aa74d33a31b95306634ce34da3691f13c","translation":"هل جئت من أجل العلاج؟"}
+{"id":"sharedassets0.assets:8276:choices[0].choiceText","source_sha256":"d1b5c0fe0c0ba1c335864b2275d817016a31c803e8e3a01e62fe8389bf704b85","translation":"من أجل العلاج"}
+{"id":"sharedassets0.assets:8276:choices[1].choiceText","source_sha256":"97f1d02fceff3c54d7ca8a77fbebee175c0ee6297870e43ce3d16b0afa2fb498","translation":"من أجلكِ"}
+{"id":"sharedassets0.assets:8276:choices[2].choiceText","source_sha256":"02ad2aa4b4157783870f4dc2d7f6a55420a98530eaab1fc9af9dfd4b8f0e948a","translation":"كنت على وشك المغادرة"}
+{"id":"sharedassets0.assets:8657:dialogueText","source_sha256":"fe8ab2aff9402647bc75ffbb8ff5facc7c7b506fd69b0ca1cae04227230e1171","translation":"رائع!<page>\nهل تريد أن نتمرّن معًا؟ لا بدّ أن لدينا بعض التمارين المشتركة."}
+{"id":"sharedassets0.assets:8657:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:8657:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:9278:dialogueText","source_sha256":"55c550c811f4fcb1ef86b0bcb8e3b1dc6abf122d411a9383c29a9f201384c1a0","translation":"آه، شكرًا!<page>\nأجل، أحتاج فعلًا إلى رفيق للدردشة، وإلى من يؤمّنني وأنا أرفع الأثقال!"}
+{"id":"sharedassets0.assets:10049:dialogueText","source_sha256":"3ecde344f94d9d579d5c3d79c0e8c3c5711950f45acbc6d324df3503d99e8adf","translation":"تنتقلان بعد ذلك إلى قسم الأثقال، وتطلب منك كارلا أن تقف معها لتؤمّنها أثناء الرفع."}
+{"id":"sharedassets0.assets:10217:dialogueText","source_sha256":"2fe9e5273f965989fdb250699e780c1c48eef4df5f1045d6afa02e1def53ea0a","translation":"أهلًا يا كارلا."}

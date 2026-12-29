@@ -1,0 +1,18 @@
+{"id":"sharedassets0.assets:1064:dialogueText","source_sha256":"87b038e9884157bb30be79eb09d93e84f01cf89fd37e878630d2f0cec85fd207","translation":"<hide=brigdette>เธอเดินเข้าไปข้างใน"}
+{"id":"sharedassets0.assets:1837:dialogueText","source_sha256":"836aa47bc9f43e65a3aafe6d966be3fa84952a7d796ba92caff031fcd9117ca8","translation":"เดี๋ยวผมออกไปเองครับ วันนี้มีธุระอื่นที่ต้องไปจัดการ"}
+{"id":"sharedassets0.assets:1987:dialogueText","source_sha256":"f8ad6896591d960768d9f485fa86658c91b1afec4544cfdc03ac98bad1f9b3a8","translation":"<music=latenightradio><call=NextDaySkipEvents>คุณตื่นขึ้นมาอย่างสดชื่น พร้อมรับวันใหม่ บริดเจ็ตต์แต่งตัวแล้วออกมาเจอคุณที่ห้องนั่งเล่น"}
+{"id":"sharedassets0.assets:2037:dialogueText","source_sha256":"8b54acbcf536579651576c9c4fc55f433892dab4667175310afd44b612cbaa0f","translation":"<hide=bridgette>เธอจุ๊บปากคุณทีหนึ่ง แล้วก็อีกที เกือบจะเลยเถิดไปกว่านั้นอยู่แล้ว แต่เธอก็กระแอม บอกลาคุณดี ๆ แล้วออกไปทำงาน"}
+{"id":"sharedassets0.assets:5108:dialogueText","source_sha256":"b798ca4313dea69917845568b2fed6880ff63f762fd5095d4593514af4a1ce8e","translation":"เธอมองให้แน่ว่าไม่มีใครเห็น แล้วจูบคุณเร็ว ๆ ทีหนึ่งในลานจอดรถ"}
+{"id":"sharedassets0.assets:7038:dialogueText","source_sha256":"474ab3afa218a5df609153e5916dea5226f967eb56cde8fb9cefa0db7547f5be","translation":"โอเค!"}
+{"id":"sharedassets0.assets:7908:dialogueText","source_sha256":"b85e335c228acb9216783405b917ea818b8eef57dd9629d259506cb49ea4e519","translation":"แล้วเจอกัน!"}
+{"id":"sharedassets0.assets:8168:dialogueText","source_sha256":"3765ea16037b1bc3a463f8fe8b02e133ab6d3eb72d7cb4748dacec664684bc1f","translation":"ดีเลย!"}
+{"id":"sharedassets0.assets:8280:dialogueText","source_sha256":"132438f971600cc90019d28744e4adacd870cae7ed8308bfc3b67a2672da378b","translation":"<music=latenightradio><outfit=casual><show=bridgette>อืม ดีจังเลย... ไม่รู้ว่าคุณมีแผนอะไรไว้หรือเปล่า แต่ฉันว่าจะพักสบาย ๆ สักหน่อย อาจโทรหาเพื่อนด้วย"}
+{"id":"sharedassets0.assets:8584:dialogueText","source_sha256":"fb5ac9461659435d092309fcc47e4ef5a09f5b43c96d8e371d6e85b1f652d786","translation":"<show=bridgette>โอเค ฉันจะเข้าไปก่อนนะ... มีงานที่ต้องรีบจัดการ"}
+{"id":"sharedassets0.assets:8801:dialogueText","source_sha256":"a11df4f3934d4d47e46d90b832c1d00a911e686dafc8a8a17c80498e2a2bf76d","translation":"ก็ดีนะครับ"}
+{"id":"sharedassets0.assets:8818:dialogueText","source_sha256":"8383cf99c4c1c2128d9c76b5a72f403d9235764cf7eac6b2e86f1d640b421893","translation":"<music=latenightradio><outfit=none><show=bridgette>อืม... เมื่อกี้ดีจัง แต่ตอนนี้ฉันต้องเข้าออฟฟิศแล้ว<page>\nอยากติดรถไปด้วยไหม หรือจะอยู่เล่นที่นี่? "}
+{"id":"sharedassets0.assets:9694:dialogueText","source_sha256":"c63b5baff0a85012933e6a7deb48b7de64b17d0953c54c09b7d7c33437c60f6b","translation":"เอ่อ ไปครับ ผมมีงานต้องทำที่ออฟฟิศพอดี ไปด้วยนะครับ"}
+{"id":"sharedassets0.assets:10084:dialogueText","source_sha256":"ad56ae9fe43ecaa3d9a849a77e97d7d31d34c3bef05aa3bfb842efa87d34661c","translation":"เธอยิ้มกว้างแล้วจูบคุณเนิ่นนาน ก่อนจะนั่งลงบนโซฟาแล้วหยิบโทรศัพท์ออกมา"}
+{"id":"sharedassets0.assets:10441:dialogueText","source_sha256":"86212cffd9ce8ef15e7c34eb0a440d88f573058682a1ffa394281c3e26d80c2b","translation":"<hide=bridgette><music=none>คุณทั้งสองขึ้นรถของเธอแล้วมุ่งหน้าไปออฟฟิศ"}
+{"id":"sharedassets0.assets:10727:dialogueText","source_sha256":"87279fe79ac5f4f50c81b10fbc5237a25f33bdcc928371dea45334aee49f528c","translation":"ใช้เวลาไม่นานคุณก็มาถึง"}
+{"id":"sharedassets0.assets:8818:choices[0].choiceText","source_sha256":"4d9869427a8d49b1420ede231c9a7b27f4df029f1d7b7468212497d3298fc3e0","translation":"ไปด้วย"}
+{"id":"sharedassets0.assets:8818:choices[1].choiceText","source_sha256":"ef8d633e03c42ae16b7858c51ecc587c2210b45d64515cce89c615749266f2fe","translation":"อยู่ที่นี่"}

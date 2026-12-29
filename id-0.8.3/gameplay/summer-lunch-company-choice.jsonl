@@ -1,0 +1,18 @@
+{"id":"sharedassets0.assets:3280:dialogueText","source_sha256":"10be7aeb40b8e6caf99f230dcadf7d44f79f30f14284d710585e38884857b0e0","translation":"<hide=Summer>E-Eh, iya. Aku keberatan."}
+{"id":"sharedassets0.assets:6147:dialogueText","source_sha256":"e7e77be68af568f077dffcf562430a6ca831129a39c040cd8e190f4c5738fc7f","translation":"Oh?<page>\nKamu kelihatan kesepian, jadi kupikir aku bisa nemenin. "}
+{"id":"sharedassets0.assets:6147:choices[0].choiceText","source_sha256":"6febd5eb46610c907f254c79639eb83ea334fe140e17de644bfc3d9d8c8e38fa","translation":"Tolak tawarannya"}
+{"id":"sharedassets0.assets:6147:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Biarkan dia menemani"}
+{"id":"sharedassets0.assets:5500:dialogueText","source_sha256":"0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd","translation":"Eh... apa?"}
+{"id":"sharedassets0.assets:10280:dialogueText","source_sha256":"2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c","translation":"Kamu kelihatan kesepian, jadi kupikir aku bisa nemenin."}
+{"id":"sharedassets0.assets:10280:choices[0].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"Tolak tawarannya"}
+{"id":"sharedassets0.assets:10280:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Biarkan dia menemani"}
+{"id":"sharedassets0.assets:1266:dialogueText","source_sha256":"337b8ad7e0a613580eb476c6d45305630f97b0432014978daf979c8ad11b20b2","translation":"Hmm... ya sudah, rugi sendiri, Sayang."}
+{"id":"sharedassets0.assets:10505:dialogueText","source_sha256":"0badbb1d593d84b9eae20cd69e17a7515993d3e8b3b7bca152b71ed4f67ed87e","translation":"<hide=summer><position=center,0><override=none>Dia meninggalkanmu untuk menghabiskan makananmu."}
+{"id":"sharedassets0.assets:5116:dialogueText","source_sha256":"b7556e51de7ee826718c69a15569ab82274485861a7e1464c058f508b8e5d59a","translation":"Eh, ya sudah. Boleh kok duduk bareng aku."}
+{"id":"sharedassets0.assets:7450:dialogueText","source_sha256":"8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55","translation":"Oh, aku nggak keberatan."}
+{"id":"sharedassets0.assets:3732:dialogueText","source_sha256":"f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a","translation":"Asyik, aku memang perlu istirahat. <page>\n...Aku belum pernah lihat kamu di sini. Baru pindah ke kota ini? "}
+{"id":"sharedassets0.assets:6659:dialogueText","source_sha256":"ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba","translation":"Nggak, aku sudah lama tinggal di sini. Cuma baru mulai kerja di dekat sini. Di TGI. "}
+{"id":"sharedassets0.assets:4698:dialogueText","source_sha256":"b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0","translation":"Itu lab, kan? Kalian lagi meracik narkoba atau semacamnya di sana?"}
+{"id":"sharedassets0.assets:4698:choices[0].choiceText","source_sha256":"3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b","translation":"Jawab serius"}
+{"id":"sharedassets0.assets:4698:choices[1].choiceText","source_sha256":"2099dd4a8e9f919c0eb782c7fd6340855b29ee0bcb1b7e34b3f97754c703978f","translation":"Tanggapi dengan santai"}
+{"id":"sharedassets0.assets:4698:choices[2].choiceText","source_sha256":"64fcf5b25b5a7c8abbecde354e6ac3e4d7411196117676f3457c7c53a4508f8c","translation":"Teruskan leluconnya"}

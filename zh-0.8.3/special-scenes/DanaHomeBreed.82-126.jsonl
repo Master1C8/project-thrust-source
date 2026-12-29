@@ -1,0 +1,50 @@
+{"id":"resources.assets:3319:dialogueText","source_sha256":"86de72845a90c23622f06b45ae2c6444d6e91e4907142ef54dd4733d03089943","translation":"啊……别……别动……<page>\n我想就这么……再待一会儿。"}
+{"id":"resources.assets:2474:dialogueText","source_sha256":"2e4b194b7a40cab49ae27e6b1a3f2ccdbd4941809983faef13387c8f91a9dd81","translation":"<music=none>你还没来得及想清楚，更别说开口了，疲倦就把你压垮，让你再一次沉入黑暗。"}
+{"id":"resources.assets:2478:dialogueText","source_sha256":"9cd8826794908d2b1a11d61f1d6ff83e0f3e66f69329a39cecf4d55e4d1c4d60","translation":"<settime=2200>你又睡了个无梦的觉。但这次，你感觉有人照顾着自己，很安全，那股大难临头的感觉也彻底消失了。<page>\n你恢复了意识，眼睛却还闭着，眼皮像是被无形的疲惫压住了。<page>\n你试着动一动，却只勉强挥了挥胳膊。<page>\n这时，你听见旁边的床垫动了一下。<page>\n你脑子里第一个念头就是逃，猛地睁开眼，看见了……"}
+{"id":"resources.assets:3337:dialogueText","source_sha256":"1375f3c0971d8cf7d85bc20d04f6423b491bd70b82fcf66e700ccb9c43e1684d","translation":"嘿……"}
+{"id":"resources.assets:3243:dialogueText","source_sha256":"a26204a36d34bb84dc74f96b5301c7ef460d7de82d8412009c0ed1bda07a217b","translation":"她嗓音柔和，比你身下的丝绸床单还轻柔。"}
+{"id":"resources.assets:2516:dialogueText","source_sha256":"c2763d1b982d8bb83b16be3945726575e78c7fba3e148a3884e494aeacc053e2","translation":"<i>嘘……</i><page>\n没事，你昏睡了一整天……<page>\n咱们可真够疯的，对吧？"}
+{"id":"resources.assets:2566:dialogueText","source_sha256":"38a0c28410152f057d61ab38c84c77784e1aa63a8e48e871e43b72d052680dce","translation":"达娜……怎么……什么时候……怎——<autoadvance>"}
+{"id":"resources.assets:2647:dialogueText","source_sha256":"585bcff9075470d7554bc447b4786332d9f37d11274cd902741d15da6c9fe812","translation":"谁？——<autoadvance>"}
+{"id":"resources.assets:2545:dialogueText","source_sha256":"c8be1af5da5f27f9afb2f20aee1fb1c620faa77f5b5a310197bdb4cbb51ba4cb","translation":"你试着打量四周，发现房里有个输液架，管子连着你的胳膊。<page>\n在给你打生理盐水补液。"}
+{"id":"resources.assets:2650:dialogueText","source_sha256":"afd9769ead8616572c2fec70384bd488af0167938db540845869bbd99b6d4cac","translation":"我有个朋友在医院工作，是我把她叫来的。<page>\n我不想冒险搬动你，而且……我怕你还没脱离危险。<page>\n她帮忙收拾了一下，说应该补点液就没事了。"}
+{"id":"resources.assets:2632:dialogueText","source_sha256":"33d224e44b2790aa9b77be4fcaf9c9a7e21ba8162cf6f81b72a5682e4c46cc39","translation":"你嘴里发干，咽了口唾沫。"}
+{"id":"resources.assets:2535:dialogueText","source_sha256":"55a2b9cffb18d3e4b5fe92d41eff3b38f17a1527bf1586b2b7e598cc50480961","translation":"你为什么……"}
+{"id":"resources.assets:2546:dialogueText","source_sha256":"dcf520c1d4144c72176a782dfbc5e919175edb207216fe67dbbbed6c05c4fa9c","translation":"在你床上？……还光着？<page>\n先说第一个，像我刚才说的……我担心你……所以想离你特别近一点。"}
+{"id":"resources.assets:3265:dialogueText","source_sha256":"de20638dcf6b36e3cffe63720d6038a9864aba7239d560b48610e71cfaa36383","translation":"再说，你早知道我睡觉不穿衣服……另一个也有答案了。"}
+{"id":"resources.assets:2622:dialogueText","source_sha256":"38c8a5b060ca2cdba3557872639c02520e943d2f34faa6c2db28ef0e08adb90c","translation":"至于另一个嘛……我习惯裸睡。"}
+{"id":"resources.assets:3276:dialogueText","source_sha256":"8336165ce2d4e8ebf821e9eb2640838eb2a386f78154caefff5a3e218b979921","translation":"你一直在我旁边……从白天到晚上？"}
+{"id":"resources.assets:2473:dialogueText","source_sha256":"638e987b1a546b05fa07f8f5edeb54a72c8722339cc6ed5dc548f6c3dd920c9c","translation":"她有点不好意思，一时避开了你的目光，但还是点了点头。"}
+{"id":"resources.assets:3233:dialogueText","source_sha256":"a591ddac0a534784512556071c3d4a1701db8864e3abe1fcb611f3865e866f30","translation":"我，呃……<page>\n之前的事，我没完全说实话。"}
+{"id":"resources.assets:2549:dialogueText","source_sha256":"c98e2453125d38ed8c3696b99fa661ed9801ad9399b4447a63dc6f32af965a92","translation":"什么事？"}
+{"id":"resources.assets:3173:choices[0].choiceText","source_sha256":"0d0515450720e20b2edfd2e826495670e04b9dbacd8b1ecbe9ae7d5cb0c96481","translation":"震惊"}
+{"id":"resources.assets:3173:choices[1].choiceText","source_sha256":"6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795","translation":"表示理解"}
+{"id":"resources.assets:3173:dialogueText","source_sha256":"38951e1e7d918738f1edd8ba0abd5f81a5eeb1659ec00d581f8a65c5b0647eaf","translation":"之前我们正，呃……忙着的时候，我说我原本想告诉你，我发情了。<page>\n这是真的，或者说……<i>之前</i>是真的…… <page>\n可那……不是我本来想说的事。<page>\n我想说的是……我在考虑申请调岗。<page>\n以后不用再负责保护你。"}
+{"id":"resources.assets:2675:dialogueText","source_sha256":"fe668e3e59c7981319e5f49ff7c277dedce4af3017a4876725c4a054807f71db","translation":"是因为…… <page>\n我一直想约你出去……可我们要是……<i>在一起</i>，我就太不专业了，甚至可能违法。"}
+{"id":"resources.assets:2453:dialogueText","source_sha256":"80951bcd467aaf66d3ffbff4668b709565be514a92fd03b5228c85291bc2158f","translation":"什么？不！根本不是那回事！"}
+{"id":"resources.assets:3293:dialogueText","source_sha256":"6dccf6755a855c8a1828674c5b06de916d5f4efc959e10a3434337d74fb9b17c","translation":"什么？为什么？？"}
+{"id":"resources.assets:3294:dialogueText","source_sha256":"21c3add3d4de60dc45a7f6e32d3e3d4df8d62608d6d560c8432abc6aa83faad0","translation":"我大概能理解。我没少惹你烦。明明烦我烦得要命，却因为发情对我犯起花痴，你肯定最不想这样。"}
+{"id":"resources.assets:3139:dialogueText","source_sha256":"4829aa6ff0e8098ba63da88b536f86d253d004436118267272761c3d53408552","translation":"<i>哦……</i>"}
+{"id":"resources.assets:2500:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"愿意"}
+{"id":"resources.assets:2500:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"不愿意"}
+{"id":"resources.assets:2500:choices[2].choiceText","source_sha256":"1b0e609790e24f119cce76041158daddc4e37581623e42d447ba953c56a59776","translation":"绝不可能"}
+{"id":"resources.assets:2500:dialogueText","source_sha256":"dcd4b9e1594e69131fd46cb48b01b219747ce62a6ef23c244ec1bcfd55f4469c","translation":"嗯……<page>\n可经过昨天和今天的事…… <page>\n我怎么也没法离开你身边。<page>\n我只能尽量瞒着。<page>\n前、前提是你也想，呃……继续这样在一起。"}
+{"id":"resources.assets:3347:dialogueText","source_sha256":"8564bf4bb131733aa7e2870e0e33480f12be4b9512a44bbe922e65aa3c2d9252","translation":"我……嗯，我想。求之不得。"}
+{"id":"resources.assets:2530:dialogueText","source_sha256":"8a962e06a4bd6cacf03dd51b2ab20f63b3ac983e5106e4485c7b78637440ff5f","translation":"不……我……觉得还是有风险。<page>\n我也不想让你调岗，只是，呃……<page>\n也许我们该到此为止了。<page>\n我最不想看到的就是你的前程因为我毁了。"}
+{"id":"resources.assets:2635:dialogueText","source_sha256":"117aad02fb686245aeb6719afe3bcec74f6073399a0c13a5b49e3abab633d7b3","translation":"不…… <page>\n呃，你听我说……<page>\n你为我做的事，我都很感激。<page>\n你几乎是救了我一命，我真的很感谢你……<page>\n可我想象不出……<i>咱俩</i>在一起的样子。<page>\n希望你能理解。"}
+{"id":"resources.assets:3226:dialogueText","source_sha256":"b5451822a27856a44fbd38e4d453d49405b0ee6ce60972530872df1f90de5bb6","translation":"你看得出来，这话让她心里一沉。"}
+{"id":"resources.assets:3213:dialogueText","source_sha256":"4ccd80cb74a8b82cb518f524da9a3f02040da6b4a062d4e9584f5d53d1be6d86","translation":"<i>哦……</i><page>\n行……嗯。<page>\n那你接着躺着吧，再睡一会儿，多休息。"}
+{"id":"resources.assets:3359:dialogueText","source_sha256":"abfea30f39ea96440990a0d30e9edaf48c66a1dc6fb249e141cc951a812c35e5","translation":"好……那你呢？"}
+{"id":"resources.assets:2501:dialogueText","source_sha256":"9a45fbf11985e9247f07614f0f56733f2fff9d7a0ba92c6260c908f6e375cf44","translation":"我？<page>\n我也接着睡。<page>\n你要以为你说了那番话，我就会舍得离开这么舒服的床，那你还得多了解了解我。"}
+{"id":"resources.assets:2534:dialogueText","source_sha256":"3916f238051e7e2ff31986d79497a33f32db0968f7c504ba091a5115bb97d2ac","translation":"不过……"}
+{"id":"resources.assets:3164:dialogueText","source_sha256":"207259f51fde62e5ec3d959958c46b0888b6a21a19ca570554e72240e590fbf1","translation":"……不过什么？"}
+{"id":"resources.assets:3324:dialogueText","source_sha256":"2e11637829ac40e172ecc8647d7de1fc0041479b397fbd0b3bb6fbda33314335","translation":"听了你的话，她眼睛睁大了一点。平时总绷着的脸上，这回也藏住了大半的欢喜。"}
+{"id":"resources.assets:2464:dialogueText","source_sha256":"4884ad70be942537a8e97a53fcc2d6eb11fba9574bea2578b1618457dcf8bcbc","translation":"我可能得换张大床。"}
+{"id":"resources.assets:3268:dialogueText","source_sha256":"37cf27b6f75e0023b3bf6b70b4fabe93b26503c247b65c499d76a44bc90ef7f2","translation":"她咧嘴一笑，偷亲了你一口。<page>\n一下，又一下，这回她舌尖一探，钻进了你嘴里。<page>\n你伸手想抱她，却忍不住哼了一声。折腾了这么一场，肌肉还酸着。"}
+{"id":"resources.assets:3301:dialogueText","source_sha256":"241a6b0d6387e319f78edab6276f5048200893f96faf50301301c4c4a01ee9ba","translation":"对不起…… "}
+{"id":"resources.assets:3339:dialogueText","source_sha256":"6b238175ee02ad1940d3d5d982c468bc9c6bcca7402d20f885d6f70ad286a6ac","translation":"嘿，是该休息了。 "}
+{"id":"resources.assets:2458:dialogueText","source_sha256":"b648f4bd66e6a31d547e41e257ef34a04303350525d972ef986508716f3871f5","translation":"她想了想，点点头，可你看得出她不太高兴。 "}
+{"id":"resources.assets:3330:dialogueText","source_sha256":"b8cc13914267089fb51c063fa504584b0c5dca54c67a012f186e9a4823e1c5d1","translation":"好吧……哪天你改主意了，想……玩玩……<page>\n我就在这儿。<page>\n我们多小心一点就是了。"}
+{"id":"resources.assets:3349:dialogueText","source_sha256":"5616c0a85820a91dcd997dbfab88990c90ba3519f6a4663ef7f451299f152e91","translation":"切，随便。<page>\n被子别全抢走就行，好吗？"}
+{"id":"resources.assets:3321:dialogueText","source_sha256":"67c1af96682f2ef53c8daa8855cbd41efdbbb8c0af0ea695d9d2890d131ea8da","translation":"她冲你眨了眨眼。你刚想点头，却感觉一阵疼痛顺着脖子窜了下去。折腾了这么一场，肌肉还酸着。"}
+{"id":"resources.assets:2617:dialogueText","source_sha256":"61713e4959a11ef53ce95c9b45ce8e48e593e30c4b998ef375586a487600b309","translation":"你该休息。"}

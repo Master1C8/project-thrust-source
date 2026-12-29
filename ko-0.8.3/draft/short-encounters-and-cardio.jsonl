@@ -1,0 +1,91 @@
+{"id":"resources.assets:2576:dialogueText","source_sha256":"edfc17411278207cc2f3da6d11330e7dea73bb3bfde48576c8c5003f49186e03","translation":"<show=nerina>어이쿠, 꼬마 친구, 괜찮아?"}
+{"id":"resources.assets:3218:dialogueText","source_sha256":"19e7cfd12f30919357bbaa51882ebc40d3de16730251a622054938294f5c9ff8","translation":"아, 네. 그냥 숨 좀 돌려야 했어요.<page>\n다시 해도 괜찮아요."}
+{"id":"resources.assets:2607:dialogueText","source_sha256":"5b1bf9db86c043f7b8a70a00d4e4c57eb85086161ec2ff3a5fc0c57fb46db4fe","translation":"착하기도 하지!<page>\n나중에 봐!"}
+{"id":"resources.assets:2520:dialogueText","source_sha256":"66c3f2de0b3978b9c97539014e4c665bb56ad4db3cdd87bde5968b8632eef81b","translation":"흐음, 아니야. 오늘 남은 시간에는 쉬는 게 좋겠어."}
+{"id":"resources.assets:2520:choices[0].choiceText","source_sha256":"c223da60e152adf2e81d1cb7c9ee16f8af056bf13b632acd8ab8f1d5084a9f8e","translation":"우기기"}
+{"id":"resources.assets:2520:choices[1].choiceText","source_sha256":"89713b9c9c1b8f659c9f49db25e4a47886dd673fee248c3f650391f09a759cef","translation":"받아들이기"}
+{"id":"resources.assets:2475:dialogueText","source_sha256":"4603f611be837649db47833be2d0ecc37152f0a702e008bdfbd00b8c35b45003","translation":"네? 아뇨. 네리나, 괜찮다니까요."}
+{"id":"resources.assets:3182:dialogueText","source_sha256":"80220ebba4732f6f974ba5192ff7fcb70f0f1e74dc4d0cec9f2841753cd1cf5c","translation":"들었어. 그래도 내 결정은 그대로야. <page>\n네 재활에 관해서는 내가 책임자거든.<page>\n운동을 일찍 멈췄다면 더 중요한 일이 있거나, 몸이 힘들다고 신호를 보내고 있다는 게 분명해.<page>\n어느 쪽이든 오늘은 여기까지야. <page><page>\n알겠어?"}
+{"id":"resources.assets:2486:dialogueText","source_sha256":"3f0e036b10e7b54e1c762cf297e7928d635c8b7306c5c82c67392607567d575d","translation":"네리나가 양손을 허리에 얹고 위압적으로 당신을 내려다본다."}
+{"id":"resources.assets:3286:dialogueText","source_sha256":"db8e427f436c3844677ebfb86f0f1af428bcc79e465619a16d91063679cdeb49","translation":"네… 그래요, 좋을 대로 하세요. 나중에 올게요."}
+{"id":"resources.assets:2570:dialogueText","source_sha256":"dfa14ef96144f10052448648922e849b03c2603b0e8e7a08de1e20f1e5bf4342","translation":"네리나가 평소의 명랑한 모습으로 돌아온다."}
+{"id":"resources.assets:3343:dialogueText","source_sha256":"7b268e914e0b43f36a4287f28d03d2bc29f5193dea5daa1728f5fda59d256510","translation":"착하지!"}
+{"id":"resources.assets:3140:dialogueText","source_sha256":"cfce0787b7be55d84055969ab3c48b4fb3455d571b736ebad8ce62d2d2c57070","translation":"으음… 네, 그게 낫겠네요."}
+{"id":"sharedassets0.assets:1181:dialogueText","source_sha256":"f9edf6bb677d42100603d549365babe5e7f32347b18110748241f167c69a17c2","translation":"글로리 홀 사이로 내다보지만 반대편에는 아무도 없는 모양이다. "}
+{"id":"sharedassets0.assets:10012:dialogueText","source_sha256":"0dcd050d46e7bf1975428e3d0d19f4eb20f4bc2e4f5a5897df1beab62f01fa0c","translation":"어라?<page>\n서기는 했어요?"}
+{"id":"sharedassets0.assets:10654:dialogueText","source_sha256":"b632d929635975ccbce0013d225f36702282aba11073af630d8a611679b9cb65","translation":"저, 어…"}
+{"id":"sharedassets0.assets:3593:dialogueText","source_sha256":"9c34dad9ccd85903eaf7c34e22288cd25dc3bfd920e916f3c725d99028b9450a","translation":"지금은 \"보통\" 크기다. 캠에게 받은 \"특제 음료\"를 마셨을 때처럼 부풀지 않았다."}
+{"id":"sharedassets0.assets:5581:dialogueText","source_sha256":"b8d148862b06acc58fefdfe79a6a5c3a79500411ec478ff94e96240a5c1bc395","translation":"<i>쯧</i>… 제대로 할 생각일 때 다시 와요."}
+{"id":"sharedassets0.assets:1025:dialogueText","source_sha256":"9100293757ed6ca66e209d5bdac1edf500c53be2496f6ea9a178b9ae630d1b8a","translation":"풀이 죽어 다시 지퍼를 올린다."}
+{"id":"sharedassets0.assets:4393:dialogueText","source_sha256":"0504a550bbe0ee0cec44c383aff7aff94194d0d97461edad9be750a655390300","translation":"흠… 내일 와 봐야지…"}
+{"id":"sharedassets0.assets:3645:dialogueText","source_sha256":"e88c43c0803ed2337dab8e1e6513f0781676546a89a290559a12fda49e8fb533","translation":"글로리 홀 사이로 내다보니 저편에 흥분되는 광경이 보인다.<page>\n탠디가 돌아와 있다. 벌써 준비를 마친 듯하다."}
+{"id":"sharedassets0.assets:9967:dialogueText","source_sha256":"be3358b87c8f811824c64e507b5a36519506a9bd21d6f46d60d4683040a8314f","translation":"아하, 이게 누구야. 또 왔네요."}
+{"id":"sharedassets0.assets:3957:dialogueText","source_sha256":"f25ff04269d56fb5a9e312122c0888b31bdbc83403d0d8cd3671d31a96ede026","translation":"당신이 탠디의 몸을 훔쳐보는 사이 탠디는 미소를 지으며 당신을 내려다본다."}
+{"id":"sharedassets0.assets:4649:dialogueText","source_sha256":"2c69d0bc3f0c3938493b1f771f6126b767b71574d4ac99efccf274fd7219af0e","translation":"저한테 줄 거라도 있어요?"}
+{"id":"sharedassets0.assets:6990:dialogueText","source_sha256":"4bcdc0623c8ce833df1140935d18c5da4c45938fcbafa1e4404ff7cbea88723f","translation":"당연히 있죠."}
+{"id":"sharedassets0.assets:7092:dialogueText","source_sha256":"f986630b23353e3ca27e7cbf6921576ffb7283dc87d8633adfdc7c076679263b","translation":"즐길 준비를 하려고 바지를 살짝 내리는데 탠디가 코웃음을 친다."}
+{"id":"sharedassets0.assets:2691:dialogueText","source_sha256":"01d6ac56d367ae3d307ca67d9b04c1fbfe73be8b4e3d32ae5eee22588698a8c0","translation":"네, 제가 맞습니다. 어떻게 아셨습니까?"}
+{"id":"sharedassets0.assets:2734:dialogueText","source_sha256":"4a1851dab012b1c89d862e570fa3b5f7ebd2d47d8b8d9a3da6c27d1ca9644e50","translation":"아, 네. 누굴 보낸다고 하시더군요… <page>\n<ov=proud>하지만 걱정하실 필요 없습니다. 모두 저 혼자 처리할 수 있습니다.<page>\n그러니 가서 다른 일이나 보세요. 이 건은 제가 꽉 잡고 있습니다."}
+{"id":"sharedassets0.assets:9723:dialogueText","source_sha256":"cd59768e0babfb797707376cc7d467d10a7d6ebf796851717d6bf58c63bfec93","translation":"<i>자, 잠깐만요</i>. 그렇게 성급할 건 없잖아요. 데이나가 제가 아슬아슬하다고 말한 건 알지만, <i>그렇게</i>까지 위태로운 건 아니… <i>겠죠</i>?"}
+{"id":"sharedassets0.assets:2099:dialogueText","source_sha256":"f211ad168c8e3622054b0c72ede32fa43daec97e7bec387eb4f8089508cd5fa5","translation":"그건 경관님 하는 걸 봐서요. 협조해서 범행 현장에 들어가게 해 주시겠어요?"}
+{"id":"sharedassets0.assets:4446:dialogueText","source_sha256":"599264eed7d342c597e9b3df64f6cd82380a404e57c74818d4fb8c10c61f98d3","translation":"안녕하세요, 헬러 경관님이세요?"}
+{"id":"sharedassets0.assets:5777:dialogueText","source_sha256":"34cf019a9f30770c92902462f6d00d1b60d7da3579c0acfafc50e2f5821549db","translation":"<ov=proud,heller>헬러가 세상을 다 얻은 듯 기세등등하게 서 있다."}
+{"id":"sharedassets0.assets:5777:choices[0].choiceText","source_sha256":"d39ef4685a665421070e99a31f73505daeed44751bc47ed206650f0ae93f45c1","translation":"정중히 말하기"}
+{"id":"sharedassets0.assets:5777:choices[1].choiceText","source_sha256":"ab2d26c76f10adc68dcc302eccb44d3277912caf24e9015e14e14a51c468e66a","translation":"직설적으로 말하기"}
+{"id":"sharedassets0.assets:3652:dialogueText","source_sha256":"b1dbe951f858bda0e7a00324e1a333e88f1c95acf653c0dd863caa73e6e99b1e","translation":"<ov=none,heller>이해합니다. 하지만 어쨌든 도우려고 온 거예요."}
+{"id":"sharedassets0.assets:10664:dialogueText","source_sha256":"08450d9b8fea316046457bd9a879d5f24e085f6d2dd6e2432702eed4c58b7c56","translation":"정말요? 그래서 아직 사건을 해결 못 하셨어요?<page>\n데이나가 경관님은 일을 망치는 사람이라고 했을 때 믿고 싶지 않았는데, 결과를 보고 자를지 말지 결정하시겠네요."}
+{"id":"sharedassets0.assets:8458:dialogueText","source_sha256":"66c6b03da233521b67baa396948a25f3a4b456bac9fee2d1e2b365def0c46d8d","translation":"그럼요, 그럼요. 편하게 보세요!<page>\n다만, 어… 궁금한 거 있으면 말씀해 주시고요."}
+{"id":"sharedassets0.assets:1627:dialogueText","source_sha256":"83b94b66e81d05a3d7b4bcf03cbc2f031669b15ce88619f68eea6ebc2ab3427c","translation":"<ov=nervous,heller>자리가 위태롭다는 걸 깨닫자 태도가 갑자기 바뀐다."}
+{"id":"sharedassets0.assets:5436:dialogueText","source_sha256":"adefab53dd220e39db79105434c113b2749250e33e77eb2c232204b45bf5818d","translation":"<show=lenore>계산대로 다가간다. 뒤에 선 여성이 기분 좋게 콧노래를 부르고 있다."}
+{"id":"sharedassets0.assets:8665:dialogueText","source_sha256":"728f643b73212164a7b89c9f86192160744c22d1718ba16bc84ce45253cea574","translation":"흠, 다음에 볼게요."}
+{"id":"sharedassets0.assets:1455:dialogueText","source_sha256":"dfe2ee65768fa578d63aeb5eadeabcda009b4ae97e73c6002fe7e602a54aec3c","translation":"네, 그럼요. 찾으시는 물건에 도움이 필요하면 말씀해 주세요."}
+{"id":"sharedassets0.assets:9103:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"그럴게요."}
+{"id":"sharedassets0.assets:10118:dialogueText","source_sha256":"4dc7e9de594add8c445ae52b427cf25d78116c4308e30dc2f2e1e0c156fe7241","translation":"<show=lenore>안녕하세요, 또 오셨네요!"}
+{"id":"sharedassets0.assets:7986:dialogueText","source_sha256":"4ad042e85c012eae3e678bdf865d22c895e269ccd9cc34c963900bbe3465879a","translation":"사실 다른 이야기 좀 하고 싶어서요."}
+{"id":"sharedassets0.assets:2316:dialogueText","source_sha256":"515bc79b3d95a152af921e7d1048b4decb245fbecbf272157c8da6bea0ab8272","translation":"네?<page>\n아, 아니에요. 매그놀리아는 전 주인이고 제가 이 가게를 인수했어요."}
+{"id":"sharedassets0.assets:1183:dialogueText","source_sha256":"4e13cc83719a77361b151fb59db43fde8f99653a43a8df77028600aa348d75da","translation":"저는 리노어예요. 만나서 반가워요."}
+{"id":"sharedassets0.assets:5462:dialogueText","source_sha256":"b1847ed6f871550d1d1842ab160ac7c6a8bdde13a70b2e1dbdb77876da6afb19","translation":"저는 (you)입니다. 저도 반가워요.<page>\n여기 문을 다시 열었다고 해서 들러 봤는데, 어떤 물건을 파세요?"}
+{"id":"sharedassets0.assets:7213:dialogueText","source_sha256":"ae2b5121d1bf751b89e86438c3dce46be7a7aa6f7a2d57ca8b0d9f410bf274fe","translation":"아, 여러 가지가 있는데 주로 소중한 사람에게 줄 만한 선물을 팔아요.<page>\n보통 꽃, 사탕, 장신구 같은 게 있어요."}
+{"id":"sharedassets0.assets:1553:dialogueText","source_sha256":"57aa7c6fc6722b48ba2082ba5e01f078d03da01831aa9522f544ab69dda7b350","translation":"아, 그렇군요. 좋네요."}
+{"id":"sharedassets0.assets:10033:dialogueText","source_sha256":"617de05e55157f0d64ed30c92b9e0912222d7847f5295d6e285f8b3a280ec7b0","translation":"지금 어떤 물건이 있는지 보실래요?"}
+{"id":"sharedassets0.assets:10033:choices[0].choiceText","source_sha256":"da816cb0163d25919737539bf49ed7cd83e5b04035ca777231f582bed026daac","translation":"상품 보기"}
+{"id":"sharedassets0.assets:10033:choices[1].choiceText","source_sha256":"73b6e48a1b552d112502d37a7b7870436efc5ea1de0bca58ccf12d6ae15d3a0c","translation":"나중에 보기"}
+{"id":"sharedassets0.assets:10033:choices[2].choiceText","source_sha256":"e8a57d9827dc88a33813fa536f92cb1184d9619512fd3f3b6dfc187ebc9c43c0","translation":"다른 이야기 하기"}
+{"id":"sharedassets0.assets:4012:dialogueText","source_sha256":"1976e7477a26b6802bad7bcaa8915ab5ac8cd493ee46a065ae282e58ac75015d","translation":"네, 좋아요!"}
+{"id":"sharedassets0.assets:4422:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"네?"}
+{"id":"sharedassets0.assets:10081:dialogueText","source_sha256":"964bb618c9be9306996711af7450f122351115cb739114e7b3daa9812750aaf6","translation":"그러니까, 정말 아름다우셔서 혹시, 어…<page>\n뒤쪽에 가서… 같이 좀 즐기실래요?"}
+{"id":"sharedassets0.assets:5466:dialogueText","source_sha256":"e34e2ff9454f49b8e35d7f5748f588d67cc0a485c4bcf99a3c799362e1e6256d","translation":"<music=none>손님… 지금 저한테 <i>섹스하자고</i> 제안하신 거예요?"}
+{"id":"sharedassets0.assets:10733:dialogueText","source_sha256":"2809a036238f09476f8b7dd70c70860825c593737a4698cdd1e5a96c503f0884","translation":"또 한번 \"쉬다\" 갈까요?"}
+{"id":"sharedassets0.assets:6342:dialogueText","source_sha256":"3037079b43b95d8272886bacd164c40af3866f824d3899eff3c660dcc45e2d3d","translation":"<music=none>…<page>\n표지판부터 돌려놓을게요."}
+{"id":"sharedassets0.assets:6874:dialogueText","source_sha256":"03037a31d2e4f0c63b9d5fe6fac8ab8d2f564e375aae49f2e09a92623b34ba91","translation":"어… 네?"}
+{"id":"sharedassets0.assets:5409:dialogueText","source_sha256":"6f507a508582537be130f7dd9118a7d9b73854113886d0a95af2672daccb80a7","translation":"리노어가 숨을 한 번 들이쉬고 계산대에 두 손을 펴서 얹는다."}
+{"id":"sharedassets0.assets:8245:dialogueText","source_sha256":"b997a69574ad9fe23ecd6b3383ded399a1b96fab87cd238efe499f0e79085ecd","translation":"무, 물론 손님이 잘생기셨다고 생각하고 저도, 어… <i>오래</i>되긴 했지만요…"}
+{"id":"sharedassets0.assets:4050:dialogueText","source_sha256":"e125333729fec215c779ecd007251968840a424251c7334be87b98a3600a3ac8","translation":"물건도 하나 살게요."}
+{"id":"sharedassets0.assets:5489:dialogueText","source_sha256":"d7b329731d535240a7072c9ecc1cc0cf67b3b5e7a0cbdbf83c81e00c9fe89ba0","translation":"안녕… <i>와</i>."}
+{"id":"sharedassets0.assets:3834:dialogueText","source_sha256":"e06fd26e4fcf2b4122d197dbde2a7ad498919311e33af3dca1d8b618971c9715","translation":"친구, 긴장 풀어. 내가 네 뇌를 녹이기라도 하겠어?"}
+{"id":"sharedassets0.assets:4854:dialogueText","source_sha256":"edf4dc6ebb23b6ced2fb2c04793c6603d7c02eaa7a12e06db616b0f02cc61ef1","translation":"그래? 난 진심인데."}
+{"id":"sharedassets0.assets:9656:dialogueText","source_sha256":"7679f8e007291b2ac5d30508463040430b4cae1d9bc1a3b0473aecb1942c0296","translation":"서머가 잠시 발끝으로 바닥을 문지른다. 평소와는 놀랄 만큼 다른 모습이다."}
+{"id":"sharedassets0.assets:8250:dialogueText","source_sha256":"4ffd2c41596ae76db7fa7d62466e0565e16d088a1b11ed985c8ad31332d1b0f5","translation":"있잖아… 그…<page>\n앤절라가 내가 아이를 갖는 걸 원하지 않는다고 했잖아. 그래서, 어…<page>\n내 눈에 관한 건 극복할 수 있을지 몰라도, 나한테 아이가 생기지 못하게 하려고 했다는 건 받아들이기 힘들 것 같아."}
+{"id":"sharedassets0.assets:4248:dialogueText","source_sha256":"3c12a1a0b9f3bdedc9940dbe869ed51f2a9312f804ca3fd302dbec1b68d1e95f","translation":"그래, 조금씩 해 나가자."}
+{"id":"sharedassets0.assets:5590:dialogueText","source_sha256":"f876377b2f5e576d9f0e40d0c9781b93165a32d5d834eb87320b20766f05a4fd","translation":"아니, 그게 아니라 그냥…<page>\n너 정말 예뻐."}
+{"id":"sharedassets0.assets:4811:dialogueText","source_sha256":"4e40d8bbb656a707e0d0a8656e7b712fd06398d5983a713f46ee3dc4092e705f","translation":"칭찬을 듣고 몸을 배배 꼬는 게 보인다."}
+{"id":"sharedassets0.assets:2658:dialogueText","source_sha256":"d8c7e719d7ad0f52b83c9de6de632894d3e693d97a898ebc4de809a43308e7f0","translation":"난, 어… 남의 눈을 똑바로 보는 게 익숙하지 않아서…<page>\n느낌이… 뭐랄까, <i>알몸</i> 같아."}
+{"id":"sharedassets0.assets:10365:dialogueText","source_sha256":"c0a1839d9d276f35ae7df38b6d5b877ae22fc51b765332717a93100f94dd95ce","translation":"네 알몸은 이미 본 적 있어. 그땐 신경 안 쓰던데."}
+{"id":"sharedassets0.assets:9514:dialogueText","source_sha256":"b5cc23e03b250fa76f96916b6b38f8297591cd5fd16da4a8a7a29bbbca4f8e70","translation":"그거랑 달라.<page>\n뭐랄까… 내 <i>영혼</i>이 알몸이 된 것 같아."}
+{"id":"sharedassets0.assets:5773:dialogueText","source_sha256":"b04a73a0e7a338baaf5b12ad13baa2a41187ed09bb9b4e40423e392b0ff0e30a","translation":"네 영혼은 정말 아름다워. 조금 더 보고 싶어."}
+{"id":"sharedassets0.assets:10256:dialogueText","source_sha256":"35aba5904e66aa13f9273c514c7aee8b43a262076fb7b08b91d5197dc74d77db","translation":"와, 씨, 엄청 오글거려, 친구."}
+{"id":"sharedassets0.assets:8030:dialogueText","source_sha256":"da9cba42a841803fd2dc8259435d41196620f5b80d0b21bb3adbbb09285721c7","translation":"<music=keepingthepace>뒤돌아보니 벽 밖으로 드러난 알몸의 하반신이 보인다. 두 다리를 들어 올리고 준비를 마친 상태다."}
+{"id":"sharedassets0.assets:5692:dialogueText","source_sha256":"c294e4f45d430f3c314067d185190fb5ef0087010192319f5c4820a82a83d852","translation":"화면에 표시된 이름을 확인한다.<page>\n라쿤 여성 \"스베틀라나\"가 준비를 마치고 당신을 기다리고 있다.<page>\n통신을 음소거하지 않았을 수도 있으니 불러 보기로 한다."}
+{"id":"sharedassets0.assets:8115:dialogueText","source_sha256":"80fa3f302634434064328d4c741232e5023bbb6414ca02491643497ebd46ebbf","translation":"흥분한 채 내는 희미한 신음과 당신을 부르는 듯한 몸짓에 더는 참지 못한다. 몸이 굳고 성기가 맥동한다. 깊숙이 밀어 넣고 체구가 작은 상대 안을 채운다.<page>\n정액이 밀려들자 팽팽한 배가 불룩해진다. 연이어 쏟아지는 정액을 어렵지 않게 받아들인다.<page>\n스베틀라나를 정액으로 채우는 동안 쾌감에 찬 비명이 벽 너머로 울려 퍼진다. 온전히 채워진 몸은 가장 깊은 욕구를 충족한다."}
+{"id":"sharedassets0.assets:5413:dialogueText","source_sha256":"54e5d619622ed61df2775b31c7d19d26bfb588906192b72019797e49583b7de8","translation":"절정이 잦아들자 축축한 소리를 내며 빠져나온다. 살짝 혹사한 구멍이 이미 사라진 상대를 붙잡으려는 듯 오므라들고, 그 움직임에 정액이 흘러나온다.<page>\n벽 너머에서 희미한 호흡과 중얼거리는 소리가 들린다.<page>\n<i>아주</i> 만족한 모양이다."}
+{"id":"sharedassets0.assets:1783:dialogueText","source_sha256":"dd936f0502a3126a4d008e8a4068fd999c0ffd231bd141ee8c5c7db9aeb565cc","translation":"<advancetime><music=none>둘이 제대로 대화할 방법이 없어서 옷을 입고 나가기로 한다.<page>\n바지 지퍼를 올리는데 문 닫히는 소리가 벽을 타고 울린다. "}
+{"id":"sharedassets0.assets:4966:dialogueText","source_sha256":"fe0552d8e485ae60edac3a1f0de350dca54cc2d0ffb9b83be5c4e0f11380d254","translation":"밖으로 돌아와 둘러보지만 스베틀라나는 어디에도 보이지 않는다."}
+{"id":"sharedassets0.assets:9231:dialogueText","source_sha256":"59f9e140fd0560e2229135a8cdb61c0ee787842bb632ae64c00d19bc47edc549","translation":"엇갈린 모양이네…"}
+{"id":"sharedassets0.assets:8819:dialogueText","source_sha256":"5a8cde86fb8bca5823611769feef87cae9f4512528335ae11a057873efa5c36e","translation":"또 스베틀라나다. 지난번이 즐거웠는지 한 번 더 하러 왔다.<page>\n말을 걸어 보지만 낯익은 침묵만 돌아온다. 또 통신 버튼을 켜지 않은 모양이다."}
+{"id":"sharedassets0.assets:6617:dialogueText","source_sha256":"b2ddb3633b63d878b79e57d774579531037091b32d09229609b27b4099415308","translation":"어… 여보세요?"}
+{"id":"sharedassets0.assets:4278:dialogueText","source_sha256":"11824953b6356be8ceeb06a0f5865b2a7a88bbee9a07e1423ed13b91cb687a44","translation":"대답은 없지만, 벽 반대편에 사람이 있다는 것까지는 스베틀라나도 알아차린 게 분명하다."}
+{"id":"sharedassets0.assets:7228:dialogueText","source_sha256":"704a4130cc31337ad592ee72733167febd049523bfe274c0585cce69b8b06827","translation":"서로 개인적으로 엮이고 싶진 않은 모양이네…"}
+{"id":"sharedassets0.assets:3181:dialogueText","source_sha256":"3f3812ef199c469cb4d8ead2c41bf06a5feffc575bf0a490b06858614cdc9dba","translation":"실망시키고 싶지 않은 데다 둘 사이의 침묵도 특별히 신경 쓰이지 않아 준비를 시작한다."}
+{"id":"sharedassets0.assets:9003:dialogueText","source_sha256":"003f65de4f7abf6ed29f578730b0f1dccdd35ff35d38000dc1747967676e621a","translation":"체구가 작은 상대를 놀라게 하지 않으려고 성기를 몸에 대어 크기를 먼저 느끼게 한다.<page>\n두 다리가 흥분으로 움찔하며 뒤로 당겨진다. 통신은 꺼져 있지만, 벽 너머에서 희미하게 긍정하는 소리가 들린다. "}
+{"id":"sharedassets0.assets:2574:dialogueText","source_sha256":"52eea4d3c591e2d8c94fe55959f0b80bd3c2e6c556962cef15a0064ff605c816","translation":"옷을 다 벗고 안으로 미끄러져 들어간다. 갑작스러운 침입에 다리가 흔들리지 않게 두 허벅지를 붙든다.<page>\n처음에는 스베틀라나의 몸이 저항한다. 단단히 조여서 더 들어가기 힘들지만, 어느 지점을 넘어서자 순조롭게 움직인다. 벨벳처럼 부드러운 내벽이 파고든 성기를 부드럽게 감싼다.<page>\n벽 너머로 새어 나오는 신음에 이끌려 몸을 움직인다."}
+{"id":"sharedassets0.assets:7013:dialogueText","source_sha256":"1dc71b45e39e2b7f4c4f44ee918dd7d01d0ee825fce21271bc1b51cd57b8a2f5","translation":"밀어 넣기 시작한 지 얼마 안 되어 스베틀라나의 몸이 떨린다. 절정에 닿자 두 사람의 몸 사이로 액체가 젖은 줄기를 그리며 뿜어져 나온다.<page>\n스베틀라나의 보지가 절정이 가실 때까지 당신을 부드럽게 감싸 쥐고 놓는다. 다른 대부분과는 다른 다정한 조임이, 마치 절정에 함께 닿자고 점잖게 부르는 듯하다."}

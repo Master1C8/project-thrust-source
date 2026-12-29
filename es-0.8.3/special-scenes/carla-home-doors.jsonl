@@ -1,0 +1,69 @@
+{"id":"sharedassets0.assets:10281:dialogueText","source_sha256":"9da4111290ab263dfe19d13b9ee2b5803f0a0ee44c43631c35a1955dd0208a53","translation":"Ya es un poco tarde. Será mejor que vuelva otro día. "}
+{"id":"sharedassets0.assets:5363:dialogueText","source_sha256":"6b9d870a9f20029933bba046860c35dec2121f787854925aef432a5e38ab0142","translation":"Igual deberías hablar con Carla para ver si puedes volver a pasarte antes de plantarte allí sin avisar."}
+{"id":"sharedassets0.assets:10691:dialogueText","source_sha256":"2359a54427941567efc7908a46e844a86becb50fb6aa091810de7c76e2ced362","translation":"<show=carla>Ah, hola, (you).<page>\n¿Listo para ayudarme a estudiar?"}
+{"id":"sharedassets0.assets:10691:choices[0].choiceText","source_sha256":"5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f","translation":"Listo"}
+{"id":"sharedassets0.assets:10691:choices[1].choiceText","source_sha256":"60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061","translation":"Pensándolo mejor..."}
+{"id":"sharedassets0.assets:9233:dialogueText","source_sha256":"d939af6f0cc03d57017444888605cfdc288e5f7f0bc6ae578be3c146baf76981","translation":"Llamas a la puerta de Carla y esperas a que abra alguien."}
+{"id":"sharedassets0.assets:3862:dialogueText","source_sha256":"6bd632db2abc9ead9c8c89c5d35cf3dec8f07f305efb11d932ba28dc50e53ee6","translation":"¡Por supuesto!"}
+{"id":"sharedassets0.assets:989:dialogueText","source_sha256":"ca6a83a20f3232786838c79181f9aa0801c486ca02ec2f2e03c249a37083a3af","translation":"Ah, en realidad se me ha olvidado una cosa. Perdona. Volveré."}
+{"id":"sharedassets0.assets:5330:dialogueText","source_sha256":"0eff7e99d9f1e1c8b544129318876d4caa1a007cb4b8d9cafa9a20cf1a110fd0","translation":"Ah, vale, no pasa nada."}
+{"id":"sharedassets0.assets:2122:dialogueText","source_sha256":"ab0a54d0311482924ad69899f406216ac99740d5d07858a609d9727045ed0388","translation":"¡Genial, pasa!"}
+{"id":"sharedassets0.assets:3098:dialogueText","source_sha256":"7ef2b723f52ca6d6719b9177ba2f423afc725352996045f2ad17ee9965c7c367","translation":"<outfit=home,carla><show=carla>Llamas a la puerta y Carla sale."}
+{"id":"sharedassets0.assets:3727:dialogueText","source_sha256":"c87f2da72821939e1c49a25f132884b7195e0085e12db0609d5c16e3ed680fd1","translation":"Debería intentar hablar con Dana primero... Lo último que quiero es presentarme sin nada que pueda ayudar."}
+{"id":"sharedassets0.assets:5522:dialogueText","source_sha256":"601dc028428e9a6bdc6c57b22e5040f7d5da8de0eec09b350c56e272c36705e2","translation":"Carla no está ahora mismo. Será mejor que vuelva más tarde. "}
+{"id":"sharedassets0.assets:10993:dialogueText","source_sha256":"0a5eec951559cfad019c6cd18d60f9b5c5c5021cf7eedaa0ed43b658a1f43ea0","translation":"Hola, (you)."}
+{"id":"sharedassets0.assets:10446:dialogueText","source_sha256":"f85e5eea0c33e25a17a593f49442ab8679dd11acf2b02483870732df12c17742","translation":"Hola, (you). ¿Qué pasa?"}
+{"id":"sharedassets0.assets:10446:choices[0].choiceText","source_sha256":"9c6063b0a3de56ca61947d168d4a3ee9b1b282e982d1c94e9c3e440536fc6b5e","translation":"Aliviar el estrés"}
+{"id":"sharedassets0.assets:10446:choices[1].choiceText","source_sha256":"5b6d831cc3fece492edc455273c8ef7145ed39635ca21553f067da3cda202add","translation":"Novedades del caso"}
+{"id":"sharedassets0.assets:10446:choices[2].choiceText","source_sha256":"19a10fb6be4018ea6e832382488276593dd956e5dd2f8fa40f9f624986cc0e67","translation":"Qué tal los estudios"}
+{"id":"sharedassets0.assets:10446:choices[3].choiceText","source_sha256":"895f267486700e72f0762218046b5f0039a02de9d1716b1df3ab5075c692347b","translation":"Ver cómo está"}
+{"id":"sharedassets0.assets:7724:dialogueText","source_sha256":"6c010f316ce9964c56231f6ba5cf5dcd2262b2c4a71335661b4f612fa838e442","translation":"Me preguntaba si te apetecería... «aliviar un poco el estrés»."}
+{"id":"sharedassets0.assets:9134:dialogueText","source_sha256":"2000c32ce36ad8c6bbee6bd721306c39d003ebe4ce5a718c15055f8743f40d71","translation":"He encontrado unas pruebas que podrían ayudar."}
+{"id":"sharedassets0.assets:4327:dialogueText","source_sha256":"575b3bbde989ae35892aa32ed79022440c064cec11875e5710af74d291f9509e","translation":"Solo quería ver cómo lo estabas llevando."}
+{"id":"sharedassets0.assets:1811:choices[0].choiceText","source_sha256":"9e203d8bb467d12cabd0edb91568b54d0eba11f9d569fb7b3aea2237c4f5b339","translation":"Bolsa rasgada"}
+{"id":"sharedassets0.assets:1811:choices[1].choiceText","source_sha256":"5d515e62518c970755aa8752c5895b69123aa6196fea48f9823ad9dd75dd47eb","translation":"Cúter"}
+{"id":"sharedassets0.assets:1811:choices[2].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"Huellas de las manos"}
+{"id":"sharedassets0.assets:1811:choices[3].choiceText","source_sha256":"f2caa535d334c752d3845f38ccd4a942fc785cce95ea8902a612ac27faa4c97b","translation":"Eso es todo de momento"}
+{"id":"sharedassets0.assets:5752:dialogueText","source_sha256":"814c2e3cb54a5b326550b28ec6ec2d03cd904f94fdc68f96762b57ea0fb06da6","translation":"¿Ah, sí?"}
+{"id":"sharedassets0.assets:5560:dialogueText","source_sha256":"e9af68693a7db3309a49d63e832c276845f6e4e69a6ba49560456c9713d3cbe1","translation":"La bolsa de herramientas de tu padre estaba rasgada. La llave podría haberse caído sin más."}
+{"id":"sharedassets0.assets:6373:dialogueText","source_sha256":"2eb1170c9b7b012e73f21dc1aafb8dbe995d67222e5077421c1cadf47f37686a","translation":"Tiene que haber sido eso... Gracias, (you)...<page>\n¿Había algo más?"}
+{"id":"sharedassets0.assets:6345:dialogueText","source_sha256":"d07823555ee8c6826e9a513898e601f6f9ffae420357e841d023f788f34f20a8","translation":"Parece que eso la alivia."}
+{"id":"sharedassets0.assets:9860:dialogueText","source_sha256":"133d943e02787ac1ffd9da4481c1382a8e9a7b1e1ae89e608dc44ec99c75b57c","translation":"Había huellas de manos en el camión con cesta, pero una estaba en un sitio raro. Creo que podría ayudar a demostrar que Morse anduvo trasteando con el camión."}
+{"id":"sharedassets0.assets:4175:dialogueText","source_sha256":"2dbef2a21c7e104b57f56f5ae5d8dfc2e1dd8efbc93996df2df704b34d0c6122","translation":"Eso es todo de momento. ¿Qué te parece?"}
+{"id":"sharedassets0.assets:1236:dialogueText","source_sha256":"b52d166cd05afde4cec9985f28eb5af6d4fd0e0dc89b56efd7a6279b02d11256","translation":"¡Pero eso querría decir que le hizo daño a su propia mujer!"}
+{"id":"sharedassets0.assets:4277:dialogueText","source_sha256":"cdcfef7134bf6d4f3889c0b91b5ec2e747212756fb6cb4b91494788672ccfcd2","translation":"Por si te sirve de algo, no creo que fuera a propósito."}
+{"id":"sharedassets0.assets:2842:dialogueText","source_sha256":"ddd2b071d3610bca65cf0dfdfecde68c7b66afd6ba846529fc9cc6a060971edb","translation":"Madre mía... Vale... Es importante.<page>\n¿Qué más has encontrado?"}
+{"id":"sharedassets0.assets:7710:dialogueText","source_sha256":"479760ca8bef797d45f4414bc25ca526a9ccc21f403f8f38e5589e15806aae60","translation":"Pero... ¿por qué? ¿Por qué iba a hacer eso?"}
+{"id":"sharedassets0.assets:1817:dialogueText","source_sha256":"031a01106f960bde6312e4e2672da440f09f390681810552174e83532ca12c57","translation":"No lo sé...<page>\nEn fin..."}
+{"id":"sharedassets0.assets:8526:dialogueText","source_sha256":"18949c30bbad917d961e669ba7013b28cdc3800c00d0037f354db99880331cb4","translation":"Creo que tenemos buenas pruebas. Deberíamos seguir adelante con esto."}
+{"id":"sharedassets0.assets:4287:dialogueText","source_sha256":"de8360e3a2a5cce32d310e585c4d5063998dc9e4f805cb4ee7a9da510f1a5548","translation":"Es un argumento razonable, pero creo que haría falta algo más para estar seguros."}
+{"id":"sharedassets0.assets:4204:dialogueText","source_sha256":"78829ec6639598d5337116acd4804a30d7c5ac4a589d60f66e7701086742942d","translation":"No es gran cosa... Creo que nos hace falta algo más."}
+{"id":"sharedassets0.assets:9178:dialogueText","source_sha256":"4cebe6feb32f4daeb2a03a225c7385ced52a792269f02353eaed56c170c72072","translation":"Avisaré a Yates. Podemos ir a juicio si estás listo.<page>\n¿Crees que tenemos una buena defensa?"}
+{"id":"sharedassets0.assets:9178:choices[0].choiceText","source_sha256":"5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f","translation":"Listo"}
+{"id":"sharedassets0.assets:9178:choices[1].choiceText","source_sha256":"3f1b3e9b0c0254073f21fbdffae447274e8346f0e995a5ff18ce1ecb4c7d06a6","translation":"Aún no"}
+{"id":"sharedassets0.assets:7087:dialogueText","source_sha256":"8ad373ceec34a451f461f3aa51b6b87d74c9d1394a553640e6ffae7c15698117","translation":"Estoy... Buf... Estresada.<page>\nMe vendría bien un día de spa."}
+{"id":"sharedassets0.assets:4113:dialogueText","source_sha256":"392c7be6cd036a7f248ce77157ea944494174f243e612f304dc3a9f693b7a12a","translation":"Lo he ido... llevando. Gracias por preguntar."}
+{"id":"sharedassets0.assets:2162:dialogueText","source_sha256":"bb53752b87a651c5476a46707512a0b23d0dcfc3a69aa8dfebf7a402626f1d0a","translation":"<show=oscar>Hola, chaval. Lo siento, pero Carla no está ahora mismo."}
+{"id":"sharedassets0.assets:1751:dialogueText","source_sha256":"fef2e655dc20b5f049752321c0e8d7e581317c1106d008e1673f493796259833","translation":"<emotion=smile>No digas tonterías, no te disculpes.<page>\n<emotion=talking>Dime si puedo ayudarte en algo."}
+{"id":"sharedassets0.assets:6544:dialogueText","source_sha256":"eeedcdd5eaa1311039929d8aca4294d8a6e612eaed0114a6ff5c402151e9157f","translation":"Ah, perdón."}
+{"id":"sharedassets0.assets:3021:dialogueText","source_sha256":"ca518354e1f14735f3f1823480988835208d836925ae57ce6ba47baa60ba6b1f","translation":"Vale, gracias."}
+{"id":"sharedassets0.assets:3073:dialogueText","source_sha256":"e1e488e266a673f72b5cd06dd4026abc338c149324d36a4bcf69c75593281466","translation":"<outfit=home><show=carla>Hola, (you). ¿Qué pasa?"}
+{"id":"sharedassets0.assets:3073:choices[0].choiceText","source_sha256":"e02672398d701072d0cc49c33a139327bd653e30ba63261c0ee7a340e2ab1553","translation":"Solo saludar"}
+{"id":"sharedassets0.assets:3073:choices[1].choiceText","source_sha256":"fda4312ad35f2f28bc8a8919b808b4c7282d792a09b2728a1b8175bc390baa0f","translation":"Ayudarla a estudiar"}
+{"id":"sharedassets0.assets:3073:choices[2].choiceText","source_sha256":"0cf656dc4ef41e7af03e67eadf344664fb4ec94924d94777d76f7a60cfccebf8","translation":"Proponer sexo"}
+{"id":"sharedassets0.assets:3073:choices[3].choiceText","source_sha256":"d538747a6eee5c55ff909e8c70321525bee9f36c3f9abb735323dc548a0298b8","translation":"Desahogo"}
+{"id":"sharedassets0.assets:7258:dialogueText","source_sha256":"40cb1721e17b20c82f15cf326958a07108da90a21a7446caeb9dd79522a058c0","translation":"Lo haría, pero estoy un poco cansada de la última vez que nos divertimos.<page>\n¿Quizá mañana?"}
+{"id":"sharedassets0.assets:1413:dialogueText","source_sha256":"29c3911351c0436ae766be3d70e36fa67a5b0ac97343ecc72cbf912933e744d8","translation":"Solo pasaba a saludarte."}
+{"id":"sharedassets0.assets:9299:dialogueText","source_sha256":"9953e4c99e42d4dea83e9f776c3a2d0a905370140bb0ec2265035cc1bb63f346","translation":"¿Quieres que te ayude a estudiar?"}
+{"id":"sharedassets0.assets:5107:dialogueText","source_sha256":"9030364dc4d15c5e8dae979ddc6b78f227d0e0c08cba7c369fe88f5e0ab1591a","translation":"Oye, eh..."}
+{"id":"sharedassets0.assets:6559:dialogueText","source_sha256":"47666f09fa1406fdbac6a16190fd96db0eafb125318d6d3d235025180e94a1ad","translation":"¿Quieres... «<i>desahogarte</i>» un poco?"}
+{"id":"sharedassets0.assets:3831:dialogueText","source_sha256":"1976e7477a26b6802bad7bcaa8915ab5ac8cd493ee46a065ae282e58ac75015d","translation":"¡Claro!"}
+{"id":"sharedassets0.assets:1392:dialogueText","source_sha256":"07c2164fb2d69b73cd7981cb846b9188b6016721058153c29db8748787603fd6","translation":"Ay, qué majo."}
+{"id":"sharedassets0.assets:3782:dialogueText","source_sha256":"ac749dfbfa5e1c90f862f932f846a30f681024851f08ad5de836987effab533f","translation":"Te da un pico y vuelve a su cuarto."}
+{"id":"sharedassets0.assets:10063:dialogueText","source_sha256":"0bd560c7a10df0c53f540864cbc1fff381d93df16f55d3162d78104dacf78013","translation":"Pues hasta mañana."}
+{"id":"sharedassets0.assets:8099:dialogueText","source_sha256":"43031aa3b81706f1e48e4a8f0a986fb8d800b2a43c930d97851061fc9770f162","translation":"Ooooh, sí, por favor."}
+{"id":"sharedassets0.assets:3191:dialogueText","source_sha256":"4f0d4e4bccf259a549767b5ed4d7d3bb403fcd13487e47bca6cfc9184f769fe9","translation":"Te acercas y le susurras al oído."}
+{"id":"sharedassets0.assets:5277:dialogueText","source_sha256":"f6301fd33f8610e8a4d40d5c70675daeb2b3500f33bc0fb25c133660fec31d34","translation":"¿Quieres que te llene?"}
+{"id":"sharedassets0.assets:9121:dialogueText","source_sha256":"dfff7b89da20b7a1d15d3463ca09e52a00582a2549f555a466be8c4f66eab29f","translation":"Se estremece de excitación."}
+{"id":"sharedassets0.assets:7609:dialogueText","source_sha256":"2422d5e4eb6fcade6690a2a4baeecd20393d68c6d7513a64c779f925761c672b","translation":"<hide=carla>Te hace esperar un momento fuera del cuarto antes de llamarte para que entres."}
+{"id":"sharedassets0.assets:7858:dialogueText","source_sha256":"8841a200e7ca53328b1df1835381258de488d2b4083eb18cc19966482b59e12b","translation":"<hide=carla>Desaparece en su cuarto y al poco te llama para que entres."}

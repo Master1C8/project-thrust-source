@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	남은 염기쌍: 
+ui	gene.required-stability	Required Stability: 	필요 안정도: 
+ui	gene.sequence-stability	Sequence Stability: 	배열 안정도: 
+ui	gene.bypassed	Bypassed	건너뜀
+ui	gene.bypassed	Success?	성공?
+ui	gene.success	Success!	성공!
+ui	gene.failed	Failed	실패
+ui	name.too-long	Name too long!	이름이 너무 깁니다!
+ui	contact.height	{0} cm / {1}' {2}"	{0} cm / {1}피트 {2}인치
+ui	contact.weight	{0} kg / {1} lbs	{0} kg / {1}파운드
+ui	save.new	New Save	새 저장
+ui	save.overwrite-prefix	Overwrite Save:\n	덮어쓸 저장 데이터:\n
+ui	save.load-prefix	Load Save:\n	불러올 저장 데이터:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\n저장하지 않은 진행 상황은 사라집니다.
+ui	save.notice-saved-prefix	Saved to 	저장 위치: 
+ui	save.notice-loaded-prefix	Loaded from 	불러온 위치: 
+ui	gallery.page	Page {0} of {1}	{0}/{1}페이지
+ui	gallery.unlocked	{0} of {1} Unlocked	{0}/{1} 해금됨
+ui	gallery.unlocks-version	Unlocks in v	해금 버전 v
+ui	cardio.target	Target: {0}	목표: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	분당 걸음 수: {0}
+ui	log.you	You	나
+ui	clock.am	AM	오전
+ui	clock.pm	PM	오후
+ui	clock.day-prefix	Day {0}, 	{0}일 차, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	경고: 이 언어 팩의 대상 버전은 
+ui	language.version-warning-current	.\nCurrent version is 	.\n현재 버전은 
+ui	language.version-warning-end	. Some text may not be translated.	. 일부 텍스트가 번역되지 않을 수 있습니다.

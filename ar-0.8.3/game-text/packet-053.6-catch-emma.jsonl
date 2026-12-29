@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:1157:dialogueText","source_sha256":"52620d4c57b6240249319e75da063ca903993159680af2c7339c625cb65df757","translation":"بإمكانكِ أن تبيّني براءتكِ، فقط-<autoadvance>"}
+{"id":"sharedassets0.assets:1171:dialogueText","source_sha256":"4173f4fc62bdb7ba40487b13914fd97976f70c4fe7b34301dae292130469c1ac","translation":"<ov=nervous><position=offleft,2>تمتثل سامي في صمت وشفتها ترتجف."}
+{"id":"sharedassets0.assets:2461:dialogueText","source_sha256":"85eda388034491e4192ccd927512d92edeb48d3a91367f8784473a44ae1582cb","translation":"إيما، اسمعي، علينا أن نتحدّث، دانا-<autoadvance>"}
+{"id":"sharedassets0.assets:2817:dialogueText","source_sha256":"e4beedf4fbbac1d129a0549f60fdae6fbfdb5ffae9901c97e433c56690c00378","translation":"آه، مرحبًا حضرة الضابطة.<page>\nأليس من المفترض أن تراقبي شقّة (you)؟"}
+{"id":"sharedassets0.assets:2823:dialogueText","source_sha256":"786943a290d94df8c16a89fe39206d8edb55278be07831335d3b447e9bbb52f1","translation":"<ov=shocked><vfast>ماذا!؟</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:2824:dialogueText","source_sha256":"5d802ccf655ba4ea6bc1cfd62bf78759a0167402cfde828e55cc64e9b1368ac2","translation":"<ov=none><outfit=none><position=right><show=emma>في تلك اللحظة تخرج إيما من المخزن وفي يديها حاوية. "}
+{"id":"sharedassets0.assets:2901:dialogueText","source_sha256":"af3f9e4addd9da59cb4e34ff0fe4dff30ce93abe9755e9469b01a02a276e4e75","translation":"إيما... أرجوكِ. أنا واثق من أنها مجرّد بضعة أسئلة..."}
+{"id":"sharedassets0.assets:3984:dialogueText","source_sha256":"d065bf36cb6888526d3f8e3cb206bca05124618906efa3b8923053bbd5a42670","translation":"ل-<delay=0.5>لكن-<autoadvance>"}
+{"id":"sharedassets0.assets:4046:dialogueText","source_sha256":"2b833ee0d6ae089a6b57ed0f8035d1bedcfe348073664a99201419d11a6162a5","translation":"قلتُ <b><i>ابتعدي</i></b>."}
+{"id":"sharedassets0.assets:4412:dialogueText","source_sha256":"5b5947dfafd87f7c850baa43ed1573021644bf45e8f518582336eb225340b4eb","translation":"آنسة كول، أرجو أن تبتعدي عن الطريق."}
+{"id":"sharedassets0.assets:5034:dialogueText","source_sha256":"49cab4cb4d60fb0bc74961c9b815d61ba35a623774dd7842cf2161aeb5ed4d80","translation":"بإمكانكِ أن تبيّني براءتكِ. "}
+{"id":"sharedassets0.assets:6467:dialogueText","source_sha256":"49c678432d9b4425c5968428138d31d3017c1652aef19503571c4deb23c9b9ff","translation":"أين إيما؟"}
+{"id":"sharedassets0.assets:7483:dialogueText","source_sha256":"8e98ad17b280bee26a4ef39ca76534971b1d2e3e767bf8263a7ac4018caccebc","translation":"إيما نيومان، أنتِ رهن الاعتقال بتهمتَي الشروع في القتل والتخريب."}
+{"id":"sharedassets0.assets:7851:dialogueText","source_sha256":"95e4622890f15954f99b731ecdd6b0d3028596a6b430acbd8e85ce446ec83fd7","translation":"<b>لا يُعقل</b> أن تكوني جادّة."}
+{"id":"sharedassets0.assets:8908:dialogueText","source_sha256":"7861e082e9696b90c3e6c1e7cda5cb9bad306551fec0e74946da09990b897343","translation":"...<page>\n<position=center,2>لكِ الحقّ في التزام الصمت. أيّ شـ-<autoadvance>"}
+{"id":"sharedassets0.assets:9051:dialogueText","source_sha256":"ae97c9b3f9c46e589a18708937b23d72b8776279ac29f725cd4de4117c45856f","translation":"<hide=sammy><ov=upset>لا يمكنكِ فعل هذا!<page>\nابتعدي عني بحق الجحيم."}
+{"id":"sharedassets0.assets:9051:choices[0].choiceText","source_sha256":"dd647982dbab39406fadb1b86845b4273eaa971c9de179bbc9295340c32d6147","translation":"حاول تهدئة الموقف"}
+{"id":"sharedassets0.assets:9051:choices[1].choiceText","source_sha256":"28e1896bdc60322e1e34b45e3813e1fde4897e1d060b80852b4002fff986d883","translation":"اشمت بها"}
+{"id":"sharedassets0.assets:9051:choices[2].choiceText","source_sha256":"f1108e07a9e434a8ea1b14fdfb1c92963e6f5e56adc066a0087cca2f55c5e715","translation":"ساعِد دانا"}
+{"id":"sharedassets0.assets:9243:dialogueText","source_sha256":"4a8f67d421cdb34ff2222303fcd780fad5156180c970d7400bf859cb0572c339","translation":"<ov=shocked><vfast>ها!؟</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:9593:dialogueText","source_sha256":"cb0e5c46b767d7bb433fff84488cd153560155d8e207cd8441fbc63ddf038fc3","translation":"إيما؟ إنها في المخزن تجلب بعض الكواشف.<page>\nلماذا؟ <fast>هـ-هل نحن في خطر؟</fast><page>\n<vfast>هل يحاول أحد مهاجمة المختبر مجددًا؟؟</vfast>"}
+{"id":"sharedassets0.assets:9690:dialogueText","source_sha256":"d2dff7c547cab5fb5bdb9773ffdc7b0e0e133a6b4f2c2d8ae73b21aebb9f6a34","translation":"<show=sammy>أهلًا يا (you)!<page>\n<ov=nervous>ها؟ حضرة الضابطة ريد؟<page>\nما الأمر؟؟"}

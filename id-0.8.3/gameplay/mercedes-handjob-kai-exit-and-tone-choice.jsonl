@@ -1,0 +1,11 @@
+{"id":"sharedassets0.assets:2849:dialogueText","source_sha256":"dce35cf9f7e5d65372db54186457f2d4c5de703cc5cb1235ef6a2beb3eaccbc6","translation":"Oh?<page>\nHalo, maaf mengganggu. Aku cuma bawakan makan siangnya."}
+{"id":"sharedassets0.assets:6592:dialogueText","source_sha256":"be1af274b890eb482c4021027a6b87067d8ad74573c639e1d21bd176346771ed","translation":"Dia baru hendak mengatakan sesuatu lagi saat senyum ramahnya memudar."}
+{"id":"sharedassets0.assets:6428:dialogueText","source_sha256":"f3c37f07fdc038492e774c44039073fcfdd9bdcf8b7441fcfb3f19b3182d296b","translation":"<i>*Mengendus*</i>... ada bau aneh, ya?"}
+{"id":"sharedassets0.assets:2387:dialogueText","source_sha256":"3b4284cf7fef1cb21188c6d2893826d50c186d19c2f0c83dfe77dc04ee8a5daf","translation":"Ah... eh, itu... "}
+{"id":"sharedassets0.assets:5293:dialogueText","source_sha256":"4c1b8f1899d11e60fadf6f796af43f56e24cb413b8ae8969f7338d76deefed63","translation":"Ah, itu bau dari aku, maaf. Itu, eh... salah satu alasan aku ke sini."}
+{"id":"sharedassets0.assets:6208:dialogueText","source_sha256":"cbefdcfbd37a19fbe83c7ae4b460befc1d98380c71cab15641fed6f4e3c1acfb","translation":"Oh... baiklah.<page>\nAku pamit dulu, harus lanjut kerja."}
+{"id":"sharedassets0.assets:5167:dialogueText","source_sha256":"029624a96c6d9cd6fe8cab94433d6b1981062392437ba19e69d884ef9e5be8e2","translation":"Mercedes tersenyum lebar meski rautnya tampak tersiksa, lalu menciumnya."}
+{"id":"sharedassets0.assets:5641:dialogueText","source_sha256":"5c1ae64f41d5d89a5213afede38f771ad79b767a0b2bcf4b5192a8d42c527197","translation":"<position=center,1,mercedes><position=offright,kai,1>Kai beranjak pergi, tapi kamu sempat melihatnya menatapmu dengan curiga."}
+{"id":"sharedassets0.assets:9827:dialogueText","source_sha256":"eb5041c56eff556fc9cd43c9189338d8016f3c0307f719574ef43c3d2b35379e","translation":"Kalian terdiam sejenak, mendengar langkah kakinya makin menjauh di lorong.<page>\nSetelah Kai tak lagi terdengar, Mercedes mengembuskan napas lega."}
+{"id":"sharedassets0.assets:9827:choices[0].choiceText","source_sha256":"7712615367d513891cd3a7c5626d1997a7a3df967bb2bba934ee56c5a27f7ec5","translation":"Tanya soal Kai"}
+{"id":"sharedassets0.assets:9827:choices[1].choiceText","source_sha256":"3dc2914174a8893067a83cf9478cf346e377b26f31350d46db91716897e92a7c","translation":"Tanya soal Kai (Kesal)"}

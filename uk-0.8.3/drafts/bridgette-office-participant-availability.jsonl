@@ -1,0 +1,13 @@
+{"id": "sharedassets0.assets:1436:dialogueText", "source_sha256": "2fb37da893b23f2bb7692e815b2e61e02b1aa2708922c8e353c2f4b7217faeac", "translation": "А, чудово."}
+{"id": "sharedassets0.assets:6881:dialogueText", "source_sha256": "e59b879613bd96d34242bec3dcd9afd29fc3b5e2de8df8b644e9bc928d35f676", "translation": "Ой, даруйте, нових учасниць поки немає.<page>\nАле зайдіть пізніше, я вам обов’язково скажу, як хтось з’явиться."}
+{"id": "sharedassets0.assets:1759:dialogueText", "source_sha256": "dda173d11580bb574789082f1233f446b43ffde0ef37eb9e656c6f52a9ad929b", "translation": "Ясно, дякую!"}
+{"id": "sharedassets0.assets:5344:dialogueText", "source_sha256": "4c1ede3ae218753697b54a3109d0b1fc42a5088e468397992dbd559770eca787", "translation": "О, так!<page>\nПані Еббі готова й може взяти участь.<page>\nХочете побачити її сьогодні? Я можу зараз її покликати."}
+{"id": "sharedassets0.assets:5344:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:5344:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:1686:dialogueText", "source_sha256": "25da1dee013c4b64f4cff65757de9aeeaeddc259028b7b726be3189ebcf91ed3", "translation": "Звісно, показуйте дорогу."}
+{"id": "sharedassets0.assets:6322:dialogueText", "source_sha256": "c48b5b861fc271da6ab89196934ab6680b2020e352682e6e7cfbf38a18fffaab", "translation": "Гаразд, зараз зателефоную Еббі, й підемо."}
+{"id": "sharedassets0.assets:2050:dialogueText", "source_sha256": "1fc4f21e46367810b132b1ebe4e47f42d0e276cba55e85ad146d74e8bacf48ab", "translation": "Е-е… так, є одна учасниця, яка зараз може долучитися…"}
+{"id": "sharedassets0.assets:6893:dialogueText", "source_sha256": "b10b17e1cb5e00e1a816e49454293b7ed2214d0e50741ac26ead9a6954882649", "translation": "…і тебе це влаштовує?"}
+{"id": "sharedassets0.assets:1672:dialogueText", "source_sha256": "b25b01f016abe0eba4d347b144a52f360f86a688acbab2bdcf9604ca195a3d80", "translation": "Вона й далі усміхається, але в її очах ти бачиш сум’яття."}
+{"id": "sharedassets0.assets:6719:dialogueText", "source_sha256": "531ddb47e71dcac0afe092b5ff6ceeb34494ac0f090d4ecfe00a30c2a4c12cec", "translation": "Так, звісно.<page>\nПочекай тут, будь ласка. Я все влаштую."}
+{"id": "sharedassets0.assets:8984:dialogueText", "source_sha256": "2d6355bf19cc8f220aa462a0504e59741a63ed213e67d9ab2f12b9befc459e0a", "translation": "<hide=bridgette>Ти робиш, як вона сказала, але тобі прикро бачити, як важко це дається Бріджетт."}

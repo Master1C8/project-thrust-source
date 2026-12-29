@@ -1,0 +1,22 @@
+{"id":"resources.assets:2463:dialogueText","source_sha256":"c90b3f02da44d68d5fcf0fb9861864632313869644c4df1dd1ddf5226c65e591","translation":"آه، لست في المزاج المناسب اليوم. ربما في المرة المقبلة. "}
+{"id":"resources.assets:2487:dialogueText","source_sha256":"d771e577d927b349fbf10f08d3842f04e37a5e4c3bc3d2431ede3ea1200f6ffd","translation":"آه، ينبغي أن تذهب إلى الساونا لتسترخي جيداً بعد التمرين. "}
+{"id":"resources.assets:2487:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"resources.assets:2487:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"resources.assets:2491:dialogueText","source_sha256":"5a461efd86c07cfdda51fd78520ec19fbc337c4769fa5ec507dcd68a71e3824e","translation":"همم... ربما حان الوقت لنذهب إلى الساونا من جديد...<page>\nونستمتع أكثر قليلاً؟"}
+{"id":"resources.assets:2491:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"وافق"}
+{"id":"resources.assets:2491:choices[1].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"ارفض"}
+{"id":"resources.assets:2538:dialogueText","source_sha256":"fd5d8e5fc2e4697dcd83ceb21f0e650656d5bea69632729bdf50450a66ec1781","translation":"تبدو خطة ممتازة!"}
+{"id":"resources.assets:2624:dialogueText","source_sha256":"fa3befb660552495f2c1684db37726b6a201b8741fd010a14e13f5ba173442a6","translation":"تضمّك بقوّة فيقع رأسك بين ثدييها الضخمين مباشرةً."}
+{"id":"resources.assets:2665:dialogueText","source_sha256":"6b2a75a9aa39d20e620b8dfc1f4ff9d67ad887e41bba3174610732565b6a6c60","translation":"هي أقرب إلى غرفة بخار، لكن أجل، الساونا. <page>\nستساعدك على الاسترخاء بعد التمرين وعلى التعافي بسرعة أكبر استعداداً للغد.<page>\nإذاً، هل تفعل ذلك من أجلي؟"}
+{"id":"resources.assets:2667:dialogueText","source_sha256":"2107539fc535e42e271681293c826ccf5194b3cf52cb3b0c4923eeb41a1d578b","translation":"لا يمكن أن أفكّر في ذلك. أراكِ لاحقاً!"}
+{"id":"resources.assets:2668:dialogueText","source_sha256":"01cff342bc944ead6b658e604a3a91663ff633238a65318f56883a531a72ea50","translation":"ممم، ويبدو أنك تستطيع فعلها بانتظام أيضاً!<page>\nكنت أعرف أن فتاي المطيع قادر عليها!"}
+{"id":"resources.assets:2672:dialogueText","source_sha256":"e8d4ce68cc5f6047745b547b481b4bc56b7028e9c34bcee0df8b13c5a1ab1595","translation":"أمركِ يا سيدتي!"}
+{"id":"resources.assets:3168:dialogueText","source_sha256":"76523f8e7ca7cfc25e02ce26dcdba0cc3dd254416bcfacd20da1f9449594bbc1","translation":"الساونا؟"}
+{"id":"resources.assets:3177:dialogueText","source_sha256":"3ae6d5f5d4f8f2f1361bc0b76657e4de6b09a3b0ad03ad8cdc9d4f5249a727e6","translation":"أعرف أنك ستفعل، فأنت فتى مطيع.<page>\n...وفتى غارق في العرق!<page>\nمهمّتك التالية أن تستحمّ ثم تذهب إلى الساونا."}
+{"id":"resources.assets:3185:dialogueText","source_sha256":"38c36d7af3bc898c8182f9bd893c6b74dce8d7b97d29cc3f07a9c67ee201c9cd","translation":"تنحني فوقك قليلاً، فيبدو جسدها مهيباً وفاتناً في آن واحد."}
+{"id":"resources.assets:3201:dialogueText","source_sha256":"89ffd60296c4dd27e0ae70bc51d204e83f44eb81b01636401eacca1821c8635c","translation":"أجل، بالتأكيد، لن تضرّني بعض الراحة."}
+{"id":"resources.assets:3231:dialogueText","source_sha256":"508b21ac0cab4746a24fa226c63d76e4274d2858f036f196ba9fcba726f683b5","translation":"تبتسم وتعصر مؤخرتك بلمسة مغرية على نحو يفاجئك. "}
+{"id":"resources.assets:3253:dialogueText","source_sha256":"2c9a853418ad273dcd678c988c60f811508d2d4b21823204ac35efce6a479e34","translation":"همم، سأضع ذلك في الحسبان. "}
+{"id":"resources.assets:3267:dialogueText","source_sha256":"50aeaa687d4b61b8004fbc00fe4d2271929349a2e8f666c1f074007f3fbadeef","translation":"يظنّ الناس أنه سهل لأن شكله مضحك، لكن الحفاظ على تلك الوتيرة من دون التحوّل إلى الهرولة شاقّ فعلاً.<page>\nمع أن الهرولة تستهلك طاقة أكثر بالتأكيد، فإنّها تبدو أسهل لمعظم الناس."}
+{"id":"resources.assets:3329:dialogueText","source_sha256":"05d12fba910e9800b1313855a0e8791ec3165116cc7fe5c5b0cb58ab0d4db737","translation":"أشعر أنني بخير! هاه... واو. لم أهرول هكذا منذ فترة."}
+{"id":"resources.assets:3331:dialogueText","source_sha256":"0cd476e43aa1579a4cbc338c87924125f4d098dd95261c7b947bde00b57ccb33","translation":"افعل ما يحلو لك، لكن لا تأتِ غداً تشكو من وجع عضلاتك!"}

@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:10008:dialogueText","source_sha256":"b5ccaead552cb91814151f16be239c4aacbe5ac30bb8acb0db4cbfa7e173820a","translation":"У меня уже есть свечи. Надо найти, кому их подарить, прежде чем покупать ещё."}
+{"id":"sharedassets0.assets:1307:dialogueText","source_sha256":"ba2adcd7c5d7ba3451fe9025c305b4a04532d9b7bbc50e06e727d5f9e47e27c1","translation":"Ты покупаешь свечи, и Ленор упаковывает их в коробку."}
+{"id":"sharedassets0.assets:3005:dialogueText","source_sha256":"e2552dce414c6e476af89b7ffc13bd34883972986511c93631c606f0887f3309","translation":"У тебя не хватает денег."}
+{"id":"sharedassets0.assets:3646:dialogueText","source_sha256":"e8ef2460b9b08eb73c7e3e01f8551e72710a3e7c353fd74a46c2cc25d654bcdd","translation":"Состав и ароматы этих свечей подобраны так, чтобы они были приятны и безопасны для большинства видов. Цена — $15."}
+{"id":"sharedassets0.assets:9237:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Да"}
+{"id":"sharedassets0.assets:9237:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Нет"}
+{"id":"sharedassets0.assets:9237:dialogueText","source_sha256":"595356b9ca05daac6f98938f341f8f1cc2390b07c2eb14fdad92be9ca3617cc6","translation":"Хочешь купить?"}
+{"id":"resources.assets:3310:dialogueText","source_sha256":"85234b937a1518ed56d8864d6e9dec4c4609432c0319964ef1b6802e6e2c0cac","translation":"Набор свечей с лёгкими, ненавязчивыми ароматами. Подойдёт даже тем, у кого чувствительный нос.<page>\nМожет, подарить кому-нибудь из близких?"}
+{"id":"sharedassets0.assets:1580:dialogueText","source_sha256":"7046e50ab6b5ad7c4f6fc592d3a7900aafd1f50e74d2a00e02806fff0c786001","translation":"Ты покупаешь печенье, и Ленор кладёт его в пакет."}
+{"id":"sharedassets0.assets:2092:dialogueText","source_sha256":"83c0b7f02139503d2d7f609d65bd21fca220bbb556b6849e27482f80aacad40a","translation":"Ингредиенты этого печенья подобраны так, чтобы оно было вкусным и безопасным для большинства видов. Цена — $15."}
+{"id":"sharedassets0.assets:3171:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Да"}
+{"id":"sharedassets0.assets:3171:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Нет"}
+{"id":"sharedassets0.assets:3171:dialogueText","source_sha256":"595356b9ca05daac6f98938f341f8f1cc2390b07c2eb14fdad92be9ca3617cc6","translation":"Хочешь купить?"}
+{"id":"sharedassets0.assets:7862:dialogueText","source_sha256":"3111024445d4bdcd3c80da23b9991b9d15ed501be54d61481ce256109fab5e70","translation":"У меня уже есть печенье. Надо найти, кому его подарить, прежде чем покупать ещё."}
+{"id":"sharedassets0.assets:8936:dialogueText","source_sha256":"e2552dce414c6e476af89b7ffc13bd34883972986511c93631c606f0887f3309","translation":"У тебя не хватает денег."}
+{"id":"resources.assets:2506:dialogueText","source_sha256":"5d720d6b69b6e051d947b3d85b7118e981eec7bad063e50d308bd859be273840","translation":"Коробка веганского печенья, которое может есть практически кто угодно.<page>\nПохоже на вкусное угощение и неплохой подарок для кого-нибудь особенного."}
+{"id":"resources.assets:2657:dialogueText","source_sha256":"d31a769f231a4f87e5d28970295276a252bde7d1e841154bd79cb8d2ac9552a4","translation":"Букет цветов, безопасных для большинства видов. Хороший подарок для кого-нибудь из знакомых."}
+{"id":"sharedassets0.assets:3267:dialogueText","source_sha256":"739fc43705abf6c05cd189f63f73cc81040c58d452587ff2f3e29e28769150f5","translation":"Букет ароматных цветов разных сортов, специально выведенных так, чтобы их мог держать дома почти любой вид. Цена — $20."}
+{"id":"sharedassets0.assets:7072:dialogueText","source_sha256":"bb888c5a507319d704c8adfdecad87f2966cfed0717047f056e52b69207e5c11","translation":"У меня уже есть цветы. Надо найти, кому их подарить, прежде чем покупать ещё."}
+{"id":"sharedassets0.assets:7971:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Да"}
+{"id":"sharedassets0.assets:7971:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Нет"}
+{"id":"sharedassets0.assets:7971:dialogueText","source_sha256":"a52ca59712f59bb3a92d237343acf03cd69f37b82c45bfccddc37b2c2a19960d","translation":"Хочешь купить? "}
+{"id":"sharedassets0.assets:8005:dialogueText","source_sha256":"d4c3fd50bff7c4c741352013f6ba6049f86ce5211d6af028dfcc147cb30b8b36","translation":"У тебя не хватает денег."}
+{"id":"sharedassets0.assets:9356:dialogueText","source_sha256":"2f6e806d69968bc329729bf9090061c6a39221c5a5956284db72cf06028a6a44","translation":"Ленор упаковывает для тебя цветы. "}
+{"id":"sharedassets0.assets:9425:dialogueText","source_sha256":"395ce51d8be1226d5794d05c8d2a940618a93dfb3640a7ac6a9a9b25e99a1bf8","translation":"Хм-м... может, в другой раз."}
+{"id":"resources.assets:2445:dialogueText","source_sha256":"cf3ce496ae1a148cc8a57bbe8835dd2f77f1c69dbaf7bf16fe532a8e7b776168","translation":"Деньги. Валюта, на которую можно покупать вещи."}
+{"id":"resources.assets:2466:dialogueText","source_sha256":"b2617b08f52d077ecdde17d1550cd03d25095905e4c07e9dfe0d931a8dc6ea11","translation":"Похоже, ты на мели...<page>\nНо ты обшариваешь все карманы и... ого!<page>\nНашлось пять баксов!"}
+{"id":"resources.assets:2469:dialogueText","source_sha256":"2bbef54259bec0d324d4c540d5d816a16760dab6092e32af13825ff3dda1d23c","translation":"Потрать их с умом."}

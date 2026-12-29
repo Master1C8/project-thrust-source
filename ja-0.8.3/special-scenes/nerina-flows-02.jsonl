@@ -1,0 +1,57 @@
+{"id": "sharedassets0.assets:4441:dialogueText", "source_sha256": "d26dc78d1c71dbfeeafdd774e0499bf1f1ecd8f53342e35c46f4235fd3d73232", "translation": "おっと、分かったよ。ごめん！<page>\nじゃ、さっさと始めようか。 "}
+{"id": "sharedassets0.assets:9251:dialogueText", "source_sha256": "a8cc27370c951a2fada722172df942c546f943016f81330b4e4aba6dcaef218a", "translation": "うん。そうしよう。"}
+{"id": "sharedassets0.assets:5236:dialogueText", "source_sha256": "b6da38b02f77a13542314b1004a35bd09cb37476dcd44f6cb0157490a0984fa6", "translation": "ああ、じゃあ軽いジョギングとか？"}
+{"id": "sharedassets0.assets:975:dialogueText", "source_sha256": "749d38366c9cb4dc3001bc9a293c1fad724b1e2e8f2abf9bc1c6cd408fcc90d7", "translation": "だーめ、絶対ダメ！<page>\n<page>今の君にはきつすぎるよ。<page>\nこの前と同じ、ゆっくり歩くところからね。<page>\nベルトの動きに逆らうぶん、前より少しきついけど、君なら問題なくこなせるはず。<page>\n無理だと思ったら、マシンの正面に停止ボタンがあるから、迷わず押して。"}
+{"id": "sharedassets0.assets:4757:dialogueText", "source_sha256": "ee277018b44e6fa0b6ba0585a5921c5aa5cf4aae9ff32d29b4c8832e604a3861", "translation": "ああ、まあ、先生の言うとおりにするよ。 "}
+{"id": "sharedassets0.assets:3265:dialogueText", "source_sha256": "2ff35b46d7a94b4574da9f7dce12b756d371726ff3d33e7d0a93e864286913c7", "translation": "あはは、そうとも。 <page>\nさあ、始めよう！"}
+{"id": "sharedassets0.assets:9395:dialogueText", "source_sha256": "f5057e1dec7cbb9eb5ab3afd22843d125b1a3774ad2e47bc4d9c35c2474de8d0", "translation": "二人でランニングマシンまで歩いていくと、ネリーナがゆっくり歩く設定にする。"}
+{"id": "sharedassets0.assets:3973:choices[0].choiceText", "source_sha256": "d2106b5113826faa9e5defaf80bd1a1eb22107db4e2248bdf1d32297ca0679e3", "translation": "通りがかっただけ"}
+{"id": "sharedassets0.assets:3973:choices[1].choiceText", "source_sha256": "415276bb12df847157aa21cef9d1acd4c435eac9e8fe2ed7c53ad5ed3332bb28", "translation": "もっと有酸素運動をする"}
+{"id": "sharedassets0.assets:3973:choices[2].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "はい"}
+{"id": "sharedassets0.assets:3973:choices[3].choiceText", "source_sha256": "0a1d8143619af3e540b11850eb0bf75c6b4b34bad4e01a78a1384616d1600d4b", "translation": "アーサラについて"}
+{"id": "sharedassets0.assets:3973:choices[4].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "花を渡す"}
+{"id": "sharedassets0.assets:3973:choices[5].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "キャンドルを渡す"}
+{"id": "sharedassets0.assets:3973:choices[6].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "クッキーを渡す"}
+{"id": "sharedassets0.assets:7738:dialogueText", "source_sha256": "653aef2b8a8c573684925e4fed8b7f7fd2a10cd1bc5c506d6c49c282301a7c51", "translation": "もう少し有酸素運動をしようと思って。"}
+{"id": "sharedassets0.assets:9627:dialogueText", "source_sha256": "d46debe49ace4add5bd2641aa00007642a220a69d35e43acb72dcd891321ef45", "translation": "ダメだよ、チャンプ！<page>\n運動したあとは休まなきゃ。無理すると体を壊すよ。<page>\nまた明日おいで。"}
+{"id": "sharedassets0.assets:3911:dialogueText", "source_sha256": "f14af27cabb55bb81ab8a0778a03c1c71cbfeb26c393e18c0b52d6cba5a2bf6c", "translation": "無理しちゃダメだってば！<page>\nそれとも……もう少しあたしと一緒にいたかった？"}
+{"id": "sharedassets0.assets:3911:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "うん"}
+{"id": "sharedassets0.assets:3911:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "いや"}
+{"id": "sharedassets0.assets:8046:dialogueText", "source_sha256": "190e3bffb6e5a73edef84301079f8df71c735cb12d32eeabf962dc416b89879e", "translation": "ああ、分かった。今日は休むよ。"}
+{"id": "sharedassets0.assets:10450:dialogueText", "source_sha256": "fda5822e4392cda5695ecbb8bb138035eb840ecad3202cfc64075d39587c4c65", "translation": "<i>いい子だね！</i>"}
+{"id": "sharedassets0.assets:9802:dialogueText", "source_sha256": "b49212d3d3ebbe1f7fc2d56db0e310f4bd02fa50c9bc8314e02560c219adba08", "translation": "あ、いや、もう少し……<i>ちゃんと</i>トレーニングをしたかったんだ。"}
+{"id": "sharedassets0.assets:3499:dialogueText", "source_sha256": "77bc03c389d300575cc64afda3a4c2efb11e99667aa2a8bd6b7b0f7e2d8bc9dc", "translation": "というか……うん、そうなんだ。 "}
+{"id": "sharedassets0.assets:9500:dialogueText", "source_sha256": "14372c79540bd2855f2f0b7c329f263b4296ebb1c09ae57c50c3a4658a7401b6", "translation": "そのやる気はいいけど、休むときは休まなきゃ！"}
+{"id": "sharedassets0.assets:2391:dialogueText", "source_sha256": "487063ce04391afd4619de0629f2f2e5057c67dba731f00e0c5fd816297d4bb5", "translation": "ほほう！<page>\nあたしのいい子は、サウナでお楽しみがしたいのかな？"}
+{"id": "sharedassets0.assets:2391:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "うん"}
+{"id": "sharedassets0.assets:2391:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "いや"}
+{"id": "sharedassets0.assets:2391:choices[2].choiceText", "source_sha256": "371c773a61148e29fc793d21d9108f68faac222c1095de5981e1fcb1ea5112cd", "translation": "「マッサージ」"}
+{"id": "sharedassets0.assets:5129:dialogueText", "source_sha256": "e6d364b7c7deeb81ae97cb01b8f1dc50bd2c0b15f037b5e4f7505f074add5518", "translation": "は、はい、先生！"}
+{"id": "sharedassets0.assets:10279:dialogueText", "source_sha256": "4ec8093d6387e8a6e1b6c108b60161bd09db18190da7dfc9137e512eca486593", "translation": "彼女はニヤッと笑って尻をひとつ叩き、サウナへ促しながら、ふざけて尻をぎゅっとつかむ。"}
+{"id": "sharedassets0.assets:10891:dialogueText", "source_sha256": "2189a6ef23e6265bce7294a5ad09546f2409351ea02db679bb811eef81df48b0", "translation": "それもいいけど、どっちかっていうと、ただ一緒に過ごしたいっていうかさ。"}
+{"id": "sharedassets0.assets:3226:dialogueText", "source_sha256": "e6d306b68121c81eeba0c1134aba71aab8ff1a5675b7ed73bfb331070c38369a", "translation": "わあ、優しいね！<page>\nほんとにいい子だねえ…… <page>\n嬉しいけど、あたしって、これといって何もせず一緒に過ごすタイプじゃないんだ。<page>\n少なくとも今はね。"}
+{"id": "sharedassets0.assets:9612:dialogueText", "source_sha256": "62f451dd931d802882afbbd97a4aab49941f36b114f66b9f9d108378db6dc36a", "translation": "彼女は軽くウインクする。いつまでもお断りってわけじゃなさそうだ。"}
+{"id": "sharedassets0.assets:2371:dialogueText", "source_sha256": "23c500dc111803f1b8ad0fef6c031415bd92dc5c0a2ffdc03f2e43ef66ecfbe9", "translation": "覚えとくよ！"}
+{"id": "sharedassets0.assets:7042:dialogueText", "source_sha256": "6a2726935e16c935fa51ec00167753ced72ac269685a5edcd2eec6c445c8e230", "translation": "どっちかっていうと……<i>マッサージ</i>がいいな。"}
+{"id": "sharedassets0.assets:7817:dialogueText", "source_sha256": "f9af7585c72074b7574212459bf7a83c00a1296038e938c4008a7a26b2afafc2", "translation": "ああ、今日はもう十分楽しんだでしょ、チャンプ。 <page>\n誘ってくれるのは嬉しいけどね。"}
+{"id": "sharedassets0.assets:7695:dialogueText", "source_sha256": "9a04e0dee008645b408c1207e9b3a300c39c0a340ea33e4021a07d3fb446848a", "translation": "ダメもとで聞いてみてもいいだろ？"}
+{"id": "sharedassets0.assets:4325:dialogueText", "source_sha256": "27935ccf23b01d426ecb4d6e5ecb8d2bc9ece8b40ec1adce0c73865608d1c224", "translation": "もちろん。あはは、また明日ね、チャンプ。"}
+{"id": "sharedassets0.assets:3674:dialogueText", "source_sha256": "6800035d66419e271f14af299b2cb2693371b9824e6b1301713fd03829e0b779", "translation": "おお！　それは<i>いい</i>考えだね。"}
+{"id": "sharedassets0.assets:2117:dialogueText", "source_sha256": "e68ad2c52bb599a4654c4ca81d15d721a6e9d2d5a7533614458dfa61afecb56b", "translation": "彼女はぐっと尻をつかんで、マッサージ室へ連れていく。"}
+{"id": "sharedassets0.assets:3291:dialogueText", "source_sha256": "a3d3aa6a084cdd26e1645ae7789c3657caec99cb868088dd61f80daef2dd3a41", "translation": "あは、我慢できないんだね？<page>\nじゃ、サウナに行く？"}
+{"id": "sharedassets0.assets:3291:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "うん"}
+{"id": "sharedassets0.assets:3291:choices[1].choiceText", "source_sha256": "371c773a61148e29fc793d21d9108f68faac222c1095de5981e1fcb1ea5112cd", "translation": "「マッサージ」"}
+{"id": "sharedassets0.assets:6607:dialogueText", "source_sha256": "4c88ec2007ce142ca6ed8ccc4eb751ab2923ac5c84d3c4fd9b1e2852bc4813c5", "translation": "お見通しだな。"}
+{"id": "sharedassets0.assets:1411:dialogueText", "source_sha256": "7d34d0ee5258f4c0d05291252dfbce58b0a391e2e3347178937fbe52a28cfd12", "translation": "実は、もう一回<i>「マッサージ」</i>してほしいんだ。"}
+{"id": "sharedassets0.assets:992:dialogueText", "source_sha256": "40947df3e62157fa201252af4a64b12d063344215f47674222d32a01e9c68886", "translation": "おお、ちっちゃいの、火遊びする気だね。<page>\nそういうの、大好き。<page>\n行こう。"}
+{"id": "sharedassets0.assets:8876:dialogueText", "source_sha256": "b4527413ea9f5e01b41526a6ae205c6a19783eef36f32847ffe0d51adaede078", "translation": "行こうか、<i>「おっきい」</i>の。"}
+{"id": "sharedassets0.assets:9137:dialogueText", "source_sha256": "a3d3aa6a084cdd26e1645ae7789c3657caec99cb868088dd61f80daef2dd3a41", "translation": "あは、我慢できないんだね？<page>\nじゃ、サウナに行く？"}
+{"id": "sharedassets0.assets:3062:dialogueText", "source_sha256": "bf923cf836b368f5326bac3fe99aaca201d673b1826edbac3ac9e8d663ca7ed8", "translation": "ほら、君に渡したいものがあるんだ。"}
+{"id": "sharedassets0.assets:10812:dialogueText", "source_sha256": "456638cde365c13aa084ced127d367ea0283206b0d384f03030e58e87c67d8ef", "translation": "えっ？　あたしに？"}
+{"id": "sharedassets0.assets:9738:dialogueText", "source_sha256": "a5ef5f1acd11ec3b2c4c061cef6c0e20f87a916811088931dc247ada68dc01b3", "translation": "花束を取り出し、彼女に差し出す。"}
+{"id": "sharedassets0.assets:8942:dialogueText", "source_sha256": "cb35afb6b3d8b4c6d5b0ced6ec949b6042cef778e370f9710a1badcfda4371d1", "translation": "おっ、いいね！"}
+{"id": "sharedassets0.assets:3913:dialogueText", "source_sha256": "68421d0b1cabb870ce85aafeda014733e9afadcb481cbc02e4ca8093a3798b9d", "translation": "彼女はさっと受け取って軽く香りを嗅ぐと、受付カウンターの花瓶まで行き、そこにある花と一緒にざくっと挿す。<page>\nそれから弾む足取りで戻ってくる。"}
+{"id": "sharedassets0.assets:9879:dialogueText", "source_sha256": "d83be9a0873e66fef494edd0fa8177d90d30b67bea3800e7256ba215cb24b015", "translation": "あ、ええと……どういたしまして。"}
+{"id": "sharedassets0.assets:2347:dialogueText", "source_sha256": "1aa7b1c1d5fb1fd6d299eae251a665c7898baeb43d48fb6b8a5b76da6c6ef739", "translation": "ありがと！"}
+{"id": "sharedassets0.assets:5346:dialogueText", "source_sha256": "d0a649206c48b2c1c8fc2e3fde77182da56befa92ef96be56ae510fb3c6a20b8", "translation": "じゃ、あたしはトレーニングに戻るよ。<page>\n汗を流したくなったら、声かけてよ！"}
+{"id": "sharedassets0.assets:2628:dialogueText", "source_sha256": "8173530be1fe3cd88771d1d819873ab88af72d2bb9a77d72f21618fba0c9a3c0", "translation": "あ……うん！"}

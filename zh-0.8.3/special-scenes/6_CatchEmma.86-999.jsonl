@@ -1,0 +1,17 @@
+{"id":"sharedassets0.assets:2667:dialogueText","source_sha256":"5a1116ac508152b586a34bceffda3f250e53430eb392f20ef64e3a137fee35b0","translation":"<show=mel><show=sammy><show=bridgette>来到大厅，你看见梅尔和萨米在低声说话，布里奇特也刚从办公室出来。"}
+{"id":"sharedassets0.assets:6818:dialogueText","source_sha256":"e8e8c1d7fb3eb4a845a9a5f7fd8d845214c8313b00b8b0bff230b33dbc182324","translation":"打、打扰一下，警官。请问这究竟是怎么回事？"}
+{"id":"sharedassets0.assets:999:dialogueText","source_sha256":"4de5a306999dbfde4153ce23355038815714029c1ac4756f8d2938d436d30f88","translation":"没事，布里奇特，这……这只是个误会。<page>\n对吧，奥吉？"}
+{"id":"sharedassets0.assets:8702:dialogueText","source_sha256":"cf10b94f33b25d2121b39a0f353e8dc1db5081aba370925fe02cdca0f09101c7","translation":"<hide=bridgette><hide=sammy><hide=mel>你被带出大楼，押上了一辆警车的后座。"}
+{"id":"sharedassets0.assets:2539:dialogueText","source_sha256":"4fb22d217bcc091b76b5e988c24f84c4c2874e8b6446404b71640696ee6f28fb","translation":"对、对……就是有几件事要弄清楚，女士。"}
+{"id":"sharedassets0.assets:7107:dialogueText","source_sha256":"a4f6b171876aa80c1435017cc0844b5e228b9dc58d2cbf4712685b0674834d77","translation":"<music=none><settime=9>你被带到市中心的警局，办完手续，关进了拘留室。"}
+{"id":"sharedassets0.assets:2893:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"要"}
+{"id":"sharedassets0.assets:2893:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"不要"}
+{"id":"sharedassets0.assets:2893:choices[2].choiceText","source_sha256":"babe0265496b6e6cd62912fb31dc8b71e676a9f1e52e23422bb4df4b7322454a","translation":"要个屁"}
+{"id":"sharedassets0.assets:2893:dialogueText","source_sha256":"d5deb08689efdb98996847078edefc3479366b1d6a83c46b0cc0c92841889a10","translation":"<show=august>想吃点自动售货机里的东西吗，哥们儿？<page>\n按理我不能拿给你，不过你也知道，这事办得够荒唐的。我看他们也不会计较。"}
+{"id":"sharedassets0.assets:9350:dialogueText","source_sha256":"c263a78a2bfce0f920c347a2199972ea41bb7e39fc96a4c7636b612500f8ae30","translation":"啊……好吧，那就拿点。"}
+{"id":"sharedassets0.assets:1119:dialogueText","source_sha256":"a282b8abfeb17946c02a506b09cf969d21a5b01947bffbe4e5180a37e4e1c090","translation":"好嘞。行，兄弟，你等等。"}
+{"id":"sharedassets0.assets:1300:dialogueText","source_sha256":"cd602d35d6b3e4ced54f15c69f29670e379f1b24f84c21454142fbd7c1dc45d3","translation":"行吧，哥们儿。有什么新情况，我再过来。"}
+{"id":"sharedassets0.assets:10157:dialogueText","source_sha256":"11ed8c6eb742a29c780605ac0f6f1e16670095eb429f98c98d0f16b31dba97d5","translation":"真冲……不过也能理解。<page>\n尽量放松点，哥们儿。我看不会有事的。"}
+{"id":"sharedassets0.assets:5006:dialogueText","source_sha256":"3e7bb1bc714f519f1f2b22367e52082bfb91fa40c97b2bbc9abd4c9b349c5030","translation":"你看我像他妈想吃零食的样子？"}
+{"id":"sharedassets0.assets:8158:dialogueText","source_sha256":"751372e2c79b62f07b79c71743fe4b1595543695e5491b541676f9a640030314","translation":"<hide=august>奥吉走了，一路吹着口哨穿过走廊。"}
+{"id":"sharedassets0.assets:3577:dialogueText","source_sha256":"f5da0b15a202239ca4daf8476cd78a9356569cb866f69265ee8ca55b3a2423f6","translation":"好吧，我也只能等了……"}

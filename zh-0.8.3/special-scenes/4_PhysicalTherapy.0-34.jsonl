@@ -1,0 +1,43 @@
+{"id":"sharedassets0.assets:6561:choices[0].choiceText","source_sha256":"62de695c93b80996d0d5c8053c51e6220b60f5d48a35253212240dea5b77040d","translation":"谢丽尔"}
+{"id":"sharedassets0.assets:6561:choices[1].choiceText","source_sha256":"fa3923098217521c3a20d59347f67e818b0051cde13b371c478cd5744aaef218","translation":"卡茜"}
+{"id":"sharedassets0.assets:6561:choices[2].choiceText","source_sha256":"ad8d83ffd82b5a8ed429e8592b5cb3e6e83a033770868a1a00c6fd1e7fae242c","translation":"卡拉"}
+{"id":"sharedassets0.assets:6561:dialogueText","source_sha256":"cb69c442a342512d046a8c50d96d53c5b71379988031fcd45e4ef7e7a8eb1ce3","translation":"<show=carla>……她叫什么来着？"}
+{"id":"sharedassets0.assets:3972:dialogueText","source_sha256":"94700d62249687781e1aa65736853045e380f6d934ed775ad12e38aef81f14a8","translation":"嘿，你好。你是卡拉，对吧？"}
+{"id":"sharedassets0.assets:7737:dialogueText","source_sha256":"3a1c5c193fcc38024295800a159de37d8dfebe865701d25b3c5360f836ee8358","translation":"嘿，你好。你是卡茜，对吧？"}
+{"id":"sharedassets0.assets:9863:dialogueText","source_sha256":"3f9aefbd66e663f5adffde1d11fb44b4bf00ab76681eddb1b02187231931bad9","translation":"嘿，你好。你是谢丽尔，对吧？"}
+{"id":"sharedassets0.assets:5060:dialogueText","source_sha256":"8880014948441b6a1b254fb8381aaa5b5526f5e6f797114324c8e857839a7d3b","translation":"卡拉。"}
+{"id":"sharedassets0.assets:4534:dialogueText","source_sha256":"61360b0276e4ffc9563abee4786a0b5274c30c1f59fa0ddc97ae7bfd4fd7dcc5","translation":"哦……抱歉。"}
+{"id":"sharedassets0.assets:10821:dialogueText","source_sha256":"fb224d370b6f365ff4105d3af246d053bab453b835c69616060ee83ab1b0edc5","translation":"没关系，上次见面都过去好久了。"}
+{"id":"sharedassets0.assets:9052:dialogueText","source_sha256":"989cfb351bdb4945beed81e6de9c369406bb251c2831ba2a330752472f544a53","translation":"……(you)，对吧？ "}
+{"id":"sharedassets0.assets:9363:dialogueText","source_sha256":"74b779a59b7506d0774f9c8e180491a25c89cc0e65b22bb9b0e51c8c00c834ce","translation":"就是我！"}
+{"id":"sharedassets0.assets:5490:dialogueText","source_sha256":"9a061af6acb9fede879d552d2bd607728ff09bb9f0f12d0e9ddce3abca9357f9","translation":"这段时间你去哪儿了？ <page>\n这几个星期我还盼着能再跟你聊聊天，提提神呢。"}
+{"id":"sharedassets0.assets:9459:choices[0].choiceText","source_sha256":"cfb7a588a50b54ae4e2ce921a732b774ff6f093a4b67f4d821e4f5c26525e55d","translation":"全告诉她"}
+{"id":"sharedassets0.assets:9459:choices[1].choiceText","source_sha256":"b522f2d1ca8ce24a2493262f9982222f869a1275bb8a243aab018abfc204ffb9","translation":"挑几件说"}
+{"id":"sharedassets0.assets:9459:choices[2].choiceText","source_sha256":"2aa9228f63b385c44b17d026de165afb60b3c9688934f99f88044362aa5b6090","translation":"什么都不说"}
+{"id":"sharedassets0.assets:9459:dialogueText","source_sha256":"aedb1c0810e45f57ed452943566d1361b8062c1b02bfb82a8661ab7fa54d8f24","translation":"啊，这个嘛……是这样的…… "}
+{"id":"sharedassets0.assets:3786:dialogueText","source_sha256":"aa0747338c768e6327a8816ee02fa310b9c2bc463f3f5b8702f6739c52603aaf","translation":"你把整件事都讲了。上班、午饭、实验室、中枪，还有梅塞德斯、达娜、奥吉，一件没漏。"}
+{"id":"sharedassets0.assets:9399:dialogueText","source_sha256":"f87f96c3f29709a32dba37d9ee32a605cead2545656c79420ffb5f4864979531","translation":"呃……我不太想聊这事。"}
+{"id":"sharedassets0.assets:9415:dialogueText","source_sha256":"ae4861b9eb922506cdc84779a66cf32fd792e0292fc06d3c51f5fcaf91e99426","translation":"你大致讲了讲第一天上班、实验室里挨枪子，还有现在总算回来了。<page>\n你没提血清，因为也拿不准这种事能不能随便往外说。"}
+{"id":"sharedassets0.assets:6605:dialogueText","source_sha256":"5db1eb8fc3f685324ced7d745278715b2c4b058befa46d70e4b35559d647c6bf","translation":"那可真没意思。"}
+{"id":"sharedassets0.assets:6434:dialogueText","source_sha256":"bb5321aa345eeb3ef2cae47ffc968596c29b71c4f550c2d16dc863e6ed999426","translation":"哇，出了这么多事。你没事就好。所以你得彻底康复了才能回去上班？"}
+{"id":"sharedassets0.assets:6801:choices[0].choiceText","source_sha256":"5b0a92c78b4bb5833ed9916efd030907ad8235665620516765be4a48353fcfc0","translation":"我没骗你"}
+{"id":"sharedassets0.assets:6801:choices[1].choiceText","source_sha256":"afa497455f37b1c5502215a120fb275f10a6029b528bbab73a2e12f81bc53a1b","translation":"我逗你呢"}
+{"id":"sharedassets0.assets:6801:dialogueText","source_sha256":"17aedfa523930f61017df9aa4d324316e4049dc803928953f4c74a7f139c09ad","translation":"哇……这也……哇。<page>\n蒙面特工、基因改造，几乎一直有人监视你……而且说不定还有人想杀你？<page>\n……<page>\n你在逗我吧。"}
+{"id":"sharedassets0.assets:5580:dialogueText","source_sha256":"d0bd956e2055531d4a3d15cc0aa30331b130a6854ee6349693b9c45f42855b70","translation":"哦，没有，我还是能上班的。就是得做康复训练，不然跑个十来米就喘不过气了。"}
+{"id":"sharedassets0.assets:4510:dialogueText","source_sha256":"bddb6a459b620c4dad33d50614e2482e5e7578b31b4e35cbb713b3ee365f0347","translation":"是真的。我也希望是编的，可惜不是。"}
+{"id":"sharedassets0.assets:6556:dialogueText","source_sha256":"ca15a8a3b896c35b8fdf77169ead0bf3375b395d8b158528b51e5bae1ce5cf1e","translation":"……好吧，我逗你的。不过康复训练是真的，我正要去健身馆。 "}
+{"id":"sharedassets0.assets:3564:dialogueText","source_sha256":"becd9161d0c8e7bb3bbbbd8a4a7272189523ba5f0f94151b6371be0bde2ca4b1","translation":"也许装作是随口编的，就能让她别卷进来了。"}
+{"id":"sharedassets0.assets:5616:dialogueText","source_sha256":"330ec87f31e897f886c9c9866d4a60f4a61bc03a314b16297cc658622cea1993","translation":"哈！我就知道！好吧，至少故事还挺好听的！"}
+{"id":"sharedassets0.assets:9902:dialogueText","source_sha256":"ceade43b9c2d439f081d2e994083a4f2e0337a26ca67b14d116d7e9e9c99ef7d","translation":"哇……你的日子过得比我想象中精彩多了。"}
+{"id":"sharedassets0.assets:7714:dialogueText","source_sha256":"74068a943e85fe3dcd2661ac503d6d21e0cc3ef3c68da7785c65733f7976d6d7","translation":"太离谱了。希望你早点康复。<page>\n……也希望你以后早上接着来给我讲点有意思的新鲜事。"}
+{"id":"sharedassets0.assets:10596:dialogueText","source_sha256":"6d7a40a546ae6bc8616658497e1ab536319d2a5ecc2f353b57dd6950329f5c18","translation":"哦，我的车来了。<page>\n回头见，谢谢你陪我聊天！"}
+{"id":"sharedassets0.assets:1956:dialogueText","source_sha256":"ec747ea7bcb33ce883b1137218fd40d820f3489cc08e9dd5056b94089146b0c4","translation":"<hide=carla>她上了车，车子开走时，她还回头朝你这边看，脸上带着一点笑意。"}
+{"id":"sharedassets0.assets:8163:dialogueText","source_sha256":"2fac465fb73918a953e5754359eeb6f9d9325248b78dd206b69d6c4f684cda57","translation":"好了，我的车来了……那就回头见吧。"}
+{"id":"sharedassets0.assets:3565:dialogueText","source_sha256":"89bec31353c7df596c45c8ed05d5b16391e7678d753ec8c2826bdd8547736ef4","translation":"<hide=carla>她上了车，车子开走时，她还回头朝你这边看，一脸失望。"}
+{"id":"sharedassets0.assets:5685:dialogueText","source_sha256":"5539a1e5772edaf44abdfcd4f72dfd93e70133d28f2178598686e0eec0622d4b","translation":"<music=none>几分钟后，你等的车也到了，你坐上车去了健身馆。"}
+{"id":"sharedassets0.assets:1395:dialogueText","source_sha256":"7550b6d229cfa910702a9820ca610e88053d95a19f7c31d4c32542056cd368bf","translation":"<advancetime>你到了健身馆，环顾四周，里面没几个人。<page>\n大概镇上多数人都没这么早来。"}
+{"id":"sharedassets0.assets:9175:dialogueText","source_sha256":"0061c1d74c544290b69ead457f5e746d61a967dcbf89ff06370202340190fadc","translation":"<show=nerina><music=miamiviceroy>你看见一名块头惊人的鲨族女子在锻炼。她估计得有两米高，举铁举得毫不费力。<page>那一身肌肉已经够大了，她胸前的规模还要惊人。老天。<page>\n她察觉到你的目光，你不由得移开视线。<page>\n她把杠铃放回架上，朝你走来。"}
+{"id":"sharedassets0.assets:8082:dialogueText","source_sha256":"86c98a8beecdd46d395c402a7b42ff0529a72a47a427d7bf0aa9eb366704791e","translation":"嘿，你就是我新来的学员？"}
+{"id":"sharedassets0.assets:11002:dialogueText","source_sha256":"155defead219d04045496971f6423de833b1713f1ec9775ecc7085801587fea7","translation":"她嗓音低沉撩人，凑得也颇近，你都能感觉到她刚练完吐出的热气。"}
+{"id":"sharedassets0.assets:7852:dialogueText","source_sha256":"a245c0f2432c2738daabd1f740a44d07a73bfda5ed2ae24626db592fb430308f","translation":"我，呃……我找内丽娜？来做康复训练的。"}
+{"id":"sharedassets0.assets:9341:dialogueText","source_sha256":"a5078d57cb1a2cbb3b5eef1b8192dd2adbb1e919a5582054eddc92d29aebe75b","translation":"那你找对人了。说吧，小虾米，你什么情况？ "}

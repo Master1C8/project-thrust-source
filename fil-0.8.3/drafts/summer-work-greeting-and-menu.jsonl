@@ -1,0 +1,21 @@
+{"id":"sharedassets0.assets:6963:dialogueText","source_sha256":"b985b89b74cd4d0122a3793245915d63117630917721f559402274e3927ecb8c","translation":"<show=summer>Uy, Summe- <i>grabe</i>."}
+{"id":"sharedassets0.assets:5153:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>Uy, (you). <page>\nAnong balita?"}
+{"id":"sharedassets0.assets:2721:dialogueText","source_sha256":"84d3e709c05d2be265003f88d275dd7f66a50d6895266c11235c80232c089274","translation":"Ay, uy... Summer, ’di ba?<page>\nAnong ginagawa mo rito sa labas?"}
+{"id":"sharedassets0.assets:4650:dialogueText","source_sha256":"ea0069cfb45efa290f29f41124f7df7784355d037fda99e75d1054e82f3f32bc","translation":"Sinusulit ko ’yung break ko habang puwede pa.<page>\nGusto mong tumambay?"}
+{"id":"sharedassets0.assets:4650:choices[0].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Umalis"}
+{"id":"sharedassets0.assets:4650:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"Makipagkuwentuhan"}
+{"id":"sharedassets0.assets:4718:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>Uy, (you). <page>\nAnong balita?"}
+{"id":"sharedassets0.assets:4718:choices[0].choiceText","source_sha256":"bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42","translation":"Mangumusta Lang"}
+{"id":"sharedassets0.assets:4718:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"Makipagkuwentuhan"}
+{"id":"sharedassets0.assets:4718:choices[2].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Magbigay ng mga Bulaklak"}
+{"id":"sharedassets0.assets:4718:choices[3].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Magbigay ng mga Cookie"}
+{"id":"sharedassets0.assets:4718:choices[4].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Magbigay ng mga Kandila"}
+{"id":"sharedassets0.assets:4718:choices[5].choiceText","source_sha256":"49002043d291182536e9a1ad0f78fb129af140c5f6c13b7ae2f9f0d14effb473","translation":"Ibigay ang Sipit sa Buhok"}
+{"id":"sharedassets0.assets:4718:choices[6].choiceText","source_sha256":"ee2e561111b39268d824b6d3bc76623a80ab700915aef91562d120ad14052c0f","translation":"Ang mga Mata Niya"}
+{"id":"sharedassets0.assets:4718:choices[7].choiceText","source_sha256":"ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de","translation":"Sipit sa Buhok"}
+{"id":"sharedassets0.assets:7877:dialogueText","source_sha256":"ba691d089fbfd38f85c67c5067e3db0828c9a8fbed372bd19c7c915c38ae0ac3","translation":"Napadaan lang ako. Naisip kong mag-\"hi\"."}
+{"id":"sharedassets0.assets:5665:dialogueText","source_sha256":"66ff6b1f8855491ca26d23bf7a2c33b1a7eaf5a01467213e0f5f60d9df025f80","translation":"Ah, ayos lang, pare.<page>\nSalamat sa pagdaan."}
+{"id":"sharedassets0.assets:2589:dialogueText","source_sha256":"65212c1e6eb1319b403df73e60fcae95e32ae5c57523293b9cbc310a9268baeb","translation":"May oras pa ako. Kuwentuhan tayo."}
+{"id":"sharedassets0.assets:10023:dialogueText","source_sha256":"5815df61eabe46f3f510ba5b1512cf3a30d387a5bce39749356488af24dab247","translation":"Ah, ito."}
+{"id":"sharedassets0.assets:2029:dialogueText","source_sha256":"836f3a280f78c6e11da9f0f56320ec5b3a7503c30dec2928df2e52c7dbfa7d6c","translation":"Uy, may espesyal akong regalo para sa ’yo!"}
+{"id":"sharedassets0.assets:8824:dialogueText","source_sha256":"dc71be28d7823d23b30f60f1607404031d25deb1417fe9448031be9978926b13","translation":"Uy, ano kasi...<page>\nParang alam ko na kung bakit gano’n ang naging reaksiyon mo sa sipit."}

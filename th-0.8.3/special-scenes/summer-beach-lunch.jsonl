@@ -1,0 +1,58 @@
+{"id":"sharedassets0.assets:970:dialogueText","source_sha256":"2a886f341a1b8624ab2bae4bc28572e84742d94ce3ff3f2bbd52b58c360eff53","translation":"<emotion=talking>ไง (you)"}
+{"id":"sharedassets0.assets:1382:choices[0].choiceText","source_sha256":"7b999e621945fe90362830e034ba335b52e762fe6c7f11c47eea545c9213c3e4","translation":"พร้อม!"}
+{"id":"sharedassets0.assets:1382:choices[1].choiceText","source_sha256":"60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061","translation":"คิดอีกที..."}
+{"id":"sharedassets0.assets:1382:dialogueText","source_sha256":"3e5d278e6abb6a4aabac9f40e4d66aab7a88df7759452dbc5dd4f93d6d3bec04","translation":"พร้อมจัดมื้อใหญ่หรือยัง?"}
+{"id":"sharedassets0.assets:6285:dialogueText","source_sha256":"e1bf55b19d116cdf45d6bfdf6863940d03d32be86ea405fbc5b4fb096175e3a1","translation":"พร้อมอยู่แล้ว!<page>\nแต่ผมไม่ค่อยรู้จักร้านนี้ มีเบอร์เกอร์อะไรแนะนำไหม?"}
+{"id":"sharedassets0.assets:6686:choices[0].choiceText","source_sha256":"6484efbaed2115efe5bdab6bbb55bec9ff7a9f624e1362f1289f5f759a94ca39","translation":"ฟังดูน่าอร่อย"}
+{"id":"sharedassets0.assets:6686:choices[1].choiceText","source_sha256":"580f4474021dc417f0c168f347d95acb1534002adf3fce59c5d735bfdba6b327","translation":"ฟังดูแหวะ"}
+{"id":"sharedassets0.assets:6686:dialogueText","source_sha256":"51c5b16a6ce64ab64014febb79a9bdae42df7bb15108b6ac5fe5220ef26e2a33","translation":"อืม ฉันว่านายน่าจะชอบฮิกคอรีเบอร์เบินบลาสเตอร์<page>\n\"ระเบิดความอร่อยเต็มปาก!\" ฮ่า!"}
+{"id":"sharedassets0.assets:6976:dialogueText","source_sha256":"1e7125d3a53ed0070547b755a6bdbb4f84731bda1047d5ff83e887c4218ef367","translation":"เลือกได้ดีทีเดียว"}
+{"id":"sharedassets0.assets:5254:dialogueText","source_sha256":"c1297461f90e1192acee5c4cc0d0c3fb24275d425f29ff0af185152cd66ee522","translation":"<i>แหวะ...</i>"}
+{"id":"sharedassets0.assets:7207:dialogueText","source_sha256":"72d50ab80ef2de569d281d8838a6f21418f2509752c0b3476d14822e1a6bd41e","translation":"เอ่อ... ตามใจ อยากกินอะไรก็สั่งเหอะ<page>\nฉันไป... หาโต๊ะนั่งก่อนละกัน โอเคนะ?<page>\nแต่สั่งอันนั้นให้ฉันด้วยนะ รสนิยมนายอาจจะแย่ แต่ของฉันไม่แย่แน่ ๆ"}
+{"id":"sharedassets0.assets:3115:dialogueText","source_sha256":"75def92c1b9d0d8741ca35ea52c904daddb87380a40e0e42796d933387cf9de3","translation":"ได้ เดี๋ยวผมสั่งเสร็จแล้วตามไป"}
+{"id":"sharedassets0.assets:7146:dialogueText","source_sha256":"bf997de3b44a856277569d6ce3ffbc91ddb163985cf0dfc81ef06ba1ddd27bba","translation":"<i>แจ่มเลย!</i><page>\nสั่งให้ฉันด้วยนะ!<page>\nฉันไปหาโต๊ะก่อน สั่งแล้วตามมาเลย"}
+{"id":"sharedassets0.assets:2612:dialogueText","source_sha256":"175cf4027092ecffdc17e9ee408b39d1ae505a8965105dd908107c94960a3c66","translation":"จัดให้ แป๊บเดียวเดี๋ยวมา"}
+{"id":"sharedassets0.assets:3347:choices[0].choiceText","source_sha256":"93721e0afac69150c08a615dedbf7e81c2c8690d7409df0c46a51ba170a69792","translation":"ไปนั่งกับซัมเมอร์"}
+{"id":"sharedassets0.assets:3347:choices[1].choiceText","source_sha256":"6d17daa914b37b293eb9462580d21714b989e7546fb7414c4a6e5fae2c2ab275","translation":"รอตรงนี้"}
+{"id":"sharedassets0.assets:3347:dialogueText","source_sha256":"6815d9888c81a47e7f44978bf9e659bca8fffdbf533e797d52f61f8215d8d7fd","translation":"<hide=summer>คุณเดินไปที่ร้านและสั่งอาหาร <page>\nสักพักพนักงานก็ยื่นเครื่องเรียกเล็ก ๆ ให้เอาไปที่โต๊ะ มันจะส่งเสียงเตือนเมื่ออาหารพร้อม"}
+{"id":"sharedassets0.assets:1190:dialogueText","source_sha256":"e39c7bead4c900a6c3c8addecd4f159a2739ec6e5ec6e269bad0f84868b96235","translation":"คุณเดินไปที่โต๊ะของซัมเมอร์แล้วนั่งลงตรงข้ามเธอ"}
+{"id":"sharedassets0.assets:1959:dialogueText","source_sha256":"538a781834188ffeac284d666e99e17033abd84b2cdc150c5e1d7c961eab0c07","translation":"คุณยืนรออยู่พักหนึ่งจนอาหารเสร็จ แล้วพนักงานก็ยื่นอาหารทั้งสองชุดให้"}
+{"id":"sharedassets0.assets:6427:dialogueText","source_sha256":"f3502a28e19315090730eac36d1b1838a1db7fcdfb3d6755bce0212535be8f1d","translation":"คุณถืออาหารกลับมาที่โต๊ะ ซัมเมอร์มองอาหารของเธออย่างตื่นเต้น"}
+{"id":"sharedassets0.assets:2610:dialogueText","source_sha256":"316a83b2fc252953641daf71b6ce03b26a1e7889b3365d63f39ade96e5ee93d8","translation":"ดีจังที่เห็นนายมาอาบแดดอีก มีอะไรเหรอ?"}
+{"id":"sharedassets0.assets:3705:dialogueText","source_sha256":"93248addbd691df11b8db00d76e684afde376dc0a18666bfc953f372470e7e9d","translation":"หาอะไรกินกันไหม?"}
+{"id":"sharedassets0.assets:5738:dialogueText","source_sha256":"2c62e52b597715578cb5f6ae4a6c761c40b848d47087f45f4790d1bdd048f3ef","translation":"อากาศดีนะ ไปโต้คลื่นกันไหม?"}
+{"id":"sharedassets0.assets:6715:dialogueText","source_sha256":"72c0e0e13e4a1585fbde130e03a37fef513857dc5d3f67cb39306125faa5b029","translation":"เอาสิ เพื่อน<page>\nฉันเอาเหมือนคราวที่แล้วนะ ไปสั่งได้เลย เดี๋ยวฉันหาโต๊ะให้"}
+{"id":"sharedassets0.assets:5371:dialogueText","source_sha256":"53663c903c411f1a642f5a631f240d417eb6fa294549a300ec43278034980df6","translation":"อยากโคตร ๆ เลยเพื่อน<page>\nหยิบบอร์ดจากชั้นแล้วไปเจอฉันที่ริมหาด"}
+{"id":"sharedassets0.assets:3350:dialogueText","source_sha256":"744906aa127019cf498a70c3ca402bc836926904b628b9ae90e1fc07f76ad643","translation":"เอาสิ แต่เอ่อ...<page>\nแน่ใจนะว่าไหว?<page>\nจำได้ว่านายเคยบอกว่าโดนยิง... อะไรทำนองนั้น<page>\nคิดว่าจะรับมือกับคลื่นไหวเหรอ?"}
+{"id":"sharedassets0.assets:2935:dialogueText","source_sha256":"f36edf95371e94cadc099d2678d4426884332ccb6f6b49b3fbe54b28e7542fcc","translation":"อืม จริงด้วย<page>\nผมคงต้องฝึกกับเทรนเนอร์ส่วนตัวอีกหน่อยก่อนลงบอร์ด<page>\nไว้คราวหน้าไหม?"}
+{"id":"sharedassets0.assets:4407:dialogueText","source_sha256":"a5a81a432309d884b72d15c3ba79467214a7280a41c53aed4b42b2cd0c0532a0","translation":"ได้เลยเพื่อน ฉันอยู่แถวนี้แหละ"}
+{"id":"sharedassets0.assets:9660:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"ชอบ"}
+{"id":"sharedassets0.assets:9660:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"ไม่ชอบ"}
+{"id":"sharedassets0.assets:9660:dialogueText","source_sha256":"ecb78959f333c0336b309db551830a33306b5bea12a6b3e97638ea500a6ed7f5","translation":"กลับมาแล้วเหรอเพื่อน ชอบบรรยากาศไหม?"}
+{"id":"sharedassets0.assets:8515:dialogueText","source_sha256":"e0124b3a8da656a358d9bcc9ea98a05ee3201f9ab753e14b34f0d803857bd053","translation":"ชอบสิ ดีจะตาย ก็แบบว่า...<page>\nใครบ้างไม่ชอบทะเล?"}
+{"id":"sharedassets0.assets:3403:dialogueText","source_sha256":"5375973761ed2ee57cc7cade3f6b5fcd31b2cd184b4b36dfe0d46e416efadf9a","translation":"เอ่อ ไม่รู้สิ<page>\nทรายเยอะไปหมดเลย<page>\nทั้งหยาบ ทั้งสาก... แถมเข้าไปทุกซอกทุกมุม"}
+{"id":"sharedassets0.assets:1010:dialogueText","source_sha256":"fe36d174bee8b2e2cba6c895b3cf05d24a279a0f668f4373b9d755268cbbb0d6","translation":"ใช่ไหมล่ะ? แต่ก็ไม่แน่ บางคนเรื่องมากจะตาย<page>\nคนไม่อินกับทะเล ฉันก็ไม่อินด้วยหรอก"}
+{"id":"sharedassets0.assets:10962:dialogueText","source_sha256":"5e7c3319bec6eff688302af33d8d84f9881666277e0e88fb93ab6c18418ef605","translation":"เอาจริงดิ? มันไม่ได้แย่<i>ขนาดนั้น</i>สักหน่อย<page>\nพูดเหมือนตัวร้ายในหนังเลยแฮะ "}
+{"id":"sharedassets0.assets:5882:dialogueText","source_sha256":"50550e7f2fb5c072b0b6b3f837570c1d0a99a82834bf2e401fd0783f7fbf2384","translation":"อ่า ก็เอ่อ..."}
+{"id":"sharedassets0.assets:10696:dialogueText","source_sha256":"e2b57db8e27297ce560f525aff93f18f9bd8ab52915a71f019a6916652fb571a","translation":"คุณมาที่นี่บ่อยแค่ไหนเหรอ?"}
+{"id":"sharedassets0.assets:1940:dialogueText","source_sha256":"3005ff140806468d1e696485f4b798e5f9c18833928e7b646831a36034022d91","translation":"โอ๊ย ตลอดแหละ<page>\nเรียกว่าฉันอยู่ที่นี่เลยก็ได้<page>\nถ้าไม่ได้ทำงานหรือนอน ฉันก็มาอยู่ชิล ๆ ที่หาด<page>\nอากาศต้องแย่สุด ๆ นั่นแหละถึงจะไม่มา"}
+{"id":"sharedassets0.assets:5089:dialogueText","source_sha256":"b75ea38c3decf025fbe0ddfb2a54c6152b8f94bb069573f51299c29b6a6fa945","translation":"เครื่องเรียกดังขึ้นเป็นสัญญาณว่าอาหารพร้อม คุณรีบลุกไปรับทันที"}
+{"id":"sharedassets0.assets:4475:dialogueText","source_sha256":"2aa5d3629f1e0f686b81b48df5793284d2aa4841cf721e02809186477a5e739f","translation":"โห นายคงหิวจัดเลยสิ!"}
+{"id":"sharedassets0.assets:6261:dialogueText","source_sha256":"edd32f2778a42506350e7657885d1f4765dfbd7bfaec6cffc7ae1f3da8bbb819","translation":"หึ ผมแค่ไม่อยากให้คุณรอนาน"}
+{"id":"sharedassets0.assets:8122:dialogueText","source_sha256":"44dae253fba6ce55b5b5a6c469d02873a0589b9cb854d830c705be9ec0bef85c","translation":"ฮ่า ๆ โอเค แต่อย่าพรวดพราดจนเจ็บตัวล่ะ "}
+{"id":"sharedassets0.assets:8222:dialogueText","source_sha256":"04503a3aceafba9ab1263574d6ac55f4c7e817ab52ae96aa066f4ff12fe3cf3d","translation":"โอ้โห! น่ากินมากเลยเพื่อน!<page>\nขอบใจ!"}
+{"id":"sharedassets0.assets:6599:dialogueText","source_sha256":"f23a2eddd728a5796f21dac6c8b6b3feaf46b732cfc993336240a29380b0e5e2","translation":"หึ เรื่องเล็กน่า ผมไม่ได้ทำเองสักหน่อย"}
+{"id":"sharedassets0.assets:9368:dialogueText","source_sha256":"2890a9869a48c60a1ebc0059710dbb9eaf533145ea5558876d16947d1e492007","translation":"ไม่หรอก เอาของกินมาให้ฉันก็ได้คะแนนเต็มไปเลย "}
+{"id":"sharedassets0.assets:6281:choices[0].choiceText","source_sha256":"0e8b360b5ab7857494dc9b3c17c75c1af02aa94501954ddaba1c1012d315a018","translation":"ชมดวงตาของเธอ"}
+{"id":"sharedassets0.assets:6281:choices[1].choiceText","source_sha256":"86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b","translation":"ไม่พูดถึง"}
+{"id":"sharedassets0.assets:6281:dialogueText","source_sha256":"f9cf1ff20fad720e7821d962a25d4ef79b2eeec067d5b0224331ede84038eb80","translation":"เธอลงมือกินเบอร์เกอร์ พอกัดไปไม่กี่คำ คุณก็สังเกตเห็นสิ่งที่ไม่เคยเห็นชัดมาก่อน<page>\nผมของเธอเลื่อนพ้นใบหน้า คุณจึงได้เห็นแวบหนึ่งว่าดวงตาเธอเหมือนผลึกสีม่วงชวนให้มอง เธอกำลังจ้องอาหารน่ากินตรงหน้าอยู่<page>\nคุณคาดไว้คนละอย่างเลย พอเห็นสีสดขนาดนี้ก็ถึงกับตั้งตัวไม่ทัน"}
+{"id":"sharedassets0.assets:3660:dialogueText","source_sha256":"8336d823023fb7241146624a8adc96457bc51e607c61f83658e6319f5fcfad19","translation":"โห... ซัมเมอร์ ตาคุณสวยมากเลย ผมไม่เคยเห็นชัด ๆ มาก่อน แต่... <i>ว้าว!</i>"}
+{"id":"sharedassets0.assets:8407:dialogueText","source_sha256":"47f6eab91bf918f01c183221d6c37d8d5bed8e659c7f95cdb0cb0ea2de1d72cb","translation":"คุณตัดสินใจไม่ทักเรื่องนั้น"}
+{"id":"sharedassets0.assets:2959:dialogueText","source_sha256":"218d56ade72fac0170afe929f6645f4904bbe8452936f09aea8a352c33c6dae2","translation":"เธอกัดเบอร์เกอร์เต็มแรง น้ำจากเนื้อกับซอสกระเซ็นใส่โต๊ะ แล้วเธอก็จ้องคุณเขม็ง"}
+{"id":"sharedassets0.assets:7717:dialogueText","source_sha256":"a38e4380c7036332f56877b92d93edc3950f5249b50182603e97aa6b0ff44e68","translation":"หืมฟ์?"}
+{"id":"sharedassets0.assets:10946:dialogueText","source_sha256":"fe39b5d599a1392cbe4e79d72d5e80da4c456c7b0574e4a7df15dc4e8c763b93","translation":"เห็นเธอกินเอา ๆ แบบนั้น แถมอาหารก็ยังเต็มปาก คุณเลยไม่แน่ใจว่าที่พูดไปทีแรกเธอได้ยินหรือเปล่า "}
+{"id":"sharedassets0.assets:5022:dialogueText","source_sha256":"ae7faa43b605962b1bad5c80f1ef9911a4e4b8605152cd2b6ea55ab25cf69475","translation":"ในที่สุดผมก็เห็นตาคุณชัด ๆ ชอบสีนี้จัง"}
+{"id":"sharedassets0.assets:4109:dialogueText","source_sha256":"493080395eb7936ff91adf37dc817df228f9ed545977463b7edaa7087065d779","translation":"เธอวางอาหารลงแล้วบังดวงตาไว้อีกครั้งอย่างเขิน ๆ คุณไม่คิดเลยว่าจะเห็นเธอทำท่าแบบนี้"}
+{"id":"sharedassets0.assets:1661:choices[0].choiceText","source_sha256":"30d9f4484072e303f47fa93eccf91757845b608f54c6d063cc4a16a6a6ff98eb","translation":"ถามเธอเรื่องนั้น"}
+{"id":"sharedassets0.assets:1661:choices[1].choiceText","source_sha256":"86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b","translation":"ไม่พูดถึง"}
+{"id":"sharedassets0.assets:1661:dialogueText","source_sha256":"703ccd9c8e02214792e474d51c5ff8776b094b8a261d8118c08f032b693f64f1","translation":"เอ่อ... ขะ-ขอบใจนะ<page>\nฉัน เอ่อ... ฉันไม่ค่อยชอบ..."}

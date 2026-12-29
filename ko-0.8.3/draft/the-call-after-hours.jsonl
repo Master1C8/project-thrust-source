@@ -1,0 +1,34 @@
+{"id":"sharedassets0.assets:5226:dialogueText","source_sha256":"70fedc8cefd7291c554216b600bc55fe12e586106fd4efa635139fd78d29e280","translation":"집에서 시간을 보내다 슬슬 자러 갈까 하는데 전화가 울린다…"}
+{"id":"sharedassets0.assets:8794:dialogueText","source_sha256":"d0db2d58c5b92bcfc900fc310b40f564641417d0472e19b84d3eba6919ee007c","translation":"<settime=22><music=latenightradio>남은 하루는 별일 없이 지루하게 흘러 어느덧 밤이 된다. "}
+{"id":"sharedassets0.assets:4629:dialogueText","source_sha256":"38272e2d68c366ffa8b86f27668a8ee3a4fe9b9c25266b6cec33d0c6ae457f6e","translation":"전화를 받아 보니 뜻밖에도 브리짓이다."}
+{"id":"sharedassets0.assets:3677:dialogueText","source_sha256":"caa00963a9a7077813ea712cee8ee7755edb1ef961eac390f0917d80bfe51467","translation":"여보세요. 늦게 전화해서 미안해요. 퇴근하신 거 아는데, 사무실 근처에 사시잖아요. 중요한 부탁이 있어요."}
+{"id":"sharedassets0.assets:7375:dialogueText","source_sha256":"251c6ae91ea2690b729144910f4b8c4998f55e6cb720166d08d86907288643a7","translation":"어어, 괜찮아요. 무슨 일이에요? "}
+{"id":"sharedassets0.assets:5794:dialogueText","source_sha256":"97b3077cd846ed4dcb04e29861363e871e32447785f75d19bf738755fc1f98ac","translation":"에마가 그만둘까 봐 걱정되세요?"}
+{"id":"sharedassets0.assets:10247:dialogueText","source_sha256":"e7fb64b500fc52013fc7f04be6faa957ca76ae2b358eb47b55c5b1468cee4a4b","translation":"바로 그거예요… 새미는 에마가 곧 제대로 된 혈청을 완성할 거라고 생각하는데, 우리가 흐름을 조금이라도 끊어 버렸다면…<page>\n가장 가까이 계시지 않았다면 부탁하지 않았을 거예요. 저랑 새미는 한 시간씩 걸리는 곳에 있고, 멜은 연락이 안 돼요. 이 일까지 겪고 나서 에마에게 부탁했다가는 그 자리에서 관둘 게 뻔하고요."}
+{"id":"sharedassets0.assets:10247:choices[0].choiceText","source_sha256":"bbaeb84aa553ad62fd930ce924b204cfcb62ca5aee294a2149aa4e16d048031f","translation":"에마에 관해 묻기"}
+{"id":"sharedassets0.assets:10247:choices[1].choiceText","source_sha256":"8e9972b8cc3e05cee83e543d1be30f4e79e69b5e7c667fdb2e96231ed172230c","translation":"조기 퇴근 이유 캐묻기"}
+{"id":"sharedassets0.assets:10247:choices[2].choiceText","source_sha256":"620b4bd03bc327b5fcf907c694c46e2b24aff2c6523cac0aa7b390137f61bb07","translation":"가겠다고 하기"}
+{"id":"sharedassets0.assets:3849:dialogueText","source_sha256":"25f2cf6341a6aa6fad73eebdfafc3683efac5d7079ab5069dbe926fde461c9c5","translation":"에마가 그렇게 걱정돼요? 고집 센 스타처럼 들리는데요.<page>\n에마를 욕하려는 건 아니에요. 어떤 사정인지는 모르지만 여태 제게는 쌀쌀맞고 공격적이었고, 이제는 성미가 급한 나머지 그 자리에서 관둘 수도 있다고요?"}
+{"id":"sharedassets0.assets:1840:dialogueText","source_sha256":"1814635309d32241a34b14c5ee1669ee46217a7bafdde96b3ace07cc0e13aca8","translation":"뒤에서 흉보고 싶진 않지만… 같이 일하기 까다로운 면은 있어요.<page>\n그래도 재능이 아주 뛰어나요. 에마와 새미, 당신 세 분이 같이 일하면 머지않아 혈청을 만들어 낼 거라고 생각해요."}
+{"id":"sharedassets0.assets:10325:dialogueText","source_sha256":"25861b881c6889b305f74b8be5d0a0b84bd56cb72af903cad8c38bab539245bf","translation":"그렇지만 지금 샘플로 이미 해냈을 수도 있다고 하셨죠?"}
+{"id":"sharedassets0.assets:4381:dialogueText","source_sha256":"558c925d1f7b121eaeb455e88b1af7a91bbea790afa29f718dedd5651c33e2f0","translation":"그럴 수도 있죠. 아니라면 에마가 계속 연구할 거예요. 그냥 거들어 줄 사람이 필요한 거죠.<page>\n새미와 에마가 아무리 뛰어나도 둘이 할 일은 아니에요. 사실 다섯 명은 있어야 할 일이에요. 그 팀을 꾸리는 데 당신도 필요한 거고요."}
+{"id":"sharedassets0.assets:4245:dialogueText","source_sha256":"dd6e4a3fd65439e66558f601a67c7e9fdfd532238aa967940215521ad8677932","translation":"오늘 일찍 퇴근한 거 말인데요… 무슨 일이었어요? "}
+{"id":"sharedassets0.assets:8463:dialogueText","source_sha256":"5a84348e81e63a8513c07e7f86c79eaa1d2d577dfb15005a05966a41f9071cfd","translation":"지, 지금은 자세히 말할 수 없지만 오늘 밤에 일이 끝나면 꼭 설명할게요. "}
+{"id":"sharedassets0.assets:9819:dialogueText","source_sha256":"d4d7641d62db65ad527f9def587d84b7e4c7d975b83f69f7b68ccaf035b0211b","translation":"브리짓이 깊이 숨을 들이쉬고 한숨을 내쉰 뒤 말을 잇는다. "}
+{"id":"sharedassets0.assets:2560:dialogueText","source_sha256":"c67ee6705ee00c5ce776cebcce4bcd445238990be820e5fd283256fad4cc3bd6","translation":"알겠습니다. 제가 뭘 하면 되죠?"}
+{"id":"sharedassets0.assets:2373:dialogueText","source_sha256":"64b638179fe478c92e3a01378047f1e5790596cf282d6fd3db8c8d6c61a58cf5","translation":"<music=none>브리짓에게 자세한 설명을 듣고 TGI 사무실로 돌아간다."}
+{"id":"sharedassets0.assets:1821:dialogueText","source_sha256":"a6333e38de980c65f9f2161f87200bd2b36bbd2ec453ec0918a7fdb5c974df35","translation":"장담하는데, 에마도 나아질 거예요. 일이 너무 많고 본인도 너무 무리하는 것뿐이니까요."}
+{"id":"sharedassets0.assets:1821:choices[0].choiceText","source_sha256":"8e9972b8cc3e05cee83e543d1be30f4e79e69b5e7c667fdb2e96231ed172230c","translation":"조기 퇴근 이유 캐묻기"}
+{"id":"sharedassets0.assets:1821:choices[1].choiceText","source_sha256":"620b4bd03bc327b5fcf907c694c46e2b24aff2c6523cac0aa7b390137f61bb07","translation":"가겠다고 하기"}
+{"id":"sharedassets0.assets:2356:dialogueText","source_sha256":"016135fcc0220e274212d73c613d8ea0b51bc5a0915a4699ab67824c3d52f9b1","translation":"…알겠어요."}
+{"id":"sharedassets0.assets:2356:choices[0].choiceText","source_sha256":"bbaeb84aa553ad62fd930ce924b204cfcb62ca5aee294a2149aa4e16d048031f","translation":"에마에 관해 묻기"}
+{"id":"sharedassets0.assets:2356:choices[1].choiceText","source_sha256":"620b4bd03bc327b5fcf907c694c46e2b24aff2c6523cac0aa7b390137f61bb07","translation":"가겠다고 하기"}
+{"id":"sharedassets0.assets:3390:dialogueText","source_sha256":"4e226644e89485c1be0641397a15c628764424843f9223b0c22fb3b49e1c6de6","translation":"<advancetime>도착해 보니 다행히 로비에는 불이 켜져 있다. 다른 곳은 모두 어두워 보이지만."}
+{"id":"sharedassets0.assets:4923:dialogueText","source_sha256":"1bf4e6671b1b7e42ef34e89848103fde44cdda4105cdd0a04c1b585abb3ae539","translation":"안으로 들어간다. 에어컨이 낮게 윙윙대고 있어 건물 안은 전보다 훨씬 춥다. "}
+{"id":"sharedassets0.assets:1707:dialogueText","source_sha256":"f0df1d2aa9e62a4ba8692dde70640f689f602b717033d2e09ca64034134a5ae4","translation":"<advancetime>예상보다 한참을 뒤진 끝에 플라스크를 찾는다. 그런데 막 집어 들려는 순간…"}
+{"id":"sharedassets0.assets:10391:dialogueText","source_sha256":"8a462297379836579945aad7fc66280a25b1702ae639dc0e0387a0dfe4d8ef9f","translation":"<sfx=cutpower>…<page>\n뭐야, 씨발? 전기가 나간 건가?"}
+{"id":"sharedassets0.assets:1385:dialogueText","source_sha256":"d4e17e241132678110c62044698d92f9c9a35eed8f06000eccb5d6fb2bfb7034","translation":"자, 잠깐… 제가, 어… 지금은 그게…"}
+{"id":"sharedassets0.assets:3662:dialogueText","source_sha256":"48937edfa7a712a45557f13f75ba18927fb67c3c7729d53dd57a89e9c5cb3a59","translation":"시키는 대로 하려 하지만 공포에 굳어 버린다. 머리는 \"놔!\"라고 외치는데 손이 말을 듣지 않는다!<page>\n잠깐만 기다려 달라며 상대를 말리려 하는데…"}
+{"id":"sharedassets0.assets:1277:dialogueText","source_sha256":"da8586fcfaa2e7c3e254fc7153942900b0a681477479cb34c01af340f748cf20","translation":"<sfx=gunshot><sfx=glassbreak><music=none>탕"}
+{"id":"sharedassets0.assets:7406:dialogueText","source_sha256":"041c071c66789488ef6634bbb2c6f1a979d32124bc952735ecf7bff6d9643722","translation":"씨발… 나 죽은 건가…?"}
+{"id":"sharedassets0.assets:2563:dialogueText","source_sha256":"0082c6b956b454eacb5b34461c354b5642c90724cd6b2165f24da385f8da82ee","translation":"<music=mysterybells>확신해… 우리 사이 말이야?"}

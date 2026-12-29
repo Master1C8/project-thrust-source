@@ -1,0 +1,25 @@
+{"id":"sharedassets0.assets:10390:choices[0].choiceText","source_sha256":"3e05e9f7aaa047cefd91a8b0deca34cb70a4ad9e5984af3a4d25a0c155422152","translation":"Um Rat bitten"}
+{"id":"sharedassets0.assets:10390:choices[1].choiceText","source_sha256":"c939327ca16dcf97ca32521d8b834bf1de16573d21deda3bb2a337cf403787a6","translation":"Läuft gut"}
+{"id":"sharedassets0.assets:10390:dialogueText","source_sha256":"507d407d89c2d93e3e0e260e4f1477339c0155ce9233c7b965b178ad84576ca0","translation":"<show=dana>Wie läuft die Ermittlung?"}
+{"id":"sharedassets0.assets:3812:dialogueText","source_sha256":"86aebe0c27440b908564c716a03e4d5ba5d61cafb0527afddf2f62c2e03699d5","translation":"Gut. Ich sag dir Bescheid, wenn ich was rausfinde."}
+{"id":"sharedassets0.assets:9979:dialogueText","source_sha256":"67fe9ad2f0ae015748782bb915a3d69de513fc8f211eea2272a8c07d69dec8d5","translation":"Ich könnte etwas Hilfe gebrauchen. Was sollte ich noch mal tun?"}
+{"id":"sharedassets0.assets:4625:choices[0].choiceText","source_sha256":"9b8d774d20a21cf3d8d5350d5a8f75ca55c29fa059cfaee5d566d1e225aee0c9","translation":"Stört mich nicht"}
+{"id":"sharedassets0.assets:4625:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Zustimmen"}
+{"id":"sharedassets0.assets:4625:dialogueText","source_sha256":"118a1a61efb7083371973134dcecc3d62c24c87d0c582bace7ef16f1d6882865","translation":"Gut. Je eher wir das aufklären, desto eher muss ich nicht mehr in deiner Wohnung herumgeistern."}
+{"id":"sharedassets0.assets:8943:dialogueText","source_sha256":"57b2ed2f875ea8ebf90517d1f5462f073440b6b21d420492647d14c3f82a0816","translation":"Hm, weiß nicht. Ich hab dich eigentlich ganz gern um mich."}
+{"id":"sharedassets0.assets:9465:dialogueText","source_sha256":"2fdb811c6b494abd7eb5a8401cfbe1187fc2754d71e0cdac01d9563c02720aed","translation":"Jep. Ich bleib dran."}
+{"id":"sharedassets0.assets:2742:dialogueText","source_sha256":"93447761874c65affa7f710a138a7e782dda65db3143aa05a3dfa49855d4a782","translation":"Spar dir deinen Charme, du Verbrecher."}
+{"id":"sharedassets0.assets:2369:dialogueText","source_sha256":"042a559db71b17f4c2516ac80c093a3bee97cac0ffcb9155314872c9ceef0456","translation":"Sie lächelt ein bisschen und zwinkert dir zu."}
+{"id":"sharedassets0.assets:10704:dialogueText","source_sha256":"7cc57c5c3563b705e91638b8518ca9904fcd42cc7f1c1b9e43ba3f461e166750","translation":"Mach das."}
+{"id":"sharedassets0.assets:8859:dialogueText","source_sha256":"d852f75de44cfb9147af2e66ec02841fa8ac1566b9765e460e7f122c7e1f8efa","translation":"Sie nickt knapp."}
+{"id":"sharedassets0.assets:4210:dialogueText","source_sha256":"69c0bd5adac736f3961a3ff054ac4326486daa67404ac412f0d955edc39e4197","translation":"Ich glaub schon."}
+{"id":"sharedassets0.assets:5084:dialogueText","source_sha256":"8af38762423ee23ddfa6060f6d4daaafd47314f21740d17837bcb265ebcc4925","translation":"Hol die Aussagen deiner Kollegen ein. <page>\nIch kenne schon ein paar Einzelheiten, aber ich will wissen, ob sie mir noch dieselbe Geschichte erzählen.<page>\nWenn du mit allen gesprochen hast, komm zu mir."}
+{"id":"sharedassets0.assets:2416:dialogueText","source_sha256":"346ec2d792f11d5ecf5ff57946443a382c993ddfcce1ff74b77cd124bf1d03c9","translation":"Alles klar?"}
+{"id":"sharedassets0.assets:1318:dialogueText","source_sha256":"e17409f4f65f890fab3e77ab73703b15aa8b142df436421a8bfc271a6f822342","translation":"Also, ich hab alle befragt, wie du vorgeschlagen hast. "}
+{"id":"sharedassets0.assets:2671:dialogueText","source_sha256":"507d407d89c2d93e3e0e260e4f1477339c0155ce9233c7b965b178ad84576ca0","translation":"<show=dana>Wie läuft die Ermittlung?"}
+{"id":"sharedassets0.assets:4844:dialogueText","source_sha256":"76cc845a86a4577a4db94e7f7d3ae5af354ac983cdad6444d8b1c1115f28402b","translation":"Gut. Gehen wir’s durch."}
+{"id":"sharedassets0.assets:5775:dialogueText","source_sha256":"45f925e326d1c4924b42266a6d8db2e444341b65602a1746c3dea3e09ae888ee","translation":"Ihr geht die Alibis deiner Kollegen im Detail durch."}
+{"id":"sharedassets0.assets:1083:dialogueText","source_sha256":"f13c0634b1c9c5d734388313361139627316b83f2f03586ffaff3860bdd6082a","translation":"Ja, das <i>war</i> seltsam. Was hat sie euch denn erzählt?"}
+{"id":"sharedassets0.assets:9129:dialogueText","source_sha256":"efa07196b665d713b4de6ee8d91693c57a146560be485e3b5dcc848a632d7d72","translation":"Sie sagte, sie sei von einem Mädelsabend mit ein paar Freundinnen aus ihrer Studienzeit zurückgekommen."}
+{"id":"sharedassets0.assets:7719:dialogueText","source_sha256":"93acf708325a163d586f1e24deb1dcbee0691360a261c3a6f2d465f28dd6d3b8","translation":"Sie hat Freundinnen?"}
+{"id":"sharedassets0.assets:8626:dialogueText","source_sha256":"a197f04ff1c47d4e1b5857ecb592de2cb13a1215723f283555993a4db0951142","translation":"Konzentrier dich, (you).<page>\nWir haben eine von ihnen kontaktiert, und die hat es bestätigt.<page>\nTrotzdem seltsam, dass sie es nicht erwähnt hat. Als würde sie ...<page>\n<i>etwas verheimlichen</i>."}

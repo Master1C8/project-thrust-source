@@ -1,0 +1,44 @@
+{"id":"sharedassets0.assets:2578:dialogueText","source_sha256":"f49c4f3545675b18ffd7496365637003969999cfda0f7ad53ffe69d82d2bc7fd","translation":"我很在乎你。<page>\n我不会让任何人把你从我身边夺走。"}
+{"id":"sharedassets0.assets:8709:dialogueText","source_sha256":"1a981c0e0b593d514538ab7e850212385f7fbd7310edc32f82e0722d8d341b7c","translation":"你是我的员工，我有责任照顾好你。"}
+{"id":"sharedassets0.assets:7538:dialogueText","source_sha256":"7934d4cc594551811b95552dfa32ab68f4a9c3d6bd37e02cd66f84d91ff46a43","translation":"哎，等等，那计划怎么办？ <page>\n就算他们没得逞，我还是会跟别的女人在一起……对吧？"}
+{"id":"sharedassets0.assets:6911:dialogueText","source_sha256":"2e5f441560af8ecb66d8b6920557aaf13e23dbf56c42c2f4f3cdea1f6d3dad57","translation":"那是没错……<page>\n不过那我还受得了。<page>\n<i>暂时……</i>"}
+{"id":"sharedassets0.assets:7542:dialogueText","source_sha256":"8af1e10e6d711f6bcd388df640ab264dcac9f29ab0816e45628b740ae15dae95","translation":"呃……好吧，不管怎么说……<page>\n案子有什么新消息，或者有你能帮忙的地方，我会告诉你。<page>\n不过现在，就先让达娜带头查吧。"}
+{"id":"sharedassets0.assets:9366:dialogueText","source_sha256":"be8b871ee21526e7b05dd0e88360d7d329ea968a24e826b52a7f2331dace8b40","translation":"好。<page>\n<i>*呼*。</i>……好。<page>\n我，呃，其实正在为公司准备一份重要申报文件，我就……尽量专心做这个吧。"}
+{"id":"sharedassets0.assets:995:dialogueText","source_sha256":"c5c9764e71e33c3744c5dec534f55266d311068b49a374e13ddf3a221ef54cd4","translation":"嘿，别太拼了，好吗？"}
+{"id":"sharedassets0.assets:8217:dialogueText","source_sha256":"85a7567e2974d5ab17d8047184ec83862186a0935a95eea89da69f041d51874e","translation":"<ov=none>她点点头，让你先去忙了。"}
+{"id":"sharedassets0.assets:3898:dialogueText","source_sha256":"0d7b4466cd686a5329190eb34b383af5a5648fe7961ae4fe77f3c78391ba4b42","translation":"是啊，我很感激，不过达娜查这种事有经验。<page>\n所以就先交给我和她，有你能帮忙的地方，我会告诉你的。"}
+{"id":"sharedassets0.assets:3242:dialogueText","source_sha256":"907264ab9b962a0aaf17382ea7da85f183324d285cf2e7522fc95af2addb5379","translation":"嘿，还记得你说要出去喝一杯吗？<page>\n现在还想去吗？"}
+{"id":"sharedassets0.assets:4605:dialogueText","source_sha256":"21e1af00e17c85308d74eb7fc48b490c82e46369d865a15b91b704008d0b2015","translation":"想啊，我现在正想喝一杯。"}
+{"id":"sharedassets0.assets:6997:dialogueText","source_sha256":"8e0c56d8af72b6a6121b1e71e1d7ae6249c5c883ab7972d93310cf2993706b6b","translation":"她扫了一眼桌上乱糟糟的文件，叹了口气，既有些烦躁，又像是松了口气。"}
+{"id":"sharedassets0.assets:3460:dialogueText","source_sha256":"078496665cdb46b9e4694066a259c681837b66f30c7dcc80884f8e6a514b70ed","translation":"我想问问参加计划的事。"}
+{"id":"sharedassets0.assets:2036:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"是"}
+{"id":"sharedassets0.assets:2036:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"没有"}
+{"id":"sharedassets0.assets:2036:dialogueText","source_sha256":"2a69cbda69b1a16aace7039d2466eccd5132086e9b3373ee126e7d42637fe8f2","translation":"哦，你改主意了？<page>\n你要是愿意参加，梅洛妮一定会很感激的。"}
+{"id":"sharedassets0.assets:9194:dialogueText","source_sha256":"c4929ceea8f91905cfda7db6f55ff092368617f2f61252f2097be97a2a5faafb","translation":"我想过了，我愿意和梅洛妮一起参加研究。"}
+{"id":"sharedassets0.assets:1309:dialogueText","source_sha256":"65d4fc72cb632404b08ec72a7211034ef8131bb83b068fdb38c94448f6c3d712","translation":"啊，没有……<page>\n要是换个人呢？"}
+{"id":"sharedassets0.assets:3475:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"愿意参加"}
+{"id":"sharedassets0.assets:3475:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"再等等"}
+{"id":"sharedassets0.assets:3475:dialogueText","source_sha256":"5291cfcc96d469ede7470d17ace4fd06a36f71f1974b106f7111ccd8694893d6","translation":"梅洛妮之外或许也有其他合适的人选，但她的条件最适合当第一位受试者。<page>\n所以可以等等看，不过我觉得近期都不会再有合适的参与者。<page>\n这样的话，你会改主意吗？"}
+{"id":"sharedassets0.assets:2479:dialogueText","source_sha256":"a818649d9c2dbd9433741a131ee9291f8edfaecdbea05d7143da1044791bc3ad","translation":"明白了……好吧，既然如此……嗯。 <page>\n我愿意帮忙。"}
+{"id":"sharedassets0.assets:7264:dialogueText","source_sha256":"a7cf4fdb25e0a8785b162386e39649bfa846341e2874afcc193f830e265d44be","translation":"那我还是再等等吧。"}
+{"id":"sharedassets0.assets:4576:dialogueText","source_sha256":"b54ee0467b39473fe59055b9cace05a047dd42046452be608dd8fa2e41be81e2","translation":"你听得出她语气里有些不快，但布里奇特依然保持着公事公办的态度。 "}
+{"id":"sharedassets0.assets:2238:dialogueText","source_sha256":"2a23e224754e300014a6c15363f61aa0a5a2be77b1c52e484ab23f77b4c6a177","translation":"我……理解。<page>\n不过计划有规定的时间表，你也已经签字同意了。<page>\n所以真到了非做不可的时候……"}
+{"id":"sharedassets0.assets:4798:dialogueText","source_sha256":"fb22da85bc5d21beea8bee333b8edb6a5899e47cf02999d734660b6793260e12","translation":"嗯，我明白了。抱歉。"}
+{"id":"sharedassets0.assets:1289:dialogueText","source_sha256":"24a89ece405667799ed6d8b8899eaf5ec4dc055b37a9920c0b2be2a5395f3bce","translation":"等你重新考虑好了，请告诉我。"}
+{"id":"sharedassets0.assets:9226:dialogueText","source_sha256":"463f77a92e0fed3a8df5715d61f41ef516705814606135be61b94dd293cde6a8","translation":"她重新埋头工作，仿佛你已经不在屋里了。"}
+{"id":"sharedassets0.assets:2541:dialogueText","source_sha256":"3765ea16037b1bc3a463f8fe8b02e133ab6d3eb72d7cb4748dacec664684bc1f","translation":"太好了！"}
+{"id":"sharedassets0.assets:1436:dialogueText","source_sha256":"2fb37da893b23f2bb7692e815b2e61e02b1aa2708922c8e353c2f4b7217faeac","translation":"啊，太好了。"}
+{"id":"sharedassets0.assets:1370:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"现在开始"}
+{"id":"sharedassets0.assets:1370:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"暂时不行"}
+{"id":"sharedassets0.assets:1370:dialogueText","source_sha256":"5f725a0c9f7f321287e78ec1d23b3a2278d3c8b163676ad0936dc85b7c86453f","translation":"房间已经准备好了，你想现在开始吗？"}
+{"id":"sharedassets0.assets:5166:dialogueText","source_sha256":"25da1dee013c4b64f4cff65757de9aeeaeddc259028b7b726be3189ebcf91ed3","translation":"当然，带路吧。"}
+{"id":"sharedassets0.assets:4696:dialogueText","source_sha256":"7113d3a60980f14cc2b8096208e08911193785af3c6e6fc55770b956356491d7","translation":"我再想了想，还有些事情要先处理。"}
+{"id":"sharedassets0.assets:10697:dialogueText","source_sha256":"a984c92ecddcd331f2ca38b644ff2ee3c9cf753a4e0dfaf6809cd454bec451a9","translation":"没问题，你有空了就来告诉我。"}
+{"id":"sharedassets0.assets:9248:dialogueText","source_sha256":"efdc7892d041eba1ca1a9745842294083067e022cc843bc112fad96f6851dd26","translation":"布里奇特又埋头工作了。"}
+{"id":"sharedassets0.assets:10833:dialogueText","source_sha256":"74df4f20e68340574358ff5b0a7783b025cb96f865a625349ae9367fe9d49f4e","translation":"好，我先给梅洛妮打个电话，我们再过去。"}
+{"id":"sharedassets0.assets:5774:dialogueText","source_sha256":"699a381aae9498a25edcdff3bc4d57ab018d7c9dcd456cfd5648e9a634afdbd8","translation":"要不要去酒馆坐坐？"}
+{"id":"sharedassets0.assets:6881:dialogueText","source_sha256":"e59b879613bd96d34242bec3dcd9afd29fc3b5e2de8df8b644e9bc928d35f676","translation":"哦，抱歉，暂时还没有新的参与者。<page>\n不过你可以过段时间再来问，到时候我会告诉你的。"}
+{"id":"sharedassets0.assets:1759:dialogueText","source_sha256":"dda173d11580bb574789082f1233f446b43ffde0ef37eb9e656c6f52a9ad929b","translation":"懂了，谢谢！"}
+{"id":"sharedassets0.assets:5344:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"见她"}
+{"id":"sharedassets0.assets:5344:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"暂时不见"}
+{"id":"sharedassets0.assets:5344:dialogueText","source_sha256":"4c1ede3ae218753697b54a3109d0b1fc42a5088e468397992dbd559770eca787","translation":"哦，对了！<page>\n艾比女士已经准备好了，随时有空。<page>\n你想今天见她吗？我现在就可以打电话叫她过来。"}

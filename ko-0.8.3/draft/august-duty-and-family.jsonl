@@ -1,0 +1,70 @@
+{"id":"sharedassets0.assets:5822:dialogueText","source_sha256":"f2512b36b5e1a31e56fc045dd03df7aec4a6bb2fe3327e0d35d4a6b7375c056e","translation":"어이, 친구, 잘 지내?"}
+{"id":"sharedassets0.assets:5822:choices[0].choiceText","source_sha256":"b68093363dd9f7beba9e52d9c07d4b8ed2b6357dcac135e82b8eceeb960398dd","translation":"인사하기"}
+{"id":"sharedassets0.assets:5822:choices[1].choiceText","source_sha256":"ee47e4ab9a4ca875cc48c3d73b072a1113f14f259b20e90aec831c9b184491ed","translation":"왜 여기 있는지 묻기"}
+{"id":"sharedassets0.assets:5822:choices[2].choiceText","source_sha256":"3cc3860efbc97a32836805d7d9b9dde45b9f947f801c65cf992da6ef8634e473","translation":"어머니에 관해 묻기"}
+{"id":"sharedassets0.assets:5822:choices[3].choiceText","source_sha256":"d3776f125e16d18f7948fcdb24914afff334f73b9eb62dce07ddae23c96079a5","translation":"서머에 관해 묻기"}
+{"id":"sharedassets0.assets:1610:dialogueText","source_sha256":"316210c88cf864aca17a0c99b39be2aa0ed7c1412d1679713b0c41bc9560e4a5","translation":"왜 여기서 근무하고 있어?"}
+{"id":"sharedassets0.assets:4258:dialogueText","source_sha256":"ce9ac8652602f548310fa340a69d0dae777c776a77ecd9243b3863a9348ee713","translation":"잘 지내지, 친구. 그냥 인사하려고."}
+{"id":"sharedassets0.assets:7725:dialogueText","source_sha256":"b9025d4f81dd7a7870db71570c9beeee2f2ba21f2bf3f589b088b5ac0c84453b","translation":"좋지. 좋은 하루 보내, 친구."}
+{"id":"sharedassets0.assets:10657:dialogueText","source_sha256":"acd1530932ce0b2d5fee46d2a6ad0f4520179c10ce6f5f68f36651c661f9eeb6","translation":"아, 친구, 그러니까 여길 지키는 거야. 알겠지?<page>\n데이나랑 국장님이 누가 허튼짓 못 하게 확실히 해 두고 싶어 하거든. 뭔지 알지?"}
+{"id":"sharedassets0.assets:3837:dialogueText","source_sha256":"eb4228b77d3bfabede2f1c3987044c1ac14fe983b20bb3287ffc22397cba6487","translation":"아, 알겠어. 그래, 좋네. 그럼 잘 지내."}
+{"id":"sharedassets0.assets:10606:dialogueText","source_sha256":"3329ed3a39cd076141654918f746db074039f89f2296a5ad4acf8a68a6adb347","translation":"너도 잘 지내, 친구."}
+{"id":"sharedassets0.assets:6741:dialogueText","source_sha256":"1f1de1b9acaa2aad3351e19be02067ed80d5228e7db9c5f4c502df5331d9b1b1","translation":"어이, (you)! 보니까 반갑네, 친구."}
+{"id":"sharedassets0.assets:3824:dialogueText","source_sha256":"061bfcde2de69621968e3898db27007864347c7e17d85b0f8660ba41e74064dc","translation":"자기가 체포한 사람한테 인사하는 방식치고는 이상하네. "}
+{"id":"sharedassets0.assets:8988:dialogueText","source_sha256":"de40a52bba62ae8592bf5f53ada012e74a84a506b07c1c813dede390c9b29eed","translation":"그래, 맞아, 친구.<page>\n그 일은 다시 한번 미안한데, 그러니까…<page>\n내가 안 하면 국장님이 나를 다른 보직에 보내겠다고 했어.<page>\n데이나랑 떼어 놓고 뭐 그런 엿 같은 소리를 하더라고."}
+{"id":"sharedassets0.assets:6590:dialogueText","source_sha256":"98984f6fa2da8446c4aec83a10e28bcc08aa0086c976db0f0d307465f2dbe9fe","translation":"데이나랑 같이 일하는 게 그렇게 중요해?<page>\n…좋아해?"}
+{"id":"sharedassets0.assets:4207:dialogueText","source_sha256":"abd83a76a0e046aa44d221e987540afad6fab92f1be22ff968f0215f1bd02a0d","translation":"그 있잖아… 진짜로 \"좋아하냐\"고.<page>\n사귀고 싶거나 해?"}
+{"id":"sharedassets0.assets:9238:dialogueText","source_sha256":"883d79140f75c43a98ee2d571f10d250978a68421706c7fae512313a14c8348c","translation":"아!<page>\n절대에에 아니야, 친구.<page>\n큰 이유가 몇 가지 있긴 한데…<page>\n데이나는 <i>엄청나게</i> 멋지지만 가끔, 그러니까… <i>진짜</i> 엄격하거든.<page>\n직장에서도 겪고 집에서도 그러면 내가 절대 못 버티지. 무슨 말인지 알지?<page>\n아냐, 그냥 내게는 어… 선배 같은 사람이야.<page>\n알겠어?"}
+{"id":"sharedassets0.assets:2288:dialogueText","source_sha256":"09c5d84e026db82c9d7070c06cb7f0b1d59af4b2fa8ff56d54f4033be04cb948","translation":"그럼, 친구, 데이나는 끝내줘.<page>\n마음 열고 나면 완전 느긋해."}
+{"id":"sharedassets0.assets:5536:dialogueText","source_sha256":"bdec7a5c8127d794e1ece5790234981627afc9985b473863ea7f5ea91435031f","translation":"어거스트는 데이나를 좀 잘못 알고 있는 것 같다… 그러고 보면 당신에게 대하는 태도도 많이 누그러지긴 했다.<page>\n그래도 대답이 원하는 만큼 명확하지는 않은 것 같다…"}
+{"id":"sharedassets0.assets:1498:dialogueText","source_sha256":"3e200aa06fc8511e2fca25fa641e47f5815961c9fa5698e00cae040c868a7679","translation":"그래, 이해할 것 같아."}
+{"id":"sharedassets0.assets:4144:dialogueText","source_sha256":"84a41da610de636565aa805af9d1a8cd749c7b7504aa5778211b930649628af8","translation":"그래, 아무튼 친구, 너를 그렇게 체포한 건 정말 속상했어.<page>\n또 그런 일을 하라고 하면 엿이나 먹으라고 할 거야."}
+{"id":"sharedassets0.assets:8246:dialogueText","source_sha256":"23db3dd1a362b25c1fd2892f92458785887b9c39e0d3f8c5eb51567a2736973b","translation":"헤, 그래. 고마워, 오기."}
+{"id":"sharedassets0.assets:7861:dialogueText","source_sha256":"d1564fb478637dcf1acac1574723956fd0fcb78bb287b92395bc160188ee698c","translation":"뭘, 친구.<page>\n필요한 거 있으면 알려 줘."}
+{"id":"sharedassets0.assets:5362:dialogueText","source_sha256":"f729c6d79d60c889cc15e586543472a575504be3b4aff51ddeb28ee682ff1aee","translation":"접수했어."}
+{"id":"sharedassets0.assets:2609:dialogueText","source_sha256":"638c3662515eb161b5ffaaa83d6fa963ddf9cf530a5a168b723f0ca9a9b019ec","translation":"저기, 어… 네 어머니를 만났거든?"}
+{"id":"sharedassets0.assets:3447:dialogueText","source_sha256":"fe09fa53cdc0ab75ec19feb6a9c7a7df612df8621573561660cb440cf2e9030a","translation":"그러니까, 어… 서머가… "}
+{"id":"sharedassets0.assets:4772:dialogueText","source_sha256":"ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46","translation":"…"}
+{"id":"sharedassets0.assets:2080:dialogueText","source_sha256":"ab5df625bc76dbd4e163bed2dd888df828f90159bb93556525c31821b6541d46","translation":"…"}
+{"id":"sharedassets0.assets:9401:dialogueText","source_sha256":"ae93275c93bdbc5347869a72d1f4904d17c9ea42c44c362c2680f5336fa69c5d","translation":"<i>꽝이었겠네.</i>"}
+{"id":"sharedassets0.assets:7985:dialogueText","source_sha256":"1282c59abc3c00efd7234f066ac4791e774c686ae997b74e9edc73f11a9fe28e","translation":"그게 다야?"}
+{"id":"sharedassets0.assets:4498:dialogueText","source_sha256":"ef1da4d066ffc68f94985c7b2ef9308b85c35e7280b7535c48cc19b105808686","translation":"그래, 친구. 그 사람은 진짜 상종 못 할 못된 인간이야.<page>\n나 이제 그 사람이랑 연락 안 해. 서머도 그렇고.<page>\n네가 얘기해 봤다니 신기하긴 한데, 뭐랄까…<page>\n딱히 관심은 없어. 고생 좀 했겠구나 싶을 뿐이야."}
+{"id":"sharedassets0.assets:1458:dialogueText","source_sha256":"1203705b0156d399f7118c7e1076ac3312671f527ed6517027249ae32be146c6","translation":"헤, 그래, 그러네…"}
+{"id":"sharedassets0.assets:5667:dialogueText","source_sha256":"04df730ea16547a0b37f47025d6374d2c31b8cdbc5e00e174069828f906c1ae9","translation":"그, 네가 게이라는 말도 어머니한테 들었어. 혹시 그게… 비밀 같은 거라면 미안해."}
+{"id":"sharedassets0.assets:10343:dialogueText","source_sha256":"eff07558b598997eb63137e3b79ca097310b88a820aa8e625487f12efe5ea9d1","translation":"그래서, 네 엄마 눈에 관해 알고 있었어?<page>\n그러니까… 누구한테서 물려받았는지 말이야."}
+{"id":"sharedassets0.assets:1955:dialogueText","source_sha256":"6ae7dc94002b25e457d28f2c52dc0578561b0ee2fc64b422c148c5ee27632c03","translation":"뭐, 난 또 어쩌다… 어…<page>\n네 어머니랑 잤어."}
+{"id":"sharedassets0.assets:6691:dialogueText","source_sha256":"cf79b65d0d90b806a0ec0138c947a18cd8df60521b9a45dbdddce0179d7800b7","translation":"하, 그런가 봐."}
+{"id":"sharedassets0.assets:2320:dialogueText","source_sha256":"b92c380f873d3e741ea9f327a4ff50ca2e1f9e13fe98ca6f416d927d4c04b709","translation":"헤, 그럼 좀 문제가 될 수도 있겠네."}
+{"id":"sharedassets0.assets:2320:choices[0].choiceText","source_sha256":"6b2e237dc04dd3dbaae1f6d1889c62ba83376d289dfb93ac1001b31ff1b98528","translation":"다른 걸 묻기"}
+{"id":"sharedassets0.assets:2320:choices[1].choiceText","source_sha256":"60af8a416e93a9cafd5920ee2847cc93cb6d878a73cd0341da34758be2900a99","translation":"나를 좋아하는지 묻기"}
+{"id":"sharedassets0.assets:8938:dialogueText","source_sha256":"493099bb956a70ddcbec8dd31fdf948b3465cff0103f0de64e313c0e5e9d88eb","translation":"네가 혹시… 어…<page>\n그러니까, 혹시 나한테 그… 관심이 있었던 적 있어?"}
+{"id":"sharedassets0.assets:10726:dialogueText","source_sha256":"0a289277eb7664748cbdca9c894bf0ac10c62f7673bdb556f743e4316e31c503","translation":"그래, 네가 괜찮다면 이제 더는 네 어머니 얘기 안 꺼내도 되겠네."}
+{"id":"sharedassets0.assets:6568:dialogueText","source_sha256":"72aa76f147f593ee0fbaa7e7b85568abb78e2032c09d7cb1ded11525ccba5a61","translation":"<i>휴!</i><page>\n고마워. 집안일 깊숙이 파고들면 언제나 기분만 잡치거든!"}
+{"id":"sharedassets0.assets:6165:dialogueText","source_sha256":"4d10b75d73f0098edb0f0cafb09a22ead59b94ca61140b9994f77b3c65195842","translation":"그런 것 같네, 그래.<page>\n얘기해 줘서 고마워, 오기. 잘 지내."}
+{"id":"sharedassets0.assets:9906:dialogueText","source_sha256":"4c65eea1d0ecb81594b8ec2a0cca5d7060b4bd06e3de84c6859bd36199e13193","translation":"너도 잘 지내, 친구!"}
+{"id":"sharedassets0.assets:10868:dialogueText","source_sha256":"bb826431191b91f9c3759ae1e49a14759c10877d4e705962b2789993b5342421","translation":"아, <i>아냐</i>. 넌 내게 형제 같은 사람이야. 뭔지 알지?"}
+{"id":"sharedassets0.assets:6400:dialogueText","source_sha256":"e81c6b6e0e45f64fc0a62370c39505330bf03373b8d1116c77cbf40bc861dda4","translation":"마음 한구석에서 조금 아쉽지만, 그렇다고 당신이 어쩔 수 있는 일은 아니다."}
+{"id":"sharedassets0.assets:1493:dialogueText","source_sha256":"7adb7ccac65d28cb9578f455ad91d22c8dcead8cb821ff8780c30f4ded735929","translation":"또 할 얘기 있어?"}
+{"id":"sharedassets0.assets:6903:dialogueText","source_sha256":"e4a210d024e57fa51b980220fc4b1b33208d3397313100ffaaa8bde0b54f4103","translation":"우리 외할머니도 같은 눈을 갖고 있었다고는 알아."}
+{"id":"sharedassets0.assets:7212:dialogueText","source_sha256":"795bb3064de6064c3d19541873281fee63f54a678f7e95e61e001f8ce0eb5c64","translation":"아, <i>그게</i> 말인데… 그렇지 않았대.<page>\n네 엄마가 거짓말했어. 내가 찾아갔을 때 진실을 알려 줬거든."}
+{"id":"sharedassets0.assets:7845:dialogueText","source_sha256":"8efc6333a5bfebae58a7e17b02ee476bdc2e68eaac4167e00a30a033783e7869","translation":"와… 그러면, 뭐랄까, 우리 외할아버지가 보라색 눈이었다는 거야?<page>\n끝내준다!<page>\n그 얘기로 서머한테 너무 신경 쓰지 말라고 설득한 거야?"}
+{"id":"sharedassets0.assets:4118:dialogueText","source_sha256":"6fb16fbc8b5818b57cb3857ea801ffc214127210dc82b097c704842588547d60","translation":"어느 정도는? 그게 다는 아니지만 분명 도움이 됐어."}
+{"id":"sharedassets0.assets:3159:dialogueText","source_sha256":"5373edf103bae1ac117c8a078c240f88232118bfef9d5265dc078d0391d2f572","translation":"멋지네.<page>\n근데 그래, 그게, 난 그런 거 괜찮아.<page>\n눈을 가리는 건, 그러니까… 경찰로서 내 힘을 악용하지 않을 책임이 있어서야.<page>\n경찰에서 그런 훈련도 하거든. 내가 그 눈으로 뭘 할 수 있는지 파악하는 데 큰 도움이 됐어.<page>\n경찰이 된 유일한 이유는 아니지만, 큰 이유이긴 해."}
+{"id":"sharedassets0.assets:8004:dialogueText","source_sha256":"822b399536edec71dddc402f089064ecea8d30d63e3c0afd155761f392024bde","translation":"또 무슨 이유로 경찰이 됐는데?"}
+{"id":"sharedassets0.assets:9832:dialogueText","source_sha256":"9692554d0d29c33d83212dc91b1d60e9e3ca15304db82a3a8ac0e12a34402c92","translation":"뭐, 어, 우리 엄마가 어릴 때 우리한테 꽤 모질게 굴었다는 얘기를 들었을지도 모르는데.<page>\n그게 마음에 남더라고. 그래서 그런 일을 겪는 사람을 보호해 줄 수 있는 자리에 가고 싶었어."}
+{"id":"sharedassets0.assets:7021:dialogueText","source_sha256":"e63cd18ef1a5b5630fe1a48537a96de79e336aba7a3d66ad6eb9a4902a0999b4","translation":"그거… 정말 훌륭하다, 친구. 아픔을 힘으로 바꿨잖아."}
+{"id":"sharedassets0.assets:3994:dialogueText","source_sha256":"ebf2f36a569ab8fbec6299b603e3eb533f3fc472960032993c2dc73e42a0935a","translation":"에이… 아냐… "}
+{"id":"sharedassets0.assets:1677:dialogueText","source_sha256":"4c587418b9c41e638d42504741e944e1d39ba7c22416fa4724384fafbf6948bc","translation":"칭찬이 어지간히 기쁜지 숨기지도 못한다."}
+{"id":"sharedassets0.assets:5521:dialogueText","source_sha256":"c9368b9d8b689f8c776d912d012dafe4d932ea7c8aaea8710f4e68655a4cfe44","translation":"어쨌든…"}
+{"id":"sharedassets0.assets:961:dialogueText","source_sha256":"1fb16a30073351aa259ccec1346a8250ece32bba78fc46bad2ffbe6e5f4ef2de","translation":"…<page>\n친구, 그거 <i>미쳤다</i>.<page>\n우리 엄마 거의 <i>고대 유물</i>이야!"}
+{"id":"sharedassets0.assets:4154:dialogueText","source_sha256":"371045df70eb8f2ec92701c5e9af76f970e534f0dde26c76dcb3631a74b96c21","translation":"그래? 꽤 젊어 보였는데."}
+{"id":"sharedassets0.assets:9240:dialogueText","source_sha256":"feebeedd4852c0a011fd203f351f9d916ac5bc12ba455d90dfcc4272c52e20d3","translation":"아냐, 친구. 뱀 종족은 나이 들어도 티가 별로 안 나서 그래…<page>\n으, 친구, 생각만 해도 역겨워. 대체 왜 그랬어?"}
+{"id":"sharedassets0.assets:5819:dialogueText","source_sha256":"43bec60ebd4dec0de6bd801365e88c8a4afe071f636f3042c1854eface92e760","translation":"너희 둘을 가만히 내버려 두겠다고 약속했어. 괜찮은 거래라고 생각했지.<page>\n그리고 네가 훨씬 더 화낼 줄 알았어."}
+{"id":"sharedassets0.assets:5864:dialogueText","source_sha256":"49d7fa43c4edddd67865e175d4d9c208fc36b54b925f95d02c38247965dff531","translation":"화가 나긴 하지. 속에서 올라와!<page>\n<i>우웩!</i> 가서 샤워나 해!"}
+{"id":"sharedassets0.assets:10783:dialogueText","source_sha256":"9349df79ec863456196dc0d0b96ccb762200c4b1aa7a2e205f6e268d9781bdf2","translation":"코를 막고 장난스레 당신을 쫓아낸다."}
+{"id":"sharedassets0.assets:1971:dialogueText","source_sha256":"d78c2e19f588fe80a56e62de36079f408a22b610bfcf3224d6011ef77b78172d","translation":"알았어, 진정해…"}
+{"id":"sharedassets0.assets:5825:dialogueText","source_sha256":"6d572ad08363e7dc27e675dc1c40acb1bd8f4298f4cb10c6b2e6ce17b8f9a1f9","translation":"아, 친구, 괜찮아.<page>\n나 외삼촌 되는 게 너무 기대돼!<page>\n애들한테 갖고 놀라고 줄 오래된 장난감도 한 무더기 있다고…<page>\n망가진 게 많지만, 내가 고쳐 주면 되지!"}
+{"id":"sharedassets0.assets:2284:dialogueText","source_sha256":"c35968e38d154c39306e44c54266cfa489c22e66e9ae194d73bf44f7910d9bdf","translation":"당신이 힘들게 꺼내려던 말의 뜻을 알아듣는다."}
+{"id":"sharedassets0.assets:5062:dialogueText","source_sha256":"89cf04978d32ede99280b42e85d33e2a2895971a653ee63ab81693276bf77101","translation":"흠, 네가 화낼 수도 있겠다고 생각했어."}
+{"id":"sharedassets0.assets:9355:dialogueText","source_sha256":"334029b88003da8a5a2e1d2bd948c16807988386db106133cdc10cd04c37b892","translation":"절대 아니야, 친구. 내게 넌 가족이야."}
+{"id":"sharedassets0.assets:2245:dialogueText","source_sha256":"4f66e164b31b25b7854964bed2a34c8d280b982bbc2ce03ef3313e8f7497cd79","translation":"좋네… 고마워.<page>\n그럼 좋은 하루 보내."}

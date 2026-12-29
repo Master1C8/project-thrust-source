@@ -1,0 +1,49 @@
+{"id":"sharedassets0.assets:10641:dialogueText","source_sha256":"9bd9c853bb5aa8ad703c71f471937b049f45d8d5e143475ca3546241a5aced62","translation":"<ov=faceaway><emotion=faceaway><show=emma,center>샘플 몇 개를 살펴보는 에마에게 다가간다."}
+{"id":"sharedassets0.assets:3017:choices[0].choiceText","source_sha256":"b68093363dd9f7beba9e52d9c07d4b8ed2b6357dcac135e82b8eceeb960398dd","translation":"그냥 인사하기"}
+{"id":"sharedassets0.assets:3017:choices[1].choiceText","source_sha256":"2c51fe46d568f60a306f111a7568078e570cda49bab5387547ea7f29e10a3e3a","translation":"도움 제안하기"}
+{"id":"sharedassets0.assets:3017:choices[2].choiceText","source_sha256":"e286e8448ff74dbcb051ed981efeaa40e92fceda5d5eb6f654ace7bced79cff4","translation":"에마의 행적"}
+{"id":"sharedassets0.assets:3017:choices[3].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"꽃 선물하기"}
+{"id":"sharedassets0.assets:3017:choices[4].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"쿠키 선물하기"}
+{"id":"sharedassets0.assets:3017:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"양초 선물하기"}
+{"id":"sharedassets0.assets:3017:dialogueText","source_sha256":"09d0c7745650cd0631d6845945acf0f978315775f0a7fa5f2e57510ebffffe56","translation":"<ov=none><emotion=talking>뭐예요?"}
+{"id":"sharedassets0.assets:6504:dialogueText","source_sha256":"8c9ebf548447455929960d9092a4ea0ef5146e183efe106abdb395d0bf1b09ad","translation":"그냥 들러서 인사하려고요."}
+{"id":"sharedassets0.assets:4600:dialogueText","source_sha256":"7429a025612dfef41356a38ca5ab877b04844a61e9a78a7b73150e8fd6af7632","translation":"도울 일 있어요?"}
+{"id":"sharedassets0.assets:8835:dialogueText","source_sha256":"d08e11aec0217a3c5c37830cd86ff365f1481d9a5bca30740bc0e19b317a069c","translation":"제 시간 낭비하지 마세요."}
+{"id":"sharedassets0.assets:4019:dialogueText","source_sha256":"19ea178a9a8e97a8cd72c25443e7403d5ae3f30348fdea5fd5d77f4b912c77b3","translation":"<ov=faceaway>에마가 고개를 돌리고 다시 샘플에 집중한다."}
+{"id":"sharedassets0.assets:4331:dialogueText","source_sha256":"ef93f4e0ee86ca4e3447bb8807e2c89c0b97cf81704ffb5d092209420be50f54","translation":"당신 도움은 필요 없어요."}
+{"id":"sharedassets0.assets:9228:dialogueText","source_sha256":"9ae4a8ad04c42f83c448204711e0167718a302804f4a814ccfe083138e97dbec","translation":"제발 하지 마요."}
+{"id":"sharedassets0.assets:4949:dialogueText","source_sha256":"b41785c8a8a935a3be8cba94bf2162d26b0c16f18c408d4875de429c83b85817","translation":"작업 성과 자랑하러 왔어요?"}
+{"id":"sharedassets0.assets:7972:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"네?"}
+{"id":"sharedassets0.assets:4927:dialogueText","source_sha256":"08763368336e305414e19e4ff149684e20e862588a75906bb5eb9479ea347a40","translation":"멍청한 척하지 마요. 유전자 재배열기로 계속 작업했잖아요.<page>\n진전이 좀 있다고 기고만장해지지 말고요."}
+{"id":"sharedassets0.assets:10574:dialogueText","source_sha256":"7be2d244caf2bd6236d719eb82f61dbf75b1d4cb9500f007af02c23389a6be81","translation":"저… 안 그러는데요?"}
+{"id":"sharedassets0.assets:7722:dialogueText","source_sha256":"6be38bf97378b197caa86171d8a8df358485a7a40a67ef87ded4a3713dc1f87d","translation":"<ov=none><emotion=talking>뭐, 그러시겠죠…<page>\n다른 볼일이 더 있는 것 같은데요."}
+{"id":"sharedassets0.assets:6393:dialogueText","source_sha256":"61fffd78c23a8bb947ca07cfda33cc309b03caeb39d2d3129e38ff787a77c544","translation":"…뭘 하지 말라고요?"}
+{"id":"sharedassets0.assets:5509:dialogueText","source_sha256":"d82c2bb582779aa203798ba844f75b9b67faa7376cacaf34786b177f529a27a7","translation":"요즘 유전자 재배열기 때문에 고생하는 거 봤어요.<page>\n그걸 도와줄 생각은 없어요.<page>\n여기서 일하려면 자기 몫은 알아서 해야죠."}
+{"id":"sharedassets0.assets:6800:dialogueText","source_sha256":"10927152e30c3d30bf2e7690f159d5c1261eae45c43fb9918822e3080d622ed7","translation":"도움 받으러 온 거 아니에요."}
+{"id":"sharedassets0.assets:9206:dialogueText","source_sha256":"d00e979072ad9533eaacbe4918e55e96a7c2e796ef46314c5d19482d4573f265","translation":"<ov=none><emotion=talking>네, 뭐, 그러시겠죠.<page>\n그렇다면 절 귀찮게 할 만큼 중요한 다른 일이 있나 봐요…"}
+{"id":"sharedassets0.assets:7068:dialogueText","source_sha256":"7b8082fcaa4b3dd545d873de693266398c5152ab3798726306a24c5205aa6200","translation":"제가 총에 맞은 날 밤에 어디 있었어요?"}
+{"id":"sharedassets0.assets:7898:dialogueText","source_sha256":"ecf1960c520519236ed2fcd1e9b6b7a921d9975b102e71754f6705ca496289e0","translation":"에마가 어떻게 답할지 생각하느라 잠시 멈춘다."}
+{"id":"sharedassets0.assets:9365:dialogueText","source_sha256":"cda27a4d57ff984090d7008f35108fe90d774b9c0ce73d8e933f5a4d29a5edb6","translation":"집에서 혼자 자고 있었어요. <page>\n왜 묻는데요?"}
+{"id":"sharedassets0.assets:3139:dialogueText","source_sha256":"c34c8ee92f54fa4fc9bd02094a73c0861766566616526ee8b6d731d47e212020","translation":"그럼 실제로 집에 있었다고 증언해 줄 사람이 없어요?"}
+{"id":"sharedassets0.assets:8073:dialogueText","source_sha256":"8a3865be35c6008fab101e9266cb4b3fb796c354ed107868a502aef8b5595efe","translation":"저기요, 저는 그저—<autoadvance>"}
+{"id":"sharedassets0.assets:7967:dialogueText","source_sha256":"23f494192e4bd86b2e95a5c2c1df5f6e9ab6e19cd11ef30307a97c053086c1d7","translation":"우리 중에 범인이 있나 알아보는 거잖아요.<page>\n<emotion=smile>의심하는 건 잘하는 거예요. 그게 현명하죠.<page>\n하지만 아무래도 엉뚱한 데를 캐고 있네요.<page>\n애초에 당신을 실험실에 데리고 간 사람이 누군데요?"}
+{"id":"sharedassets0.assets:1100:dialogueText","source_sha256":"e843502945393f5390167c6c8aa1a9eeca6486db390a07b9e32607060bfc82c2","translation":"에마가 그 말뜻을 잠시 공중에 걸어 둔다. 끝맺음은 네 몫이다."}
+{"id":"sharedassets0.assets:1865:dialogueText","source_sha256":"3b4d363829eee03bf707eb58c8b68787b40c90127a13ec596dba903d7ed3b416","translation":"브리짓… 하지만—<autoadvance>"}
+{"id":"sharedassets0.assets:7823:dialogueText","source_sha256":"8fbf10df5b335782ce411887e5318317681d044843631613d20f00ca98b86ef0","translation":"하지만은 무슨.<page>\n저기요… 당신이 팀에 들어온 게 반갑지는 않았어요…<page>\n저 대신할 사람을 찾는 줄 알았거든요. 저랑 일하는 게… 썩 즐겁지 않다는 건 인정해요."}
+{"id":"sharedassets0.assets:2921:dialogueText","source_sha256":"a7827f4a21098dd1b8d7e4e3d70227eeab9571a175ddce506e3d398887d330f1","translation":"그건 정말 맞는 말이네요."}
+{"id":"sharedassets0.assets:4891:dialogueText","source_sha256":"dfb140959d452564b378b049b206b0e4dec2ff30a86d5f6ae3a37652ee42e4cf","translation":"당신한테 불만이 있었어요… 내가 이룬 성과를 빼앗아 갈 것 같았거든요…<page>\n<emotion=upset>그게 정말 열받았어요.<page>\n<emotion=nervous>이제는 그런 게 아니란 걸 알아요.<page>\n내내 그렇게 무례하게 군 거… 미안해요. 그냥…<page>\n이 일에 그렇게 오래 매달리다 보니 누가 빼앗아 간다는 생각에서 도저히 못 벗어났어요.<page>\n<emotion=talking>그래도 지금 중요한 건 그게 아니죠.<page>\n당신을 여기 데려온 건 제가 아니에요. 그쪽을 알아보는 게 훨씬 중요해 보여요."}
+{"id":"sharedassets0.assets:4607:dialogueText","source_sha256":"f78efaa2948586841ea829ceccf930f42972c6dc13537f3568505f8582da777f","translation":"일리 있네요…"}
+{"id":"sharedassets0.assets:2452:dialogueText","source_sha256":"9c9a955cbc62b90a68ca288c8c198af2d6d5a600341218f2e9ec0ce02993e1d3","translation":"내가… 그렇게 못되게 군 걸 용서해 준다면요.<page>\n…뭐라도 만회하고 싶어요."}
+{"id":"sharedassets0.assets:4014:dialogueText","source_sha256":"2e11f65d197d73c4939f1f3718dbf7e87a308cb264bdc917f2108a549e535d49","translation":"그래요? 어떻게요?"}
+{"id":"sharedassets0.assets:3145:dialogueText","source_sha256":"57c10d6312c3e653c94b8a1f2eb9ee081e2c8a05062633e0015a8407dd4fa9bf","translation":"음, 언제 한번 모시고 나갈까 했어요.<page>\n저녁이라도요?<page>\n그걸로 그동안 제가 한 짓을 만회할 순 없겠지만 그래도 시작은 되겠죠?<page>\n게다가… 제가 아무리 성질을 부려도 당신은 제법 가능성이 있어 보여요… 그냥… 직장에서 선의로 경쟁하는 사이라고 생각해 줘요.<page>\n저 그렇게까지 못된 사람은 아니에요."}
+{"id":"sharedassets0.assets:1570:dialogueText","source_sha256":"f72ea30668061cbf08a480756b4d1af688d3d1d64e24941f4414567b6e876646","translation":"아… 그 정도는 봐줄 수 있겠죠…<page>\n그래도 계속 지켜볼 거예요."}
+{"id":"sharedassets0.assets:8866:dialogueText","source_sha256":"09f28f6b6ed67c325899bb51fe7fac38982632b04204b1bfb3f29617665a95d7","translation":"오히려 바라던 바예요."}
+{"id":"sharedassets0.assets:10361:dialogueText","source_sha256":"b20c3faf41bd61b48657e3cfe1c282c621124dda720545e3f56b3d5c227226cf","translation":"…무슨 뜻이에요?"}
+{"id":"sharedassets0.assets:2655:dialogueText","source_sha256":"ca8ef26449ec86ac90c32c568879d0d61df179fa640c1cea9983c7cd3fa7a9b7","translation":"<emotion=shocked>어…!<page>\n<ov=nervous>아… 아무 뜻도 없어요. 못 들은 걸로 해요."}
+{"id":"sharedassets0.assets:10142:dialogueText","source_sha256":"d971b0ad4947a0fe0117c920064318ee1bab9af1780b3b77d96c87aef738636b","translation":"에마가 갑자기 얼굴을 붉히며 눈을 마주치지 못한다."}
+{"id":"sharedassets0.assets:8037:dialogueText","source_sha256":"9ce50f3827a2c4fa6ebc6c5bf6f630c880cb76b6cd2ebc0a2ddfe4302b29b266","translation":"그럼… 다시 일하세요."}
+{"id":"sharedassets0.assets:3055:dialogueText","source_sha256":"6b47884a660ad7279fcbfe65bce1b88aabbfe19996ce4af3e944c96c13feeb39","translation":"어… 네.<page>\n<ov=none><emotion=smile>그렇게 해요."}
+{"id":"sharedassets0.assets:1734:dialogueText","source_sha256":"b0922df3c7c3b6acc71f17facc19cc8a2ae1677d01ecb88c6fd5d2cee25b2725","translation":"에마가 다시 일하도록 내버려 둔다."}
+{"id":"sharedassets0.assets:3454:dialogueText","source_sha256":"8c9ebf548447455929960d9092a4ea0ef5146e183efe106abdb395d0bf1b09ad","translation":"그냥 들러서 인사하려고요."}
+{"id":"sharedassets0.assets:7078:dialogueText","source_sha256":"35e6aa7d7343faa307b6d6ba8de5db496cd2a7ffbc7db56d016309979d32df5e","translation":"<emotion=smile>고마워요.<page>\n<emotion=talking>그래도 다시 이 제조법을 살펴봐야겠어요…"}
+{"id":"sharedassets0.assets:6644:dialogueText","source_sha256":"34258cb7b41e740d021d955b7c7fd91e413bb0e6d24f1ab6a90272958b77e959","translation":"<emotion=nervous>필요 없… 그러니까요.<page>\n왠지 이건 혼자 해 보고 싶어요."}

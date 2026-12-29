@@ -1,0 +1,4 @@
+{"id": "sharedassets0.assets:3173:dialogueText", "source_sha256": "8eda18da8e40506ebe2018b0f0fa84186c66d1517c3b7345babc0a7db9017177", "translation": "На цьому терміналі можна обробляти послідовності генів для відновлення.<page>\nХочеш попрацювати з ними?"}
+{"id": "sharedassets0.assets:3173:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:3173:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:10384:dialogueText", "source_sha256": "68c35cf92e2f7240015580fe7c745d8ee1e8b2f23b6dc034396c79f8069b8014", "translation": "Вже досить пізно. Не варто перепрацьовувати."}

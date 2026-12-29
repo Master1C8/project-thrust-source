@@ -1,0 +1,17 @@
+{"id":"sharedassets0.assets:1405:dialogueText","source_sha256":"4eb3920d4606330151d5940d76e3008bcb016072b15be7063971664271401ce0","translation":"لا، لكني أعرف متى تكون قد قضت وطرها.<page>\nراح ترجع؟\n"}
+{"id":"sharedassets0.assets:1405:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:1405:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:1405:choices[2].choiceText","source_sha256":"2ba2e08e96669fda607944b2049c9d4d132914cb86383eeef3b46c29460d01ec","translation":"لا أدري"}
+{"id":"sharedassets0.assets:1770:dialogueText","source_sha256":"78b76eae740437db156b304e7f8770b17ba0eb48b5f6e76892b37e0a0f744702","translation":"لا داعي. سأتولّى كلّ شيء من هنا."}
+{"id":"sharedassets0.assets:2067:dialogueText","source_sha256":"ca988834b3eaf3496181510a54646994b67b338f89181c14c1ae797c77f9b458","translation":"أجل، أظن أنني قد أعود..."}
+{"id":"sharedassets0.assets:3657:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"هاه؟"}
+{"id":"sharedassets0.assets:3996:dialogueText","source_sha256":"b8f1181522928bdeccf3194c96390ce7fd1e7ebb0b8e6ffd3d290a472ce5f864","translation":"يهزّ كتفيه ويرافقك نحو موقف الحافلة."}
+{"id":"sharedassets0.assets:5340:dialogueText","source_sha256":"5c7ff5a39ba7cc6d729921059d1e8b5591676d3491c72036ea5ea2a74aaf6e63","translation":"لا تنتظر طويلاً حتى تصل الحافلة.<page>\nوأنت تصعد، تلتفت نحو السجن وتتساءل إن كنت قد أحسنت الاختيار.<page>\nكان الأمر ممتعاً بلا شكّ، لكن اللذة ليست كلّ شيء."}
+{"id":"sharedassets0.assets:5431:dialogueText","source_sha256":"3aa2efe9475f992d1ca2b53c100aaa5f32dc695ae0cecb7409dca98eefa3884c","translation":"آه... <i>لا</i>، لا أظن ذلك."}
+{"id":"sharedassets0.assets:5592:dialogueText","source_sha256":"3262bfb71d9960fe45f5eb6873b7bfc2ed1b2a60c20d0eca2cca1f69500a2c02","translation":"يبتسم لك ابتسامة يداخلها شيء من الغيرة، ثم يرافقك نحو موقف الحافلة."}
+{"id":"sharedassets0.assets:6980:dialogueText","source_sha256":"b5d76e09c2cab095cdb00f1ad60d698c248a6e17bf5a22d7abf8b8a777e1d20a","translation":"لست متأكداً. نظراً لنفوذها... لا أظن أن القرار بيدي أصلاً."}
+{"id":"sharedassets0.assets:7733:dialogueText","source_sha256":"73a48785803e9ab2ffac3a962666910200e65e97330bc9e6128be90b4db65cd5","translation":"قبل أن تفرغ من كلامك، يغلّفك دفء زلق، فتندفع عيناك إلى أسفل لتحاول فهم ما يحدث."}
+{"id":"sharedassets0.assets:7957:dialogueText","source_sha256":"aecf13856c9fc6713fff5f05aefb9ec82fb11f7d1d7b50bec46dbdcae1899dfd","translation":"حسناً، لا أرى كيف يمكن ذلك فعلاً-<autoadvace>"}
+{"id":"sharedassets0.assets:8804:dialogueText","source_sha256":"b452f0122d39761c7630e7fba7b0829e7ace2b63dad1ad8c7c0ea578223d622b","translation":"يا ابن الـ-... ألا تريدين، آه...<page>\nأن تغيّري الوضعية أو...؟"}
+{"id":"sharedassets0.assets:9296:dialogueText","source_sha256":"1f98dbb3f022a7b0554609dd36841c08fd433a3c188c1ec853ac5cee48153ce3","translation":"أظنّ أننا سنراك ثانيةً، صحيح؟"}
+{"id":"sharedassets0.assets:9736:dialogueText","source_sha256":"7008a77373234ad149d94594d21dcb1647f69ab636b0b32255fd276c2368ca0f","translation":"ألم تسمع حديثنا؟"}

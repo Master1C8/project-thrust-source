@@ -1,0 +1,36 @@
+{"id":"sharedassets0.assets:2017:dialogueText","source_sha256":"b9632f5566e79f947a9e9c4f578bc2519426413764e26b15c57bc3e6c065a046","translation":"<ov=none><emotion=talking>Kumusta, pareng pare?"}
+{"id":"sharedassets0.assets:2017:choices[0].choiceText","source_sha256":"7604c7f45d58d0f060f3f938045e2cae2d72407fb7ba23c17420097fa3164097","translation":"Kayod Muna"}
+{"id":"sharedassets0.assets:2017:choices[1].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"Dumaan Lang"}
+{"id":"sharedassets0.assets:2017:choices[2].choiceText","source_sha256":"778c38fe766ddeae77480fa40aaa78bcfdfcbb5ab1fd877fc44cb3d762577500","translation":"Nakita Mo si Bridgette?"}
+{"id":"sharedassets0.assets:2017:choices[3].choiceText","source_sha256":"cffc5c0b4f42f3843cf536da43e8514e5a68e72603c6519f2ea5824f89a28bdf","translation":"Nasaan Noon si Mel?"}
+{"id":"sharedassets0.assets:2017:choices[4].choiceText","source_sha256":"49c678432d9b4425c5968428138d31d3017c1652aef19503571c4deb23c9b9ff","translation":"Nasaan si Emma?"}
+{"id":"sharedassets0.assets:2017:choices[5].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Magbigay ng mga Bulaklak"}
+{"id":"sharedassets0.assets:2017:choices[6].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Magbigay ng mga Cookie"}
+{"id":"sharedassets0.assets:2017:choices[7].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Magbigay ng mga Kandila"}
+{"id":"sharedassets0.assets:2572:dialogueText","source_sha256":"ccf2b4baab481c27aea64f731d934bfe907763da4536894f7e46ab477ae1dd61","translation":"Wala naman. May balak lang akong tapusing trabaho ngayon. "}
+{"id":"sharedassets0.assets:6474:dialogueText","source_sha256":"8ba68aabf8cd4f9970abdc31c06a1b29965e8539a931fb92d0a752921740aea1","translation":"Ang sipag-sipag mo naman. Baka gusto mong magpahinga muna..."}
+{"id":"sharedassets0.assets:3241:dialogueText","source_sha256":"b8308054535bfac840c64aa16c21bc9c56841257182327e9ac61be715c11f4d5","translation":"Yayain sana kitang umulit, kaso... "}
+{"id":"sharedassets0.assets:5194:dialogueText","source_sha256":"105286b0eaaacccca59150a4277895d668e64fa0c37803f44bd70c24afc2c87d","translation":"Pilyo niyang tinapik ang tiyan niya."}
+{"id":"sharedassets0.assets:3307:dialogueText","source_sha256":"e00902f7bc055e4367bcb495c6c49da7ed40fcd19a02108e2bc003c00b69dcd6","translation":"<ov=hungry>Busog na busog na ako.<page>\nDaan ka ulit bukas kung gusto mo pang makipagharutan."}
+{"id":"sharedassets0.assets:5604:dialogueText","source_sha256":"f608bd2a0906bbb864cfa81dc08ce0b80b2f9f717592ed80d21be762508657fb","translation":"Pilyo siyang kumindat at hinayaan ka na."}
+{"id":"sharedassets0.assets:5469:dialogueText","source_sha256":"9e2a8b2299a47a6e4f0a3fa7c4c0579fc5da888f69500026190d78f71caaf5e5","translation":"<ov=hungry>...Gusto mong magsaya nang kaunti?"}
+{"id":"sharedassets0.assets:5469:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Pumayag"}
+{"id":"sharedassets0.assets:5469:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Pumayag"}
+{"id":"sharedassets0.assets:5469:choices[2].choiceText","source_sha256":"2ac741e6203af759f29fdc95ae7a83ed1aa88fc199ee30fdf11e88e1446c7882","translation":"Sa Susunod na Lang"}
+{"id":"sharedassets0.assets:5469:choices[3].choiceText","source_sha256":"7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d","translation":"Tumanggi (Magalang)"}
+{"id":"sharedassets0.assets:5469:choices[4].choiceText","source_sha256":"25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472","translation":"Tumanggi (Mariin)"}
+{"id":"sharedassets0.assets:5469:choices[5].choiceText","source_sha256":"289aff12b04274cb04b8f7dbf486ba8b3528c6fd16b60b9a31d31ce23b339236","translation":"Magtanong"}
+{"id":"sharedassets0.assets:8497:dialogueText","source_sha256":"b9ea6e167db8bc1a2302abac3dbc299a578b8d54c75b60ad0831db4de62eb17c","translation":"Aba, oo naman. Tara!"}
+{"id":"sharedassets0.assets:7665:dialogueText","source_sha256":"74b146e56ec912db7975ad3692b63b447c8419d53a7e317a1d1658c5fb48473a","translation":"Ehh... sa susunod na lang siguro. Pero salamat. "}
+{"id":"sharedassets0.assets:10381:dialogueText","source_sha256":"fce46b6a174ce3b18cc88d2f2e1821aae9dcf3110631a073a750b7eabbc008df","translation":"Wala ’yon. Sabihan mo lang ako kapag kailangan mong \"magbawas ng stress\". "}
+{"id":"sharedassets0.assets:7569:dialogueText","source_sha256":"c40a9a71942173dd65b08e47f2faeb2bc169e847b4d98b078cd05d11941fd35c","translation":"...Parang hindi ako komportable sa usapang ’to. Sige, alis na ako."}
+{"id":"sharedassets0.assets:3234:dialogueText","source_sha256":"d6b200295bb5c45ddf7ba56cc9b398d83c904fb3febb7083e1a62f8d8921fdcd","translation":"<emotion=nervous>Ay. Sige, ah. Pasensya na. O, ingat ka. "}
+{"id":"sharedassets0.assets:3097:dialogueText","source_sha256":"e9c295ca871e749e3aa0af6f20ad94b394ea5a165cefc2d8bf063313b3eda8d9","translation":"Teka, saan naman galing ’yan?"}
+{"id":"sharedassets0.assets:9032:dialogueText","source_sha256":"651e50e6c19b27cdd68b2e9327e3d3558ff462090752f9961cd08b17cbd15e18","translation":"Sa totoo lang, type na kita mula pa no’ng unang pasok mo rito.<page>\n... at madalas, nakakabagot dito.<page>\nKaya naisip ko, ba’t ’di tayo magpalipas ng oras at magsaya nang konti? Isipin mo na lang na... \"tanghalian\"?"}
+{"id":"sharedassets0.assets:9032:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Pumayag"}
+{"id":"sharedassets0.assets:9032:choices[1].choiceText","source_sha256":"7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d","translation":"Tumanggi (Magalang)"}
+{"id":"sharedassets0.assets:9032:choices[2].choiceText","source_sha256":"25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472","translation":"Tumanggi (Mariin)"}
+{"id":"sharedassets0.assets:3799:dialogueText","source_sha256":"8f18e9eb0522238c6beecd968469ac112460a48527c5f603f82f9b2edf575671","translation":"Pinag-isipan mo ang ideya ng pakikipagharutan sa kyut na dalagang kunehong ’to araw-araw sa \"tanghalian\". Wala ka namang maisip na magiging problema.<page>\nIsa pa, masakit na ang mga bayag mo at malaking bagay kung matutulungan ka niya."}
+{"id":"sharedassets0.assets:2702:dialogueText","source_sha256":"b79492a7898ac68dcb58a1ebf187eb42d5a59fb1592bd25c9c770d727e2d8991","translation":"Wala akong mairereklamo riyan. Saan tayo?"}
+{"id":"sharedassets0.assets:2474:dialogueText","source_sha256":"5a68a6e024b685c0eddb7c9110536466de813d89c72e4666f5f7425643eb1ad0","translation":" Napadaan lang, gusto lang kitang batiin."}
+{"id":"sharedassets0.assets:2579:dialogueText","source_sha256":"25204b588c5bbcea3b7f2ea30724762e0f8f489cc732c5b4ddef423d39033d0b","translation":"Ah, sige. Sabihan mo lang ako kung may kailangan ka.<page>\n<emotion=hungry>...at seryoso ako, <i>kahit ano.</i>"}

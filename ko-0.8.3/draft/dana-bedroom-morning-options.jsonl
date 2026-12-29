@@ -1,0 +1,40 @@
+{"id":"sharedassets0.assets:6579:dialogueText","source_sha256":"dfea860b11428b25a644374b81ed10d91624a2042653a1f88f71d00788ce66b3","translation":"진정하고 뒤로 물러나요. 안 그러면—"}
+{"id":"sharedassets0.assets:9438:dialogueText","source_sha256":"3f726508bc32f6e3c08295fba62bf47151dc08b8fd3c21e67a69b438e0e80c33","translation":"데이나는 말을 흐리며 손으로 훑기 시작한다. 새삼 크기에 적응하려는 듯하다."}
+{"id":"sharedassets0.assets:10848:dialogueText","source_sha256":"518bc1d3233b2c23e76f7e4b4bd70345e66ed9b935ab7bdb78483794dec44351","translation":"괜찮아요? 전에도 받아들인 적 있잖아요."}
+{"id":"sharedassets0.assets:10587:dialogueText","source_sha256":"bc6bee397efa034bced60156db42d0e51ff89aba16e303d64fd30851861ee70a","translation":"네… 저, 네, 네…"}
+{"id":"sharedassets0.assets:2586:dialogueText","source_sha256":"bc9a53bf1e9cd09f48dae2aac111a60203b0df0ab3e5c64f6ec2b28150946a10","translation":"냉정한 경관이 이렇게 허둥대는 모습을 보니 짜릿하다. 데이나의 손 안에서 자지가 조금 더 부푼다."}
+{"id":"sharedassets0.assets:9442:dialogueText","source_sha256":"ae28c4bdc3881f587fff5075915ea5c6daf77a5fa9ef9732fe2055e35cc2d270","translation":"둘 다 웃음이 터진다. 데이나가 쓱 다가와 입술을 훔친다."}
+{"id":"sharedassets0.assets:1588:dialogueText","source_sha256":"19181b6967cabfd32ca4eb8a527eea268af6a5f7a277eaf4f7ec176650902512","translation":"뭐, 괜찮아요… 우리 사이에서 강한 사람이 나여도 상관없으니까요.<page>\n그래도 우리 둘이 몰래 만나는 걸 남들이 알아선 안 돼요."}
+{"id":"sharedassets0.assets:3860:dialogueText","source_sha256":"77877e5d4c14bbeac0f598cec4e5c85116d19a22a0680fb429c34df3f6dec5cd","translation":"아직도요?"}
+{"id":"sharedassets0.assets:2424:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"솔직히 아쉽다고 하기"}
+{"id":"sharedassets0.assets:2424:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"괜찮다고 하기"}
+{"id":"sharedassets0.assets:2424:dialogueText","source_sha256":"f65dafdd8d490f124620341faa904f81d3c77934db43fbfc6b86d199768468ea","translation":"그러니까 좀 더 공식적으로 사귀기 시작해도 되지만…<page>\n그러면 제가 아마 다른 곳에 배치될 거예요. 그럼… 여기서 지내는 시간도 줄고요.<page>\n그래도 당신은 오히려 좋겠죠."}
+{"id":"sharedassets0.assets:10077:dialogueText","source_sha256":"dcf1b1cd62b993147d20f76b610f28acc9d221f006905cdcb9005fb2758eeb3a","translation":"그건… 사실 좀 싫을 것 같아요…<page>\n데이나가 곁에 있는 게 좋거든요."}
+{"id":"sharedassets0.assets:1043:dialogueText","source_sha256":"f0fd0a25e1e5604d3964ed14ccd27133eb554ea45581eb91b2bc20e425557663","translation":"음, 저도 혼자 있을 시간이 좋은 건 사실이죠…<page>\n그래도 이제 별로 중요한 문제는 아니에요."}
+{"id":"sharedassets0.assets:9506:dialogueText","source_sha256":"3b27e2e40c5bea51de03c9267ac5a483ceca7716474e19bf4893190b2998b105","translation":"…그냥 나랑 한번 자 보려는 거잖아요, 이 <i>불한당.</i>"}
+{"id":"sharedassets0.assets:2675:dialogueText","source_sha256":"3750969be9154b201a1f3dec399611aebfb7862028d39972c9a3916b31e38b5c","translation":"흥, 뭐, 이 일이 다 끝나면 제대로 데이트할 수도 있겠네요."}
+{"id":"sharedassets0.assets:7581:dialogueText","source_sha256":"d0feccfe68ff0ed4b9606ed7b6f2eff9787ed4aca5b8d75a4425eb28e47cba06","translation":"네, 그럴지도요…"}
+{"id":"sharedassets0.assets:9871:dialogueText","source_sha256":"60f50b2a77e1d5cfbdc9d87cc89048cf26603a0d386e0924b2b5c9e933d64a7f","translation":"<i>언제나요</i>."}
+{"id":"sharedassets0.assets:1316:choices[0].choiceText","source_sha256":"aa9fdad688537c4b9dec829523041a476c3761f70baa93f58d35b2d519f1a6ba","translation":"같이 자기"}
+{"id":"sharedassets0.assets:1316:choices[1].choiceText","source_sha256":"1f7bc5e3dbf09d476c44806b22aa6e197d361248cc29011fa3e9ebd944bef51d","translation":"따로 자기"}
+{"id":"sharedassets0.assets:1316:dialogueText","source_sha256":"1f0d9af22e572e7ee421f5460b7215bb42b11b8c9b41233b70d91d7776e7bbbd","translation":"으음… 나도 오늘 밤에 조금 무리했는지 몸이 뻐근한데, 당신 침대에서 자도 돼요?"}
+{"id":"sharedassets0.assets:8392:dialogueText","source_sha256":"fd2b5452b1b19f7c7df05a84b44710a4860ac18d3b9835ca01ce57cdb575d69c","translation":"네, 그러면 좋겠어요…"}
+{"id":"sharedassets0.assets:1408:dialogueText","source_sha256":"edfc0874ac967129320867949aacbf8a46046044d7d0d778baabbcf7ffd40d08","translation":"음… 따로 자는 편이 안전하겠어요."}
+{"id":"sharedassets0.assets:6941:dialogueText","source_sha256":"983dcbf70539d8c45ffaa19b1ac20b8c57a4206f19b06c197fe56de883f3ef4d","translation":"<i>아…</i><page>\n네, 일리 있네요… 보호 대상이랑 자다가 들킬 수는 없죠."}
+{"id":"sharedassets0.assets:6206:dialogueText","source_sha256":"578e2338fccadc35d60ced365b71f5f95049d3bce690f0771df4f3a4503d5375","translation":"데이나가 일어나 옷을 입는다."}
+{"id":"sharedassets0.assets:9962:dialogueText","source_sha256":"0af9c6933f0260a8204b875838ae986db800bfab60c4929822184a049a31c947","translation":"<music=none,2>데이나에게 다시 입을 맞추고 가까이 끌어당긴다.<page>\n놀랍게도 이번에는 뒤에서 안아도 내버려 둔다. 이렇게 지치지만 않았다면 사타구니에 닿은 맨엉덩이 때문에 또 일을 벌였을 것이다."}
+{"id":"sharedassets0.assets:4159:dialogueText","source_sha256":"580684f8909e025d71182afbeb6c99242d62c3c6576e7e9b0b8c2ce4eaa176a1","translation":"안녕."}
+{"id":"sharedassets0.assets:9509:dialogueText","source_sha256":"3549bcdd5658179ab85bcac14c0a9bdc3512929f25a9c2dd9a4b4766767453fb","translation":"으음… <i>안녕.</i>"}
+{"id":"sharedassets0.assets:3620:dialogueText","source_sha256":"74338e02a21739739108fc0ca6b276d424f59d4dcf2bc15b3555feca05e06882","translation":"게으름뱅이라고나 부를 줄 알았는데 부드러운 목소리에 놀란다."}
+{"id":"sharedassets0.assets:6755:dialogueText","source_sha256":"8e27138bf9e18b140ee14fb777a78a9955eed369c4e506a2b4a2ed0c6a2954f5","translation":"전 근무하러 돌아갈게요, 알겠죠?"}
+{"id":"sharedassets0.assets:10755:dialogueText","source_sha256":"4c0f4c432e02f093a2a6d00d1b22097435e7503f1d40fc234f5acddd4f0a9f61","translation":"네, 그럼요."}
+{"id":"sharedassets0.assets:8619:dialogueText","source_sha256":"833ec2bf858e244cc036c7e61db2cb2bfa4fd890e281c6618c38439f735b626d","translation":"침대에 너무 오래 누워 있지 마요, <i>게으름뱅이.</i>"}
+{"id":"sharedassets0.assets:7006:dialogueText","source_sha256":"7878c57de2dd9427abf67832632b8d1233821ccd339593e8b305faa422973c3a","translation":"<i>역시나</i>."}
+{"id":"sharedassets0.assets:5364:dialogueText","source_sha256":"f1ebcf53fa1031c5aa3f12998cc90bbde5bc9edb3b862f059596deb61b3b0d17","translation":"하, 장담은 못 해요."}
+{"id":"sharedassets0.assets:2991:dialogueText","source_sha256":"87d0b8cc44fc5e942154643c855944aa4ecb561f5df44f1630df4157211aae37","translation":"데이나가 다시 한번 입을 맞추고 나간다."}
+{"id":"sharedassets0.assets:6310:dialogueText","source_sha256":"848596e69ffc7e7f47cff85f1020f99be06ad97d0e78bffac36bb26db6dad9bd","translation":"좋아요, 전 근무하러 돌아갈게요. 좀 쉬어요."}
+{"id":"sharedassets0.assets:2025:dialogueText","source_sha256":"daf3bffa182fbaaa1b7065e61b716e47f24453bf3e095fccaad0cd328c1a22da","translation":"알겠습니다, 경관님."}
+{"id":"sharedassets0.assets:9797:dialogueText","source_sha256":"18a59465aa1f9e1c86c864e10ba18e3d595f31ec4c36ed91a18f127314628968","translation":"데이나는 대답 대신 몸을 앞으로 기울여 자지 위에서 위아래로 뛰기 시작한다. 최대한 깊이 받아들인다.<page>\n엉덩이가 허벅지에 닿으며 만드는 질척한 소리, 낮은 신음과 가쁜 숨, 네 위에서 몸을 움직이며 쾌감에 푹 빠진 얼굴…<page>\n그 모든 게 널 미치게 한다. 다시 절정이 다가온다."}
+{"id":"sharedassets0.assets:8575:dialogueText","source_sha256":"c4c483a8eba09359c9e7f5af3e20a654286d726b90377949cdebcea283941527","translation":"아, 씨, 데이나… 쌀 것 같아요!<page>\n혹시… <i>으읏</i>… 그만하고 싶어요? 또 임신할 수도 있어요…"}
+{"id":"sharedassets0.assets:10782:dialogueText","source_sha256":"11c03d9248eb82956befb24ede48638f874532e0eea9bfe7bcc0824df500fd3b","translation":"아, 씨발, 데이나…<page>\n너무 무리하지 마요. 너무 빨리 싸기 싫어요."}
+{"id":"sharedassets0.assets:8193:dialogueText","source_sha256":"4dbe6a9f5c7b1c732119a6ac41ec1ca56c5033915ab030b04f42800db6d8b0d0","translation":"다음 날 아침, 눈을 떠 보니 데이나가 곁에 있다. 침대에 앉아 네가 깨기를 기다리고 있었다."}

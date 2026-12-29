@@ -1,0 +1,18 @@
+{"id":"sharedassets0.assets:1807:dialogueText","source_sha256":"2b106985abce615341f040cd854d9db69ed44b1f9f17823fa35d604862652851","translation":"الكلبة الوحيدة هنا هي <i>أنتِ.</i>"}
+{"id":"sharedassets0.assets:1827:dialogueText","source_sha256":"ca813be6cece35c329fcf986bb238f9e89097179fd9a0170ba1d643ae2fcb5e6","translation":"بعد لحظة تجلس مرتبكة وقد آثرت ألا تقول شيئًا آخر."}
+{"id":"sharedassets0.assets:2303:dialogueText","source_sha256":"9d7d81c9a4a57116cf96ee8c34cbc26eed523d4147a017b362a02914853b4690","translation":"<i>هاه؟؟</i>"}
+{"id":"sharedassets0.assets:2352:dialogueText","source_sha256":"09a7617162fb9789ae7b5377876fa058a04a581a948110d48776ffb90a011ae9","translation":"تلوّح بيدك معتذرًا على مضض وتشيح عنها محاولًا تجاهلها."}
+{"id":"sharedassets0.assets:2805:dialogueText","source_sha256":"c04ac4ca8febbbb200c6053b0534aadf50b5890fa26bd803b0a63dbdc2425160","translation":"<music=ultralounge>تنزع منشفتها \"عن غير قصد\" وتكشف لك قوامها المنحوت."}
+{"id":"sharedassets0.assets:3020:dialogueText","source_sha256":"256a9a050fb3da0aca0893f0a5ec67f102ab503a9b815cdf26a8708d0e55152b","translation":"آه، اخرسي <i>تبًا لكِ</i>، وكفّي عن ذكر نيرينا!</i>"}
+{"id":"sharedassets0.assets:3986:dialogueText","source_sha256":"38e55f018b8af5ba89ecc2b40a18a31933061b99d2e2cddc5d73bededd94b065","translation":"لـ-لا، أنا فقط..."}
+{"id":"sharedassets0.assets:4290:dialogueText","source_sha256":"28a6b40851d6c344a07adb906f1917a81135ef7187c487cf67aa228963d11ed1","translation":"...ما؟"}
+{"id":"sharedassets0.assets:4575:dialogueText","source_sha256":"560b156a745b5b6a850bae088205dbc0e3c693f8282382e0082b3687fc43fb07","translation":"تلاحظ أن أنفاس أورسالا تسارعت وأنها لا تحاول ستر نفسها. بل تكاد تكشف... المزيد؟"}
+{"id":"sharedassets0.assets:5098:dialogueText","source_sha256":"34f61b2f0a12b3037e8e336300d8b46eab80d7aa429403003d1701093b483f99","translation":"واضح لي أن لديك مشكلة ما.<page>\nهل تدركين أصلًا كم أنت وقحة؟"}
+{"id":"sharedassets0.assets:5655:dialogueText","source_sha256":"f9c7577cf781d29b23b139201e468fcde14072dac7128aefd07be7cac45b432f","translation":"تتعثّر من وقع كلماتك، وتنفرج منشفتها فتكشف لك بعض جسدها.<page>\nتشيح بوجهك محاولًا ضبط أعصابك."}
+{"id":"sharedassets0.assets:5839:dialogueText","source_sha256":"d3ba93fbb7b71cec45e21278b0f15175ab0b26b164b7e039ce8431173964d981","translation":"تدرك أنك رفعت صوتك وأنه قد لا يكون من الحكمة أن تتمادى."}
+{"id":"sharedassets0.assets:5839:choices[0].choiceText","source_sha256":"3254106eacd6464e89c9799100f166f347d1b3cc269d03f2683a105861077893","translation":"واصل المواجهة"}
+{"id":"sharedassets0.assets:5839:choices[1].choiceText","source_sha256":"b529255945208641833b9fba7af63c88bd50cd6fa8b9bce0dafbba0ff315cfab","translation":"دعها وشأنها"}
+{"id":"sharedassets0.assets:8436:dialogueText","source_sha256":"dcfe168a279ee423aec40bd3126fb86e1fe8fd4d275b276ef4a3d226ad491c6b","translation":"أنا كلبة، أليس كذلك؟"}
+{"id":"sharedassets0.assets:8522:dialogueText","source_sha256":"54d40ce1f01a5ed659a660c58679e146dbd2a2e441ae7e1d055374b5e30a280a","translation":"أورسالا، لم أقصد أن أرفع صوتي، أنا فقـ-<autoadvance>"}
+{"id":"sharedassets0.assets:9144:dialogueText","source_sha256":"50de0acfed4130b5bc883d1b55c3b0c36a956edb987aeee746ff87be44442418","translation":"آه... يا إلهي، أنا آسف، أرجوكِ.<page>\nأردت أن أسترخي فقط، ولم أكن أنوي الدخول في-<autoadvance>"}
+{"id":"sharedassets0.assets:9616:dialogueText","source_sha256":"746cb6394a6c4d588e53a1772010a02ccf16acaaf75c5673b9a5b512e89b2b43","translation":"<i>أ-أنا</i> الوقحة!؟<page>\nنيرينا، تلك الكلبة الضخمة، لم-"}

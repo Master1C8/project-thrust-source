@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:1581:dialogueText","source_sha256":"2b2ca371fedf6f5a81265cdf76a3688261363749fbeca7e2380a7895f8a8905a","translation":"ألا تستطيعين مجاراة وتيرة العمل؟ ظننت أن هذا اختصاصك."}
+{"id":"sharedassets0.assets:1614:dialogueText","source_sha256":"317f918f8238c3252b626c355601610f6d6e7d597f70cd626b1725b59b94ebf8","translation":"أردت فقط أن أمرّ لألقي التحية. "}
+{"id":"sharedassets0.assets:2199:dialogueText","source_sha256":"0a426f133ecedc27d2cc257185cb9041ff305f0c4cc9ceb39eace63aa5208bc3","translation":"آه، طبعًا. أخبرني حين تتفرّغ."}
+{"id":"sharedassets0.assets:2439:dialogueText","source_sha256":"9561b3885f1493a366e023ed0668a33a01ddf57cbafe870b67d9f836429de143","translation":"آه، لا تقلقي حيال ذلك. يمكنك الاعتماد على عينيّ. "}
+{"id":"sharedassets0.assets:2507:dialogueText","source_sha256":"93ec7bc648bf204bdefdccadd1f5d985ed3f861cea1057dcf7992a578044356b","translation":"في الحقيقة أنا مشغول قليلًا. ربما في المرة المقبلة؟"}
+{"id":"sharedassets0.assets:3935:dialogueText","source_sha256":"37a883ff7519d84e3c05241941d51f0dec78ab657b0de435600b5154dcae7a25","translation":"تريك سامي خططًا للمعدات المطلوب طلبها، ومخزون المواد الكيميائية، وخطط التنفيذ.<page>\n<advancetime>تعملان معًا على كل موضوع، وحين تنتهيان تتنهّد تنهيدة خفيفة من الارتياح."}
+{"id":"sharedassets0.assets:3959:dialogueText","source_sha256":"1630be15076456df1550d8bbc5b60e31663a321a2204dc7f2bb1406e10f32a37","translation":"آه، يا للطفك. شكرًا يا (you)."}
+{"id":"sharedassets0.assets:5205:dialogueText","source_sha256":"942f01543955e05486f69f104534d93a1057aa12c78a3f39a75a50d65f7a6545","translation":"آه، طبعًا. جهاز إعادة تسلسل الجينات على يساري.<page>\nهل تودّ أن أساعدك في تعلّم استخدامه؟"}
+{"id":"sharedassets0.assets:5205:choices[0].choiceText","source_sha256":"c54cbee211a25e1433eb71998057181fa2c44273dc20445a35263c86a0ca041d","translation":"أجل"}
+{"id":"sharedassets0.assets:5205:choices[1].choiceText","source_sha256":"0e9afc1abce58efdd6728ffd8078bc489d7ba2b6310164af1d956b27e97704db","translation":"لا"}
+{"id":"sharedassets0.assets:6367:dialogueText","source_sha256":"bbcae2c9ea0f51746a2398135e589a34412a4b9c42df7ca19cad864d95667ab7","translation":"في الواقع، أحتاج إلى مساعدة في شيء أعمل عليه إن كان لديك متّسع من الوقت."}
+{"id":"sharedassets0.assets:6367:choices[0].choiceText","source_sha256":"b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc","translation":"ساعدها"}
+{"id":"sharedassets0.assets:6367:choices[1].choiceText","source_sha256":"768bbe974f79b87316d3e88734231b8d74c19814963e68f25d0fe1daab6e3a5d","translation":"لا تساعدها"}
+{"id":"sharedassets0.assets:7827:dialogueText","source_sha256":"a1f87787250b52ea211c6b7a716ee582df0ead88ee93ff7f2bb8fde986f4907b","translation":"أهلًا يا سامي، كيف حالك؟"}
+{"id":"sharedassets0.assets:10192:dialogueText","source_sha256":"e6a6ee633634f4fe1cbb010f1a118df7f937a4e3c81e4589d277c38ced3d791a","translation":"أردت أن أنجز بعض العمل."}
+{"id":"sharedassets0.assets:10298:dialogueText","source_sha256":"5a5ef91904439a98a90abdc353f3175dfa84c58ce88e3d49620c2bce27ef532b","translation":"ما قياس نظارتك؟ ربما يحتاج إلى تحديث فحسب. "}
+{"id":"sharedassets0.assets:10528:dialogueText","source_sha256":"5b85b9f468b78a025b98da54e22c10242546bad1d43e65148aca2c141a37b7f1","translation":"هاه، أظن أنك محق! شكرًا مرة أخرى!"}
+{"id":"sharedassets0.assets:10913:dialogueText","source_sha256":"74e1046287cdb98cbe7ed71a3f418b7ef1603cdd5237fd715a76b47c7ffcf757","translation":"أوف!<page>\nشكرًا على مساعدتي في مراجعة هذه الأرقام. تتعب عيناي <vslow><i>جدااا</i></vslow> حين أركّز في النص.<page>\nأعني أن النظارة تساعدني، لكن..."}
+{"id":"sharedassets0.assets:10913:choices[0].choiceText","source_sha256":"ee5f630f5f5c6f374fb2a507cff8bc1e2daec581bc7be51f4f9f6193abfcd705","translation":"اسأل عن وصفة النظارة"}
+{"id":"sharedassets0.assets:10913:choices[1].choiceText","source_sha256":"792fbacfe787d67595dd4eb38ac308e14b3bbc810393db56f477a92e5ac8764b","translation":"طمئنها"}
+{"id":"sharedassets0.assets:10913:choices[2].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"عاتبها"}
+{"id":"sharedassets0.assets:10987:dialogueText","source_sha256":"0ecc6cf1592a6ece23c50b6b9637b9f54b0008fd3a8e7cf1256b2c6d7b77b53f","translation":"طبعًا، ما الأمر؟"}

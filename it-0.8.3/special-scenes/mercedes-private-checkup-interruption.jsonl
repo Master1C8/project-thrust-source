@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:1526:dialogueText","source_sha256":"bf5f34185cae04e5e148d17b16c07285dce11d77b72d95b430eb2657eb538f62","translation":"Io... non ho visto una fede, pensavo..."}
+{"id":"sharedassets0.assets:2387:dialogueText","source_sha256":"3b4284cf7fef1cb21188c6d2893826d50c186d19c2f0c83dfe77dc04ee8a5daf","translation":"Ah... ehm, è che... "}
+{"id":"sharedassets0.assets:2849:dialogueText","source_sha256":"dce35cf9f7e5d65372db54186457f2d4c5de703cc5cb1235ef6a2beb3eaccbc6","translation":"Oh?<page>\nCiao, scusa l'interruzione, le stavo solo portando il pranzo."}
+{"id":"sharedassets0.assets:3640:dialogueText","source_sha256":"9e7b6c2e66dc4034686117cf61a1ccbbe5663f6c1cacaeecc72b5520e00c5098","translation":"<hide=mercedes>Mercedes non ti ferma mentre prendi le tue cose e te ne vai."}
+{"id":"sharedassets0.assets:3680:dialogueText","source_sha256":"2d25fcc6615afe538c53d615571dee03e5762006c62f3bdcc477456e8620489f","translation":"Devo andare.<page>\n...Ci vediamo."}
+{"id":"sharedassets0.assets:3735:dialogueText","source_sha256":"080adffe7c1aaae52b72e0be443668f025b3fc726624616a6abb36a2c4740562","translation":"Ay, Kai, sono con un paziente, mi amor!"}
+{"id":"sharedassets0.assets:4171:dialogueText","source_sha256":"283c695b5f95f00b338e43a63edf69825c53ea6bd6553fae4d8908b1f518c1f3","translation":"Fra voi cala un silenzio teso, finché non ti ricomponi e ti alzi."}
+{"id":"sharedassets0.assets:4731:dialogueText","source_sha256":"1d423b8a4d0715a9715669d1ffcdecb5ecdfa39586293c0e7afa6f9f9806f423","translation":"Quindi... stai con uno?<page>\n...È per quello che prima esitavi?"}
+{"id":"sharedassets0.assets:5167:dialogueText","source_sha256":"029624a96c6d9cd6fe8cab94433d6b1981062392437ba19e69d884ef9e5be8e2","translation":"Mercedes gli rivolge un sorriso ampio ma sofferente e lo bacia."}
+{"id":"sharedassets0.assets:5293:dialogueText","source_sha256":"4c1b8f1899d11e60fadf6f796af43f56e24cb413b8ae8969f7338d76deefed63","translation":"Ah, sono io, scusate. Ehm... è anche per quello che sono qui."}
+{"id":"sharedassets0.assets:5325:dialogueText","source_sha256":"aeff4d36884936ddb12aaca9d0f5eb6392bf2046225c1ce43859e328a0ec052b","translation":"Mi dispiace...<page>\nSono sposata."}
+{"id":"sharedassets0.assets:5641:dialogueText","source_sha256":"5c1ae64f41d5d89a5213afede38f771ad79b767a0b2bcf4b5192a8d42c527197","translation":"<position=center,1,mercedes><position=offright,kai,1>Kai se ne va, ma mentre esce ti accorgi che ti guarda con aria sospettosa."}
+{"id":"sharedassets0.assets:6208:dialogueText","source_sha256":"cbefdcfbd37a19fbe83c7ae4b460befc1d98380c71cab15641fed6f4e3c1acfb","translation":"Oh... certo.<page>\nMeglio che vada, devo rimettermi al lavoro."}
+{"id":"sharedassets0.assets:6336:dialogueText","source_sha256":"1cfaacf482fb2b516b96090255eeeb3bb89ffb14f28339aa29ba302259aa1de5","translation":"Si baciano mentre Mercedes prende il sacchetto."}
+{"id":"sharedassets0.assets:6428:dialogueText","source_sha256":"f3c37f07fdc038492e774c44039073fcfdd9bdcf8b7441fcfb3f19b3182d296b","translation":"<i>*Sniff*</i>... c'è uno strano odore?"}
+{"id":"sharedassets0.assets:6592:dialogueText","source_sha256":"be1af274b890eb482c4021027a6b87067d8ad74573c639e1d21bd176346771ed","translation":"Sta per aggiungere qualcosa quando il suo sorriso amichevole si spegne."}
+{"id":"sharedassets0.assets:7218:dialogueText","source_sha256":"f1bdb9fc48df6ce6c507cec189efcbd9f4213a84484464a6e78da7a35d6a83cf","translation":"Bello scoprirlo adesso...<page>\nNon porti la fede?"}
+{"id":"sharedassets0.assets:7260:dialogueText","source_sha256":"0c0f827d3ddd42a5aa01d486fe3808700e430be3376ec5d9b8f9523eb09b3c83","translation":"...Ma che cazzo?"}
+{"id":"sharedassets0.assets:8295:dialogueText","source_sha256":"2db46fe9f8cc3cc6b2fbd88e82d5b1bfb3686f73945cc678ee92fdd30c0ece52","translation":"Sí...<page>\nMi dispiace tanto, (you).<page>\nÈ... mio marito."}
+{"id":"sharedassets0.assets:9827:dialogueText","source_sha256":"eb5041c56eff556fc9cd43c9189338d8016f3c0307f719574ef43c3d2b35379e","translation":"Passano alcuni istanti di silenzio mentre senti i suoi passi allontanarsi lungo il corridoio.<page>\nAppena il pericolo è passato, Mercedes sospira di sollievo."}
+{"id":"sharedassets0.assets:10966:dialogueText","source_sha256":"5ba3fb103038202841639a72e3ca0386971259c3b15b4e64710566f48b6e1464","translation":"Al lavoro non la porto..."}
+{"id":"sharedassets0.assets:9827:choices[0].choiceText","source_sha256":"7712615367d513891cd3a7c5626d1997a7a3df967bb2bba934ee56c5a27f7ec5","translation":"Chiedi di Kai"}
+{"id":"sharedassets0.assets:9827:choices[1].choiceText","source_sha256":"3dc2914174a8893067a83cf9478cf346e377b26f31350d46db91716897e92a7c","translation":"Chiedi di Kai (turbato)"}

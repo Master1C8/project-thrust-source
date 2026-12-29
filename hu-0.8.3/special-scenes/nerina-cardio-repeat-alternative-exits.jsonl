@@ -1,0 +1,5 @@
+{"id":"resources.assets:3280:dialogueText","source_sha256":"43ea91c87695f01674c85d0fdf87c4a9adecd38b107216b07ad31fab33b5736d","translation":"Hmmm, talán inkább szaunázhatnánk. "}
+{"id":"resources.assets:2514:dialogueText","source_sha256":"0121e09939567e9e6dff70a3140c030d54c9dc9ed0c60fa65abc2547c234012f","translation":"Nem rossz választás, bajnok. Gyerünk!"}
+{"id":"resources.assets:3270:choices[0].choiceText","source_sha256":"a9b2c01fe25fd606e57be10234e4f580d1021b26d7833398b6917db153fe24cd","translation":"Kérj „masszázst”"}
+{"id":"resources.assets:3270:choices[1].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Menj el"}
+{"id":"resources.assets:3270:dialogueText","source_sha256":"49729cfb30b0244b876fae0f0e2a980d93c7b016071f396c1abb5c6c96363486","translation":"Lehet, hogy már említettem, de vannak masszázsszobáink a szaunák mellett.<page>\nÉs ha még nem mondtam volna... képzett masszőr <i>vagyok</i>.<page>\nEgy ilyen különleges kis fickóra ráférne egy... <i>mély</i>szöveti masszázs."}

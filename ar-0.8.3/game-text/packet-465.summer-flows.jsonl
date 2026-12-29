@@ -1,0 +1,18 @@
+{"id":"sharedassets0.assets:1040:dialogueText","source_sha256":"343e003bd7e8f11c918c715eae5180caf25c14ce86eaa2ad33f8c95ac74fbe7e","translation":"حسنًا... على أيّ حال، أراك لاحقًا."}
+{"id":"sharedassets0.assets:1059:dialogueText","source_sha256":"39fca045fce918124fd74d4bbcda01736a0a4813a1bd18177c8d8b11a5607934","translation":"...<i>هاه؟</i><page>\nهذا كلّ شيء؟"}
+{"id":"sharedassets0.assets:1593:dialogueText","source_sha256":"350f090bd82565b01aec3b6dacadcbdea7b532e0e183b00b2b55adb9bd350451","translation":"اترك الموضوع يا صاح."}
+{"id":"sharedassets0.assets:1593:choices[0].choiceText","source_sha256":"3c4017e352a458aedf2dacdc26086cd68572398c56b7e9191ba2242dee63a41a","translation":"اترك الموضوع"}
+{"id":"sharedassets0.assets:1593:choices[1].choiceText","source_sha256":"07442bf5d90940f86ecf5cad3d736aba09f6ec33e09723620eba298e92519852","translation":"ألحّ في السؤال"}
+{"id":"sharedassets0.assets:1722:dialogueText","source_sha256":"07023e7e8868cb3ee13ebb0293db05f195c90b488b7c9fef175c882354a8d959","translation":"لا، لا داعي."}
+{"id":"sharedassets0.assets:3869:dialogueText","source_sha256":"6578c953f915125d39225da02e8fc20ec207cbd35add5cc379435b1ec08c3c22","translation":"مـ... لماذا؟"}
+{"id":"sharedassets0.assets:4115:dialogueText","source_sha256":"bce34cf881804682bbaeda70e4191f0edc017afc4c440124a381e6ed6b1f2f51","translation":"آه... لكنكِ... أخذتِه."}
+{"id":"sharedassets0.assets:4215:dialogueText","source_sha256":"eaeabf462c659f0e2b1fe0874d57143a9a76188c3fdd78b6def5319f29d2e8b6","translation":"أنا... حسنًا."}
+{"id":"sharedassets0.assets:4459:dialogueText","source_sha256":"a39338ec871a4e10c02231aeb7ea63f2b312bdeea3ac7be67749eb6766f27572","translation":"لا، بالله عليكِ، من حقّي أن أعرف على الأقلّ لماذا لم يعجبكِ.<page>\nأرخيص أكثر ممّا ينبغي؟ لا أظنّكِ تحبّين الأشياء الغالية، لكنني ظننت أن هديةً تـ-<autoadvance>"}
+{"id":"sharedassets0.assets:4916:dialogueText","source_sha256":"e80de4df658a00fc6eac4033a9b7fb98c701c2d9674973deeb67c34342f9936e","translation":"قبلته لأنني أحبّك وأراك شخصًا لطيفًا. وأقدّر أنك أحضرت لي شيئًا، حقًّا أقدّر ذلك، لكنني، يعني، لا أحبّ الهدية.<page>\nسأذكرك بودّ إن رأيتها ومتى رأيتها، لكنني لن أرتديها ولن تعجبني."}
+{"id":"sharedassets0.assets:5585:dialogueText","source_sha256":"cd62db642d5781cea0408da2caba3798e1311e947ec71facaad67c3a6ac2718c","translation":"أنا تائه <i>حقًّا</i> هنا. ماذا يجري؟"}
+{"id":"sharedassets0.assets:6966:dialogueText","source_sha256":"17b7e0500666d194b3e552516c4e8c9d5bb6648e95be9598bbe74b013c62cf34","translation":"... لم أفهم. ألم يعجبكِ؟"}
+{"id":"sharedassets0.assets:9334:dialogueText","source_sha256":"d291375c123c1ec122be389c873367ac4992c523b58db5874563c6b04d8a2841","translation":"أجل، عيد ميلادي قريب، ومن باب الذوق أن أقبل الهدية.<page>\nلكنني لست مضطرّة إلى أن أحبّها."}
+{"id":"sharedassets0.assets:10352:dialogueText","source_sha256":"e4497d39d6e91b5bf96ad6d6736d5d216b9e0f17ad10b4e6a53faf8dd17579fe","translation":"أعني... لستِ <i>مضطرّة</i> لأخذه. إن لم يعجبكِ يمكنني إعادته، لا مشكلة."}
+{"id":"sharedassets0.assets:10398:dialogueText","source_sha256":"52ddb5ea369abfcea7933908035d965914167db5b5a7d59cf4618bc27816ff98","translation":"<i>*تنهيدة*</i>...<page>\nلا، لم يعجبني."}
+{"id":"sharedassets0.assets:10632:dialogueText","source_sha256":"f51bead488e14b656af3a13e33eb1d6fa9580832cbb9d7a20061f84c4b1c160f","translation":"شكرًا."}
+{"id":"sharedassets0.assets:10785:dialogueText","source_sha256":"cef474b358bc02a44739de3604f37f3bf47758efab40ae9270fd814c3f8dde70","translation":"أجل."}

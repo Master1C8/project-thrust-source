@@ -1,0 +1,11 @@
+{"id": "sharedassets0.assets:10191:dialogueText", "source_sha256": "c0127385461176f69e17ac73b36925121771eef2348b8699bc3527a7e806a9f0", "translation": "<music=marchofthespoons><position=center,mel><ov=none><show=mel><emotion=hungry><i>О-о-о</i>, оце гаряча штучка, га?"}
+{"id": "sharedassets0.assets:5744:dialogueText", "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e", "translation": "Га?"}
+{"id": "sharedassets0.assets:8802:dialogueText", "source_sha256": "22e7f836861de06d901fb2db1c6466d3a0d21f8a922a220b1c7fad5626eed124", "translation": "<emotion=talking>Е, майже те саме.<page>\nЯ раніше підслухала, про що вони вдвох говорили.<page>\nТо що...<page>\n<emotion=hungry>Дійде до діла?"}
+{"id": "sharedassets0.assets:5723:dialogueText", "source_sha256": "5cae93a75d69df6ac9197a072b87cc7a66b9614ecbf251f39f2659de2775d7c9", "translation": "Е-е-е, не знаю.<page>\nМені треба подумати."}
+{"id": "sharedassets0.assets:4910:dialogueText", "source_sha256": "b6fd2ce2bcd817d761a48bf4aa0cd0e1f9d4653c7c871935eea5281812ddfc47", "translation": "О? Пропустиш нагоду з такою богинею?<page>\nЧи, може, ти поклав око на когось трохи... <ov=hungry><i>знайомішого?</i><page>\nХочеш показати свої почуття?"}
+{"id": "sharedassets0.assets:7761:dialogueText", "source_sha256": "ca1d80478490ae0e4d52ef46825eb0b4744aa5bf2fffe3b87aa98f9d92419cf4", "translation": "Схоже на те."}
+{"id": "sharedassets0.assets:9639:dialogueText", "source_sha256": "17b993b8894111d29a5686c3a8dfa47e0e3af6b92f6f0a80cd01cbbc90538456", "translation": "Га??"}
+{"id": "sharedassets0.assets:9912:dialogueText", "source_sha256": "fcce1d8aceca971b1f88f34c5495de22ec0bfa60a3da51a20edd710fcb72da8d", "translation": "Ой ти ж, дурнику... <page>\nХочеш побешкетувати... <i>зі мною</i>?"}
+{"id": "sharedassets0.assets:9912:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:9912:choices[1].choiceText", "source_sha256": "0c17d7fb35d53b163cfe68fe8a17ed0ba5513b1b3699b0f8846f56739b4faff6", "translation": "Не зараз"}
+{"id": "sharedassets0.assets:9912:choices[2].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}

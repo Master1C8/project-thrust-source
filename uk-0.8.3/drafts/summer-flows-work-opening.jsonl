@@ -1,0 +1,20 @@
+{"id": "sharedassets0.assets:6963:dialogueText", "source_sha256": "b985b89b74cd4d0122a3793245915d63117630917721f559402274e3927ecb8c", "translation": "<show=summer>Привіт, Самме- <i>ого</i>."}
+{"id": "sharedassets0.assets:6901:dialogueText", "source_sha256": "fb09dd3b46806fc7ce63a19b476fe27aefbfb7f91d500cd14e0a52d1a7dd4f08", "translation": "Йо!<page>\nА, так, ха. Глянь, що ти накоїв, чувак."}
+{"id": "sharedassets0.assets:5470:dialogueText", "source_sha256": "6c54231481cf85f8b7143532b2e61c09238ba79af2fcf814ff1751d6cb234701", "translation": "Слухай, це ж не я сказав \"Я не приймаю протизаплідних, кінчай у мене\"."}
+{"id": "sharedassets0.assets:7351:dialogueText", "source_sha256": "8ec0b31977897d648fe65942209af39a51d09365f64e4697e0569f84cc6511a3", "translation": "...<page>\nСлушно!"}
+{"id": "sharedassets0.assets:1820:dialogueText", "source_sha256": "94cbb07c61f0cb376b108295494bf7e34f90c639141e2791c25188a7266808fb", "translation": "Вона голосно сміється, а ти так і стоїш трохи ошелешений."}
+{"id": "sharedassets0.assets:10182:dialogueText", "source_sha256": "1d30a08ead3f9d72586d0109b49929f5fa49ffb4b3d5aa0575b55142aa9dc2fa", "translation": "Але це навіть круто. Я як якась... фабрика людей.<page>\nОй, блін, мені пора до роботи."}
+{"id": "sharedassets0.assets:9920:dialogueText", "source_sha256": "6f90d938e0c1b16fc896e56989ba8e4af43d995a10eaf468c3758cff8a4e5741", "translation": "Ой, стривай, блін, ти в такому стані ще працюєш?"}
+{"id": "sharedassets0.assets:7296:dialogueText", "source_sha256": "21f2c77918027bf0241262ae01592cdc853a53d4b92560acfef8c00050505ed8", "translation": "Ага, чувак. Рахунки ж треба платити.<page>\nДо того ж я міцна дівчина.<page>\nНу, ще побачимося!"}
+{"id": "sharedassets0.assets:3723:dialogueText", "source_sha256": "8fc4709f7c31140bef7125a593433cbe0c2f9bd7cfbbe6dd58b1cb1b16304506", "translation": "Вона нахиляється й цьомає тебе в губи, тоді повертається до роботи."}
+{"id": "sharedassets0.assets:4718:dialogueText", "source_sha256": "0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3", "translation": "<outfit=work><ov=none><show=summer>Привіт, (you). <page>\nЯк воно?"}
+{"id": "sharedassets0.assets:4718:choices[0].choiceText", "source_sha256": "bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42", "translation": "Зайшов привітатися"}
+{"id": "sharedassets0.assets:4718:choices[1].choiceText", "source_sha256": "460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c", "translation": "Побалакати"}
+{"id": "sharedassets0.assets:4718:choices[2].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "Подарувати квіти"}
+{"id": "sharedassets0.assets:4718:choices[3].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "Подарувати печиво"}
+{"id": "sharedassets0.assets:4718:choices[4].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "Подарувати свічки"}
+{"id": "sharedassets0.assets:4718:choices[5].choiceText", "source_sha256": "49002043d291182536e9a1ad0f78fb129af140c5f6c13b7ae2f9f0d14effb473", "translation": "Подарувати затискач для волосся"}
+{"id": "sharedassets0.assets:4718:choices[6].choiceText", "source_sha256": "ee2e561111b39268d824b6d3bc76623a80ab700915aef91562d120ad14052c0f", "translation": "Її очі"}
+{"id": "sharedassets0.assets:4718:choices[7].choiceText", "source_sha256": "ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de", "translation": "Затискач для волосся"}
+{"id": "sharedassets0.assets:7877:dialogueText", "source_sha256": "ba691d089fbfd38f85c67c5067e3db0828c9a8fbed372bd19c7c915c38ae0ac3", "translation": "Я просто проходив повз і вирішив сказати \"привіт\"."}
+{"id": "sharedassets0.assets:5665:dialogueText", "source_sha256": "66ff6b1f8855491ca26d23bf7a2c33b1a7eaf5a01467213e0f5f60d9df025f80", "translation": "О, це класно, чувак.<page>\nДякую, що заскочив."}

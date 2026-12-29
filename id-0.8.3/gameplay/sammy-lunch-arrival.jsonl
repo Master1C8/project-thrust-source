@@ -1,0 +1,16 @@
+{"id":"sharedassets0.assets:2524:dialogueText","source_sha256":"bfc617f3e41d96e5d225383bc37c6da8615bf26bb09da72461e8a27f4203940b","translation":"<position=center,0><outfit=green>Kamu hanya perlu menunggu beberapa menit sampai Sammy datang dengan napas sedikit terengah-engah."}
+{"id":"sharedassets0.assets:3846:dialogueText","source_sha256":"3437df1764ae82be365c1365b5ffdd6f8847fd1a6c5ec995e14a3c95173cc9ff","translation":"<show=sammy,center><emotion=talking>*Hah* Hei!<page>\n<emotion=talking>Maaf lama, tadi aku harus ganti baju."}
+{"id":"sharedassets0.assets:7148:dialogueText","source_sha256":"79418aca391ea8a93a43b7a101172297d2f9ff8baa35083f0b86951dcfd29ce1","translation":"Santai aja. Kenapa ganti baju? "}
+{"id":"sharedassets0.assets:10742:dialogueText","source_sha256":"0a755013cc7bad333876ea8bb85f099e60becbfeefc60b5dd202154d2869ed3d","translation":"Masa aku mau pergi makan siang pakai jas lab?"}
+{"id":"sharedassets0.assets:7516:dialogueText","source_sha256":"b0fd798e7f7224c058bf01aec2fa4bec92b88288cfa39975578431b0c6021176","translation":"Oh, iya juga."}
+{"id":"sharedassets0.assets:4965:dialogueText","source_sha256":"2745ec465e10a4c1634438ffd1d713772944592cf1ab0a1b9cd6dbbcd6f25852","translation":"<i>Daaaan</i> aku juga melepas sweter. Di lab dinginnya minta ampun, tapi di luar sini nggak perlu!"}
+{"id":"sharedassets0.assets:5313:dialogueText","source_sha256":"ab274eded17ada1a00ee0dfd77efe801f1a9259f837d8dad887668a0e633cf74","translation":"Ah, masuk akal."}
+{"id":"sharedassets0.assets:10016:dialogueText","source_sha256":"798d4fb070c1023ecba74123c6f767b24ad9c866bb8c463853b2a805c471a2b6","translation":"Hehe, nggak apa-apa!"}
+{"id":"sharedassets0.assets:2782:dialogueText","source_sha256":"fc26737c836b5b1727178489b08db414d44cdfa03f7322f3a7a97547c207f169","translation":"Jadi... kita masuk?"}
+{"id":"sharedassets0.assets:2782:choices[0].choiceText","source_sha256":"dfb9e19c0d8b0e29a796167dfe9b0a8e2b96849dd4cac7f8a947e02ac9a26c3c","translation":"Bergaya"}
+{"id":"sharedassets0.assets:2782:choices[1].choiceText","source_sha256":"2e96e760da4390d82cd18f53c2a0d90b8acd918368d24ac3b19f3e292dfaaee8","translation":"Biasa saja"}
+{"id":"sharedassets0.assets:3023:dialogueText","source_sha256":"9899f9e57f97f5ab624b1bb5955309d1385914050d693ad53541320e1edce3db","translation":"Kamu mengangkat lengan dan memberi isyarat agar dia menggandengmu. "}
+{"id":"sharedassets0.assets:5788:dialogueText","source_sha256":"9dc99309b3078062dc172771256d365d550b4f07971f0e183e119ada75ba19d0","translation":"Wah, sopan sekali Tuan ini!"}
+{"id":"sharedassets0.assets:9950:dialogueText","source_sha256":"237669c7af38364a681f192331f153c3eca8bb855c2472857fdfc0f82b78999c","translation":"Dia terkikik sambil menggandeng lenganmu dan membiarkanmu menuntunnya masuk."}
+{"id":"sharedassets0.assets:8220:dialogueText","source_sha256":"f50daff7d07f875ab49d7f8b0e76d279648d510b7a3ec8e6707503b361d47ec0","translation":"<position=right,2>Ayo!"}
+{"id":"sharedassets0.assets:10929:dialogueText","source_sha256":"ca7cbe95040b440bb1634c739c378584c60fc1ff3339f275e5ff656f23d22885","translation":"<position=right,1,sammy><outfit=none><position=left><override=faceaway><emotion=faceaway><music=crinolinedreams>Kalian masuk ke restoran. Aroma roti, keju, saus, dan pasta memenuhi ruangan."}

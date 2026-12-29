@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:2358:dialogueText","source_sha256":"63e02b117334f2af55dbe32b662a3f72cfee22d905f12a84da195a1db326d796","translation":"يا ساتر، ها قد بدأنا."}
+{"id":"sharedassets0.assets:2358:choices[0].choiceText","source_sha256":"058eb7f8b7f5e4cd0da35e9665da3dd549239fe15c573070cd1cb5937f1a4fa6","translation":"سايرها في الفكرة"}
+{"id":"sharedassets0.assets:2358:choices[1].choiceText","source_sha256":"9e6589c67cfc361d2e308fece0bdd61c70a62fb23158ed1bfd94e658e3ad2d70","translation":"تجنّب الموضوع"}
+{"id":"sharedassets0.assets:3809:dialogueText","source_sha256":"b0fb6cbec863c72700ed32ec3982d840289aed428cbadfe580fe105146defe0a","translation":"هيّا يا (you)، هذه ليست طريقة معاملة الجيران."}
+{"id":"sharedassets0.assets:3809:choices[0].choiceText","source_sha256":"e61fcc19e648909373e20fa00057ffbaea15a578e8e471bfe791066820c8738e","translation":"لبِّ طلبها"}
+{"id":"sharedassets0.assets:3809:choices[1].choiceText","source_sha256":"2631349bff4daf19b287ab6001f42bd858f85fd7869e9731bd12cc19893e6a3a","translation":"ارفض"}
+{"id":"sharedassets0.assets:4971:dialogueText","source_sha256":"16ff9649a6fe911a7b28df9ba94ea7d466741e739c165ae8da5e8427b638e8a3","translation":"اسمي جيجي."}
+{"id":"sharedassets0.assets:5037:dialogueText","source_sha256":"796ea45623295e91f6193564c600622e978218628c05a1ed76e285deff9be68e","translation":"حسنًا يا جيجي. أرجوكِ، سأخبركِ لاحقًا."}
+{"id":"sharedassets0.assets:5142:dialogueText","source_sha256":"6cec0ae7dfc55b2efe5a06526d011c2d5cbc994e5dc896f5af5346c6f408c42e","translation":"<show=gigi><emotion=talking><music=latenightradio>(you)؟<page>\nإنه أنت فعلًا! لم أرك منذ أسابيع!<page>\nأين كنت!؟ كيف حالك؟؟"}
+{"id":"sharedassets0.assets:5440:dialogueText","source_sha256":"fafff5994bddf5751fbe853671c9cde87ad827b6781e1dbb7bc0dc07189fdbb7","translation":"<settime=10>تعود إلى بيتك أخيرًا، وذراعاك محمّلتان بالبريد المتراكم.<page>\n<sfx=doorkey>تُدخل المفتاح في الباب حين تسمع أحدًا يقترب من خلفك.<page>\nيشبه الإحساس ما شعرت به تلك الليلة في المختبر على نحو مقلق، فتستدير فجأة لمواجهته."}
+{"id":"sharedassets0.assets:5574:dialogueText","source_sha256":"a4ec2e99a0f6eb6fe48261dd25fe0eefad499416ef1dab3c290411e4c220147d","translation":"إذًا... أتذكر حين قلت لك إن عليك أن تتعشّى مع ليلي يومًا ما؟"}
+{"id":"sharedassets0.assets:6300:dialogueText","source_sha256":"5816c9718a41dcc0d966ad3215c46edc1b37c05484b3ad08b8faf9e7ba80d72d","translation":"جينا؟ أهلًا، أنا بخير. الآن على الأقلّ. عدت للتوّ من المستشفى."}
+{"id":"sharedassets0.assets:7397:dialogueText","source_sha256":"c658d3d743a32efac1f84db154bf1c1804eb49145404a7102c09e847bffca725","translation":"يا إلهي، المستشفى؟ طوال هذه المدّة؟ ماذا حدث!؟"}
+{"id":"sharedassets0.assets:7463:dialogueText","source_sha256":"5a530ab9f112293068de74ab4db58cd04f637ea682f8700f4057e182e7ebe4d0","translation":"لا يا جينا. آسف، حدثت أشياء كثيرة مؤخرًا. سأخبركِ في وقت آخر."}
+{"id":"sharedassets0.assets:8745:dialogueText","source_sha256":"2dbf9dc730daa04c1b8d1686dcc34967bc68f5b385efad00382d562c9c52789c","translation":"<settime=10>بعد أسبوع آخر في المستشفى، يأذن لك الأطبّاء بالخروج فتغادر."}
+{"id":"sharedassets0.assets:8843:dialogueText","source_sha256":"6f840f8355e8309de7d607cb1268567c74c7ea1d44f2508a0b12a38324e67d88","translation":"آه، أرجوك يا (you)، تعرف أن بإمكانك أن تناديني جيجي!"}
+{"id":"sharedassets0.assets:9239:dialogueText","source_sha256":"73c0ebe2a563f0d9cf748ae0a65ecaae0dc5c48cfd34efa26ad8a3d36bc0fb3b","translation":"أجل، هذه هي الخلاصة. لكن ذلك لم يُختبر قطّ، وربما لا يكون صحيحًا أصلًا."}
+{"id":"sharedassets0.assets:9258:dialogueText","source_sha256":"f6110f61756650dea5681cafee65138cf2786bbd36243a83582c61f667c490f7","translation":"إنها قصّة طويلة، وأفضّل أن أدخل البيت الآن."}
+{"id":"sharedassets0.assets:9405:dialogueText","source_sha256":"461d5969f0323aa6bdf4c9c9bc3f950cb04474be30051e545a73bf92557e90ba","translation":"حسنًا يا جيجي."}
+{"id":"sharedassets0.assets:9822:dialogueText","source_sha256":"2a63fc9c4f2cca8b56a0310e85d92d4b97517d721aad4fe50f3443a78fbae059","translation":"إذًا قد تستطيع إنجاب أطفال من أيّ شخص؟"}
+{"id":"sharedassets0.assets:9929:dialogueText","source_sha256":"238be52f5fcf1a17f11c2afaf0ff827ae9a0b0d7f80bc87fb6bd3cc361b78823","translation":"حسنًا يا جينا. معكِ حقّ."}
+{"id":"sharedassets0.assets:10285:dialogueText","source_sha256":"761c89968a786f352c3eac417d6bd51c9bd243beb641be67d8f3889b1eeffade","translation":"إنها جينا، جارتك. تسكن هي وابنتها بجوارك منذ سنوات. تتجنّبهما عادةً لأن جينا كثيرة الكلام وتفرض نفسها أحيانًا."}
+{"id":"sharedassets0.assets:10974:dialogueText","source_sha256":"82f03732e4dc8760dc23496d87f8cb7aecaa3ce2d76a30788478f397581ed023","translation":"تروي لها سلسلة الأحداث... وتحذف بعض التفاصيل الأشدّ وقعًا. يومك الأوّل، وعودتك إلى العمل، ثم «وضعك»... الصحّي."}

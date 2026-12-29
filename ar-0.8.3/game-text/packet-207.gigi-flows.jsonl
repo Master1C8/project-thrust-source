@@ -1,0 +1,27 @@
+{"id":"sharedassets0.assets:998:dialogueText","source_sha256":"4e82bcc030f3f7cfec15a5d1a97c14dd2f3307f19b85d5add709214b24c4344c","translation":"آه، أجل. جُنّ جنون ذلك الصنبور اللعين بعد مغادرتك تلك الليلة.<page>\nأتصادف أنك ماهر في استخدام الأدوات؟<page>\nيبدو أنني بحاجة إلى من يساعدني في إصلاح أنابيبي."}
+{"id":"sharedassets0.assets:998:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:998:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:1080:dialogueText","source_sha256":"18486a86b531f7c1614e6bdc506ac22ab4efa860975f0b7f2888761ca35fff0d","translation":"عُد في وقت لاحق من الليلة وسنتناول وجبة طيّبة معًا."}
+{"id":"sharedassets0.assets:1217:dialogueText","source_sha256":"e42a49b69fb1bc27f945a3c145a193a58e50d3b558ab9e26c2107320f3720b6b","translation":"تفضّل بالدخول إذًا، يا حبيبي!"}
+{"id":"sharedassets0.assets:1716:dialogueText","source_sha256":"9fe9759a0b86809d3f0286bb1e865d3fb69282b0b372372ddccff3af6e1db318","translation":"أهلًا يا جيجي، كيف تسير الأمور؟"}
+{"id":"sharedassets0.assets:2442:dialogueText","source_sha256":"cdc7ebc001250566f659d99ecbb0365b1647e0de3b1af6fc98a49682b82c5806","translation":"أجل!"}
+{"id":"sharedassets0.assets:3106:dialogueText","source_sha256":"5969197f7920ced5d646760e4d1fb7a366e0de959b74034397d880921af9af24","translation":"يبدو عليها شيء من التوتّر. "}
+{"id":"sharedassets0.assets:3160:dialogueText","source_sha256":"73dee94d309b6aa3c629b8b298ac812f5f9c4e36242e26fb5132a52593c831f4","translation":"العشاء جاهز الآن أصلًا إن أردت الدخول وتناوله.<page>\nوكما قلت لك، العزومة عليّ. "}
+{"id":"sharedassets0.assets:3569:dialogueText","source_sha256":"078f452e9669296353cff65fbb4be917ca107464804a0fc29c7f3d91e6eaffb8","translation":"تدعوك إلى الدخول فتتبعها إلى الداخل."}
+{"id":"sharedassets0.assets:4721:dialogueText","source_sha256":"63281e2b7bee33f1fac26cf5156112f849eb0f79a6126707c8ec15e1ee3ccaf3","translation":"أمهلني لحظة لأجهّز كل شيء."}
+{"id":"sharedassets0.assets:5335:dialogueText","source_sha256":"0f93047572b0afdcda138ac8e32558c7d2381ef793fa8f84b78e5b8c7e2bcdb8","translation":"آه، حسنًا يا (you). لا بأس على الإطلاق.<page>\nلكن لا تدع ابنتي تنتظر طويلًا، اتفقنا؟"}
+{"id":"sharedassets0.assets:5378:dialogueText","source_sha256":"dde573e8332d72ed08920a6e764ec840461b3adc97e0ae6dd808e95fcd39be29","translation":"آه، أهذه كانت خطّتك؟"}
+{"id":"sharedassets0.assets:6488:dialogueText","source_sha256":"8ce9f9302344e420e1e1d8c9f94da94ef92393cc10266b8d8d9b7ad24a691f0b","translation":"طبعًا. أعدّ وجبة طيّبة لشاب لطيف، وأساعد ابنتي على قضاء موعد أول جميل.<page>\nلا أرى ما يدعو إلى التردّد!"}
+{"id":"sharedassets0.assets:8197:dialogueText","source_sha256":"8694267c1a729df2c9708848fc133da37d851fce64bc126210d2887796cfeda4","translation":"<hide=gigi>تعود إلى الداخل فتسمعها تُعدّ كل شيء على عجل وتنادي ليلي لتساعدها.<page>\nتعود بعد بضع دقائق وتدعوك إلى الدخول."}
+{"id":"sharedassets0.assets:8506:dialogueText","source_sha256":"fd3b2df1beaa5db05763560936bebd3e4b30481c3afaeea58deb2c9dc54bef55","translation":"تبتسم لك ابتسامة خفيفة وتعود إلى الداخل، وتغلق الباب خلفها."}
+{"id":"sharedassets0.assets:8537:dialogueText","source_sha256":"3ef6eb8769ea5e12a94ebc4a0517c4e02ba89f523218ae198e09ea9c61b5e3a6","translation":"مرّ علينا الليلة لتناول العشاء. كما قلت لك، العزومة عليّ."}
+{"id":"sharedassets0.assets:9293:dialogueText","source_sha256":"f73adb19b6844cf522e95dbe34259afe6f5a64406cdd789c844013ede8d843aa","translation":"لا يمكن أن أفعل ذلك."}
+{"id":"sharedassets0.assets:9315:dialogueText","source_sha256":"9e6611c13173004873bd5bc4842030c07998d38a451733ffa63fd292c30eec50","translation":"آه، ما أروعك!<page>\nهل يمكنك مساعدتي الآن؟"}
+{"id":"sharedassets0.assets:9315:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:9315:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:10228:dialogueText","source_sha256":"8ac5b980bafb7a6d403338d0c31e7188877a70130c0c66b9135c057f4418e068","translation":"آآآه... لا، آسف. لا خبرة لي بهذا الأمر.<page>\nلكنني سأضعه في بالي."}
+{"id":"sharedassets0.assets:10266:dialogueText","source_sha256":"65f7cc628a03a502239428e878fd44013b0a22c8772df0063c093437ba555c27","translation":"في الواقع، ثمّة أمر عليّ الاهتمام به.<page>\nربما في وقت آخر؟"}
+{"id":"sharedassets0.assets:10377:dialogueText","source_sha256":"52f3235f96d3d58943950dfa9ba98ba1580aded50c67675968644e8420b8bf59","translation":"هه، آه... أجل، في الحقيقة أنا ماهر.<page>\nأستطيع... إصلاح أنابيبك لأجلك."}
+{"id":"sharedassets0.assets:10796:dialogueText","source_sha256":"325c45efa5c4c694a85a6ec4c502915a5f460281654467e5ab51a8d0a04b30ed","translation":"<show=gigi>أهلًا يا (you)!<page>\nنحن جاهزتان للعشاء. هل أنت جائع؟ "}
+{"id":"sharedassets0.assets:10796:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:10796:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}

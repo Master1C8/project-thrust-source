@@ -1,0 +1,31 @@
+{"id":"sharedassets0.assets:970:dialogueText","source_sha256":"2a886f341a1b8624ab2bae4bc28572e84742d94ce3ff3f2bbd52b58c360eff53","translation":"<emotion=talking>Uy, (you)."}
+{"id":"sharedassets0.assets:1382:dialogueText","source_sha256":"3e5d278e6abb6a4aabac9f40e4d66aab7a88df7759452dbc5dd4f93d6d3bec04","translation":"Handa ka na bang lumamon?"}
+{"id":"sharedassets0.assets:1382:choices[0].choiceText","source_sha256":"7b999e621945fe90362830e034ba335b52e762fe6c7f11c47eea545c9213c3e4","translation":"Oo!"}
+{"id":"sharedassets0.assets:1382:choices[1].choiceText","source_sha256":"60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061","translation":"Teka, baka mamaya na lang..."}
+{"id":"sharedassets0.assets:6285:dialogueText","source_sha256":"e1bf55b19d116cdf45d6bfdf6863940d03d32be86ea405fbc5b4fb096175e3a1","translation":"Siyempre!<page>\nHindi ko pa masyadong kabisado rito. Anong burger ang maire-recommend mo?"}
+{"id":"sharedassets0.assets:6686:dialogueText","source_sha256":"51c5b16a6ce64ab64014febb79a9bdae42df7bb15108b6ac5fe5220ef26e2a33","translation":"Hmmm, sa tingin ko magugustuhan mo ang Hickory Bourbon Blaster.<page>\n\"Sasabog ang lasa sa bawat kagat!\", hah!"}
+{"id":"sharedassets0.assets:6686:choices[0].choiceText","source_sha256":"6484efbaed2115efe5bdab6bbb55bec9ff7a9f624e1362f1289f5f759a94ca39","translation":"Mukhang Masarap"}
+{"id":"sharedassets0.assets:6686:choices[1].choiceText","source_sha256":"580f4474021dc417f0c168f347d95acb1534002adf3fce59c5d735bfdba6b327","translation":"Mukhang Kadiri"}
+{"id":"sharedassets0.assets:6976:dialogueText","source_sha256":"1e7125d3a53ed0070547b755a6bdbb4f84731bda1047d5ff83e887c4218ef367","translation":"Napakahusay na pagpili."}
+{"id":"sharedassets0.assets:7146:dialogueText","source_sha256":"bf997de3b44a856277569d6ce3ffbc91ddb163985cf0dfc81ef06ba1ddd27bba","translation":"<i>Ayooos!</i><page>\nOrderan mo rin ako niyan!<page>\nHahanap ako ng mesa. Order ka na, tapos samahan mo ako."}
+{"id":"sharedassets0.assets:10092:dialogueText","source_sha256":"1ee7ee7b390d15124ec69320a93207f8792063c913c275aec651d8f989b637d2","translation":"Sa totoo lang...<page>\nMay kailangan pa pala akong puntahan. Babalik na lang ako mamaya."}
+{"id":"sharedassets0.assets:2641:dialogueText","source_sha256":"40789606e7dc30ea4e5f7b45339c9b79352ef7b0755d5a4c6c8a29f32c400a64","translation":"Ayos lang, pare. Kita tayo!"}
+{"id":"sharedassets0.assets:5254:dialogueText","source_sha256":"c1297461f90e1192acee5c4cc0d0c3fb24275d425f29ff0af185152cd66ee522","translation":"<i>Yuck...</i>"}
+{"id":"sharedassets0.assets:7207:dialogueText","source_sha256":"72d50ab80ef2de569d281d8838a6f21418f2509752c0b3476d14822e1a6bd41e","translation":"Ah... sige, pare, pumili ka ng gusto mo?<page>\nAh, hahanap muna ako ng mauupuan, ha?<page>\nPero orderan mo ’ko ng isa no’n. Baka pangit ang panlasa mo, pero sigurado akong maayos ang sa ’kin."}
+{"id":"sharedassets0.assets:3115:dialogueText","source_sha256":"75def92c1b9d0d8741ca35ea52c904daddb87380a40e0e42796d933387cf9de3","translation":"Sige, o-order muna ako, tapos susundan kita."}
+{"id":"sharedassets0.assets:2610:dialogueText","source_sha256":"316a83b2fc252953641daf71b6ce03b26a1e7889b3365d63f39ade96e5ee93d8","translation":"Buti nagbibilad ka na naman dito. Anong ganap?"}
+{"id":"sharedassets0.assets:8019:choices[0].choiceText","source_sha256":"8655aaf2f3d1cd6c61f15b3d32c41500cd5d01cedc13d7239014101571a9ecf6","translation":"Kumain"}
+{"id":"sharedassets0.assets:8019:choices[1].choiceText","source_sha256":"8f8548a8c6415fb1ff03f9b75ed5b184f29a134522d7220b6440e3a228bdae8f","translation":"Mag-surf"}
+{"id":"sharedassets0.assets:8019:choices[2].choiceText","source_sha256":"ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de","translation":"Sipit sa Buhok"}
+{"id":"sharedassets0.assets:3705:dialogueText","source_sha256":"93248addbd691df11b8db00d76e684afde376dc0a18666bfc953f372470e7e9d","translation":"Gusto mong kumain muna?"}
+{"id":"sharedassets0.assets:6715:dialogueText","source_sha256":"72c0e0e13e4a1585fbde130e03a37fef513857dc5d3f67cb39306125faa5b029","translation":"Ayos ’yan, pare.<page>\nGaya no’ng huli ang order ko. Order ka na, hahanap ako ng mauupuan natin."}
+{"id":"sharedassets0.assets:5738:dialogueText","source_sha256":"2c62e52b597715578cb5f6ae4a6c761c40b848d47087f45f4790d1bdd048f3ef","translation":"Mukhang ayos ang panahon. Gusto mong mag-surf?"}
+{"id":"sharedassets0.assets:5371:dialogueText","source_sha256":"53663c903c411f1a642f5a631f240d417eb6fa294549a300ec43278034980df6","translation":"Putek, oo naman, pare.<page>\nKuha ka ng board sa patungan. Magkita tayo sa pampang."}
+{"id":"sharedassets0.assets:3350:dialogueText","source_sha256":"744906aa127019cf498a70c3ca402bc836926904b628b9ae90e1fc07f76ad643","translation":"Oo, pare, pero teka...<page>\nSigurado kang kaya mo na?<page>\nParang nabanggit mong... nabaril ka o ano ba ’yon.<page>\nKaya mo kaya ’yung mga alon?"}
+{"id":"sharedassets0.assets:2935:dialogueText","source_sha256":"f36edf95371e94cadc099d2678d4426884332ccb6f6b49b3fbe54b28e7542fcc","translation":"Hmm, may punto ka.<page>\nOo, mag-ehersisyo pa muna siguro ako kasama ng personal trainer ko bago ako sumampa sa board.<page>\nSa susunod na lang kaya?"}
+{"id":"sharedassets0.assets:4407:dialogueText","source_sha256":"a5a81a432309d884b72d15c3ba79467214a7280a41c53aed4b42b2cd0c0532a0","translation":"Sige lang, pare. Andito lang ako."}
+{"id":"sharedassets0.assets:10573:dialogueText","source_sha256":"abcf4946eb2a647d29af00c01d8633eb6b2b7ed891ade74e4b8ba4a57e2b9225","translation":"Uy, ah... nasaan ’yung sipit mo?"}
+{"id":"sharedassets0.assets:1378:dialogueText","source_sha256":"708b2c4b038339d5c128c8f0b2e7565adbded80f0e4501601eca35014364c6ac","translation":"Hm? Ah, ayokong mawala ’yon pag sumabak ako sa alon, alam mo naman.<page>\nWag kang mag-alala, nakatago nang maayos ’yon sa bahay."}
+{"id":"sharedassets0.assets:7196:dialogueText","source_sha256":"e51e08eeef69ebd42268622788cddafbe5d09fa52d44a470e40a4235f9cdbfb9","translation":"Ah, sige, ayos."}
+{"id":"sharedassets0.assets:4587:dialogueText","source_sha256":"a80a44c826d6a734d9ec017e3a3d5980103bc388f4252fc75f23e42e94ca3411","translation":"So, anong plano?"}
+{"id":"sharedassets0.assets:2612:dialogueText","source_sha256":"175cf4027092ecffdc17e9ee408b39d1ae505a8965105dd908107c94960a3c66","translation":"Sige, sandali lang ako."}

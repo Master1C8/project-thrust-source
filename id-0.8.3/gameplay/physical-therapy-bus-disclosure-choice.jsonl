@@ -1,0 +1,11 @@
+{"id":"sharedassets0.assets:5060:dialogueText","source_sha256":"8880014948441b6a1b254fb8381aaa5b5526f5e6f797114324c8e857839a7d3b","translation":"Carla."}
+{"id":"sharedassets0.assets:4534:dialogueText","source_sha256":"61360b0276e4ffc9563abee4786a0b5274c30c1f59fa0ddc97ae7bfd4fd7dcc5","translation":"Oh... maaf."}
+{"id":"sharedassets0.assets:10821:dialogueText","source_sha256":"fb224d370b6f365ff4105d3af246d053bab453b835c69616060ee83ab1b0edc5","translation":"Enggak apa-apa, sudah lama sejak kita ketemu."}
+{"id":"sharedassets0.assets:4478:dialogueText","source_sha256":"8e1bc589d2573831b9a685a4c640ab52c0958f2bed014b9b4f8b837822b04a43","translation":"Hei, iya!"}
+{"id":"sharedassets0.assets:9052:dialogueText","source_sha256":"989cfb351bdb4945beed81e6de9c369406bb251c2831ba2a330752472f544a53","translation":"... (you), kan? "}
+{"id":"sharedassets0.assets:9363:dialogueText","source_sha256":"74b779a59b7506d0774f9c8e180491a25c89cc0e65b22bb9b0e51c8c00c834ce","translation":"Iya, betul!"}
+{"id":"sharedassets0.assets:5490:dialogueText","source_sha256":"9a061af6acb9fede879d552d2bd607728ff09bb9f0f12d0e9ddce3abca9357f9","translation":"Kamu ke mana saja? <page>\nSudah beberapa minggu ini aku berharap kita bisa ngobrol seru lagi."}
+{"id":"sharedassets0.assets:9459:dialogueText","source_sha256":"aedb1c0810e45f57ed452943566d1361b8062c1b02bfb82a8661ab7fa54d8f24","translation":"Ah, yah... begini... "}
+{"id":"sharedassets0.assets:9459:choices[0].choiceText","source_sha256":"cfb7a588a50b54ae4e2ce921a732b774ff6f093a4b67f4d821e4f5c26525e55d","translation":"Ceritakan semuanya"}
+{"id":"sharedassets0.assets:9459:choices[1].choiceText","source_sha256":"b522f2d1ca8ce24a2493262f9982222f869a1275bb8a243aab018abfc204ffb9","translation":"Ceritakan sedikit"}
+{"id":"sharedassets0.assets:9459:choices[2].choiceText","source_sha256":"2aa9228f63b385c44b17d026de165afb60b3c9688934f99f88044362aa5b6090","translation":"Jangan ceritakan apa-apa"}

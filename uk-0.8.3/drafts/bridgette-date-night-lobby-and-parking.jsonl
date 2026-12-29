@@ -1,0 +1,19 @@
+{"id": "sharedassets0.assets:7551:dialogueText", "source_sha256": "4d8c46f1cd7d126e983aa1929b8b2a75bff1a9117d61debd0049dd855f83c784", "translation": "Щойно ти заходиш у вестибюль, Мел махає тобі рукою."}
+{"id": "sharedassets0.assets:8309:dialogueText", "source_sha256": "6aadbf61067f84a68deba04db673b58b699119a5b2da7f014728c253ee017cb0", "translation": "<show=mel>Гей, (you)!"}
+{"id": "sharedassets0.assets:8550:dialogueText", "source_sha256": "8ffaa436e8a627ed299a9c13648c97cd0b9c3d527c304538198376ac79467a1a", "translation": "Іди на стоянку."}
+{"id": "sharedassets0.assets:9508:dialogueText", "source_sha256": "4e1c05219e29c84eb77b081e8dfb23cc3c2a3724cc75578b968c945a95b2403a", "translation": "Га? На стоянку?"}
+{"id": "sharedassets0.assets:4117:dialogueText", "source_sha256": "79cec24da7dc28e66bbdee4a2ff660d8aa1a681ec1ce21f58f78c817c7415823", "translation": "Я невиразно сказала?"}
+{"id": "sharedassets0.assets:4117:choices[0].choiceText", "source_sha256": "e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a", "translation": "Здивовано перепитати"}
+{"id": "sharedassets0.assets:4117:choices[1].choiceText", "source_sha256": "b0518596223fe09b4f2ca8d47371140730d4cb3bcb02c390f4f3cad21c3146fc", "translation": "Послухатися"}
+{"id": "sharedassets0.assets:6164:dialogueText", "source_sha256": "2bf32a92053fe4f62018fe49d749941314fdc9de0fd618f047c6e8272ab49338", "translation": "Ні, але якого біса саме на стоянку?"}
+{"id": "sharedassets0.assets:2459:dialogueText", "source_sha256": "b03c37318e377b1464d8ed5abfc4aa6b0e480c9e544b076ab24fbe6e9b730189", "translation": "Чувак, це сюрприз, просто йди."}
+{"id": "sharedassets0.assets:2497:dialogueText", "source_sha256": "98e3067ca5042a5e7056f71c53beeb2072a41bb0c6a55e692bf56fdedeb8dbef", "translation": "Ага... ну гаразд."}
+{"id": "sharedassets0.assets:1467:dialogueText", "source_sha256": "24794814ba5f5db233a39cb149c5fa8d5145ef5c8d4ea299e4d85f2d8f31f0be", "translation": "Е-е... ні... гаразд, тоді піду на стоянку."}
+{"id": "sharedassets0.assets:1078:dialogueText", "source_sha256": "853d0afd9c941f2ab62cd22ac74c341b0a2463184d18904870b796628f313cfc", "translation": "Щасти!"}
+{"id": "sharedassets0.assets:5865:dialogueText", "source_sha256": "94c2e85c08d45f7c7bf7e24b0e158744061c077ec18b73ceeaee1aa781c965db", "translation": "<hide=mel><music=none>Ти виходиш надвір і прямуєш до стоянки, не знаючи до пуття, чого чекати."}
+{"id": "sharedassets0.assets:9444:dialogueText", "source_sha256": "1397c8710878a0da2d87b3ac55359d6d35a663d8cf3fe4d26ab249eec164cd76", "translation": "Там ти бачиш Бріджетт у вбранні значно менш офіційному, ніж зазвичай. Вона складає інструменти в багажник своєї машини."}
+{"id": "sharedassets0.assets:8101:dialogueText", "source_sha256": "06e4e48d8b4b23faf6e570baa1324ea5958fdf51e22be225fa19d7cc47993cb3", "translation": "Бріджетт тебе шукала. Просила зустрітися з нею на стоянці."}
+{"id": "sharedassets0.assets:7311:dialogueText", "source_sha256": "d6294a78dd1ba33ec1eec6217266a674f66a48a7b2067c7d8df88d7986d64643", "translation": "А, гаразд, дякую, Мел!"}
+{"id": "sharedassets0.assets:7730:dialogueText", "source_sha256": "ce2b4b9fc409060aa8e2f63b53483889680b252fcb13306b52538965352a56a6", "translation": "<emotion=hungry>Гарно <i>розважа-а-айся~!</i>"}
+{"id": "sharedassets0.assets:10801:dialogueText", "source_sha256": "ec696aa75dd409111f67f98cec025ff0378743856d2a2388fa15afd620c2c184", "translation": "<hide=mel><music=none>Ти виходиш надвір і прямуєш до стоянки."}
+{"id": "sharedassets0.assets:3838:dialogueText", "source_sha256": "d010153bdb068a474a113a2dc46f889c671b501c5d540353b5a5785970a6945c", "translation": "Гм? <page>\nПривіт, (you)!<page>\nГотовий їхати?"}

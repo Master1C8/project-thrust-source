@@ -1,0 +1,37 @@
+{"id":"sharedassets0.assets:4225:dialogueText","source_sha256":"8d9ffe714b6bbd5f0c31de736ca9c395ee57e15795620fa9970db820de9e01b2","translation":"<music=none>布里奇特收拾好东西，你们便一起去了附近的餐厅。 "}
+{"id":"sharedassets0.assets:5708:dialogueText","source_sha256":"0890fbacdac221a45451d93574ca4aef4cfcff340a644bc4c5f1bf6ad5d8d88e","translation":"<music=CrinolineDreams><position=right><show=bridgette>刚做好的意面和牛排香气扑面而来，你一下子就馋得快流口水了。"}
+{"id":"sharedassets0.assets:8253:dialogueText","source_sha256":"2058cd58bae9ed1eae9cfd2c879f316cf7bcc5178685d772dcdca4a56745153d","translation":"嗨，萨默，最近怎么样？"}
+{"id":"sharedassets0.assets:9706:dialogueText","source_sha256":"abd767ea169436b7a351cd76f8db6f042f9be0632b495a06e69028cde75f9898","translation":"你们好，欢迎光临金红餐厅。我叫萨默，今天由我为你们服务。两位吗？"}
+{"id":"sharedassets0.assets:10363:dialogueText","source_sha256":"9e50a161f4e929b442c60ac55c028627b5884fb8275681935e1d6886ac988fab","translation":"麻烦给我们一张两人桌。"}
+{"id":"sharedassets0.assets:6378:dialogueText","source_sha256":"2c9abd51781360a5834bb80ef81249f09ca6825018ddfc56a476936e1169ecff","translation":"我挺好的。你呢？"}
+{"id":"sharedassets0.assets:4025:dialogueText","source_sha256":"21e71dc22d3323f166c1398cbc402bbef2aa6c1766ba1ebc1e5981f1661697ff","translation":"<position=left><ov=none><emotion=standing><show=summer>萨默轻快地蹦了过来，准备招待你们。\n"}
+{"id":"sharedassets0.assets:8958:dialogueText","source_sha256":"7442b54c39610b2d8702bdfee6316adaa905209b84d6b99385c0646061bfca24","translation":"<ov=none><emotion=standing><show=summer>一名女服务员走过来招待你们。"}
+{"id":"sharedassets0.assets:7372:dialogueText","source_sha256":"c7e4d935386dd45cb661abacb531071ee3e48f6dfd729c4e9db68178ff41d3cb","translation":"我看你这次没光着膀子到处跑嘛。"}
+{"id":"sharedassets0.assets:7576:dialogueText","source_sha256":"a5a967e9c693e651872450240c2525678abc0b38426d179856bf0ed8149a8eb1","translation":"<emotion=worry>光着膀子？？"}
+{"id":"sharedassets0.assets:2820:dialogueText","source_sha256":"a52f9cf3746f37794638219fdef13cb92ab56c1ae0b299d4b924f0d3affdcfd4","translation":"呃，说来话长，哈哈。<page>\n今天保证不脱。拉钩。"}
+{"id":"sharedassets0.assets:1644:dialogueText","source_sha256":"3ad03952b7c5cf8c2f17dfe676ae9ba6925e98d7227c057638d44a21df1adbb4","translation":"他当然够格！<page>\n不过要说我们来这儿只是为了犒劳他，那就是骗人了。<page>\n我一整天都在馋那块上等丁骨牛排。"}
+{"id":"sharedassets0.assets:4009:dialogueText","source_sha256":"e069275ab7d26a644457114aea9757a46d8bbeb29033501445f561ce345f0f7b","translation":"哎呀，那可惜了。<page>\n二位需要点什么？"}
+{"id":"sharedassets0.assets:9857:dialogueText","source_sha256":"c962129508d7a1ad961bc376ac40162863d4681b2ad60be85445c6329d083280","translation":"是的，谢谢。"}
+{"id":"sharedassets0.assets:10355:dialogueText","source_sha256":"497f53ba84c9cd079bcc26640a03cde065cb79b114c9cd68dd2b39fba58f57ff","translation":"挺好的，老板请客呢。"}
+{"id":"sharedassets0.assets:6375:dialogueText","source_sha256":"c973638518e994a1136cc5b10b692046c55f0e69933f37a1d4a21e8a2a9086fd","translation":"你示意萨默看向布里奇特，向她介绍了自己的老板。 "}
+{"id":"sharedassets0.assets:3439:dialogueText","source_sha256":"4a9f35e23a0a2a5233ba27daf6e21945a2a810f846e40bfc23bc0c70218cd134","translation":"厉害啊，兄弟！肯定是你自己挣来的。"}
+{"id":"sharedassets0.assets:4074:dialogueText","source_sha256":"40d6faffe149c75b8d184e1e437c3738aa3baf65d4aa0839163aa28fa56ddf53","translation":"我记下了，这就给二位安排座位。"}
+{"id":"sharedassets0.assets:4823:dialogueText","source_sha256":"20243df78c5dd9f5080c64f3e3690b1740cb4b7a7976f910f4c086b80ec6b233","translation":"<hide=summer><position=center>萨默给你们安排了个不错的位子，就去给你们下单了。"}
+{"id":"sharedassets0.assets:2698:choices[0].choiceText","source_sha256":"b043bc132eb01b8d26d993e41226a4f4e55a40a6845aef0c7d604555917d7784","translation":"问问她"}
+{"id":"sharedassets0.assets:2698:choices[1].choiceText","source_sha256":"07940131062e5c85a8a80d9ff1ea0706deb8a6b79121a93907f68ea3abaaeb86","translation":"当作没看见"}
+{"id":"sharedassets0.assets:2698:dialogueText","source_sha256":"de17512414b9661728b0cc9e155555042cd62ef04eec747c64f61d9dbe29c39f","translation":"等餐时，你一边翻菜单，看看还有什么能说服她请你吃的，一边注意到布里奇特总在偷瞄你。"}
+{"id":"sharedassets0.assets:8725:dialogueText","source_sha256":"51fe045df3a83bd6676cfe13a853b98d5192a55308bb30855fea7cd656e93518","translation":"没事吧？ "}
+{"id":"sharedassets0.assets:3088:dialogueText","source_sha256":"9bd04c1a2cc5bc1654a470bea21032b3b9932b4156073da09aba4858d7fe0dd2","translation":"嗯？<page>\n哦……<emotion=worry>嗯，我没事。"}
+{"id":"sharedassets0.assets:2546:dialogueText","source_sha256":"9a871b860df864d688099a629d2c1acf85b9843b91aab5d2a39f3338c48b822f","translation":"要是因为价钱，我可以不看那些贵的。"}
+{"id":"sharedassets0.assets:4352:dialogueText","source_sha256":"00791c0d1a50a4d3af7f9833e500cb7cefd80467d48aabe66bb3b2df22204c73","translation":"哈！不是因为这个。<page>\n我只是在想，最近真是发生了好多事。<page>\n你真帮了 TGI 和整个计划的大忙。"}
+{"id":"sharedassets0.assets:9035:dialogueText","source_sha256":"3d0c62135aaa2eba524c28edd7d53695dc17b5726bb80e7a1b23e45f8fcd6d0b","translation":"<position=left>她身子往前一倾，把手轻轻搭在你的手上。<page>\n<show=summer>就在这时，萨默端着餐点过来了，布里奇特立刻把手缩了回去。 \n\n"}
+{"id":"sharedassets0.assets:4280:dialogueText","source_sha256":"647ab3c5cd783c241f9a706489017811acd2755d97c2b42e6faa7fc58814ae03","translation":"二位的餐点到了，bon appétit！"}
+{"id":"sharedassets0.assets:10029:dialogueText","source_sha256":"804c9255246f1155d3c15fa88e36220b99faaa273959318ce24a614a04595db0","translation":"<hide=summer>布里奇特马上大快朵颐起来。"}
+{"id":"sharedassets0.assets:1094:dialogueText","source_sha256":"cb3c30b8285d0fb8b239f5b35a444e05c1730d416a7a9135d89a543e800a3850","translation":"<position=left>过了一会儿，萨默端来了你们的餐点。"}
+{"id":"sharedassets0.assets:6500:dialogueText","source_sha256":"193095e83057000d54cceb3078498004bb46341fd182df3c6dbc8830eeed6b80","translation":"啊，终于来了！<page>\n"}
+{"id":"sharedassets0.assets:7175:choices[0].choiceText","source_sha256":"664ad3a5ba2c0f140bbfc92cbf5b806ebf2856f7eb7115ad026615189c297466","translation":"继续看"}
+{"id":"sharedassets0.assets:7175:choices[1].choiceText","source_sha256":"10fbc0adc03f9aba7524bdb0cc04b5e6d9afb984c8a2c752dbeef44225d70e06","translation":"保持职业风度"}
+{"id":"sharedassets0.assets:7175:dialogueText","source_sha256":"bfa317a097e90f302600c3dad7e622c14ca13787ba5344a9f96c00132c9afe24","translation":"她吃得心满意足，高兴得手舞足蹈。<page>\n要不是她一动起来就连胸脯也跟着晃，这一幕还真挺可爱的。<page>\n"}
+{"id":"sharedassets0.assets:9486:dialogueText","source_sha256":"9fdf9a88ec970a717afeab7726539a30542ccda1b066abe62f8539231f5b9cbb","translation":"过了一会儿，她察觉你在看她。让你意外的是，她并没有停下。<page>\n她的动作稍稍慢了下来，脸颊也泛起红晕。<page>\n她拿刀又切了一块牛排，动作却格外夸张，胸脯也跟着晃来晃去。"}
+{"id":"sharedassets0.assets:3704:dialogueText","source_sha256":"c2992df4d7f6441eaf91a0a7e4c4ea75e324d56ebf5baf95afb61c2e26343c48","translation":"你是真爱吃牛排啊，是吧？"}
+{"id":"sharedassets0.assets:10991:dialogueText","source_sha256":"9673afa117c34337a7e206b37fec083042e4c52e37428c138b6c30ba22eaf37a","translation":"<slow>……你要是想尝尝……</slow><page>\n<slow><i>就该也点份牛排。</i></slow>"}

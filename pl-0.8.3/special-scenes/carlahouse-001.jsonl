@@ -1,0 +1,40 @@
+{"id":"sharedassets0.assets:10281:dialogueText","source_sha256":"9da4111290ab263dfe19d13b9ee2b5803f0a0ee44c43631c35a1955dd0208a53","translation":"Trochę późno. Chyba lepiej wrócić innego dnia. "}
+{"id":"sharedassets0.assets:5363:dialogueText","source_sha256":"6b9d870a9f20029933bba046860c35dec2121f787854925aef432a5e38ab0142","translation":"Może lepiej najpierw znowu umówić się z Carlą, zanim wpadniesz bez zaproszenia."}
+{"id":"sharedassets0.assets:10691:dialogueText","source_sha256":"2359a54427941567efc7908a46e844a86becb50fb6aa091810de7c76e2ced362","translation":"<show=carla>A, hej, (you).<page>\nGotowy pomóc mi w nauce?"}
+{"id":"sharedassets0.assets:10691:choices[0].choiceText","source_sha256":"5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f","translation":"Gotowy"}
+{"id":"sharedassets0.assets:10691:choices[1].choiceText","source_sha256":"60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061","translation":"Jednak nie teraz..."}
+{"id":"sharedassets0.assets:9233:dialogueText","source_sha256":"d939af6f0cc03d57017444888605cfdc288e5f7f0bc6ae578be3c146baf76981","translation":"Pukasz do drzwi Carli i czekasz, aż ktoś otworzy."}
+{"id":"sharedassets0.assets:3862:dialogueText","source_sha256":"6bd632db2abc9ead9c8c89c5d35cf3dec8f07f305efb11d932ba28dc50e53ee6","translation":"Jasne!"}
+{"id":"sharedassets0.assets:989:dialogueText","source_sha256":"ca6a83a20f3232786838c79181f9aa0801c486ca02ec2f2e03c249a37083a3af","translation":"Och, właściwie o czymś zapomniałem. Wybacz, wrócę."}
+{"id":"sharedassets0.assets:5330:dialogueText","source_sha256":"0eff7e99d9f1e1c8b544129318876d4caa1a007cb4b8d9cafa9a20cf1a110fd0","translation":"O, dobra, nic się nie stało."}
+{"id":"sharedassets0.assets:2122:dialogueText","source_sha256":"ab0a54d0311482924ad69899f406216ac99740d5d07858a609d9727045ed0388","translation":"Świetnie, wchodź!"}
+{"id":"sharedassets0.assets:3098:dialogueText","source_sha256":"7ef2b723f52ca6d6719b9177ba2f423afc725352996045f2ad17ee9965c7c367","translation":"<outfit=home,carla><show=carla>Pukasz do drzwi i wychodzi Carla."}
+{"id":"sharedassets0.assets:3727:dialogueText","source_sha256":"c87f2da72821939e1c49a25f132884b7195e0085e12db0609d5c16e3ed680fd1","translation":"Naprawdę powinienem najpierw pogadać z Daną... Tylko mi brakuje, żeby przyjść tu z pustymi rękami."}
+{"id":"sharedassets0.assets:5522:dialogueText","source_sha256":"601dc028428e9a6bdc6c57b22e5040f7d5da8de0eec09b350c56e272c36705e2","translation":"Carli nie ma teraz w domu. Chyba powinienem wpaść później. "}
+{"id":"sharedassets0.assets:10993:dialogueText","source_sha256":"0a5eec951559cfad019c6cd18d60f9b5c5c5021cf7eedaa0ed43b658a1f43ea0","translation":"Cześć, (you)."}
+{"id":"sharedassets0.assets:10446:dialogueText","source_sha256":"f85e5eea0c33e25a17a593f49442ab8679dd11acf2b02483870732df12c17742","translation":"Hej, (you). Co słychać?"}
+{"id":"sharedassets0.assets:10446:choices[0].choiceText","source_sha256":"9c6063b0a3de56ca61947d168d4a3ee9b1b282e982d1c94e9c3e440536fc6b5e","translation":"Rozładowanie stresu"}
+{"id":"sharedassets0.assets:10446:choices[1].choiceText","source_sha256":"5b6d831cc3fece492edc455273c8ef7145ed39635ca21553f067da3cda202add","translation":"Nowe ustalenia w sprawie"}
+{"id":"sharedassets0.assets:10446:choices[2].choiceText","source_sha256":"19a10fb6be4018ea6e832382488276593dd956e5dd2f8fa40f9f624986cc0e67","translation":"Jak idzie nauka?"}
+{"id":"sharedassets0.assets:10446:choices[3].choiceText","source_sha256":"895f267486700e72f0762218046b5f0039a02de9d1716b1df3ab5075c692347b","translation":"Zapytaj, jak się trzyma"}
+{"id":"sharedassets0.assets:7724:dialogueText","source_sha256":"6c010f316ce9964c56231f6ba5cf5dcd2262b2c4a71335661b4f612fa838e442","translation":"Zastanawiałem się, czy może chcesz... „rozładować trochę stresu”."}
+{"id":"sharedassets0.assets:9134:dialogueText","source_sha256":"2000c32ce36ad8c6bbee6bd721306c39d003ebe4ce5a718c15055f8743f40d71","translation":"Znalazłem kilka dowodów, które mogą pomóc."}
+{"id":"sharedassets0.assets:4327:dialogueText","source_sha256":"575b3bbde989ae35892aa32ed79022440c064cec11875e5710af74d291f9509e","translation":"Chciałem tylko sprawdzić, jak się trzymasz."}
+{"id":"sharedassets0.assets:1811:choices[0].choiceText","source_sha256":"9e203d8bb467d12cabd0edb91568b54d0eba11f9d569fb7b3aea2237c4f5b339","translation":"Rozdarta torba"}
+{"id":"sharedassets0.assets:1811:choices[1].choiceText","source_sha256":"5d515e62518c970755aa8752c5895b69123aa6196fea48f9823ad9dd75dd47eb","translation":"Nóż segmentowy"}
+{"id":"sharedassets0.assets:1811:choices[2].choiceText","source_sha256":"90e3487d9ff9742af81721afcf0e43b48344c4d1dcaf8bfbecbac72804143e8b","translation":"Odciski dłoni"}
+{"id":"sharedassets0.assets:1811:choices[3].choiceText","source_sha256":"f2caa535d334c752d3845f38ccd4a942fc785cce95ea8902a612ac27faa4c97b","translation":"Na razie to wszystko"}
+{"id":"sharedassets0.assets:5752:dialogueText","source_sha256":"814c2e3cb54a5b326550b28ec6ec2d03cd904f94fdc68f96762b57ea0fb06da6","translation":"Naprawdę?"}
+{"id":"sharedassets0.assets:5560:dialogueText","source_sha256":"e9af68693a7db3309a49d63e832c276845f6e4e69a6ba49560456c9713d3cbe1","translation":"Torba narzędziowa twojego taty była rozdarta. Klucz mógł się z niej po prostu wyślizgnąć."}
+{"id":"sharedassets0.assets:6373:dialogueText","source_sha256":"2eb1170c9b7b012e73f21dc1aafb8dbe995d67222e5077421c1cadf47f37686a","translation":"To musi być to... dzięki, (you)...<page>\nByło coś jeszcze?"}
+{"id":"sharedassets0.assets:6345:dialogueText","source_sha256":"d07823555ee8c6826e9a513898e601f6f9ffae420357e841d023f788f34f20a8","translation":"Wyraźnie jej ulżyło."}
+{"id":"sharedassets0.assets:9860:dialogueText","source_sha256":"133d943e02787ac1ffd9da4481c1382a8e9a7b1e1ae89e608dc44ec99c75b57c","translation":"Na ciężarówce z podnośnikiem koszowym były odciski dłoni, a jeden w dziwnym miejscu. Myślę, że może pomóc udowodnić, że Morse majstrował przy ciężarówce."}
+{"id":"sharedassets0.assets:4175:dialogueText","source_sha256":"2dbef2a21c7e104b57f56f5ae5d8dfc2e1dd8efbc93996df2df704b34d0c6122","translation":"Na razie to wszystko. Co o tym myślisz?"}
+{"id":"sharedassets0.assets:1236:dialogueText","source_sha256":"b52d166cd05afde4cec9985f28eb5af6d4fd0e0dc89b56efd7a6279b02d11256","translation":"Ale to by znaczyło, że skrzywdził własną żonę!"}
+{"id":"sharedassets0.assets:4277:dialogueText","source_sha256":"cdcfef7134bf6d4f3889c0b91b5ec2e747212756fb6cb4b91494788672ccfcd2","translation":"Jeśli to coś zmienia, nie sądzę, żeby zrobił to umyślnie."}
+{"id":"sharedassets0.assets:2842:dialogueText","source_sha256":"ddd2b071d3610bca65cf0dfdfecde68c7b66afd6ba846529fc9cc6a060971edb","translation":"O matko... dobrze... to ważne.<page>\nCoś jeszcze?"}
+{"id":"sharedassets0.assets:7710:dialogueText","source_sha256":"479760ca8bef797d45f4414bc25ca526a9ccc21f403f8f38e5589e15806aae60","translation":"Ale... dlaczego? Dlaczego miałby to zrobić?"}
+{"id":"sharedassets0.assets:1817:dialogueText","source_sha256":"031a01106f960bde6312e4e2672da440f09f390681810552174e83532ca12c57","translation":"Nie wiem...<page>\nW każdym razie..."}
+{"id":"sharedassets0.assets:8526:dialogueText","source_sha256":"18949c30bbad917d961e669ba7013b28cdc3800c00d0037f354db99880331cb4","translation":"Chyba mamy dobre dowody. Na tym powinniśmy oprzeć sprawę."}
+{"id":"sharedassets0.assets:4287:dialogueText","source_sha256":"de8360e3a2a5cce32d310e585c4d5063998dc9e4f805cb4ee7a9da510f1a5548","translation":"To niezły argument, ale chyba potrzebujemy czegoś więcej, żeby mieć pewność."}
+{"id":"sharedassets0.assets:4204:dialogueText","source_sha256":"78829ec6639598d5337116acd4804a30d7c5ac4a589d60f66e7701086742942d","translation":"To niewiele... Myślę, że potrzebujemy więcej."}

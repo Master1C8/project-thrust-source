@@ -1,0 +1,8 @@
+{"id":"sharedassets0.assets:9065:dialogueText","source_sha256":"1160749a1cbe61542d4fc02f417d7f66b475a29d1149c6f4beb7b9e988c52dbc","translation":"<emotiion=talking>Hai, (you)!<page>"}
+{"id":"sharedassets0.assets:6679:dialogueText","source_sha256":"fee508665192e6a8a41dc0995e8a10243cf84beee3508c1e75f540191df31638","translation":"Kudengar hasil kerjamu banyak sekali! "}
+{"id":"sharedassets0.assets:6696:dialogueText","source_sha256":"e3b0d231a3752917a9c7c1ca072a896572c76a40992ce48296383a312c678e61","translation":"Heh, iya, senang rasanya ada kemajuan."}
+{"id":"sharedassets0.assets:1113:dialogueText","source_sha256":"e19ba157195a3d4abf719d617aa73fcb12d6cdc2c8c54426c09dc98c64284d5d","translation":"Tentu!<page>\nMungkin kamu belum sadar, tapi setiap kali kamu mengerjakannya, kita selangkah lebih dekat menemukan serum baru.<page>\nItu sangat membantu, padahal dengan keadaanmu sekarang, kamu nggak perlu repot-repot melakukannya."}
+{"id":"sharedassets0.assets:3425:dialogueText","source_sha256":"46cdcfc1a54c8a8ffbe9e1507367aabbe04e8200b040a87e6d994a163a694745","translation":"Aku senang bisa membantu."}
+{"id":"sharedassets0.assets:3084:dialogueText","source_sha256":"cd8eb44a94fec1439752a12cb97c990b6caade0542ba93adf106b34c26954cf3","translation":"Aku juga senang, dan menurutku kamu pantas dapat hadiah kecil.<page>\nSebagai imbalan atas kerja bagusmu, aku mau mengajakmu makan di restoran mewah. Aku yang traktir."}
+{"id":"sharedassets0.assets:3084:choices[0].choiceText","source_sha256":"89713b9c9c1b8f659c9f49db25e4a47886dd673fee248c3f650391f09a759cef","translation":"Terima"}
+{"id":"sharedassets0.assets:3084:choices[1].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"Tolak"}

@@ -1,0 +1,54 @@
+{"id":"sharedassets0.assets:4679:dialogueText","source_sha256":"3c1afde4463a37fcb0d1ea4d76e30e763774db580ce010c913e6b698cc709547","translation":"<show=dana>やあ。"}
+{"id":"sharedassets0.assets:1254:dialogueText","source_sha256":"6a3bb2818c21623a106b841e74f8daf4623dba1343f5d9a81ed5b6cd0717de0c","translation":"何か変わったことは？"}
+{"id":"sharedassets0.assets:5097:dialogueText","source_sha256":"176abfb540fd71aa5f6edb16fc509fece4c5153dfe52402cd6b1bf46e822414c","translation":"いい天気だな。"}
+{"id":"sharedassets0.assets:4863:dialogueText","source_sha256":"c7e26ad3b851ff7c8d44ff626ce88ac3dbb293f2f947d38b32650db02270b425","translation":"何の用、犯人さん？"}
+{"id":"sharedassets0.assets:4863:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"顔を見に来た"}
+{"id":"sharedassets0.assets:4863:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"持ち場について"}
+{"id":"sharedassets0.assets:4715:dialogueText","source_sha256":"6c0af1bf558297e2775b69d72778a77ea6ba68985bd1dc05170104554639034f","translation":"見張りの場所のことで、話があるんだ。"}
+{"id":"sharedassets0.assets:8690:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"へえ？"}
+{"id":"sharedassets0.assets:8690:choices[0].choiceText","source_sha256":"632fe0aa9b9c3bf29dc62dc06b6d0910d78b626c6851b45599e992bf839a67d9","translation":"外にいてもらう"}
+{"id":"sharedassets0.assets:8690:choices[1].choiceText","source_sha256":"ab68a5b84cb20cfc37fcfcfcb6ff0115379a49920f3341416cfdc0214c2913e1","translation":"中に入ってもらう"}
+{"id":"sharedassets0.assets:3130:dialogueText","source_sha256":"1777592eed9122af67dcd2fd64a8d2c61c22256244c29d36bbb7f0849ccd1f0d","translation":"ああ、やっぱり何でもない。"}
+{"id":"sharedassets0.assets:8955:dialogueText","source_sha256":"08f5da51b48b505e2a864087900fb3a2f847a3893f4f2f3cabafa20a70f06d7a","translation":"そう。厄介事は起こさないでよ。"}
+{"id":"sharedassets0.assets:4419:dialogueText","source_sha256":"cef7da3ad0614194471a4218d3d4e191f50d668ff43af039f4f10228481afad2","translation":"中に入ったらどうだ？　寒い外に立ってる必要はないだろ。"}
+{"id":"sharedassets0.assets:5240:dialogueText","source_sha256":"5be5f37c148465050faf794eb0e413fc22d213dae52e15b43dbae8fcab663a27","translation":"ちょうどいいわ。これならよく目が届く。"}
+{"id":"sharedassets0.assets:1325:dialogueText","source_sha256":"3b46a2a6b6c2ea60e00b0d75f4527ee8ae309f1e213f226a403cf9f93befa3c3","translation":"何か怪しい動きに気づいたかと思って。"}
+{"id":"sharedassets0.assets:10908:dialogueText","source_sha256":"edb3ee5324e0d77f6b51c012625bd9f077637caab00dddaae771dc1192eef9f0","translation":"あなたのほかに？<page>ないわね。"}
+{"id":"sharedassets0.assets:4384:dialogueText","source_sha256":"695ed2e19b8972178ea5d49683ec7e30a332cf841d60f4723e0fc74c1c2dbd6f","translation":"ああ、そんなとこだと思った。じゃ、また。"}
+{"id":"sharedassets0.assets:9705:dialogueText","source_sha256":"c0ee663faca1a3ae4b64c4b7d99983e53620f8766971f8ee484deb6bd5c36e84","translation":"はいはい。厄介事は起こさないでよ。"}
+{"id":"sharedassets0.assets:6202:dialogueText","source_sha256":"831a475aa4679784b83df364064d6d6da61b1c95ee048ab157ca5c9d87e0f98b","translation":"問題児の家に詰めてるにしては、まあ順調ね。"}
+{"id":"sharedassets0.assets:8510:dialogueText","source_sha256":"56b7ffdb520adadcc356bc3798e9825d2c22f9b7b9146a753ae70c4d4b4ef4f0","translation":"自分で言って、彼女は少し笑みをこぼす。<page>\n思っていたほど堅物でもないのかもしれない。"}
+{"id":"sharedassets0.assets:8055:dialogueText","source_sha256":"3e17dbf90bd4ae6beacf2beb43dbec4bed66870bf0c2feebdda2a40eae3d5be4","translation":"何の用？"}
+{"id":"sharedassets0.assets:8055:choices[0].choiceText","source_sha256":"785c2b5068bac1c1baa43725743bd4a2d47f2f24fcf634a8506f343004760a2c","translation":"家に寄っただけ"}
+{"id":"sharedassets0.assets:8055:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"持ち場について"}
+{"id":"sharedassets0.assets:3575:dialogueText","source_sha256":"a71525cd8aabbfc30492bcc2ad0a139afcb22f926219c36a1ae92838469dfc5b","translation":"ちょっと家に寄っただけだよ。 "}
+{"id":"sharedassets0.assets:3956:dialogueText","source_sha256":"5058db5547fd5f62bd686c9fe6f299b1bdb73ba2c059a2b2a055689c8cffe417","translation":"お前、おかしいぞ。"}
+{"id":"sharedassets0.assets:7322:dialogueText","source_sha256":"5557dc931833243015bc68ab605716b887531ef48c3a70b1498f1992c54509fd","translation":"<i>よく言うわ。</i>"}
+{"id":"sharedassets0.assets:8527:dialogueText","source_sha256":"a994fab94389a1559d6895a3db6422099ca0ad9cfd8ba84772b07facf7d5b59a","translation":"小さく笑う。どうやらもう、からかっているだけらしい。 "}
+{"id":"sharedassets0.assets:3943:dialogueText","source_sha256":"fcb34fa1a0e2efb6af4f62dc86d91b02f6de48a71b6f42da0c766dfee7daf9b2","translation":"厄介事は起こさないでよ。"}
+{"id":"sharedassets0.assets:6656:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"へえ？"}
+{"id":"sharedassets0.assets:6656:choices[0].choiceText","source_sha256":"2ab16f6c57ef22481b248b90f8325471f7ce753073e9956dff419d0662325f98","translation":"中にいてもらう"}
+{"id":"sharedassets0.assets:6656:choices[1].choiceText","source_sha256":"080563acaaff435a6a866012e7194db61d735759d95dc89151fdf14cbdf4e547","translation":"外に出てもらう"}
+{"id":"sharedassets0.assets:8488:dialogueText","source_sha256":"6c0af1bf558297e2775b69d72778a77ea6ba68985bd1dc05170104554639034f","translation":"見張りの場所のことで、話があるんだ。"}
+{"id":"sharedassets0.assets:3107:dialogueText","source_sha256":"3e9094a765e939bbc8f4dfbbd1e9d02d125f06d969c2049c26abb65f2f4845fd","translation":"ああ、やっぱりいい。そこにいてくれ。 "}
+{"id":"sharedassets0.assets:9286:dialogueText","source_sha256":"29a5d100989d60620da36b555bda6f66104f665670f726bbd4a3a89842c4e089","translation":"当然でしょ。<page>\n……もう気を散らすようなことしないでね。<page>\nちゃんと見張ってるから。"}
+{"id":"sharedassets0.assets:10109:dialogueText","source_sha256":"0b125f7feb345a03793df020ef80848537de7f8d0b70f1fa27d477977d665d18","translation":"外に出てもらいたい。"}
+{"id":"sharedassets0.assets:9450:dialogueText","source_sha256":"cba970688b91f44f8cdf909e750dd7297f1a640ef4cff5c1000905d940e6c799","translation":"またドアの前で見張れってこと？<page>\nいいけど、目を光らせてることに変わりはないからね。"}
+{"id":"sharedassets0.assets:2553:dialogueText","source_sha256":"c1390f9141c64b0f8ea9ad8a33045dc51a9bb14049b53e907b93577430a80859","translation":"肝に銘じておくよ。"}
+{"id":"sharedassets0.assets:7367:dialogueText","source_sha256":"0ea206e7a1feb044ba011dc3272eff14f42096b063ab2e5427231fcb7f5c26a0","translation":"<hide=dana>彼女は部屋に入り、そのまま中で見張りにつく。"}
+{"id":"sharedassets0.assets:10563:dialogueText","source_sha256":"09148a5d9472d23cbdc3d30be8ae4f44c5a7b1e017ae2c486ffb88c9f0c25372","translation":"<hide=dana>彼女は部屋を出て、あなたのドアの前で見張りにつく。"}
+{"id":"sharedassets0.assets:10390:dialogueText","source_sha256":"507d407d89c2d93e3e0e260e4f1477339c0155ce9233c7b965b178ad84576ca0","translation":"<show=dana>捜査はどう？"}
+{"id":"sharedassets0.assets:10390:choices[0].choiceText","source_sha256":"3e05e9f7aaa047cefd91a8b0deca34cb70a4ad9e5984af3a4d25a0c155422152","translation":"助言がほしい"}
+{"id":"sharedassets0.assets:10390:choices[1].choiceText","source_sha256":"c939327ca16dcf97ca32521d8b834bf1de16573d21deda3bb2a337cf403787a6","translation":"順調"}
+{"id":"sharedassets0.assets:3812:dialogueText","source_sha256":"86aebe0c27440b908564c716a03e4d5ba5d61cafb0527afddf2f62c2e03699d5","translation":"順調だよ。何か見つけたら知らせる。"}
+{"id":"sharedassets0.assets:9979:dialogueText","source_sha256":"67fe9ad2f0ae015748782bb915a3d69de513fc8f211eea2272a8c07d69dec8d5","translation":"ちょっと助けがほしい。何をすればよかったっけ？"}
+{"id":"sharedassets0.assets:4625:dialogueText","source_sha256":"118a1a61efb7083371973134dcecc3d62c24c87d0c582bace7ef16f1d6882865","translation":"よかった。早く片づけば、それだけ早くあなたのアパートに取りつくのもやめられる。"}
+{"id":"sharedassets0.assets:4625:choices[0].choiceText","source_sha256":"9b8d774d20a21cf3d8d5350d5a8f75ca55c29fa059cfaee5d566d1e225aee0c9","translation":"いても構わない"}
+{"id":"sharedassets0.assets:4625:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"同意する"}
+{"id":"sharedassets0.assets:8943:dialogueText","source_sha256":"57b2ed2f875ea8ebf90517d1f5462f073440b6b21d420492647d14c3f82a0816","translation":"うーん、どうかな。そばにいてくれるの、けっこう気に入ってるんだ。"}
+{"id":"sharedassets0.assets:9465:dialogueText","source_sha256":"2fdb811c6b494abd7eb5a8401cfbe1187fc2754d71e0cdac01d9563c02720aed","translation":"そうだな。このまま調べてみる。"}
+{"id":"sharedassets0.assets:2742:dialogueText","source_sha256":"93447761874c65affa7f710a138a7e782dda65db3143aa05a3dfa49855d4a782","translation":"口説こうとしないで、犯人さん。"}
+{"id":"sharedassets0.assets:2369:dialogueText","source_sha256":"042a559db71b17f4c2516ac80c093a3bee97cac0ffcb9155314872c9ceef0456","translation":"彼女は小さく笑い、ウインクする。"}
+{"id":"sharedassets0.assets:10704:dialogueText","source_sha256":"7cc57c5c3563b705e91638b8518ca9904fcd42cc7f1c1b9e43ba3f461e166750","translation":"そうして。"}
+{"id":"sharedassets0.assets:8859:dialogueText","source_sha256":"d852f75de44cfb9147af2e66ec02841fa8ac1566b9765e460e7f122c7e1f8efa","translation":"彼女はそっけなくうなずく。"}
+{"id":"sharedassets0.assets:4210:dialogueText","source_sha256":"69c0bd5adac736f3961a3ff054ac4326486daa67404ac412f0d955edc39e4197","translation":"そう思う。"}

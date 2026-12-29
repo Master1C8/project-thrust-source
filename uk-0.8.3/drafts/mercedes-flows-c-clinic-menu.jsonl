@@ -1,0 +1,17 @@
+{"id": "sharedassets0.assets:1327:dialogueText", "source_sha256": "0c34417550b95ac17617468f0b0c4b0fd1e1b4ce170b3d0f5e751ca275ddc07d", "translation": "(you)!"}
+{"id": "sharedassets0.assets:4095:dialogueText", "source_sha256": "c4afbd726802a0f7cd61b908f78d31964ce52c9f16298569e363dc67db718851", "translation": "Мерседес крадькома цілує тебе.\n"}
+{"id": "sharedassets0.assets:2571:dialogueText", "source_sha256": "392bbf5830a6a25635654c4eadf3792c7df3f1cb8dfd5b06c526798084b0c78d", "translation": "Як ти?<page>\n...Тобі потрібен <i>догляд</i>?"}
+{"id": "sharedassets0.assets:1303:dialogueText", "source_sha256": "7ae2f0a9471822f5a65c3d19f6af909770071de8a8540904615cb71ef8354580", "translation": "Hola, (you).<page>\nЧим можу допомогти?"}
+{"id": "sharedassets0.assets:9982:choices[0].choiceText", "source_sha256": "17bd1e46c4e0741c6087d2529cb944885182b8e1647d8dd0144c5cada1f9f2fa", "translation": "Просто провідати"}
+{"id": "sharedassets0.assets:9982:choices[1].choiceText", "source_sha256": "fa538795ac738b6c1b477b75d5f245b12cd1de088099ba36eb44b9bd45f77a03", "translation": "Пройти огляд"}
+{"id": "sharedassets0.assets:9982:choices[2].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "Подарувати квіти"}
+{"id": "sharedassets0.assets:9982:choices[3].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "Подарувати свічки"}
+{"id": "sharedassets0.assets:9982:choices[4].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "Подарувати печиво"}
+{"id": "sharedassets0.assets:9982:choices[5].choiceText", "source_sha256": "049cb7c1652b982ba3adaac3bb0dbdff743fdee6998373164d8faecadb26d236", "translation": "Допомога з фертильністю"}
+{"id": "sharedassets0.assets:9649:dialogueText", "source_sha256": "e3e1446e2cf5dd221f99e7536ed28407e480e479c65c75d9af65273c164c5d7f", "translation": "Та просто зайшов привітатися."}
+{"id": "sharedassets0.assets:3087:dialogueText", "source_sha256": "cef0bf94d56e2af2dc2c46864ff50fa42119e005c58a66f793c5d3f635ed2868", "translation": "Ay, як нудно.<page>\nГаразд, (you). Якщо знадобиться допомога, звертайся до мене.<page>\n¿Sale?"}
+{"id": "sharedassets0.assets:1804:dialogueText", "source_sha256": "8211498ad57ea0b6e7bf686a3f8d09b25c5378a0f26d5da7072362f3cf7a4097", "translation": "Ну, дякую, що завітав, Señor (you)."}
+{"id": "sharedassets0.assets:7699:dialogueText", "source_sha256": "afca25be74330b1369718fce3051aa1befeaea4927328ec4f370676f8dff5603", "translation": "Домовились."}
+{"id": "sharedassets0.assets:2530:dialogueText", "source_sha256": "c5418d7e2f216e1723d78db916d1fb695e5f83cf4f0bb4a2ffad07b6024a49d7", "translation": "У мене, е-е, є для тебе подарунок."}
+{"id": "sharedassets0.assets:3522:dialogueText", "source_sha256": "c1eeff8a8a7f6c26ce7786499970d51c3e930ca942ba0466a988743f9c672e0a", "translation": "Привіт, Мерседес... мені потрібен огляд."}
+{"id": "sharedassets0.assets:9765:dialogueText", "source_sha256": "bee4b02ff2fca5a56ee89cd97fe2a149b92bc0602c98a3dfa70e27241e6f3670", "translation": "Привіт. Мені потрібен, е-е... <i>«огляд».</i>"}

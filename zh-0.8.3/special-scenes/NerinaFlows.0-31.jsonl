@@ -1,0 +1,30 @@
+{"id":"sharedassets0.assets:8656:dialogueText","source_sha256":"8c9ebf548447455929960d9092a4ea0ef5146e183efe106abdb395d0bf1b09ad","translation":"就是路过，来打个招呼。"}
+{"id":"sharedassets0.assets:6510:dialogueText","source_sha256":"85e50080f21b01851f511f81423d2bc2b6cc0a4d25e3a69e0811f83c137265bf","translation":"好啊！<page>\n想练了就喊我。"}
+{"id":"sharedassets0.assets:10225:dialogueText","source_sha256":"1527b4257797889bbefcf291e7dca9e3f563a30bacd7b93b741c0c6bc1ff2aec","translation":"一定！"}
+{"id":"sharedassets0.assets:1856:dialogueText","source_sha256":"0af7568efb24f3be9bd82178323580563902a7f8f410520f321a8dab7fbaa62b","translation":"那当然。接下来练什么？"}
+{"id":"sharedassets0.assets:1998:dialogueText","source_sha256":"5becc2de246b3ac8721421cc94bad8094e4d97fd1ff7d7880f802a86d1566212","translation":"嗯，没多少了，冠军。你现在都能冲刺了，恢复得挺顺利。<page>\n<i>不——过</i>，你要是还想继续跑跑步机，我也乐意。<page>\n尤其是跑完还能去蒸个桑拿。 "}
+{"id":"sharedassets0.assets:6325:choices[0].choiceText","source_sha256":"ccfac97974178b0ec606e4cb4143fc7d64f40a67c983920da6797d9352890e36","translation":"上跑步机"}
+{"id":"sharedassets0.assets:6325:choices[1].choiceText","source_sha256":"d9a18356e150a9df11be4144ede0bfd2e5dcaeb360f9256fcece2d036a97f8fd","translation":"跳过"}
+{"id":"sharedassets0.assets:6325:dialogueText","source_sha256":"c2e9749dfbc71782f8df2aceba00b22e8406d31aae6d62d607f8ebdebf2a751c","translation":"照常做有氧，然后去桑拿房找点乐子？"}
+{"id":"sharedassets0.assets:10963:dialogueText","source_sha256":"5b244937218be13a7a35fba9ba1af67e723684fc186a4621f6393846621f3872","translation":"行啊。"}
+{"id":"sharedassets0.assets:2650:dialogueText","source_sha256":"df4dccb8222764cbabd7b46e37f7610a92d86e203e5e804a8eed9dc00e5f4457","translation":"你们一起走到跑步机旁，把模式调成冲刺。"}
+{"id":"sharedassets0.assets:7614:dialogueText","source_sha256":"0bf8f2b8cb41707a9bd79b01f673b0a8ebb2a63ddb8011e30b1524e73d24410c","translation":"呃……我想直接进入好玩的环节。"}
+{"id":"sharedassets0.assets:2120:dialogueText","source_sha256":"45f55096c40b20222200c18ac98030b88aaaff47b5ead440484743877eb1c61e","translation":"听起来不错……下次能不能跳过有氧？"}
+{"id":"sharedassets0.assets:8770:dialogueText","source_sha256":"b9b8f3628e19d829300b5361c98fa6d01680433a85d912c2e7e6b69a4e55aed2","translation":"嗯，好吧。<i>下次。</i>"}
+{"id":"sharedassets0.assets:2307:dialogueText","source_sha256":"7bbdfb6bd1473bd63a9b24871d44ecb49e93d33b5666ee6bd772b71db462c500","translation":"好好好，懂了。<page>\n来吧！"}
+{"id":"sharedassets0.assets:9389:dialogueText","source_sha256":"80154ce665c9ffc633a462577bafc7316b285dddb89210c7cbf712057de0cabb","translation":"好，你练得很不错，接下来慢跑。<page>\n动作幅度会比快走大，身体上下颠得也更厉害。要是开始疼，立马给我拍停机按钮。"}
+{"id":"sharedassets0.assets:11005:dialogueText","source_sha256":"1ac0359cdd906f504c0c15c59a4619df351be70124077c6911b1b7a963b37c30","translation":"好，知道了。开练吧。 "}
+{"id":"sharedassets0.assets:8644:dialogueText","source_sha256":"39ff64ef8fcab0a8001b67c6b24019c525159fd72628a731d6c45043758f9da7","translation":"你们走到跑步机旁，内丽娜按了几下，把速度调到慢跑。"}
+{"id":"sharedassets0.assets:9777:dialogueText","source_sha256":"8e0252d70ecd46839aad49274e003441bcd1b3de094d7aa3a9b1878cfbfe0b21","translation":"接下来，快走！"}
+{"id":"sharedassets0.assets:2341:dialogueText","source_sha256":"c8df3bd76bfd3ee533dad98d90b7f7fc8d39d12487b6dabe740267f068e75f95","translation":"接下来，按平常的步速走。"}
+{"id":"sharedassets0.assets:7867:dialogueText","source_sha256":"db05ee7030469dcd0a35a5c125ec1b9ab9d3cc1301d540a2771a33437ee2e80a","translation":"上次我们在跑道上慢慢走了几圈，可最近本地的马拉松队一直占着场地，所以……<page>\n咱们改用跑步机。"}
+{"id":"sharedassets0.assets:4197:dialogueText","source_sha256":"5da7ad5f1406731971907020c780f3c834a266c78a425a5fdd1044b9905c9cc7","translation":"啊？来真的？"}
+{"id":"sharedassets0.assets:3520:dialogueText","source_sha256":"84d7084f1e6d33c9c27c84f1183a98b7ba334f0789b595e7eaf121bca1f615ad","translation":"当然。 <page>\n快走消耗的热量比你想的多。这一关过了，咱们就能提速，试试慢跑或者冲刺。 <page>\n再说，练完你八成会酸到想蒸桑拿。吃这点苦绝对值，我保证。"}
+{"id":"sharedassets0.assets:4630:dialogueText","source_sha256":"55491cab02a62d409f3d324828395be5d0944449db64e6bec8a7e285625f233d","translation":"嗯……那行吧。 "}
+{"id":"sharedassets0.assets:1126:dialogueText","source_sha256":"e05d15a078d0d97e83bc0eaa52d63278b0ffea884a0e2174ec1385d60f5fbebe","translation":"你们走到跑步机旁，内丽娜按了几下，把速度调到快走。"}
+{"id":"sharedassets0.assets:7987:dialogueText","source_sha256":"8fd5d5d85733005bef03f257e48ce7db68e617c494cb2f0a0657bd24d6bee5b7","translation":"我怎么觉得咱们这进度有点慢。"}
+{"id":"sharedassets0.assets:3371:dialogueText","source_sha256":"d437c7dfb301f6deb4f59c2ab8db17d7ab8a09ca68f9224980484f6a24c7e2b3","translation":"是啊！<page>\n你现在还不能练太狠。你自己觉得能硬撑过去，我可不能眼看着你把自己弄伤。<page>\n我的工作是让你好起来，头一件事就是别把正在修复的肌肉练坏了。"}
+{"id":"sharedassets0.assets:3840:choices[0].choiceText","source_sha256":"32a83b18619a1e52758769959d5fe86d5680085cc12df649b4d458c4d007c150","translation":"认真抱怨"}
+{"id":"sharedassets0.assets:3840:choices[1].choiceText","source_sha256":"26fa7f3501baad1462317001daa7e7ce8789563884766aa8286a2c4dddbcd022","translation":"开玩笑抱怨"}
+{"id":"sharedassets0.assets:3840:choices[2].choiceText","source_sha256":"1b60bd728f8a4b93f5577e6ebf12d98be31d88398c01d454e14782cac97f82a6","translation":"顺着她"}
+{"id":"sharedassets0.assets:3840:dialogueText","source_sha256":"a31a0b3df6d3606c792720f03af67cfdc21610ae650abf35cda2a961d2431f47","translation":"她毫不费力地伸手够到你头顶，把你的头发揉乱了。 "}

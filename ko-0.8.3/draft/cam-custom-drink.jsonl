@@ -1,0 +1,47 @@
+{"id":"sharedassets0.assets:9713:dialogueText","source_sha256":"7223f1eebc953f8d6beaa7e085ad3c8896adee7b6467fd5db1c3b18f2d2fa12a","translation":"<show=cam>안녕, 캠."}
+{"id":"sharedassets0.assets:5505:choices[0].choiceText","source_sha256":"49780701dc2d7cc65cb60e61a79e282a7f062cadaf32890796c36723f277f236","translation":"그냥 들르기"}
+{"id":"sharedassets0.assets:5505:choices[1].choiceText","source_sha256":"d02760b2baebd0960ecc614e33c4dcbe6c0d61e17dbdb60aed4d778f192b81f4","translation":"마실 수 없다고 하기"}
+{"id":"sharedassets0.assets:5505:choices[2].choiceText","source_sha256":"496b16e2c83d09c112c2d030e29a9c9b2d43de7bc1c337a13305d5aeceb90b3f","translation":"특제 음료"}
+{"id":"sharedassets0.assets:5505:dialogueText","source_sha256":"1601aa76866317ff758f57ef3d9d463adf6cf3397c06ad73ff1946beacefe6c2","translation":"안녕, (you).<page>\n한잔하러 왔어?"}
+{"id":"sharedassets0.assets:10743:dialogueText","source_sha256":"87f5b42b794102cd8edc0c3074ccb36056d384f91dfbec263c640ab49c86a7f9","translation":"아니, 그냥 들렀어."}
+{"id":"sharedassets0.assets:5339:dialogueText","source_sha256":"7d13722b95ece972b3648bda35be5f36b23e81fd8ef15a936449e1f1e405629f","translation":"있고 싶은 만큼 있다 가."}
+{"id":"sharedassets0.assets:9252:dialogueText","source_sha256":"41407770b910a56fbe275246edeece416cb15678119cfdcbc3e82a991cc99bcd","translation":"캠이 말없이 고개를 끄덕이고 닦을 잔을 하나 더 집어 든다. "}
+{"id":"sharedassets0.assets:9353:dialogueText","source_sha256":"2631c829387f0ee614b1f05ab2a914500244b88bdb19dd399a5645c2ddf5976e","translation":"아, 마실 수가 없어서… <page>\n나한테 좀… <i>특이한 증상</i>이 있거든."}
+{"id":"sharedassets0.assets:10562:dialogueText","source_sha256":"07061a0dab9ca6d0e8273f2653431d7310d16c03df9e990a4000048e66027938","translation":"어, 맞아. 저번에 말한 특제 음료를 마셔 볼까 해서."}
+{"id":"sharedassets0.assets:7054:dialogueText","source_sha256":"ee82c09835127b4b1f92dd2f9cb0f43f4e23a3a1e6c8939323490b1452eae749","translation":"음, 맞아, 브리짓이 얘기하더라.<page>\n그때 엄청 괴로워했지."}
+{"id":"sharedassets0.assets:10738:dialogueText","source_sha256":"102582826c19007ce91fac21d8a36730ffa69c0d4e603c37eff98dd13a9ea1eb","translation":"헤, 그래, 브리짓답네…"}
+{"id":"sharedassets0.assets:3731:choices[0].choiceText","source_sha256":"e54c04483d6376eda02871cc3f43bc7d5f729cd231c4c2ea02b709ec8583b561","translation":"관심 보이기"}
+{"id":"sharedassets0.assets:3731:choices[1].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"의심하기"}
+{"id":"sharedassets0.assets:3731:dialogueText","source_sha256":"43287771259cc2da00873b70e8804b47f71a9df24d7e1954c88a2be07f87e971","translation":"야, 이건 어때. 나한테… <i>특제 음료</i>가 있어.<page>\n요즘 실험 삼아 만들어 보는 거야."}
+{"id":"sharedassets0.assets:9794:dialogueText","source_sha256":"75af9243c005ea6d5a0b828238612e8809c9d00fe465eccfa7e9476e92dbb56f","translation":"캠이 네 표정이 어두워지는 걸 눈치챈다. 아마 그 일로 너와 브리짓이 얼마나 마음고생했는지 감지한 것 같다…<page>\n아니면 네가 이제 술을 못 마셔서 <i>정말</i> 속상하다고 생각하는지도 모르고."}
+{"id":"sharedassets0.assets:8464:dialogueText","source_sha256":"2230a245336a934380989935827473181e69fe9e744d0df458a798ff5c330904","translation":"그래?<page>\n그래서 그… ‘특제 음료’에는 뭐가 들어가는데요?"}
+{"id":"sharedassets0.assets:3637:dialogueText","source_sha256":"2e82c625fa408f50b440b64f95a32dcd9f3b763cf33e182015dda7ce05b53a6e","translation":"어… 내가 이상한 음료를 실험할 시험 대상자는 아니잖아."}
+{"id":"sharedassets0.assets:2200:dialogueText","source_sha256":"7122bfcec8e9018de04967fa88abd455a739a4fbef9b4f9479beea0e9bc90ad9","translation":"야, 진정해. 나쁜 건 아니고 네가 처음 먹어 보는 것도 아니라고 약속할게."}
+{"id":"sharedassets0.assets:5373:dialogueText","source_sha256":"3b3f00aed9e538d33cc3f1b0c2781e86b387b502dd22e3c9edb84ea71aecec8e","translation":"술 안 마시는 손님을 위해 개발했어. 간이나… 뇌세포에 무리는 안 주고 술이랑 느낌은 비슷하게 해 주는 거지.<page>\n좀… <i>허브</i> 향이 나… 사실 따지고 보면 차에 더 가까워.<page>\n<i>그리고</i>… 사람들은 괜찮다 하더라고."}
+{"id":"sharedassets0.assets:10229:dialogueText","source_sha256":"8982de21f7e711e490d9a5c6dd02ed79cefea7889fbae8cadd7c0905b5bb4850","translation":"잠깐, 그렇게 좋으면 왜 메뉴에 올려서 잘 팔 생각은 안 하고 비밀로 해?"}
+{"id":"sharedassets0.assets:7675:dialogueText","source_sha256":"d39b247a9fe35798a06ace6759684e8a9cd28b50521b8d11544de87ecbbeb67e","translation":"뭐, 제일 큰 불만은 어… 가격에 비해 너무 약하다는 거야.<page>\n술집에서 한 잔 값 두 배를 내는데 취기가 오르지도 않으면 마실 이유가 없잖아?"}
+{"id":"sharedassets0.assets:8306:dialogueText","source_sha256":"67db5d5c2c8830626dcc5c6a85760358cc34fabbc47ea2227552a38c37c8fbf2","translation":"음… 그러네."}
+{"id":"sharedassets0.assets:1460:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"마셔 보기"}
+{"id":"sharedassets0.assets:1460:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"다음에 마시기"}
+{"id":"sharedassets0.assets:1460:dialogueText","source_sha256":"792a4056c973beadc50b475ec672459ed1875ae0df182cb42465ed31ee33a4c4","translation":"그래서 장사는 망했지만 네 사정에는 딱 맞을지도 몰라.<page>\n마셔 볼래?"}
+{"id":"sharedassets0.assets:9697:dialogueText","source_sha256":"911d08d27f7d1452023837a8d97410591b2a264a9d7a02eca501d33a2a41e4fc","translation":"좋지, 한잔 줘."}
+{"id":"sharedassets0.assets:3405:dialogueText","source_sha256":"6482d15ac8022971e86d943ad11473728e55ca45e8a98ab9546ad613503c4748","translation":"어… 다음에 마실게."}
+{"id":"sharedassets0.assets:9387:dialogueText","source_sha256":"a541c51e03ebd93cc82539b666e93ff2548ef6e6b6f3ac4a8bdeb086ebe15d83","translation":"금방 나와!"}
+{"id":"sharedassets0.assets:8664:dialogueText","source_sha256":"1ed716437fc00e0541eaa1dabf1b9308a1405c6caa3d7b611fd28a459f19ff1f","translation":"<hide=cam>캠이 잠시 자리를 옮겨 재료를 집어 네 특제 음료를 만들기 시작한다.<page>\n잠깐 후 톡톡 기포가 오르는 향긋한 잔을 들고 돌아와 네 앞에 내려놓는다."}
+{"id":"sharedassets0.assets:2577:dialogueText","source_sha256":"0cc7f898ac761cc61d7013a99301551f2b694f871599ab36a74407166450b31a","translation":"<show=cam>여기 있어. 돈은 됐어."}
+{"id":"sharedassets0.assets:4845:dialogueText","source_sha256":"86d9bc8c7e56d6bc604816fac5ba6b6905845d957ceba17afe27b922887c9616","translation":"와, 정말? "}
+{"id":"sharedassets0.assets:2042:dialogueText","source_sha256":"0df63316d0db63770878585a436e2e743fd4ae1da62e27fb91ab9a0d268565f3","translation":"홍보용 서비스라고 생각해. "}
+{"id":"sharedassets0.assets:2657:dialogueText","source_sha256":"fbd29b3972e340a1c39b4c824cf9871ae971723dea82e29b90a5b1a575e75d2b","translation":"잔을 들어 한 모금 마신다.<page>\n맛이 세게 한 방 들어온다. 맛 자체는 좋은데 놀라서 기침이 나온다."}
+{"id":"sharedassets0.assets:9474:dialogueText","source_sha256":"c679b1e226d3c7668bcee2c06daa591e0958f80c12156f658a079f64e60c881d","translation":"으… 그렇게 별로야? "}
+{"id":"sharedassets0.assets:7011:dialogueText","source_sha256":"4179a16eb82623fa2fdc38e20b770bf4c5782c57d63134d7e4f8f43b7d909922","translation":"아니, 맛있어! 그냥… <i>엄청</i> 세서 그래."}
+{"id":"sharedassets0.assets:5815:dialogueText","source_sha256":"9d85a3ab7911571a3dfa2ef079a4b8c280a9699a98ed624ceeb2708e4a51a8fe","translation":"그래? 흠… 조금 있다가 기분이 어떤지 알려 줘."}
+{"id":"sharedassets0.assets:10746:dialogueText","source_sha256":"37cecb3278d2a666e7cec182845f5f5edcb0b3ac7f1e19c41b922627664593a5","translation":"<hide=cam>네가 잔을 들어 인사하자 캠은 다른 손님을 보러 간다."}
+{"id":"sharedassets0.assets:4753:dialogueText","source_sha256":"578a739efdf008092e6ec9c8abe3632db84fc8e518c226dc4ebd94c1bf4c22fc","translation":"알았어, 뭐, 마시고 싶으면 말만 해.<page>\n첫 잔은 내가 살게."}
+{"id":"sharedassets0.assets:1805:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"그럴게."}
+{"id":"sharedassets0.assets:7749:dialogueText","source_sha256":"f2472bcad4b2966391fe600614228ff3142fa3c17e8d8402bf7bd337bb3de2b1","translation":"어, 마음 바뀌었어?"}
+{"id":"sharedassets0.assets:4265:dialogueText","source_sha256":"603c7ad338299439e7bcf335f2ed2c0bf24f581a5cb8890b62374ea90f979198","translation":"응, 한번 마셔 보자!"}
+{"id":"sharedassets0.assets:1344:dialogueText","source_sha256":"4010c34b1e43536837967815d19b9153af3394ea780fbc74ddf2e48086041be6","translation":"알았어!"}
+{"id":"sharedassets0.assets:2278:dialogueText","source_sha256":"e7ff1293aad7e34d6343eccc73ce9430580ae1f63039f947b92f2a46a1b183a0","translation":"<hide=cam>캠이 잠시 자리를 옮겨 재료를 집어 네 특제 음료를 만들기 시작한다.<page>\n잠깐 후 톡톡 기포가 오르는 향긋한 잔을 들고 돌아와 네 앞에 내려놓는다."}
+{"id":"sharedassets0.assets:4556:dialogueText","source_sha256":"2a145175601e13bb5345b09bd0bb19a44491f5ce0eecb334cfae50abbf52e49d","translation":"흠… 아가미 근처 안색이 좀 안 좋아 보이는데… 비유하자면 그래.<page>\n쉬는 게 좋겠다. 하루에 두 잔 이상 마시면 아마 속이 뒤집힐 거야."}
+{"id":"sharedassets0.assets:7781:dialogueText","source_sha256":"efa22b2b2d15822f8efd965995eb6e9f4d7e4fa81711cd218980df64af0d1d6d","translation":"흠… 그 말이 맞겠네.<page>\n아무튼 고마워."}
+{"id":"sharedassets0.assets:1283:dialogueText","source_sha256":"073957bd44cbd25f2d92967f3d9bf9b485000f8b16d849fd33160f28eea35bf6","translation":"별말씀을."}

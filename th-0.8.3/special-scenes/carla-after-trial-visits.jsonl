@@ -1,0 +1,24 @@
+{"id":"sharedassets0.assets:2162:dialogueText","source_sha256":"bb53752b87a651c5476a46707512a0b23d0dcfc3a69aa8dfebf7a402626f1d0a","translation":"<show=oscar>หวัดดีเจ้าหนู โทษทีนะ ตอนนี้คาร์ลาไม่อยู่"}
+{"id":"sharedassets0.assets:1751:dialogueText","source_sha256":"fef2e655dc20b5f049752321c0e8d7e581317c1106d008e1673f493796259833","translation":"<emotion=smile>เอาน่า ไม่ต้องขอโทษหรอก<page>\n<emotion=talking>ถ้ามีอะไรให้ลุงช่วยก็บอกได้เลยนะ"}
+{"id":"sharedassets0.assets:6544:dialogueText","source_sha256":"eeedcdd5eaa1311039929d8aca4294d8a6e612eaed0114a6ff5c402151e9157f","translation":"อ้อ ขอโทษครับ"}
+{"id":"sharedassets0.assets:3021:dialogueText","source_sha256":"ca518354e1f14735f3f1823480988835208d836925ae57ce6ba47baa60ba6b1f","translation":"ครับ ขอบคุณครับ"}
+{"id":"sharedassets0.assets:3073:choices[0].choiceText","source_sha256":"e02672398d701072d0cc49c33a139327bd653e30ba63261c0ee7a340e2ab1553","translation":"แค่มาทักทาย"}
+{"id":"sharedassets0.assets:3073:choices[1].choiceText","source_sha256":"fda4312ad35f2f28bc8a8919b808b4c7282d792a09b2728a1b8175bc390baa0f","translation":"ช่วยติว"}
+{"id":"sharedassets0.assets:3073:choices[2].choiceText","source_sha256":"0cf656dc4ef41e7af03e67eadf344664fb4ec94924d94777d76f7a60cfccebf8","translation":"ชวนมีเซ็กซ์"}
+{"id":"sharedassets0.assets:3073:choices[3].choiceText","source_sha256":"d538747a6eee5c55ff909e8c70321525bee9f36c3f9abb735323dc548a0298b8","translation":"ผ่อนคลาย"}
+{"id":"sharedassets0.assets:3073:dialogueText","source_sha256":"e1e488e266a673f72b5cd06dd4026abc338c149324d36a4bcf69c75593281466","translation":"<outfit=home><show=carla>หวัดดี (you) มีอะไรเหรอ?"}
+{"id":"sharedassets0.assets:7258:dialogueText","source_sha256":"40cb1721e17b20c82f15cf326958a07108da90a21a7446caeb9dd79522a058c0","translation":"อยากอยู่นะ แต่ฉันยังเหนื่อยจากที่เราเล่นสนุกกันรอบก่อนอยู่เลย<page>\nพรุ่งนี้ดีไหม?"}
+{"id":"sharedassets0.assets:1413:dialogueText","source_sha256":"29c3911351c0436ae766be3d70e36fa67a5b0ac97343ecc72cbf912933e744d8","translation":"แวะมาทักทายเฉย ๆ น่ะ"}
+{"id":"sharedassets0.assets:9299:dialogueText","source_sha256":"9953e4c99e42d4dea83e9f776c3a2d0a905370140bb0ec2265035cc1bb63f346","translation":"อยากให้ช่วยติวไหม?"}
+{"id":"sharedassets0.assets:5107:dialogueText","source_sha256":"9030364dc4d15c5e8dae979ddc6b78f227d0e0c08cba7c369fe88f5e0ab1591a","translation":"เธอ เอ่อ..."}
+{"id":"sharedassets0.assets:6559:dialogueText","source_sha256":"47666f09fa1406fdbac6a16190fd96db0eafb125318d6d3d235025180e94a1ad","translation":"อยาก... “<i>ผ่อนคลาย</i>” หน่อยไหม?"}
+{"id":"sharedassets0.assets:3831:dialogueText","source_sha256":"1976e7477a26b6802bad7bcaa8915ab5ac8cd493ee46a065ae282e58ac75015d","translation":"เอาสิ!"}
+{"id":"sharedassets0.assets:1392:dialogueText","source_sha256":"07c2164fb2d69b73cd7981cb846b9188b6016721058153c29db8748787603fd6","translation":"อ๊า น่ารักจัง"}
+{"id":"sharedassets0.assets:3782:dialogueText","source_sha256":"ac749dfbfa5e1c90f862f932f846a30f681024851f08ad5de836987effab533f","translation":"เธอจุ๊บปากคุณเบา ๆ แล้วกลับเข้าห้องไป"}
+{"id":"sharedassets0.assets:10063:dialogueText","source_sha256":"0bd560c7a10df0c53f540864cbc1fff381d93df16f55d3162d78104dacf78013","translation":"งั้นไว้พรุ่งนี้นะ"}
+{"id":"sharedassets0.assets:8099:dialogueText","source_sha256":"43031aa3b81706f1e48e4a8f0a986fb8d800b2a43c930d97851061fc9770f162","translation":"อู้ว เอาสิ อยากได้อยู่เลย"}
+{"id":"sharedassets0.assets:3191:dialogueText","source_sha256":"4f0d4e4bccf259a549767b5ed4d7d3bb403fcd13487e47bca6cfc9184f769fe9","translation":"คุณโน้มตัวเข้าไปกระซิบข้างหูเธอ"}
+{"id":"sharedassets0.assets:5277:dialogueText","source_sha256":"f6301fd33f8610e8a4d40d5c70675daeb2b3500f33bc0fb25c133660fec31d34","translation":"อยากให้ฉันปล่อยจนเต็มไหม?"}
+{"id":"sharedassets0.assets:9121:dialogueText","source_sha256":"dfff7b89da20b7a1d15d3463ca09e52a00582a2549f555a466be8c4f66eab29f","translation":"เธอสั่นด้วยความตื่นเต้น"}
+{"id":"sharedassets0.assets:7609:dialogueText","source_sha256":"2422d5e4eb6fcade6690a2a4baeecd20393d68c6d7513a64c779f925761c672b","translation":"<hide=carla>เธอให้คุณรอหน้าห้องสักครู่ก่อนจะเรียกให้เข้าไป"}
+{"id":"sharedassets0.assets:7858:dialogueText","source_sha256":"8841a200e7ca53328b1df1835381258de488d2b4083eb18cc19966482b59e12b","translation":"<hide=carla>เธอหายเข้าไปในห้อง แล้วไม่นานก็เรียกให้คุณเข้าไป"}

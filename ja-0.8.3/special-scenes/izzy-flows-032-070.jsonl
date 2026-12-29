@@ -1,0 +1,43 @@
+{"id": "sharedassets0.assets:10056:dialogueText", "source_sha256": "537fa1eb2d1d44255d6f03de0abf3e28183c0ecc91c00172c2aed3c2bacf217a", "translation": "さっきのこと、謝ってほしい。 "}
+{"id": "sharedassets0.assets:2615:dialogueText", "source_sha256": "96497855056b0fc3e76e7a0569cbed57dbe82a3aaefb5258e6fe291c4104d8b3", "translation": "最初はお互い印象が悪かったし、やり直せたらと思って。"}
+{"id": "sharedassets0.assets:9024:dialogueText", "source_sha256": "3ca5c25f8fcb89f6b7e9b67f5eba49e971a35bd1a329cff6e73a628b8f1de7ae", "translation": "はあ？　何だ、チビって言ったことか？"}
+{"id": "sharedassets0.assets:3958:dialogueText", "source_sha256": "52ce87f658f09d5681466bc4459621328f7b160b02aff1fb32f5d9a5560523d7", "translation": "いや……まあ、それもだけど、「ヒューム」って言い方もだよ。"}
+{"id": "sharedassets0.assets:5096:dialogueText", "source_sha256": "eff7f30d2af7e55a5fcd9d4eb34d26e8bb004d3918441cd29c1b2aa67e02cbed", "translation": "ああ、からかっただけだって、坊や。落ち着けよ。誰にでもやるんだ。"}
+{"id": "sharedassets0.assets:5096:choices[0].choiceText", "source_sha256": "b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb", "translation": "引き下がる"}
+{"id": "sharedassets0.assets:5096:choices[1].choiceText", "source_sha256": "83ce7d72d671fded4ee0914b40af822be51ecf19d7b23ec41100cdc8f6761650", "translation": "食い下がる"}
+{"id": "sharedassets0.assets:5793:dialogueText", "source_sha256": "fd1d57c554ffbb1f54ffb7b806b54b038b11409313ebbd2d6a0b921dcc2d0b78", "translation": "<i>はあ……</i> もういいよ。少しはまともな態度を取ったらどうだ？"}
+{"id": "sharedassets0.assets:2947:dialogueText", "source_sha256": "fab11a3ad8cd7acd9189183e93f3bcf7f57f4c72bbeef8ec093da1c2dfd13660", "translation": "だからって許されるわけじゃないだろ！"}
+{"id": "sharedassets0.assets:5405:dialogueText", "source_sha256": "d5f1abbbc0db42e85feffb43144133c93aec4d91122bea83b0bd34bc00f95ab4", "translation": "あたしがどんな態度取ろうが勝手だろ！"}
+{"id": "sharedassets0.assets:2289:dialogueText", "source_sha256": "276296179addf98aa3c4298f06bdb78cc7e21ee41582b1767b7e3a8c59dcf603", "translation": "あたしは酔っぱらうか、さくっとヤるかのどっちかでここに来る。用があるなら酒をおごるか、すげえのブチ込むか、さもなきゃ放っといてくれ。"}
+{"id": "sharedassets0.assets:9037:dialogueText", "source_sha256": "d620ccbdaebda6ea7ddff055d7c19410e96341306b62827647e372ac515d8d82", "translation": "ああ、クソ、いつまでぐちぐち言ってんだ？"}
+{"id": "sharedassets0.assets:8301:dialogueText", "source_sha256": "b9ad5ae818a5a3e771b9a58cb00223eae66eee9abe5ac6bb807be316db047fca", "translation": "……今、ヤろうって言った？"}
+{"id": "sharedassets0.assets:1772:dialogueText", "source_sha256": "a07c30a6405a87bc794a6bc91a8d0a5b7c3b1ffd898dcd654e7e171c2b2fef33", "translation": "はっ！　<i>そこ</i>だけ聞いてたのか？<page>\nお前にあたしの相手が務まるとは思わないけどな。"}
+{"id": "sharedassets0.assets:1772:choices[0].choiceText", "source_sha256": "db0ecbfa164e8430debbc13c63767f88decff4e2194688c6fe3484763a02cb71", "translation": "話を打ち切る"}
+{"id": "sharedassets0.assets:1772:choices[1].choiceText", "source_sha256": "e9aa47682684c26e298252d6e208dd0993c1d0decc3c80f04988f1042ee6cdeb", "translation": "できると証明する"}
+{"id": "sharedassets0.assets:9964:dialogueText", "source_sha256": "b2ff998c38ddc18dfdc0042bf409e2849243718df22b4c539e23ca3a0a80f11e", "translation": "<i>はいはい。</i><page>\nいいか、誰にでもお前の……「冗談」が通じるわけじゃないんだよ。"}
+{"id": "sharedassets0.assets:9040:dialogueText", "source_sha256": "5a43574f64280e843d91e2463e571d89dbb8da83cf4c93d33f61572c39825d17", "translation": "お前の？　<i>笑わせるな。</i><page>\n口ばっかりじゃないか。"}
+{"id": "sharedassets0.assets:7674:dialogueText", "source_sha256": "e0282bc05e5a038db5d1ab7894231f340e53c631ab2eaee3a0a4aef3e8f43e71", "translation": "ちっ、いいさ。<page>\nそういう連中にはどうせ話しかけてほしくない。<page>\n外に行くか、あたしを酔わせてくれるんじゃなきゃ、とっとと失せろ。"}
+{"id": "sharedassets0.assets:7567:dialogueText", "source_sha256": "63947a9b9d5639055d2efb019f4b5c7f12efbcaaa2d0c50a8220711770e71139", "translation": "<i>もういいよ……</i>"}
+{"id": "sharedassets0.assets:10598:dialogueText", "source_sha256": "34ae07b7ff165c7db152d44109eaa51aba039f22cb464430c6e23d90c647571b", "translation": "いいぞ、チビ。行こうぜ。"}
+{"id": "sharedassets0.assets:3627:dialogueText", "source_sha256": "8eaddbf30ed761bc4eb507670f61fe78942f718fcdcabaaa2cf7e90fa7e38eda", "translation": "<position=right,3,izzy><music=none>彼女は俺の手を取って外へ連れ出した。"}
+{"id": "sharedassets0.assets:2654:dialogueText", "source_sha256": "eb32627eb4b4c1ad33fb94688855558649201cdfbce2118094560029e7204b30", "translation": "こっちだ……"}
+{"id": "sharedassets0.assets:2184:dialogueText", "source_sha256": "422570773aed5903ee023fecf193649cc3972d89519373c943308e7b9f9718ab", "translation": "<position=center,2,izzy>彼女は俺の腕を引っ張り、酒場の裏手の路地へ連れていった。"}
+{"id": "sharedassets0.assets:7528:dialogueText", "source_sha256": "68280bb6f333e4781e33b20c86aa8a79bf9f1fa2ce435b47b2af7ae7a1cfa3f6", "translation": "さあ、チビ。そのおチビちゃんを見せてみろよ。"}
+{"id": "sharedassets0.assets:6288:dialogueText", "source_sha256": "7159a005f4a1081981752af9fe8104a3b209e122f4346c86913887314205211d", "translation": "<ov=hungry>ああ、待てねえ……そいつをとっとと出せよ！"}
+{"id": "sharedassets0.assets:7521:dialogueText", "source_sha256": "affb404590e3d49868ad7d5698e2a879dcbb2d452614d99c424809af1f7e1d5e", "translation": "イジーはスカートの下に手を入れて、俺がペニスを出すまで自分を荒々しく弄んでいる。"}
+{"id": "sharedassets0.assets:5215:dialogueText", "source_sha256": "8f351c06df25fe0db2142e1cdb1f15ba56ade6309592850d025909d89c45c0f5", "translation": "俺がジーンズに手間取っている間、彼女は興味なさげに周りを見回し、誰も来ないか確かめていた。<page>\nようやくこいつを外に出すと、彼女の態度ががらりと変わった。"}
+{"id": "sharedassets0.assets:7178:dialogueText", "source_sha256": "91dfbe421b9365b5e8f4f12fcf3791c24083d771435e91eb8cc76d0ad4b15bed", "translation": "<ov=hungry><i>おお……</i>"}
+{"id": "sharedassets0.assets:6981:dialogueText", "source_sha256": "9b00faefbe0e84a777a899633dbef622663fc8c454c300d4bd2ba72b469492a4", "translation": "ずいぶん手のひら返しが早いな。"}
+{"id": "sharedassets0.assets:9740:dialogueText", "source_sha256": "22bfa3cda8970ea0321ea7d766e99902a06b67f2ad7795f01f961a35fd7bc86b", "translation": "おいおい、ヒュームはこんなに……<page>\n<i>ご立派</i>じゃないってのが普通だろ……<page>\nお前は例外だな。"}
+{"id": "sharedassets0.assets:7454:dialogueText", "source_sha256": "5360207e4be03682677922c462f7fabe2c37fbb495d98727b577904b82dc3660", "translation": "イジーがスカートを持ち上げると、下着をはいていなかった。股を少し開いて、すでに濡れて光る秘所を見せる。"}
+{"id": "sharedassets0.assets:5225:dialogueText", "source_sha256": "719072fed183c952b2360b5d336001c0539195a03a8403f65eede9c137786a3c", "translation": "すげえ……その気になんのに時間はいらなそうだ――<autoadvance>"}
+{"id": "sharedassets0.assets:10532:dialogueText", "source_sha256": "2b71d002cdbe0a992789ef62f02101097e4d2504aec2b3db7643f5bf71b749b9", "translation": "<music=ultralounge>彼女は俺の頭を乱暴につかみ、胸の谷間へ押し込む。<page>\n下のほうの頭も狙いを定め、まるで互いのためにできた体みたいに、するりと滑り込んだ。"}
+{"id": "sharedassets0.assets:1740:dialogueText", "source_sha256": "339f543d89be0dea88ba743a0d72ad24a8129e93f3e306b3f4308f9e15fdc818", "translation": "<i>ああっ</i>、最高！<page>\n中をかき回してくれよ！"}
+{"id": "sharedassets0.assets:3636:dialogueText", "source_sha256": "10645c263fb1a0f8ebf0327f820afd89c6a9b160c4d4e46dba3157014b826fe6", "translation": "しばらく腰が勝手に動く。イジーの体にすんなり吸い込まれ、顔は枕みたいに柔らかい胸に埋まっている。"}
+{"id": "sharedassets0.assets:8180:dialogueText", "source_sha256": "7c684023a992f8a14a9051ac5ea1eee23228ee8595a211369e35f8d634bab5c7", "translation": "上下する胸の間から顔を抜き、彼女の腰をつかんで、欲も苛立ちもまとめてぶつけた。"}
+{"id": "sharedassets0.assets:8531:dialogueText", "source_sha256": "32b0627739d63529d200494cdb11425ec50b2f458b2e5dc7a4d6ff1123e5d8f0", "translation": "<i>はっ――</i>……<i><b>あっ！</b></i><page>\nなかなか……<i>んっ</i>……<i>ヒューム</i>にしちゃ、やるじゃん……"}
+{"id": "sharedassets0.assets:2247:dialogueText", "source_sha256": "40877e8393a3cface5be590d3dcd506c1edcd5afe41f3753ae78d88002c34189", "translation": "苛立ってうなり、彼女をくるりと回してレンガの壁に押しつけた。すぐにまた、力いっぱいイジーの中に突き入れる。"}
+{"id": "sharedassets0.assets:1968:dialogueText", "source_sha256": "498e4509701cd22b6a6e2b2241316da031cc746f3567d1bee266c293774e184a", "translation": "ああっ、<i>クソっ！</i><page>\nそれだよ、それ！　そう言われるのが好きなんだろ――<i>ああっ！</i>……だろ？"}
+{"id": "sharedassets0.assets:2549:dialogueText", "source_sha256": "eaa8e14a216f37c6ba5b1fa76e70b7a46f120562582f36e936a7a87f243bdf35", "translation": "勢いを緩めない。イジーの尻に腰が当たる音が路地に響く。音楽が鳴っていても、酒場の中まで聞こえておかしくない。"}
+{"id": "sharedassets0.assets:1755:dialogueText", "source_sha256": "dc94c179f755a4181d71100db3613ff3594233ee09e491cd2b73b504b631b352", "translation": "<i>うっ……</i>そのままだ、<i>チビ</i>、出してくれ……あたしの中をいっぱいにしてくれ。"}
+{"id": "sharedassets0.assets:5008:dialogueText", "source_sha256": "1f7d87dfc030b0dcb9a388b3b473e2d136733759c26cdc0d54ac7c4d2b5c0310", "translation": "必死な声に続いて、俺の精をねだるように彼女の中が締まり始める。絶頂が近い。<page>\nそのおねだりには逆らえない。"}

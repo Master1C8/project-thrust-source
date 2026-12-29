@@ -1,0 +1,17 @@
+{"id":"sharedassets0.assets:965:dialogueText","source_sha256":"98208fcd5bea6e11a9703a6fdfff787ba8bce0f29da3146a00c9518bf6a29c32","translation":"لا يفوتك أن وجه سامي يتهلّل فرحًا."}
+{"id":"sharedassets0.assets:1267:dialogueText","source_sha256":"47b3fb906c99f83f59277c5359b320ecbd8b7b204e07953a0e7bd02ecfca5874","translation":"عذرًا يا سيدي، طاولة لشخصين من فضلك؟ "}
+{"id":"sharedassets0.assets:2524:dialogueText","source_sha256":"bfc617f3e41d96e5d225383bc37c6da8615bf26bb09da72461e8a27f4203940b","translation":"<position=center,0><outfit=green>لا تنتظر سوى بضع دقائق قبل أن تصل سامي وهي تلهث قليلًا."}
+{"id":"sharedassets0.assets:3023:dialogueText","source_sha256":"9899f9e57f97f5ab624b1bb5955309d1385914050d693ad53541320e1edce3db","translation":"ترفع ذراعك وتومئ لها كي تتأبّطها. "}
+{"id":"sharedassets0.assets:3109:dialogueText","source_sha256":"200ff7c444af65a0b93cda3e43cacccfad98e9ca67a5d0699f69eb5d7a1ee23b","translation":"<override=none><emotion=standing>همم؟"}
+{"id":"sharedassets0.assets:3846:dialogueText","source_sha256":"3437df1764ae82be365c1365b5ffdd6f8847fd1a6c5ec995e14a3c95173cc9ff","translation":"<show=sammy,center><emotion=talking>*تلهث* مرحبًا!<page>\n<emotion=talking>آسفة على التأخير، كان عليّ أن أبدّل ملابسي."}
+{"id":"sharedassets0.assets:4965:dialogueText","source_sha256":"2745ec465e10a4c1634438ffd1d713772944592cf1ab0a1b9cd6dbbcd6f25852","translation":"<i>وكمااان</i> خلعت الكنزة لأن البرد في المختبر شديد جدًّا. لا حاجة لي بها هنا!"}
+{"id":"sharedassets0.assets:5788:dialogueText","source_sha256":"9dc99309b3078062dc172771256d365d550b4f07971f0e183e119ada75ba19d0","translation":"يا سلام، يا لك من رجلٍ مهذّب!"}
+{"id":"sharedassets0.assets:7100:dialogueText","source_sha256":"2c901379f22c9b606530f9dfd253548b5dbd0359e87a35582a09272d14142510","translation":"آ-آه، آسف... طاولة لشخصين من فضلكِ، يا آنسة. "}
+{"id":"sharedassets0.assets:7148:dialogueText","source_sha256":"79418aca391ea8a93a43b7a101172297d2f9ff8baa35083f0b86951dcfd29ce1","translation":"ولا يهمّك. لماذا بدّلتِ ملابسكِ؟ "}
+{"id":"sharedassets0.assets:7516:dialogueText","source_sha256":"b0fd798e7f7224c058bf01aec2fa4bec92b88288cfa39975578431b0c6021176","translation":"آه، معكِ حق."}
+{"id":"sharedassets0.assets:8220:dialogueText","source_sha256":"f50daff7d07f875ab49d7f8b0e76d279648d510b7a3ec8e6707503b361d47ec0","translation":"<position=right,2>أجل، لنذهب!"}
+{"id":"sharedassets0.assets:8326:dialogueText","source_sha256":"28f72800c82abd5052da0cb8958982e0663ad48f315110d6687db1af9a9aebf4","translation":"أكيد يا عزيزي، من هنا."}
+{"id":"sharedassets0.assets:9396:dialogueText","source_sha256":"d5a7ce1c8cd932d58c112e874588587b972725e94cb52dae919085cde2f364f4","translation":"<show=summer>تلمح أحد العاملين في المطعم بالقرب منك، فتناديه."}
+{"id":"sharedassets0.assets:9950:dialogueText","source_sha256":"237669c7af38364a681f192331f153c3eca8bb855c2472857fdfc0f82b78999c","translation":"تتأبّط ذراعك وهي تضحك بخفوت، وتدعك تقودها إلى الداخل."}
+{"id":"sharedassets0.assets:10742:dialogueText","source_sha256":"0a755013cc7bad333876ea8bb85f099e60becbfeefc60b5dd202154d2869ed3d","translation":"وهل أخرج لتناول الغداء بمعطف المختبر؟"}
+{"id":"sharedassets0.assets:10929:dialogueText","source_sha256":"ca7cbe95040b440bb1634c739c378584c60fc1ff3339f275e5ff656f23d22885","translation":"<position=right,1,sammy><outfit=none><position=left><override=faceaway><emotion=faceaway><music=crinolinedreams>تدخلان المطعم، فإذا برائحة الخبز والأجبان والصلصات والمعكرونة تملأ المكان."}

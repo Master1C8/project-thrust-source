@@ -1,0 +1,50 @@
+{"id":"sharedassets0.assets:4179:dialogueText","source_sha256":"22c9fa3396ee8a444354b9fc5f617b95ed6f7a8b4b4cc2a6c5b5638b23e853eb","translation":"아니요?<page>\n전 그냥… 그 있잖아요…<page>\n서성이고 있었어요."}
+{"id":"sharedassets0.assets:9916:dialogueText","source_sha256":"441fb1f9664b7a5712d21f4d7381676407b246fdd0f23a3a9f80cc3af066629a","translation":"저… 네. 맞아요.<page>\n눈을 돌리기가 좀 어렵더라고요."}
+{"id":"sharedassets0.assets:3068:dialogueText","source_sha256":"19c4df063f8523937c4bb756158aadabee591048179780f84f013c3d532630c5","translation":"우연히 아래가 빳빳해졌는데 마침 내가 깨어날 때 거기 있었다고요?<page>\n실컷 쳐다본 건 넘어가 줄 수 있어도 거짓말은 못 참아요."}
+{"id":"sharedassets0.assets:5355:dialogueText","source_sha256":"29fba722e8b7d69c09ef01dd9fd256cdcc690d3bf949190c41227b9d49d101c0","translation":"장난스럽던 표정이 굳는다."}
+{"id":"sharedassets0.assets:3471:dialogueText","source_sha256":"03d0c6e7cd470678f1bb9588412e9197da240bac97e63cb47393e090fefe4453","translation":"네가 어색하게 서 있는 동안 데이나는 일어나 옷을 입는다."}
+{"id":"sharedassets0.assets:9216:dialogueText","source_sha256":"c6cadda73d89682681341fa5973915f0673519273f1967f586402d41c194d04d","translation":"저기, 잠깐요. 그런 게 아니라—<autoadvance>"}
+{"id":"sharedassets0.assets:9008:dialogueText","source_sha256":"74d5e9b0f3b64943a0f2141d72fad8f74cb4480a54acfda02b709544bb566065","translation":"됐어요."}
+{"id":"sharedassets0.assets:5334:dialogueText","source_sha256":"c02276f5903540d00e0acc9970e2faa42ee5c201cd066d0e6877d249d345d4fe","translation":"화가 난 게 보여 더는 귀찮게 하지 않기로 한다."}
+{"id":"sharedassets0.assets:8018:dialogueText","source_sha256":"794b95fe103b6cac40a48186a2570a4b426a8be2d9695fa4bb5c39f916bba02d","translation":"<show=dana><emotion=talking>다음부터는 그냥 솔직하게 말해요.<page>\n거짓말쟁이를 좋아하는 사람은 없어요."}
+{"id":"sharedassets0.assets:7883:dialogueText","source_sha256":"700aa0c4a7b577e495ef7881adffca2de9a556aa18f11f5b05d64240671924af","translation":"네… 알겠어요."}
+{"id":"sharedassets0.assets:4730:dialogueText","source_sha256":"d34b0fe0e8eb8af688aca77274fc32272750cf83f7687d2755441e620d82f303","translation":"데이나가 입술을 깨문다. 눈이 다시 네 허리 아래로 향한다. "}
+{"id":"sharedassets0.assets:2534:dialogueText","source_sha256":"6c3599456cdf470555e37d4ab41b1746f9608a32d507eed7b193efcb047f0091","translation":"<show=dana><emotion=talking>이상하게 굴지 말고 그냥 나를 깨워 보면 어때요?"}
+{"id":"sharedassets0.assets:10383:dialogueText","source_sha256":"8b9570c12da6365f2648b7ef81f681eba3cf1124c22d8d8b1f80384524038937","translation":"데이나는 장난스럽게 코웃음을 치고 일어나 옷을 입는다."}
+{"id":"sharedassets0.assets:9763:dialogueText","source_sha256":"605cddf28acb1df6d3f67d0d3cda65d65996e98c33a5e5c0d07c77e934d1a933","translation":"얼굴에 희미한 미소가 보인다. 네 눈을 제대로 마주치지 못한다."}
+{"id":"sharedassets0.assets:5691:dialogueText","source_sha256":"6f24921cfc107d083657a49bcfda9e20fc9a205ab9f3b9f93cfbf007991fcf89","translation":"헤… 네, 알겠어요. "}
+{"id":"sharedassets0.assets:8933:dialogueText","source_sha256":"a9c6bd5f82518ec989f37e0644fbd1e65fcaa541c0aa400df1b0fcbfa81cf39b","translation":"데이나가 하던 일을 하도록 두기로 한다. 장난스러운 태도를 보이긴 하지만 괜히 운을 시험하고 싶지는 않다. "}
+{"id":"sharedassets0.assets:9294:choices[0].choiceText","source_sha256":"1d50c0e8f246b88599956b07d5ace37682d58ce94d412910463ccae2f5624127","translation":"보여 주기"}
+{"id":"sharedassets0.assets:9294:choices[1].choiceText","source_sha256":"e43a5f8abe7cba617ffed99fcd65a29fcd80085b92c197e3d2992cb871a2f90d","translation":"보여 주지 않기"}
+{"id":"sharedassets0.assets:9294:dialogueText","source_sha256":"1731e9bd3aa3e77a5cdf989249edb73012044ec3534368872e2ee91c9c5ed2a0","translation":"당신은 내 걸 봤으니까…<page>\n나도 당신 것 좀 봐도 돼요?"}
+{"id":"sharedassets0.assets:8680:dialogueText","source_sha256":"9d4f98f4073af3ef4004496ae6ae3a66874b48042521b93dc673583870b2f3a0","translation":"어… 아니요, 미안해요. 좀 불편해서요…"}
+{"id":"sharedassets0.assets:8349:dialogueText","source_sha256":"016135fcc0220e274212d73c613d8ea0b51bc5a0915a4699ab67824c3d52f9b1","translation":"…알겠어요."}
+{"id":"sharedassets0.assets:6170:dialogueText","source_sha256":"8364ed85f4861f668a1056a5d52158fb754e565d3890ec835549034eec225462","translation":"별말 없이 조심스럽게 다가가 바지를 살짝 내리자 굳어 가던 자지가 튀어나온다."}
+{"id":"sharedassets0.assets:5247:dialogueText","source_sha256":"0054d9a9900a2ff68f72ebb5d21438360c04ef942d9bbce5c3268e6273c7c990","translation":"데이나의 눈이 네 자지에 고정된다. 눈앞에 있는 것을 샅샅이 훑는다."}
+{"id":"sharedassets0.assets:7793:dialogueText","source_sha256":"c4c18ccaa66777515789e56d132ab2bf04183e78802cb98ade0f7dad56258a98","translation":"농담이죠."}
+{"id":"sharedassets0.assets:9684:dialogueText","source_sha256":"7e2555506240c2d72c6b9b427548f10e35d3145aac934f3963edf7a5682a8e3f","translation":"아닌데요?<page>\n뭐, 혈청에 노출되고 나서 좀 더 커지긴 했는데요…"}
+{"id":"sharedassets0.assets:4234:dialogueText","source_sha256":"8e272645ac58dcb0dccf1b3d1d41af57471da6e992cfee2d5caa0785dd6eced2","translation":"얼떨떨하던 표정이 걷히고 손가락으로 더 가까이 오라고 까딱인다. "}
+{"id":"sharedassets0.assets:9292:dialogueText","source_sha256":"6343e860bfa697d01714090429c209bc1f4ec65c21ff9534fdbc6bd8a6c9569c","translation":"세상에… 이 무기 소지 허가는 받았어요?"}
+{"id":"sharedassets0.assets:1036:dialogueText","source_sha256":"bbeca419f3724b488b30252866a4efccc7263ce6787012b71570080942d4b23e","translation":"아… 농담한 거예요?"}
+{"id":"sharedassets0.assets:10339:dialogueText","source_sha256":"7b4e5d2a34d8c635600634838d9ef014f744117581031eef827365df7b25b14d","translation":"데이나의 손이 자지 위를 천천히 오르내린다. 처음엔 가늠하듯 움직이며 크기를 확인하더니 이내 본격적으로 문지른다. "}
+{"id":"sharedassets0.assets:3317:dialogueText","source_sha256":"27fc1c8da81976bb7b1e354e4ed7f97434c33268488705e5d618ff8348a16415","translation":"으음… <page>\n입 다물고 즐겨요."}
+{"id":"sharedassets0.assets:1690:dialogueText","source_sha256":"3e17e716eeb411b5187c9f428640413a1a372d1f65f339d6b8050fc9683ea9ed","translation":"데이나의 손이 더 열심히 움직여 두 사람을 함께 자극한다. 데이나의 숨이 걸리고 다리가 움찔한다."}
+{"id":"sharedassets0.assets:7497:dialogueText","source_sha256":"8162ac146b743f9001ed3cde207e41d7daa741aa302137073536d739275dee18","translation":"<music=ultralounge>데이나는 한 손으로 자지를 쥐고 남은 손으로 제 몸을 가지고 놀기 시작한다."}
+{"id":"sharedassets0.assets:5693:dialogueText","source_sha256":"ebcf603153969b572e1b919ed57d7299972b95736035dadc630ace7384f1daf3","translation":"아… <page>\n정말 굵네요…"}
+{"id":"sharedassets0.assets:5070:dialogueText","source_sha256":"803fdb75ce3678f36f5884358414222fb466ab699230227dc9eb46e78275036a","translation":"마치 네가 방에 없는 것처럼 데이나의 눈이 온통 자지에 고정되어 있다.<page>\n더 거칠게 자지를 쥐고 흔들기 시작한다. 감각이 끝내준다. 네 몸이 반응하는 모습을 데이나도 본다."}
+{"id":"sharedassets0.assets:2559:dialogueText","source_sha256":"7a3bbf6f2497fa5c134ab192d253585351ae05dba02df17b5e69792a7b97659e","translation":"으읏… 정신 차려요, 부관님.<page>\n이상한 때에 총을 발사하면 안 되잖아요… 아, 잘못된 타이밍에요."}
+{"id":"sharedassets0.assets:8255:choices[0].choiceText","source_sha256":"b723a327bda5c0de9abb30ac7f11c8a49a84590b102e53d48c0d66c489b6dc41","translation":"참기"}
+{"id":"sharedassets0.assets:8255:choices[1].choiceText","source_sha256":"5f9967713ae0d290c131d7a584e27f9fa050dcc67ff99b8c2886e05ff7c71fb6","translation":"싸기"}
+{"id":"sharedassets0.assets:8255:dialogueText","source_sha256":"2bd329bbc498a17d3fddf8e9d3a2a34290accd2345a604c6c9cc8bb694491f1e","translation":"데이나도 곧 절정에 이를 게 보이지만 더 참았다간 기절할 것 같다.<page>\n눈앞의 광경도 그렇고 데이나가 짜내는 손길도 그렇고 더 버틸 수 있을 것 같지 않다."}
+{"id":"sharedassets0.assets:5771:dialogueText","source_sha256":"4d9838845c8aacf348de0179511131e873b48ab203fe71660285d3eb6a49e07e","translation":"아, 씨발, 데이나, 더는 못 참겠어요…!"}
+{"id":"sharedassets0.assets:8850:dialogueText","source_sha256":"2b3145a0d9a63d9ba8eb5018e9c0111f8d7d480a26754be93ce02881f6bd69de","translation":"눈을 꽉 감고 욕구가 조금 잦아들 때까지 버틴다."}
+{"id":"sharedassets0.assets:5760:dialogueText","source_sha256":"56d9992975b132925c7391afb0776f35b765c4b1eb66ad69742bd5f48a2ceeef","translation":"사타구니에 힘이 들어가자 불알이 팽팽하게 조여들며 움찔한다. 자지에서 정액이 뿜어져 나와 데이나의 가슴과 배를 뒤덮는다."}
+{"id":"sharedassets0.assets:7976:dialogueText","source_sha256":"717f2c3f7e19f93ba4a4f74d22c67f45bba40980d242173fcab7c133836b8006","translation":"씨발, 뭐가 이렇게 많이 나와요!"}
+{"id":"sharedassets0.assets:7040:dialogueText","source_sha256":"ef85aaab09788830e689cec9a08a2bb78c9be07c2652b4be46ef721530ee9a91","translation":"그래요, 자기야… <page>\n씨발, 나 가요!"}
+{"id":"sharedassets0.assets:5611:dialogueText","source_sha256":"615c390182fed32e6a4cae808fd64e0192e59c5d8d559234b28d5ea1e7c774e7","translation":"데이나는 절정에 몸을 움찔한다. 강렬한 쾌감에 두 눈을 꽉 감고 입술을 힘껏 깨문다.<page>\n아래에서 액체가 조금 뿜어져 나와 소파 천에 스며든다."}
+{"id":"sharedassets0.assets:10732:dialogueText","source_sha256":"a81badf639f3ab7a60fc5e619f9faa9198293f2958e5ac2f8f9d5b94026fef71","translation":"으음… <i>씨발, 지금 싸요. 싸라고요!</i>"}
+{"id":"sharedassets0.assets:4712:dialogueText","source_sha256":"e1c92a626df4c786e1cdd6c05537a0e2343cbfcffb6eb8ef013db738dea1492d","translation":"데이나가 정신을 놓고 황홀경에 빠지는 모습만으로도 한계를 넘기에 충분했다. 다급한 명령까지 들으니 훨씬 빨라진다."}
+{"id":"sharedassets0.assets:5086:dialogueText","source_sha256":"732f245ab4d844b94743b6b79d927380ec362e394db3e8be6d0e58514a99ed52","translation":"몸이 그 말에 따른다. 사타구니에 힘이 들어가자 불알이 팽팽하게 조여들며 움찔한다. 자지에서 정액이 뿜어져 나와 데이나의 가슴과 배를 뒤덮는다."}
+{"id":"sharedassets0.assets:1143:dialogueText","source_sha256":"717f2c3f7e19f93ba4a4f74d22c67f45bba40980d242173fcab7c133836b8006","translation":"씨발, 뭐가 이렇게 많이 나와요!"}
+{"id":"sharedassets0.assets:9748:dialogueText","source_sha256":"197447bf81714b7cc36142168558634de26cdcbc3f0fcc231369ea814f4160ec","translation":"네가 남은 정액으로 몸을 물들이는 동안 데이나는 가슴을 들썩이며 킥킥 웃는다."}
+{"id":"sharedassets0.assets:6795:dialogueText","source_sha256":"918c17fa948e2a31efd38516c5e995d2fc624db300d94a4e88c130ec064e6557","translation":"안 돼에… 씨발, 거의 다 왔었는데…<page>\n근데 존나 많이 나오네요!"}

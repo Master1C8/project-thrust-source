@@ -1,0 +1,24 @@
+{"id":"sharedassets0.assets:9222:dialogueText","source_sha256":"fc7ed7b68999fdae4a99b38a1554db08f6835cb60bb3ce062649fd33935219dd","translation":"我……"}
+{"id":"sharedassets0.assets:7182:dialogueText","source_sha256":"6c8062c6ca4a977a77a15d847f09e74cbe36d86d87530977d21c31353b4fbd19","translation":"没时间说这些了，(you)。跟我来，咱们赶紧离开这鬼地方。"}
+{"id":"sharedassets0.assets:3099:dialogueText","source_sha256":"978f70c6bd075db378ab031aba6b25570c0af7e3ee45ca2be37e0f56f4c1127a","translation":"<hide=dana>达娜陪你出去，跟警局的其他人迅速办完了手续。 "}
+{"id":"sharedassets0.assets:10318:dialogueText","source_sha256":"e1c2f02586a1d30aa7ae66cf76b97fd20e55c6bb2a8f10fdc93d4e28990a4c02","translation":"<advancetime><show=dana>一切办妥后，你们走出警局，她领你来到她的巡逻车旁。"}
+{"id":"sharedassets0.assets:10926:dialogueText","source_sha256":"e7a475233047e77aed82a2c26fceb245bb98c6a59a414ae4078ab2175bc1f5bc","translation":"刚才那些事，对不住。我还在查到底他妈怎么回事。\n"}
+{"id":"sharedassets0.assets:3739:dialogueText","source_sha256":"dbddfe5c4b7713699de24954aefd7e6500439e787e7bd3d9c30bf7cc562721d2","translation":"她从随身带的包里掏出一袋薯片，递给你。"}
+{"id":"sharedassets0.assets:2070:dialogueText","source_sha256":"fc1d7a40c77888697e0b577d70780a939376cd2da805e17c6c5cc7aa9226100f","translation":"拿着……奥吉想给你拿点吃的，结果被他们逮着了。我猜你还没吃东西，先垫垫肚子吧。"}
+{"id":"sharedassets0.assets:8111:dialogueText","source_sha256":"1ddc6c6e88782a8b24541425499e9378046d6ad199c7b1866c0275b244821e07","translation":"啊……谢谢。"}
+{"id":"sharedassets0.assets:6833:dialogueText","source_sha256":"8ca4393be7c45f55a9665818f8c28568014c842d9e7798431e7ae60a5bf4317c","translation":"(you)……有些事我得跟你说实话。<page>\n我……一直没找到合适的机会——<autoadvance>"}
+{"id":"sharedassets0.assets:3333:dialogueText","source_sha256":"3cdf6027ea7d39ee5107745735f9225e7bd278449d7ccafb664a127a61ad2a0c","translation":"达娜又烦又无奈，长长地叹了口气。"}
+{"id":"sharedassets0.assets:3422:dialogueText","source_sha256":"461765b5632f5c00d6c5c0708e1b16717123dfc610b3e967052cc7bf01a2a77c","translation":"对讲机突然响了起来，盖过她的话。那头正在呼叫里德警官。"}
+{"id":"sharedassets0.assets:10787:dialogueText","source_sha256":"2fb2936b5a1750b7d64b1dc4b5d1dd78cf996186124943746db3655f1d02adbf","translation":"<i>该死！</i>"}
+{"id":"sharedassets0.assets:7602:dialogueText","source_sha256":"97051dac29ff096f16e27c41d569cbc7c7f7a27e43d35fefeb646b28e4cdf615","translation":"<hide=dana>她一把扯下腰间的对讲机，大声回话，边说边走远了些。 "}
+{"id":"sharedassets0.assets:5451:dialogueText","source_sha256":"4fa5943c6bc3979333455389aee6cc731fa944e3f68541845e67b24e674fe486","translation":"你听不清她在说什么，好在今天天气不错。<page>\n可即使空气清凉，阳光暖洋洋的，那股强烈的不祥预感还是挥之不去。<page>\n就好像你的心脏随时都会……<i>停跳</i>。"}
+{"id":"sharedassets0.assets:9241:dialogueText","source_sha256":"afca05989e8c0af44aff8f0f9968d40d21bf41e0b3dd4586a66477dbdba24971","translation":"<show=dana>达娜回来了，看起来更烦躁了。"}
+{"id":"sharedassets0.assets:9172:choices[0].choiceText","source_sha256":"75f24140a22ba3d6987eb263ab5967d3a5f9a01fe89897abdf7b131ee7818814","translation":"表达担忧"}
+{"id":"sharedassets0.assets:9172:choices[1].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"答应"}
+{"id":"sharedassets0.assets:9172:dialogueText","source_sha256":"81585e69e209f71f042884ae31bef51ac1607bdfc1fa876b1fa3d5b78f41575d","translation":"我真不想老是跟你道歉，(you)。<page>\n他们刚叫我过去，所以……你得自己回家了。<page>\n布里奇特知道你的情况，让你今天休息一天。<page>\n我也觉得该这样……<page>\n尽量放松点。我一有消息就联系你，好吗？"}
+{"id":"sharedassets0.assets:4449:dialogueText","source_sha256":"59b8557d1c2f5c4580e21280d4717c1ee39b8b95a5ce19a439224f57e0af4033","translation":"好，跟我来。"}
+{"id":"sharedassets0.assets:4162:dialogueText","source_sha256":"6ffad1e04210af74923d77e55de7331b2376918d4e2aaa0500f9bac7e95c7ed4","translation":"我……达娜，听了今天那些话，我觉得自己不安全。<page>\n我到家时，你能去我那儿守着吗？"}
+{"id":"sharedassets0.assets:4693:dialogueText","source_sha256":"c8ad58b205bc1c90e5dcb626db8e6be24874a60f035bb1c14aae4a26b1331bbc","translation":"好……好吧。"}
+{"id":"sharedassets0.assets:4311:dialogueText","source_sha256":"b32cb6ece80fb271dce7724c38b708177a9352f0e17ca4d9e0dc313d4b393621","translation":"我……行，(you)。行，我随后就来。<page>\n我会到的。"}
+{"id":"sharedassets0.assets:3428:dialogueText","source_sha256":"bdaa6f04894233a8efa02c5387e57fdffe7559736a3f475786fda1ea7d56eba5","translation":"出乎意料的是，她把你搂进怀里。她平日的强硬似乎一下子消融了，你的担忧也跟着散了。<page>\n<hide=dana>她没再说什么，径直回了警局，留你独自面对这让人摸不着头脑的一天。"}
+{"id":"sharedassets0.assets:8686:dialogueText","source_sha256":"7c7a275d5a2c37c3d8fd4bd79e224570a649579e19ced063226149c2f1e58381","translation":"那就你家见。<page>\n就这儿的公交班次，我准比你先到。"}

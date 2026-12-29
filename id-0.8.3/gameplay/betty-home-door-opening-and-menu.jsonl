@@ -1,0 +1,7 @@
+{"id":"sharedassets0.assets:5284:dialogueText","source_sha256":"50e9cf9cd071781d797cc5c3f34f2c78b4561bbfb98bf32452f8e777d740bee7","translation":"Oh! Sia-eh... sial, tunggu sebentar!"}
+{"id":"sharedassets0.assets:3254:dialogueText","source_sha256":"490208a215f23f9193dd6ee72f1bdcae8b485be272429f241d9e2003ad65ba2a","translation":"Kamu mendengar bunyi berderak dan gemerisik sebelum pintu terbuka lebar. Betty langsung membantingnya hingga tertutup di belakangnya."}
+{"id":"sharedassets0.assets:1691:dialogueText","source_sha256":"16c97a9dff15c356edbcbbb158c44f4d5a51027e4d1b73787a601871ca1d6efb","translation":"<outfit=casual><show=betty>H-hei, (you)... ada apa?"}
+{"id":"sharedassets0.assets:1691:choices[0].choiceText","source_sha256":"b0df27d22219d858544772b3f33916c0ed8d54fcfde2689ff7bac96cccf96ff9","translation":"Cuma mampir"}
+{"id":"sharedassets0.assets:1691:choices[1].choiceText","source_sha256":"a49491a03be074a74781c310c52fda31093a179fef51612f31a5363cab4839c4","translation":"Soal Betty"}
+{"id":"sharedassets0.assets:1691:choices[2].choiceText","source_sha256":"961481a822997c7739d1508d615ec30b9c341a6a21b8a1b523975f021ed8b187","translation":"Soal Lilly"}
+{"id":"sharedassets0.assets:1691:choices[3].choiceText","source_sha256":"bc26fd4004fdab9ca4fc6a56c88119cd9a58f881170c5fb3d1d7511bc616669d","translation":"\"Latihan\""}

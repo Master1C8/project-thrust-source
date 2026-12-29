@@ -1,0 +1,10 @@
+{"id":"sharedassets0.assets:4479:dialogueText","source_sha256":"07a1ce076972b62290df7ceeb5c537a7df8d17f9a28ba5afec0edea4464bcedf","translation":"<advancetime><hide=nerina><music=none>Kamu menuju sauna setelah membilas badan sebentar di kamar mandi dan mengambil handuk untuk menutupi tubuhmu."}
+{"id":"sharedassets0.assets:7140:dialogueText","source_sha256":"dcbe04838d26492d72736045891e1665a471047e2a00d287d8d22e0c78073e28","translation":"<music=sincerely>Uapnya terasa nikmat. Badanmu langsung mulai rileks dan otot-ototmu yang pegal terasa lebih enak kena panasnya."}
+{"id":"sharedassets0.assets:8318:dialogueText","source_sha256":"36cd0d2b83086eebe3f2b5e37c1a29a5cd7e661aa0a853399ce1c275f78b0444","translation":"Hei."}
+{"id":"sharedassets0.assets:7386:dialogueText","source_sha256":"75ba7d8c87f9927420485878393d03da1369500ca88bc864affe410cd4caa658","translation":"Oh, eh, hei..."}
+{"id":"sharedassets0.assets:7386:choices[0].choiceText","source_sha256":"e66cd7be438d9e4218052a71f73b9f6ed80ef86ea37b2f2498c32199e00491ce","translation":"Biarkan Dia Tetap di Sini"}
+{"id":"sharedassets0.assets:7386:choices[1].choiceText","source_sha256":"4396fe82289173c715d6dc6f48dff14981425fa1da95fcec372e9267a2d5019f","translation":"Minta Dia Pergi"}
+{"id":"sharedassets0.assets:10954:dialogueText","source_sha256":"0bdb39c1e8fcb0c518576fee0002f8b3f3ffb7622fad8002bf2b725cac9cf4ce","translation":"Oh, eh, Nerina... kamu ngapain di sini?"}
+{"id":"sharedassets0.assets:10492:dialogueText","source_sha256":"6f8c80e38293a74135f5cbc2eedc81739364a78a0948fbcc5c405c1bbc9a4a49","translation":"Mmm, sauna ini buat siapa aja, jadi kita bisa pakai bareng.<page>\nAh... enak.<page>\nKamu nggak keberatan, kan?"}
+{"id":"sharedassets0.assets:10492:choices[0].choiceText","source_sha256":"e66cd7be438d9e4218052a71f73b9f6ed80ef86ea37b2f2498c32199e00491ce","translation":"Biarkan Dia Tetap di Sini"}
+{"id":"sharedassets0.assets:10492:choices[1].choiceText","source_sha256":"4396fe82289173c715d6dc6f48dff14981425fa1da95fcec372e9267a2d5019f","translation":"Minta Dia Pergi"}

@@ -1,0 +1,55 @@
+{"id":"sharedassets0.assets:7288:dialogueText","source_sha256":"a8f2ee180601885d13bd0736efeeb0c48aedda6ef46e213ef768f4e9a9ed68c1","translation":"<show=dana>ねえ、(you)、ちょっと待って。大事な話がある。"}
+{"id":"sharedassets0.assets:5076:dialogueText","source_sha256":"1b187befb1cd294ce2682531b715e927c373c3388fe4f36bd32b2f3186525c47","translation":"やあ、デイナ。どうしたの？<page>\n知り合いから返事が来た？"}
+{"id":"sharedassets0.assets:11011:dialogueText","source_sha256":"1c48e7875397a1468d97ae85883ea88e0843c76cea3529cbc90e6108131bea7f","translation":"え？ <i>本当に！？</i>"}
+{"id":"sharedassets0.assets:2692:dialogueText","source_sha256":"1543b730667e16835347bd4d826cdaea50e668467f172b0815308d945fa9c3fc","translation":"ええ、来たわ。<page>\nやっぱり私たちの勘は当たってた……<page>\n<music=none>エマが最有力の容疑者になった。<i>しかも</i>、身柄を拘束できるだけの証拠もある。"}
+{"id":"sharedassets0.assets:2692:choices[0].choiceText","source_sha256":"2b818fce8ac932f732690611703af68d25ea1f549ffd40a2fdbf32facdd08aa3","translation":"驚く"}
+{"id":"sharedassets0.assets:2692:choices[1].choiceText","source_sha256":"ca99b7f1b14ee2c04f7aaefde89858fc947fa88de518c2e6d4b6132892175218","translation":"予想どおりだと言う"}
+{"id":"sharedassets0.assets:10335:dialogueText","source_sha256":"cffd4bf5d06b58dd8eeb003cecf6dce7060b5be91ffca4029dd6564e3a660316","translation":"やっぱりね。彼女には<i>絶対</i>何か裏があると思ったよ。"}
+{"id":"sharedassets0.assets:3531:dialogueText","source_sha256":"5f38196c67bb7433d681f5d91a69ab261165fc1f16fbf44fe431b4191b49f280","translation":"本当よ。<page>\nそんなに驚くとは思わなかった。"}
+{"id":"sharedassets0.assets:7906:dialogueText","source_sha256":"a78d3ad9478d75cb162424fc73b7f0cba3c8abf9844ad25e1a57cc6fbd41dffc","translation":"出かけたときに聞いたことも、私のつかんだ情報を裏づけるんでしょ。 "}
+{"id":"sharedassets0.assets:2413:dialogueText","source_sha256":"b33e40a1256abbe217e773d683b6dc0f0a562d8c2ce5745e7058c9fee3f75924","translation":"勘だけで分かることには限界があるから……"}
+{"id":"sharedassets0.assets:4362:dialogueText","source_sha256":"64e1fab0106ccb11c80bd0179294c9fefb3022f46b124de9b062ec2c75b9eaf8","translation":"どうだろ……<page>\n僕が、その……<page>\n獣人と<i>「いい仲」</i>になるのが、よっぽど気に入らないみたいだった。<page>\nそれから父親の話。連合諸国の側で戦って、戦死したって。<page>\n本人は血清の研究もしてるわけだし…… "}
+{"id":"sharedassets0.assets:9142:dialogueText","source_sha256":"c9f2564f5e8dedc3d7250627dda0545aa17ccb196a6822a4c57105bf35744421","translation":"つじつまが合わないでしょう？<page>\n<music=groovegrove>彼女が<b>嘘をついた</b>からよ。<page>\n詳しいことは言えないけど、あなたが言いくるめられたのは確かよ。"}
+{"id":"sharedassets0.assets:9142:choices[0].choiceText","source_sha256":"289aff12b04274cb04b8f7dbf486ba8b3528c6fd16b60b9a31d31ce23b339236","translation":"理由を聞く"}
+{"id":"sharedassets0.assets:9142:choices[1].choiceText","source_sha256":"31fbef162594de01bab0cd525c51f74de7bcb15063029fa1a54b2cf5944c80d8","translation":"話を進める"}
+{"id":"sharedassets0.assets:2523:dialogueText","source_sha256":"4b747e65660ce1a69381f85bf013485eb1ffa4c3a1b971efa43e00dab1b97e95","translation":"参ったな……<page>\n分かった。それで次は？"}
+{"id":"sharedassets0.assets:7402:dialogueText","source_sha256":"fae1cd1b4494d53a73eb68ecbd81562ca5bbd1f77c3652bb3e1ae1a037cc86e3","translation":"どうして言えないの？"}
+{"id":"sharedassets0.assets:2392:dialogueText","source_sha256":"7753e60bab5cd83a6068545ea59f695a1d3a07be0a691d093afb796cfc59f181","translation":"時間がないの。<page>\nもう動きがあるし、早く対処しないと……<page>\nいよいよ事が大きくなるかもしれない。<page>\nそれに、私の見立てが間違ってたら……<i>間違ってない</i>けど、もしそうだったら……<page>\n誤った情報を広めるわけにはいかないでしょ。"}
+{"id":"sharedassets0.assets:2399:dialogueText","source_sha256":"0ee6aa170a02e5007988e3f22b243b6fbc1c5c2b44fe012991cbf2d79c1d632b","translation":"次は私がエマを逮捕する。<page>\nあなたも来て。"}
+{"id":"sharedassets0.assets:2399:choices[0].choiceText","source_sha256":"5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f","translation":"やる気を示す"}
+{"id":"sharedassets0.assets:2399:choices[1].choiceText","source_sha256":"e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a","translation":"聞き返す"}
+{"id":"sharedassets0.assets:1883:dialogueText","source_sha256":"08aae84ec81b76ed3fa69c14ab3e2cb76fc1159a5f3013fa078e1718ac6a41b3","translation":"分かった。僕は何をすれば？"}
+{"id":"sharedassets0.assets:5507:dialogueText","source_sha256":"cc8d500798025ca4b241db12460bde0ac23d7b2465c3348ca3302b2569a9dfc6","translation":"<i>僕が！？</i><page>\nどうして？"}
+{"id":"sharedassets0.assets:8524:dialogueText","source_sha256":"29ddce9caa86d9e53161f7fbb73e09243136987c74a213ebb2c8be00d3e3845b","translation":"現場で手を貸してくれる人が必要なの。それに……<i>何度も言うけど</i>、<b>もし</b>私が間違ってたら……<page>\nこの件でオーギーに持ち場を離れさせたくない。彼の経歴に傷がつくかもしれないから。<page>\nあなたは事件の被害者だから、少しは融通が利く。<page>\nそれにTGIの職員でしょ。職場で彼女を捕まえるときにあなたがいても、不自然じゃない。"}
+{"id":"sharedassets0.assets:10438:dialogueText","source_sha256":"af985de14cae3646eeed455270264d30edc9323b5dc1337b6686d8a3e1429f01","translation":"引き受けてくれて助かる。"}
+{"id":"sharedassets0.assets:9709:dialogueText","source_sha256":"fe0d8aaf1d0c82fd866b279db4c396c77934a85aad28df4102e9f4ef3b1135a4","translation":"彼女が暴れたときに備えて、気を抜かないで。<page>\n取り押さえるのに手を借りるかもしれないから。<page>\nそれで……<page>\n行ける？"}
+{"id":"sharedassets0.assets:7280:dialogueText","source_sha256":"1367e211ad1ab2ec5ba98fa77cf6291edb46ea1eaeb7d18accd92c99ce68db52","translation":"今さらこれ以上の準備はできないし、行こうか。"}
+{"id":"sharedassets0.assets:1433:dialogueText","source_sha256":"483013d4ba562b5358cd8bedb49ea92e6516b085f8321e056ce02197fb5683e0","translation":"よし、出発するよ。"}
+{"id":"sharedassets0.assets:1418:dialogueText","source_sha256":"5fbbc22d04cb9c9193cb673e0bc6f5a716be626a42101ca8e5691c9814c4b6b7","translation":"<hide=dana>二人でTGIのオフィスへ向かう。 "}
+{"id":"sharedassets0.assets:7585:dialogueText","source_sha256":"ef23c2e119a3486b2ea37e28134bcd31064cd9a2b0a7bf76dfcaff8b4aeb4b59","translation":"着くと、オーギーがいつもの場所にいた。"}
+{"id":"sharedassets0.assets:5770:dialogueText","source_sha256":"4ace707e04dde00358d171d91b482bb3f8f396f5acec939ac2869d2265ea57f5","translation":"<show=august>よお。あ、デイナも！ どうしたんだ？"}
+{"id":"sharedassets0.assets:3926:dialogueText","source_sha256":"38b8801b5a500c6e1a961299a3242373baa016c6b34c191b12175334b50bc837","translation":"悪いな。"}
+{"id":"sharedassets0.assets:10778:dialogueText","source_sha256":"19b58378b6ecf2bc5e5b3724ad73cc3a9b035c1d31c1c0786b4b50a9de711e06","translation":"<show=dana>時間がないの、オーギー。立て込んでてね。<page>\nついてこないで。今ここで話すことじゃないから。"}
+{"id":"sharedassets0.assets:8298:dialogueText","source_sha256":"99cbeac90122684c35d28d1bb528cc34d5eb8751e1ca4482cf36df3bf87a373f","translation":"<position=left,0.5>おっと、ああ、分かった。どうぞお先に。"}
+{"id":"sharedassets0.assets:2171:dialogueText","source_sha256":"bea69db5f92cab6e031df825ad8af7f47cbbdc00fac527af0061637c6a245f1a","translation":"<hide=august><hide=dana>中に入ると、メルが二人を出迎える。"}
+{"id":"sharedassets0.assets:4631:dialogueText","source_sha256":"c469b21b1c87e2f8c196550f757a2f550218ab297b59305bc72bf1b7874a9385","translation":"<show=dana><show=mel>TGへようこ——<i>うわっ</i>。<page>\n<ov=nervous>(you)、どうしたの？ おまわりさん連れで。"}
+{"id":"sharedassets0.assets:4780:dialogueText","source_sha256":"e79bfe58bddd79f0fa069a2d892cf4448d31f410f0222e8546f8c54a8f408d95","translation":"こんにちは。エマ・ノイマンさんを探しています。今日はおいでですか？"}
+{"id":"sharedassets0.assets:6557:dialogueText","source_sha256":"a722a2b5a3ca70ab7bacf593b56e3bf5dae3f0044b4ac3bc445732f573375c0e","translation":"<emotion=nervous>えっと、は、はい。<page>\n研究室にいるはずですけど。<page>\nねえ、(you)、これってどういうこと？"}
+{"id":"sharedassets0.assets:6557:choices[0].choiceText","source_sha256":"3b61e4e9365235501dca9ed55c630b3e3950ca45b6cdc908c8d2f37880c71c57","translation":"説明する"}
+{"id":"sharedassets0.assets:6557:choices[1].choiceText","source_sha256":"ece384fb33f32ae5dad8cd11dd35a556184a7add56c9d678dae9715ed1c8b49d","translation":"時間がないと言う"}
+{"id":"sharedassets0.assets:4850:dialogueText","source_sha256":"02a53522f3165caef9a65ea3f1f2776776b69e252a39ad5a2f29c6523215d059","translation":"うん、えっと……実は、僕が撃たれた夜のことに、エマが関わってるかもしれないんだ。"}
+{"id":"sharedassets0.assets:8645:dialogueText","source_sha256":"0ea0ce6d4cbd698d2a8d2b9f09599dc50f00fc9a214df6407d45f4283cb37d71","translation":"(you)、そんな話をしてる暇は——<autoadvance>"}
+{"id":"sharedassets0.assets:5557:dialogueText","source_sha256":"1b5a951079f84cec4698907be9095b9718f7412aa8fad9b70ce67d932ef29c1b","translation":"うそでしょ！<page>\nエマが引き金を——<autoadvance>"}
+{"id":"sharedassets0.assets:1969:dialogueText","source_sha256":"14bc338d59718685d7c95b30840a8a3399fd14311ff5a2584eb9a1afd2eead04","translation":"(you)！<page>\n<i><b>行くよ。</b></i>"}
+{"id":"sharedassets0.assets:1372:dialogueText","source_sha256":"395dc3b3857f9fb9d6629021822036bd60530261bdb971b2d657b33e5c6c8175","translation":"ごめん、メル。<page>\n時間がないんだ。"}
+{"id":"sharedassets0.assets:10130:dialogueText","source_sha256":"52758f39cd260fbed3ed4100330410edb898fbef3b50343eaca1b7d9fac6e23a","translation":"<hide=mel><position=left,1>研究室に向かうと、サミーがいつものように書類仕事をしている。"}
+{"id":"sharedassets0.assets:9690:dialogueText","source_sha256":"d2dff7c547cab5fb5bdb9773ffdc7b0e0e133a6b4f2c2d8ae73b21aebb9f6a34","translation":"<show=sammy>こんにちは、(you)！<page>\n<ov=nervous>あれ？ リード警官？<page>\n何があったんですか？？"}
+{"id":"sharedassets0.assets:6467:dialogueText","source_sha256":"49c678432d9b4425c5968428138d31d3017c1652aef19503571c4deb23c9b9ff","translation":"エマはどこ？"}
+{"id":"sharedassets0.assets:9593:dialogueText","source_sha256":"cb0e5c46b767d7bb433fff84488cd153560155d8e207cd8441fbc63ddf038fc3","translation":"エマ？ 試薬を取りに保管室に行ってますけど。<page>\nどうして？ <fast>わ、私たち、危ないんですか？</fast><page>\n<vfast>また誰かが研究室を襲おうとしてるんですか？？</vfast>"}
+{"id":"sharedassets0.assets:2824:dialogueText","source_sha256":"5d802ccf655ba4ea6bc1cfd62bf78759a0167402cfde828e55cc64e9b1368ac2","translation":"<ov=none><outfit=none><position=right><show=emma>ちょうどそのとき、エマが容器を手に保管室から出てくる。 "}
+{"id":"sharedassets0.assets:2817:dialogueText","source_sha256":"e4beedf4fbbac1d129a0549f60fdae6fbfdb5ffae9901c97e433c56690c00378","translation":"あら、こんにちは。<page>\n(you)のアパートを見張ってなくていいんですか？"}
+{"id":"sharedassets0.assets:7483:dialogueText","source_sha256":"8e98ad17b280bee26a4ef39ca76534971b1d2e3e767bf8263a7ac4018caccebc","translation":"エマ・ノイマン、殺人未遂および破壊工作の容疑であなたを逮捕する。"}
+{"id":"sharedassets0.assets:2461:dialogueText","source_sha256":"85eda388034491e4192ccd927512d92edeb48d3a91367f8784473a44ae1582cb","translation":"エマ、聞いて。話をしないと。デイナが——<autoadvance>"}
+{"id":"sharedassets0.assets:2823:dialogueText","source_sha256":"786943a290d94df8c16a89fe39206d8edb55278be07831335d3b447e9bbb52f1","translation":"<ov=shocked><vfast>えっ！？</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:9243:dialogueText","source_sha256":"4a8f67d421cdb34ff2222303fcd780fad5156180c970d7400bf859cb0572c339","translation":"<ov=shocked><vfast>はあ！？</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:4412:dialogueText","source_sha256":"5b5947dfafd87f7c850baa43ed1573021644bf45e8f518582336eb225340b4eb","translation":"コールさん、そこをどいていただけますか。"}

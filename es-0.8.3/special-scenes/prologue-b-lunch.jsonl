@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:5443:dialogueText","source_sha256":"f70deb6427b823e3fc696810e693aa1bc6a2dd3a170b639a88a62c9d865d8a77","translation":"Sí, Sammy me ha hablado de un italiano muy bueno cerca de aquí, ¿no?"}
+{"id":"sharedassets0.assets:7654:dialogueText","source_sha256":"52c3a863725a069211abd9929f32c2ff68bc4f9c7222421e4e0fcf485331f3a0","translation":"Ehhh... Sí, Mel me ha invitado antes."}
+{"id":"sharedassets0.assets:6380:dialogueText","source_sha256":"4d906a1bc86261f315923b1e27af8314ace985f1edbfa35f1a5fc9ee5c6367a2","translation":"<call=ShowBridgette><position=right,1,sine>Ah, hola, jefa. ¿Todo bien?"}
+{"id":"sharedassets0.assets:8768:dialogueText","source_sha256":"5963ea8908a1157be2ba8e4a6d4ba5c0940c85d542924037693897ba1e02d26f","translation":"Mmm... No, no tengo planes. "}
+{"id":"sharedassets0.assets:10878:dialogueText","source_sha256":"3a136cfad18e0abd0a31b79c2d99849c1406d0a668ba3d3e37e67d49a461fe15","translation":"Qué pena. Lo siento, pensaba invitarle a comer para hablar un poco más de su puesto, pero parece que tendré que dejarlo para otro día. Tome, coma algo rico de mi parte."}
+{"id":"sharedassets0.assets:7868:dialogueText","source_sha256":"552825444a2ced59c590e1248406a02e65cae37137e08dcb8a58697de835f401","translation":"Te da 200 dólares en efectivo, más que de sobra para comer en un sitio decente."}
+{"id":"sharedassets0.assets:6397:dialogueText","source_sha256":"5bd0fdeeec818ffd429a2b73d561474404c87928d2d1a643bdb3076d8cd20937","translation":"Vaya, eh... ¿segura?"}
+{"id":"sharedassets0.assets:9068:dialogueText","source_sha256":"ec6939748c9ee60323bef9915e434b5bfe58caf00e54109af4a014eba3aedd7b","translation":"Por supuesto. Piense que es una pequeña prima de bienvenida. ¡Que aproveche!"}
+{"id":"sharedassets0.assets:3728:dialogueText","source_sha256":"8977063aa10a1b00d05bb2b348da70304c7c5140787c2eeef89d920dfcfcce6d","translation":"¿Ah, sí? Suena bien. Cuida de él, Sammy."}
+{"id":"sharedassets0.assets:2366:dialogueText","source_sha256":"566bfabad781137e381584672e65392917374ce58a21b36450e855a412a59d34","translation":"¿Mel? Tenga cuidado, está un poco loca."}
+{"id":"sharedassets0.assets:5835:dialogueText","source_sha256":"e6d364b7c7deeb81ae97cb01b8f1dc50bd2c0b15f037b5e4f7505f074add5518","translation":"¡S-Sí, señora!"}
+{"id":"sharedassets0.assets:2624:dialogueText","source_sha256":"817ab5013585d3709066794ec27f3dac9160b9b53a3855700e71983dc84fc1fc","translation":"<call=HideAllChars><music=none>Coges el dinero e intentas encontrar algún sitio agradable para comer por aquí."}
+{"id":"sharedassets0.assets:9883:dialogueText","source_sha256":"ae1173c59632ca630c558d471bb033548d34f0167c27683db49a08d285828ba1","translation":"Haré lo que pueda."}
+{"id":"sharedassets0.assets:8063:dialogueText","source_sha256":"81c76fb0c7829eaa7f124eea0277d522f44e12a4d4406371c3e43f7a8d8bb3e7","translation":"<call=HideAllChars>Vuelves al vestíbulo a ver si encuentras a Mel."}
+{"id":"sharedassets0.assets:5345:dialogueText","source_sha256":"b44e36024e477d6a494b5c472fa95be7be76509006a96504730fbf5d6b7b7ee4","translation":"<call=HideAllChars><music=none>Sales del laboratorio y te diriges al restaurante."}
+{"id":"sharedassets0.assets:3777:dialogueText","source_sha256":"009795e9c38f837be5461f315232290310e3f67b68123492add2f496b6a73383","translation":"Tengo que acabar un par de cosas. ¿Nos vemos allí? "}
+{"id":"sharedassets0.assets:7421:dialogueText","source_sha256":"25958323046edb6cea4b7a0efca7a8d5f0ec425f4ac00a6e4b25cd03849e92a9","translation":"¡Claro!"}
+{"id":"sharedassets0.assets:6416:dialogueText","source_sha256":"9ebc5d5829d4ce8efa350fd6cea50b78b74adced4420d999ad6ac625e0fec20b","translation":"<show=mel,center><music=pleasantporridge>Una joven aparece de repente por detrás del mostrador."}
+{"id":"sharedassets0.assets:1496:dialogueText","source_sha256":"1b30577592b4ceb813b72f1b8701265e07a1b79030b5f7465a2d02ac7593acac","translation":"¿Tiene algún plan?"}
+{"id":"sharedassets0.assets:1496:choices[0].choiceText","source_sha256":"3015d791d13408e2b143a1d4127e9d8c3f1ab8057f8610cbe16ea452003e8ba5","translation":"Comer con Sammy"}
+{"id":"sharedassets0.assets:1496:choices[1].choiceText","source_sha256":"6e88ac9670a1df56371bf99234110c74494d26907c474880eb441709e21a8dea","translation":"«Comer» con Mel"}
+{"id":"sharedassets0.assets:1496:choices[2].choiceText","source_sha256":"69ed7485e45bccc3624602269d11f215972634017ec29c77ecfa05d67cdb1740","translation":"Sin planes"}

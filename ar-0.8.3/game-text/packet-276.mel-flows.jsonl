@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:1878:dialogueText","source_sha256":"0fec81470c2329ac7c64a6d8ca18ad804bb49b54926127d0bcad5bba64966257","translation":"آه، أجل. خرجت قبل قليل وقالت إنها قد تغيب بعض الوقت."}
+{"id":"sharedassets0.assets:2054:dialogueText","source_sha256":"8067009b47bfce8d1aee808fe77bd67adee772cce7ae5b1a52bf1436fc9b4de5","translation":"كنت في منزل رجل."}
+{"id":"sharedassets0.assets:3241:dialogueText","source_sha256":"b8308054535bfac840c64aa16c21bc9c56841257182327e9ac61be715c11f4d5","translation":"كنت سأقترح جولة أخرى، لكن... "}
+{"id":"sharedassets0.assets:3307:dialogueText","source_sha256":"e00902f7bc055e4367bcb495c6c49da7ed40fcd19a02108e2bc003c00b69dcd6","translation":"<ov=hungry>أنا ممتلئة عن آخري أصلًا.<page>\nمرّ بي غدًا إن أردت المزيد من المرح."}
+{"id":"sharedassets0.assets:3435:dialogueText","source_sha256":"1484462c50b7c35ae7c3066150a517f0926348d4cd4910f565769e5e6705941e","translation":"... أجل، أظنّ ذلك."}
+{"id":"sharedassets0.assets:3486:dialogueText","source_sha256":"a1bdcbcbf1380c12ba5c3d85706144a1574a16def220ace84b7ad6e5223b1403","translation":"<ov=nervous>آه... أمم...<page>\nكنت... لم أكن في المنزل... ولا في العمل أيضًا."}
+{"id":"sharedassets0.assets:3503:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"سأفعل."}
+{"id":"sharedassets0.assets:3685:dialogueText","source_sha256":"916170942d7fcaafb2f08e9a96c2e31e9e1eeff2d640c089d25a2305ab8921ea","translation":"<ov=none><emotion=talking>هه، حسنًا، شكرًا لأنك لم تجعل الأمر محرجًا."}
+{"id":"sharedassets0.assets:5194:dialogueText","source_sha256":"105286b0eaaacccca59150a4277895d668e64fa0c37803f44bd70c24afc2c87d","translation":"تربّت على بطنها بمرح."}
+{"id":"sharedassets0.assets:5604:dialogueText","source_sha256":"f608bd2a0906bbb864cfa81dc08ce0b80b2f9f717592ed80d21be762508657fb","translation":"تغمز لك بمكر وتتركك وشأنك."}
+{"id":"sharedassets0.assets:5833:dialogueText","source_sha256":"6904a403abcb9425c97018e81c1f98ee17f3ab4843153170fa4443ac33fb33cb","translation":"حسنًا. شكرًا لأنك أخبرتني.<page>\nلم أقصد إهانتك بالسؤال."}
+{"id":"sharedassets0.assets:6153:dialogueText","source_sha256":"581d939cfa9be48bb3c32f9fdd2529e6a8447f6a9fdd6a8444b1d4344d36f35e","translation":"وهل قالت إلى أين ستذهب؟"}
+{"id":"sharedassets0.assets:6199:dialogueText","source_sha256":"7190ccd1d7f300f9309f640f8ba7bf18aef12b2c889b4d94493d654427d8ead2","translation":"إذًا... أين كنتِ؟"}
+{"id":"sharedassets0.assets:6225:dialogueText","source_sha256":"8c03e2ef3adae05875b7df7bbae9c8af51f397023ec2de2175c7bb66f61304e5","translation":"<ov=none><emotion=talking>حسنًا، لم نكن قد اتّفقنا وقتها على أن نكتفي ببعضنا يا صاحبي."}
+{"id":"sharedassets0.assets:6233:dialogueText","source_sha256":"f906c58842811ab3d1f7a99cd4ca1762528d7570b0ae6ab2e41369622ce7ccf2","translation":"أعني... إلى حدّ ما، أجل."}
+{"id":"sharedassets0.assets:6266:dialogueText","source_sha256":"8565c9810c321931315766dab2971fdeed9d9ccce31efb30ad8618e288a425dd","translation":"آسف لإزعاجك بهذا الموضوع، لكن...<page>\nأين كنتِ في الليلة التي أُطلق فيها النار عليّ؟"}
+{"id":"sharedassets0.assets:8393:dialogueText","source_sha256":"55594412ea4968c6b08bc7683de3491883fef412a9dd0c6d7eec1a03315c2560","translation":"<ov=none><emotion=talking>استغرقني بعض الوقت حتى وجدت بياناته ليشهد لصالحي. كانت، آه...<page>\nعلاقة عابرة، أتفهم؟"}
+{"id":"sharedassets0.assets:8423:dialogueText","source_sha256":"2ffbb91a552c20bfc827813b3fec80e6bebb0cf8925089a0f93f4c6eae632324","translation":"أنا... آمل ألّا يزعجك ذلك."}
+{"id":"sharedassets0.assets:8423:choices[0].choiceText","source_sha256":"9033de0b20eeffa980388ab4eb3f54116f6a4c6271b7bf111bf8ea67ce9b4051","translation":"لا يزعجني"}
+{"id":"sharedassets0.assets:8423:choices[1].choiceText","source_sha256":"a85616bcf451884978514459562090c1893b2d836ab08f5dddb0bbc6a7420396","translation":"يزعجني"}
+{"id":"sharedassets0.assets:8800:dialogueText","source_sha256":"181bae5989acfcfadc5f968dce16081097ae2d3b4326562eff704ea3da506a93","translation":"لا، آسفة. لعلّك تسأل سامي؟"}
+{"id":"sharedassets0.assets:8865:dialogueText","source_sha256":"4b6d5f823b6c41c4d0811072f9c4583d9cc50364db92cfc5974870cdc5ccb86d","translation":"لا تشغل بالك يا بطل. لو أُطلق النار عليّ لاستجوبتُ الجميع أنا أيضًا.<page>\nو<i>بالأخصّ</i> الموظّف الجديد."}
+{"id":"sharedassets0.assets:9865:dialogueText","source_sha256":"c551b53c204a85dfb777e697225f23105bb59ac7969043b03a5fbd14862084dc","translation":"لا، أتفهّم الأمر.<page>\nفلم نكن قد اتّفقنا وقتها على أن نكتفي ببعضنا."}

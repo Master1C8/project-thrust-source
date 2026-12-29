@@ -1,0 +1,50 @@
+{"id":"sharedassets0.assets:1104:dialogueText","source_sha256":"44d934054755da2e7703117a1601b9c7fbb90c9a9ed372d2480013d15ca0bed8","translation":"<posiiton=center,izzy,0><show=izzy>바에 앉은 덩치 큰 여성에게 다가간다. 다 닿기도 전에 상대가 너를 알아차린다."}
+{"id":"sharedassets0.assets:8538:dialogueText","source_sha256":"6dc096935a1e1d0ace573421d789b6481a7504d2d4ddde892f427a9b1bfab42c","translation":"<position=offright,cam,0><emotion=talking>이런, 씨, 누가 흄을 들여보냈어?<page>\n야, 캠, 침입자다! 빗자루 가져와!"}
+{"id":"sharedassets0.assets:9325:dialogueText","source_sha256":"d45d96e369e36d60cda82939c8f3e8b244faab86d44947af275c30d414abf668","translation":"<position=left,izzy,1><show=cam><position=right,1,cam>캠이 무슨 소란인가 하고 걸어온다."}
+{"id":"sharedassets0.assets:8776:dialogueText","source_sha256":"1c0bfc22665bab919e88d12f4f80bab3e40c2be8f7109bcd0cefd9708af7c50b","translation":"이지, 좀 진정해. 내 친구의 친구야."}
+{"id":"sharedassets0.assets:5117:dialogueText","source_sha256":"647978ae98645a1b4fa683103ddd4b0d0b87c829d498f6ab5ecfcc88ad47a52d","translation":"헤, 요즘은 아무나 들여보내는구나…"}
+{"id":"sharedassets0.assets:7506:dialogueText","source_sha256":"c0ed12481082b5aa9197c348c99ad61da0035c727611742703fe4cc7b6d5eb9d","translation":"이지는 너를 더 신경 쓰지 않고 다시 술을 마신다."}
+{"id":"sharedassets0.assets:3383:dialogueText","source_sha256":"2e5fc2c0fa85a7b83cbc8fc7438cab94e9d3f419037d6d7526d11c8fc0c46d5e","translation":"야, (you), 잠깐 이리 와 봐."}
+{"id":"sharedassets0.assets:5705:dialogueText","source_sha256":"6df2e10330712c446ea0baad8d6011e76f8f55d5444bdc52d5408e73c73a94b9","translation":"<position=offleft,izzy,1><position=center,cam,1>캠이 너를 이지에게서 떨어뜨려 놓고 음악보다 조금 더 크게 들릴 정도로 목소리를 낮춘다."}
+{"id":"sharedassets0.assets:6749:dialogueText","source_sha256":"657679175f9ec8218eb78669d4b9045cf7cab8f826ac2197677f9e7b2d30e6a4","translation":"씨발, 뭐야?"}
+{"id":"sharedassets0.assets:8433:dialogueText","source_sha256":"370978a452e6a2af091b88e0dea7774ff80fce991772cdbebf2ce1ee00296fe1","translation":"야, 진작 말했어야 하는데, 여기 오는 손님 중에는 그, 어…"}
+{"id":"sharedassets0.assets:6289:dialogueText","source_sha256":"aec3229fb932b377748820e4dd937ce9cb892b7c7006d1fd0e6db806ae1aab2a","translation":"종족 차별하는 인간이 많아?"}
+{"id":"sharedassets0.assets:6337:choices[0].choiceText","source_sha256":"92763eece076cfc1034a7f512a00d6bc8c32d5c25931c8b791483e71dfff6849","translation":"차별이라고 지적하기"}
+{"id":"sharedassets0.assets:6337:choices[1].choiceText","source_sha256":"6bec5244819cfbe8df72d47698b8acd3181c92af1045e733d8d76811ac659795","translation":"이해한다고 하기"}
+{"id":"sharedassets0.assets:6337:dialogueText","source_sha256":"6a1603ad7ec26d49503810d0b222e336dfb19a9ec94fe41909784369151666e6","translation":"어… 아니, 수인이 많다고 하려던 거야.<page>\n여기는 자리가 보통보다 크거든. 특히 바 쪽은…<page>\n그리고 인간들은 대체로 분위기를 안 좋아해서 자주 오지 않아.<page>\n개인적으로는 인간도 더 많이 왔으면 좋겠는데 대부분 안 오더라고.<page>\n그래서 오는 손님 부류가 좀 정해져 있어."}
+{"id":"sharedassets0.assets:3326:dialogueText","source_sha256":"7c1a1006a8523b55a98d19d902dc308f4d41f3cc30082b2012372a8be2427047","translation":"그래, 종족 차별하는 놈들."}
+{"id":"sharedassets0.assets:1030:dialogueText","source_sha256":"84b77178182c585626e987323f1c76dee5c7eafe8e4e7857903ead2e017699c8","translation":"캠이 미간을 손으로 집고는 살짝 고개를 끄덕인다."}
+{"id":"sharedassets0.assets:9340:dialogueText","source_sha256":"34c87ffd7ab5455ab4c7b24dc0beb5434e9826560059cccb49fc270fc223b255","translation":"네 말도 일리는 있는데, 정말 그런 건 아니야.<page>\n이지가 유난히 못되게 굴면서 자기가 웃긴 줄 아는 것뿐이야."}
+{"id":"sharedassets0.assets:8204:dialogueText","source_sha256":"4baa4f8a18ea70f81ff87fbf0969ae4b67c20d077dc3ffab9a0854868e5e8568","translation":"아, 그럼 날 빗자루로 쓸어내야 한다는 게 그냥 농담이었어?"}
+{"id":"sharedassets0.assets:7728:dialogueText","source_sha256":"726e5e01860a7cd3798043577eb378c2cade9743269c8539929737b4dd64e77d","translation":"그래.<page>\n날 <i>믿어</i>. 우린 알게 된 지 얼마 안 됐지만 걱정할 건 없어. 이지가 그냥 재수 없게 구는 거야."}
+{"id":"sharedassets0.assets:2330:dialogueText","source_sha256":"e16386aebd27ccc94b4fc45d860a5328bf95cedcd1632c46fdcf253d3677f64a","translation":"알았어… 그래도 굳이 그런 말을 해야 해? "}
+{"id":"sharedassets0.assets:8181:dialogueText","source_sha256":"6a71759e7415964c7b71cf916c0261209623b45d9bb8b75a2e45dbc77b58d4b5","translation":"그럴 필요 없지. 그냥 웃기려고 그러는 것뿐이야."}
+{"id":"sharedassets0.assets:6731:dialogueText","source_sha256":"0b4cac77ccc88c4e50a612c652869c98a95332f632780e9ca013e9cd13c10f11","translation":"그렇게 생각해 볼게…"}
+{"id":"sharedassets0.assets:6343:dialogueText","source_sha256":"b3cc7a852a36eee91e5f1a33a602853d804d4593ef12d555aee88ba6e3957590","translation":"고마워. 더 성가시게 굴면 알려 줘."}
+{"id":"sharedassets0.assets:2437:dialogueText","source_sha256":"fddd1dacb35cf9366df36fa97a2a9da539ef364a26f8958b322555ae7b60442d","translation":"고마워, 캠."}
+{"id":"sharedassets0.assets:9407:dialogueText","source_sha256":"9b298260cbd362180d3dcb3fc49a3222f826125f6bc5b49483128da460b88e4a","translation":"<hide=cam>캠은 다른 손님에게 술을 따라 주러 돌아간다."}
+{"id":"sharedassets0.assets:9212:dialogueText","source_sha256":"ef9f0cdfdde63cda6df4a2ab9fa9825920c2eb0eb3d7a6d2b668ed1a1747a434","translation":"응?<page>\n아, 안녕, <i>새우</i>."}
+{"id":"sharedassets0.assets:5512:dialogueText","source_sha256":"187b6f87a7250785addd5e4a25d8c4c7c3b484555adcc661f17b2990dbf653a5","translation":"우와, 내가 제일 좋아하는 우등생이잖아! 오늘도 나한테 쏟아 줄 거 잔뜩 준비해 왔어?"}
+{"id":"sharedassets0.assets:7304:dialogueText","source_sha256":"bab19eec4a4de163e92c4d466ecec189f4b88476c79183cc0d7d93b8846327cf","translation":"어, 또 오셨네… 왜, 새우 좆? 또 재미 좀 보려다 쫄아서 도망가게?"}
+{"id":"sharedassets0.assets:9901:dialogueText","source_sha256":"ac000edfc54017de1a760d306d443fb89636bc8f36374e15896a3139f1013698","translation":"(you)라고요."}
+{"id":"sharedassets0.assets:1603:choices[0].choiceText","source_sha256":"0c09637497b98f100571abc00649a3a921aba34015a95b916c3e4211154324ef","translation":"사과 요구하기"}
+{"id":"sharedassets0.assets:1603:choices[1].choiceText","source_sha256":"67bd8f7c3fcb96d427465b4f9f6477ec543c63e643054e1e9d4f9fda3091fbb9","translation":"이지에 대해 묻기"}
+{"id":"sharedassets0.assets:10056:dialogueText","source_sha256":"537fa1eb2d1d44255d6f03de0abf3e28183c0ecc91c00172c2aed3c2bacf217a","translation":"전에 한 말은 사과했으면 해서요. "}
+{"id":"sharedassets0.assets:2615:dialogueText","source_sha256":"96497855056b0fc3e76e7a0569cbed57dbe82a3aaefb5258e6fe291c4104d8b3","translation":"첫 만남을 좀 잘못 시작한 것 같아서 다시 얘기해 보고 싶었어요."}
+{"id":"sharedassets0.assets:9024:dialogueText","source_sha256":"3ca5c25f8fcb89f6b7e9b67f5eba49e971a35bd1a329cff6e73a628b8f1de7ae","translation":"응? 뭐, 새우라고 한 거?"}
+{"id":"sharedassets0.assets:3958:dialogueText","source_sha256":"52ce87f658f09d5681466bc4459621328f7b160b02aff1fb32f5d9a5560523d7","translation":"아뇨… 뭐, 그것도 그렇고 ‘흄’이라고 한 것도요."}
+{"id":"sharedassets0.assets:5096:choices[0].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"넘어가기"}
+{"id":"sharedassets0.assets:5096:choices[1].choiceText","source_sha256":"83ce7d72d671fded4ee0914b40af822be51ecf19d7b23ec41100cdc8f6761650","translation":"더 따지기"}
+{"id":"sharedassets0.assets:5096:dialogueText","source_sha256":"eff7f30d2af7e55a5fcd9d4eb34d26e8bb004d3918441cd29c1b2aa67e02cbed","translation":"아, 그냥 장난치는 거야, 꼬맹아. 진정해. 누구한테나 그래."}
+{"id":"sharedassets0.assets:5793:dialogueText","source_sha256":"fd1d57c554ffbb1f54ffb7b806b54b038b11409313ebbd2d6a0b921dcc2d0b78","translation":"<i>*휴*</i>… 뭐, 됐어요. 그냥 그렇게 재수 없게 굴지는 말아요."}
+{"id":"sharedassets0.assets:2947:dialogueText","source_sha256":"fab11a3ad8cd7acd9189183e93f3bcf7f57f4c72bbeef8ec093da1c2dfd13660","translation":"그렇다고 더 나을 건 없잖아요!"}
+{"id":"sharedassets0.assets:5405:dialogueText","source_sha256":"d5f1abbbc0db42e85feffb43144133c93aec4d91122bea83b0bd34bc00f95ab4","translation":"내가 굴고 싶은 대로 굴 거야!"}
+{"id":"sharedassets0.assets:2289:dialogueText","source_sha256":"276296179addf98aa3c4298f06bdb78cc7e21ee41582b1767b7e3a8c59dcf603","translation":"난 여기 술 취하러 오거나 가볍게 떡이나 한판 치러 와. 그러니까 나한테 원하는 게 있으면 술을 사 주든 그 끝내주는 좆을 꺼내든 아니면 씨발, 내버려 둬."}
+{"id":"sharedassets0.assets:9037:dialogueText","source_sha256":"d620ccbdaebda6ea7ddff055d7c19410e96341306b62827647e372ac515d8d82","translation":"아, 씨발, 징징대는 거 좀 그만할래?"}
+{"id":"sharedassets0.assets:8301:dialogueText","source_sha256":"b9ad5ae818a5a3e771b9a58cb00223eae66eee9abe5ac6bb807be316db047fca","translation":"…지금 같이 떡 치자고 했어요?"}
+{"id":"sharedassets0.assets:1772:choices[0].choiceText","source_sha256":"db0ecbfa164e8430debbc13c63767f88decff4e2194688c6fe3484763a02cb71","translation":"화제 그만두기"}
+{"id":"sharedassets0.assets:1772:choices[1].choiceText","source_sha256":"e9aa47682684c26e298252d6e208dd0993c1d0decc3c80f04988f1042ee6cdeb","translation":"틀렸다는 걸 보여 주기"}
+{"id":"sharedassets0.assets:1772:dialogueText","source_sha256":"a07c30a6405a87bc794a6bc91a8d0a5b7c3b1ffd898dcd654e7e171c2b2fef33","translation":"하! <i>거기만</i> 귀에 들어왔나 봐?<page>\n넌 나를 감당도 못 할걸."}
+{"id":"sharedassets0.assets:9964:dialogueText","source_sha256":"b2ff998c38ddc18dfdc0042bf409e2849243718df22b4c539e23ca3a0a80f11e","translation":"<i>그래요</i>, 그래요.<page>\n저기, 다들 당신의 그… ‘유머’를 이해하는 건 아니에요. 알겠어요?"}
+{"id":"sharedassets0.assets:9040:dialogueText","source_sha256":"5a43574f64280e843d91e2463e571d89dbb8da83cf4c93d33f61572c39825d17","translation":"당신을요? <i>참나.</i><page>\n허세만 가득하잖아요."}
+{"id":"sharedassets0.assets:7674:dialogueText","source_sha256":"e0282bc05e5a038db5d1ab7894231f340e53c631ab2eaee3a0a4aef3e8f43e71","translation":"쳇, 상관없어.<page>\n나도 어차피 그런 사람들하고는 얘기하기 싫어.<page>\n그러니까 밖에 나갈 마음도 없고 나 취할 때까지 술 사 줄 것도 아니면 꺼져."}

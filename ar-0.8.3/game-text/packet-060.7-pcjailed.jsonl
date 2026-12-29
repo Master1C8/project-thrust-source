@@ -1,0 +1,20 @@
+{"id":"sharedassets0.assets:969:dialogueText","source_sha256":"f6eacb5f3797da826923f9afae32851b4f43ff32ea4cf65db76a1e726720d6eb","translation":"أنا... لماذا سيُطلقون سراحي؟ ...وكيف يسمحون لكِ <i>أنتِ</i> بفعل ذلك؟"}
+{"id":"sharedassets0.assets:2070:dialogueText","source_sha256":"fc1d7a40c77888697e0b577d70780a939376cd2da805e17c6c5cc7aa9226100f","translation":"تفضّل... ضبطوا أوغي وهو يحاول إحضار شيء تأكله، فقلت إنك لم تتناول ما يسدّ رمقك."}
+{"id":"sharedassets0.assets:3099:dialogueText","source_sha256":"978f70c6bd075db378ab031aba6b25570c0af7e3ee45ca2be37e0f56f4c1127a","translation":"<hide=dana>ترافقك دانا إلى الخارج وتستكمل بعض الإجراءات بسرعة مع العاملين في القسم. "}
+{"id":"sharedassets0.assets:3333:dialogueText","source_sha256":"3cdf6027ea7d39ee5107745735f9225e7bd278449d7ccafb664a127a61ad2a0c","translation":"تطلق دانا زفرة طويلة تنمّ عن الضيق."}
+{"id":"sharedassets0.assets:3422:dialogueText","source_sha256":"461765b5632f5c00d6c5c0708e1b16717123dfc610b3e967052cc7bf01a2a77c","translation":"يعلو صوت جهازها اللاسلكي ويقطع حديثها. الصوت على الطرف الآخر ينادي الضابطة ريد."}
+{"id":"sharedassets0.assets:3424:dialogueText","source_sha256":"73656389bc77d704adb922da5f93b1038afb469f7830a7d4c7cbd08629023b1f","translation":"هيا نُعدك إلى البيت."}
+{"id":"sharedassets0.assets:3424:choices[0].choiceText","source_sha256":"b476eff96c30c61a3f44fbf0f5d3e1dfdbcd2d81b1621dfbd66233c5f583c9e8","translation":"أبدِ شكّك"}
+{"id":"sharedassets0.assets:3424:choices[1].choiceText","source_sha256":"ade9248e0132b4112c81e94cce392e1068029bac214f23c79d10693e781a16f1","translation":"ثِق بها"}
+{"id":"sharedassets0.assets:3739:dialogueText","source_sha256":"dbddfe5c4b7713699de24954aefd7e6500439e787e7bd3d9c30bf7cc562721d2","translation":"تمدّ يدها إلى حقيبة تحملها وتناولك كيس رقائق بطاطس."}
+{"id":"sharedassets0.assets:4425:dialogueText","source_sha256":"8a7f1643c8f34921d83f43eed9e69c70fc382858b8aef5781b817267650b4132","translation":"تنزلق أبواب الزنزانة وتنفتح بعد أن تشير دانا إلى حارس آخر في آخر الرواق. "}
+{"id":"sharedassets0.assets:6833:dialogueText","source_sha256":"8ca4393be7c45f55a9665818f8c28568014c842d9e7798431e7ae60a5bf4317c","translation":"يا (you)... أظنّ أن عليّ مصارحتك ببعض الأمور.<page>\nأنا... لم أجد الوقت المناسب لـ-<autoadvance>"}
+{"id":"sharedassets0.assets:7182:dialogueText","source_sha256":"6c8062c6ca4a977a77a15d847f09e74cbe36d86d87530977d21c31353b4fbd19","translation":"لا وقت لدينا لهذا يا (you). رافقني فحسب ولنخرجك من هذا المكان اللعين."}
+{"id":"sharedassets0.assets:7602:dialogueText","source_sha256":"97051dac29ff096f16e27c41d569cbc7c7f7a27e43d35fefeb646b28e4cdf615","translation":"<hide=dana>تنتزع جهاز اللاسلكي من حزامها وتصيح بالردّ وهي تبتعد عنك قليلًا. "}
+{"id":"sharedassets0.assets:8111:dialogueText","source_sha256":"1ddc6c6e88782a8b24541425499e9378046d6ad199c7b1866c0275b244821e07","translation":"آه... شكرًا."}
+{"id":"sharedassets0.assets:8379:dialogueText","source_sha256":"cca02b9331ef28ad31e9ee800dc3861f27e8c9fdd5b2635511ef3fd7c4ec3160","translation":"م-ماذا؟"}
+{"id":"sharedassets0.assets:8647:dialogueText","source_sha256":"92a6b4bc6d8513ee1f3719c53e754a4a20de1bc247d140151fe951841d728b1f","translation":"حسنًا... حسنًا، أجل، هيا."}
+{"id":"sharedassets0.assets:9222:dialogueText","source_sha256":"fc7ed7b68999fdae4a99b38a1554db08f6835cb60bb3ce062649fd33935219dd","translation":"أنا..."}
+{"id":"sharedassets0.assets:10318:dialogueText","source_sha256":"e1c2f02586a1d30aa7ae66cf76b97fd20e55c6bb2a8f10fdc93d4e28990a4c02","translation":"<advancetime><show=dana>بعد انتهاء الإجراءات تخرجان من المبنى، فتقودك إلى سيّارتها الشرطية."}
+{"id":"sharedassets0.assets:10787:dialogueText","source_sha256":"2fb2936b5a1750b7d64b1dc4b5d1dd78cf996186124943746db3655f1d02adbf","translation":"<i>تبًا!</i>"}
+{"id":"sharedassets0.assets:10926:dialogueText","source_sha256":"e7a475233047e77aed82a2c26fceb245bb98c6a59a414ae4078ab2175bc1f5bc","translation":"آسفة على كلّ ما جرى. ما زلت أحاول أن أفهم ماذا حدث بحق الجحيم.\n"}

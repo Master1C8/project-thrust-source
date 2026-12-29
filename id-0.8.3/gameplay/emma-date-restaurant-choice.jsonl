@@ -1,0 +1,5 @@
+{"id":"sharedassets0.assets:4098:dialogueText","source_sha256":"6a24b53c0520b64a3503bfca660dd7c975fb0a6d89982e40f65d8a52b18204a4","translation":"Aku pengin ke restoran dekat kantor."}
+{"id":"sharedassets0.assets:5484:dialogueText","source_sha256":"aea3665a7d1c4b48f5416f5c2ea05f063c5c53ed793ab8fb46ed057da42f56ef","translation":"Restoran Italia itu?<page>"}
+{"id":"sharedassets0.assets:4998:dialogueText","source_sha256":"2f81fc0e68b79cc6dcc93fb785c670493bdbd7471869949313a277ec3f0a34f2","translation":"Iya! Sammy selalu bilang tempatnya enak, tapi tiap dia ngajak makan siang di sana, aku belum pernah mau ikut.<page>\nAtau kamu pengin ke tempat lain?"}
+{"id":"sharedassets0.assets:4998:choices[0].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Nggak"}
+{"id":"sharedassets0.assets:4998:choices[1].choiceText","source_sha256":"dbd4fa01fdf2a0742253dc30b52e4d361a6da55abc3f542617690c94dcf84a76","translation":"Bar Cam"}

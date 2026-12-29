@@ -1,0 +1,18 @@
+{"id": "sharedassets0.assets:8211:dialogueText", "source_sha256": "a6705bbeb52f249bd913dd2f5ed4c1d6fbc1f1d7c6b3981ec1a591ecb4a4c53c", "translation": "Ти стукаєш і чекаєш, та ніхто не відгукується.<page>\nАбо її немає вдома, або вона тебе уникає."}
+{"id": "sharedassets0.assets:3410:dialogueText", "source_sha256": "8636e5362d1f302fa3b94b152aadd33685ac8788ff3a78fe6a0f57a02c49dc8c", "translation": "Ти стукаєш у двері й чуєш, як хтось перечіпається. За мить з-за дверей озивається голос."}
+{"id": "sharedassets0.assets:4233:dialogueText", "source_sha256": "038622cb95dd7c255b444fba08e241b7f22ff470dc57b0aef27c1597ade85141", "translation": "...Х-хто там?"}
+{"id": "sharedassets0.assets:2769:dialogueText", "source_sha256": "c4dfa0a344c03f5675e9f8c2223ca25eef397d0215a2dfb78a988da226fd9671", "translation": "Привіт, Бетті, це (you)."}
+{"id": "sharedassets0.assets:5284:dialogueText", "source_sha256": "50e9cf9cd071781d797cc5c3f34f2c78b4561bbfb98bf32452f8e777d740bee7", "translation": "Ой! Тр... е-е... бля, секундочку!"}
+{"id": "sharedassets0.assets:3254:dialogueText", "source_sha256": "490208a215f23f9193dd6ee72f1bdcae8b485be272429f241d9e2003ad65ba2a", "translation": "Ти чуєш брязкіт і шарудіння, тоді двері різко відчиняються, а Бетті відразу грюкає ними за собою."}
+{"id": "sharedassets0.assets:1691:dialogueText", "source_sha256": "16c97a9dff15c356edbcbbb158c44f4d5a51027e4d1b73787a601871ca1d6efb", "translation": "<outfit=casual><show=betty>П-привіт, (you)... що таке?"}
+{"id": "sharedassets0.assets:1691:choices[0].choiceText", "source_sha256": "b0df27d22219d858544772b3f33916c0ed8d54fcfde2689ff7bac96cccf96ff9", "translation": "Просто провідати"}
+{"id": "sharedassets0.assets:1691:choices[1].choiceText", "source_sha256": "a49491a03be074a74781c310c52fda31093a179fef51612f31a5363cab4839c4", "translation": "Про Бетті"}
+{"id": "sharedassets0.assets:1691:choices[2].choiceText", "source_sha256": "961481a822997c7739d1508d615ec30b9c341a6a21b8a1b523975f021ed8b187", "translation": "Про Ліллі"}
+{"id": "sharedassets0.assets:1691:choices[3].choiceText", "source_sha256": "bc26fd4004fdab9ca4fc6a56c88119cd9a58f881170c5fb3d1d7511bc616669d", "translation": "«Практика»"}
+{"id": "sharedassets0.assets:7871:dialogueText", "source_sha256": "fa8551e1cdcc4469aa19f93f6f598c3558611927c89fbf25681ef2463ccecb34", "translation": "Просто хотів дізнатися, як ти."}
+{"id": "sharedassets0.assets:1727:dialogueText", "source_sha256": "9aa81df70ce1247fec9673386df42f9fcae148afea486e26b783866961a62b12", "translation": "А, е-е... добре..."}
+{"id": "sharedassets0.assets:9099:dialogueText", "source_sha256": "37d150218186fecde2ced1a8f4245cda0fc66fb0939ec6a0e7fc1d3bc1ac18a1", "translation": "Ти... не хочеш... е-е.. з-зайти?"}
+{"id": "sharedassets0.assets:6842:dialogueText", "source_sha256": "81f65bee219d28f4eb6d9e310552b773d63c350598a386b2f37cb1f6b85ff493", "translation": "А... навіщо?"}
+{"id": "sharedassets0.assets:7886:dialogueText", "source_sha256": "bc8e620221cc158e574db71eb6c9ad3e196879dd1b8feb6966bbee6b01e01af1", "translation": "Ну... е-е, ще трохи <i>попрактикуватися?</i>"}
+{"id": "sharedassets0.assets:7886:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:7886:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}

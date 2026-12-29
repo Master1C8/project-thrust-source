@@ -1,0 +1,22 @@
+{"id":"sharedassets0.assets:9019:dialogueText","source_sha256":"67253a53cc5d6eee804215032a1b7b9d0d69819fafc290a7c88fea1255405848","translation":"Nih, pakai bajuku."}
+{"id":"sharedassets0.assets:6335:dialogueText","source_sha256":"6ff144ceab22f575b64ffe16c9bcb62b42aecf1fefcf35cabf5c0adfd54f8017","translation":"Apa? Nanti kamu jadi bertelanjang dada! Kita bisa diusir!!"}
+{"id":"sharedassets0.assets:6335:choices[0].choiceText","source_sha256":"82d6a0688cc7ad56503c0c5fe4695e4ffbb3545c14480712a1a6da87526a839c","translation":"Tetap tawarkan"}
+{"id":"sharedassets0.assets:6335:choices[1].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"Urungkan tawaran"}
+{"id":"sharedassets0.assets:2885:dialogueText","source_sha256":"5dda84c9c6c57d7fad734eab559d350179a53b2cde6966b26311f5cd07308cc1","translation":"Kalau begitu kita bisa makan di tempat lain. Aku nggak mau kamu merasa nggak nyaman. "}
+{"id":"sharedassets0.assets:1849:dialogueText","source_sha256":"6a5ae7dd0865eba3068ddbb9993d86e04d61794fbcf2baee70423561d400fa12","translation":"...oke."}
+{"id":"sharedassets0.assets:1515:dialogueText","source_sha256":"9c83d2068d1e799e8fb284181ab45b7cd80929dc50623da08fb64ab8ad1db35c","translation":"<show=summer>Kamu melepas bajumu dan Sammy membalutkannya ke tubuhnya. Dia masih malu, tapi kelihatan terkesan dengan sikapmu yang kesatria."}
+{"id":"sharedassets0.assets:10960:dialogueText","source_sha256":"7b96df684f5f0a33aa0a8c5a2add844c1735ecb300b93129c5c2ac67db51472f","translation":"<call=ShowSammy>Makasih... ini berarti banget buatku. "}
+{"id":"sharedassets0.assets:10758:dialogueText","source_sha256":"9aef7b90aa121b22abe53a4cef6783270aa767ebc6af71e54a5ffa81e8677dbf","translation":"Summer menghampirimu lagi saat kamu masih bertelanjang dada."}
+{"id":"sharedassets0.assets:2028:dialogueText","source_sha256":"ab78ab9d393f1ef2fe3af34e8fbae942eb9bf2aa1f470c656c52c5f7dd165237","translation":"Hei, aku sih senang lihat pemandangannya, tapi bosku udah kalang kabut.<page>\nBisa pergi dulu, nggak?<page>\nNanti kuberesin sama dia. Aku nggak mau kamu dilarang datang lagi. "}
+{"id":"sharedassets0.assets:3494:dialogueText","source_sha256":"0bde25d0dcfe36450fca268f4369ef0638a31e21294654125c26111da3ea0721","translation":"Hehe, iya, aku ngerti. Selamat makan, Sammy. Maaf jadi merepotkan."}
+{"id":"sharedassets0.assets:8015:dialogueText","source_sha256":"935b4669b7c7e6c2b7d6aef84f5b4637c7c1422b9cc78d3f4049fff72464789c","translation":"Tunggu, aku ikut!"}
+{"id":"sharedassets0.assets:8015:choices[0].choiceText","source_sha256":"05a2d7332eb9d8bf164487c743a2e93c21b16bb2061a93e3ee2ceb508eadb753","translation":"Minta Sammy tetap di sini"}
+{"id":"sharedassets0.assets:8015:choices[1].choiceText","source_sha256":"89713b9c9c1b8f659c9f49db25e4a47886dd673fee248c3f650391f09a759cef","translation":"Ajak Sammy ikut"}
+{"id":"sharedassets0.assets:7838:dialogueText","source_sha256":"cda47c89fccf107402d1ddbce7072f38385dc559f0458e0e4ec28e42c73f1e27","translation":"Iya... oke, ada benarnya."}
+{"id":"sharedassets0.assets:8874:dialogueText","source_sha256":"0ed5f71ad3452b4038f165e7a80111e4cfa9374f2277aa5b566b67ac7aee3eec","translation":"Mau pergi dari sini? "}
+{"id":"sharedassets0.assets:4713:dialogueText","source_sha256":"1211a509cec259082aec74e2aa14a87533015a9774e8093f6e71b8de537c6eb9","translation":"<position=center,0>Iya... aku mau."}
+{"id":"sharedassets0.assets:9602:dialogueText","source_sha256":"9f6b4429a40b60585c3e0317a628ac005f5f1ddc369b25cd76026cacdd29d41e","translation":"<call=HideSummer><position=center,1><advancetime><music=none>Kamu membayar makananmu lalu keluar. "}
+{"id":"sharedassets0.assets:10702:dialogueText","source_sha256":"b7a1258682d461d72e1304c520abf544a735ad91cd440d99809b221b368757e0","translation":"Begitu sampai di luar, di udara yang hangat, Sammy melepas bajumu dan mengembalikannya. "}
+{"id":"sharedassets0.assets:9481:dialogueText","source_sha256":"ea0147170f9a845503c90e6a4dda48d28fe88335d7a22e115975fa7207bec6b9","translation":"Makasih udah pinjamin baju. Sekarang aku udah nggak apa-apa."}
+{"id":"sharedassets0.assets:7226:dialogueText","source_sha256":"ba2656733431e8d0c7788f9260ff4f67558971708455184d4ce933766bfdadca","translation":"Maaf makan siangnya jadi kepotong. "}
+{"id":"sharedassets0.assets:6951:dialogueText","source_sha256":"7aa6142de8d5952294d695b93e7786e4081df894c4bd583f7a7c7a0ed3e58176","translation":"<music=daybreeze>Nggak apa-apa. Toh masih ada hari esok."}

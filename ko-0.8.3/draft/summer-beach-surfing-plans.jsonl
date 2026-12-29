@@ -1,0 +1,46 @@
+{"id":"sharedassets0.assets:8638:dialogueText","source_sha256":"f7686a8864e84d0b0e51a076f1a0b4251307ecd297bd22cf2981fae6b65b78dc","translation":"서머 뒤에서 부서지는 파도가 눈에 들어오자 그쪽으로 화제를 돌린다."}
+{"id":"sharedassets0.assets:7475:dialogueText","source_sha256":"9e1c34c0fd643e39a5e9837322722ad590ccc5790b16d586641f2b2318627876","translation":"와, 오늘 바다가 정말 사납네.<page>\n나가서 파도 타면 재밌겠다, 그치?"}
+{"id":"sharedassets0.assets:6218:dialogueText","source_sha256":"55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e","translation":"뭐?"}
+{"id":"sharedassets0.assets:6445:dialogueText","source_sha256":"fe8767b87b04d09efe5e3e0086fd07b9eac538fd8f06189a3fe85eff242c2a8b","translation":"서머가 고개를 돌려 잠시 파도를 가늠한다. 한동안 생각해 보다가 다시 당신을 바라본다."}
+{"id":"sharedassets0.assets:2877:dialogueText","source_sha256":"24b8835a349bea233b084f210a44f0b605b0357eb09130e071f8f19c9083301e","translation":"와, 너 미쳤어, 친구!<page>\n파도가 벌써 장난 아닌데 바람도 더 거세진다던데.<page>\n죽고 싶기라도 해?"}
+{"id":"sharedassets0.assets:2877:choices[0].choiceText","source_sha256":"c074e58d7a5207fdf6abb88bef510d4a029df899eab9d33fb51cd3262e02a0ce","translation":"허세 부리기"}
+{"id":"sharedassets0.assets:2877:choices[1].choiceText","source_sha256":"66aad683d034f68eeccd8df477ffffeaa53d3ab7153fe356a81bb61949ca5b37","translation":"말을 거두기"}
+{"id":"sharedassets0.assets:6433:dialogueText","source_sha256":"9876d7920f8f82c37b35b77bdaa618d33a1ea950cb7dd2abff040c176da3eb95","translation":"아, 저 정도면 그렇게 심하진 않아…<page>\n뭐 이해해. 무서우면 안 해도 돼. "}
+{"id":"sharedassets0.assets:7669:dialogueText","source_sha256":"250cc9c5f77c82f25c484842c8a1e3d556b360015c6cc95998190cfbec113cb7","translation":"아, 뭐… 그런 것 같아…\n"}
+{"id":"sharedassets0.assets:4763:dialogueText","source_sha256":"c626585bc7476344faf3ec49c0dd14fd92a98a1bb514b91b1b4635dceb478cb4","translation":"괜찮아, 친구. 서핑한 지 오래됐다고 했잖아, 그렇지?<page>\n네 말대로 지금도 험해 보이는데, 내가 날씨에 귀 기울이는 편이라 알거든. 한두 시간 안에 진짜아 나빠진대.<page>\n지금 제대로 즐길 방법은 아예 없어.<page>\n그래도 오늘 지나면 한동안 날씨가 엄청 좋다더라.<page>\n바람도 일정하고, 파도도 딱 좋고, 뭐 그런 거.<page>\n그러니까 나중에 언제든 타러 갈 수 있어… 네가 원하면."}
+{"id":"sharedassets0.assets:4763:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"응"}
+{"id":"sharedassets0.assets:4763:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니"}
+{"id":"sharedassets0.assets:6570:dialogueText","source_sha256":"fe1902a4cde487407b8bf29bf635effb747157583e4b262cb1c1125157d9fbee","translation":"하하, 아니이, 친구. 완전히 틀렸어."}
+{"id":"sharedassets0.assets:7758:dialogueText","source_sha256":"17b993b8894111d29a5686c3a8dfa47e0e3af6b92f6f0a80cd01cbbc90538456","translation":"응??"}
+{"id":"sharedassets0.assets:4691:dialogueText","source_sha256":"8c857a0e627b6c030df1151675a016b82dc515c03a10fe7df7e61e458e0cf7a6","translation":"당연하지. 엄청 재밌겠다!"}
+{"id":"sharedassets0.assets:9520:dialogueText","source_sha256":"5a91486fe6af4eae2c0840ac5260d81226c22256cf78e42df481c63b108e406e","translation":"음, 모르겠어…<page>\n서핑 안 한 지 한참 됐고… "}
+{"id":"sharedassets0.assets:5676:dialogueText","source_sha256":"099b1f68c0bbabd4cf79d68dcafe5d3ad28541cbd8a5654485385512ec00093b","translation":"이봐, 친구, 뭐 어때. 어차피 난 여기 나와 있을 거야, 알지?"}
+{"id":"sharedassets0.assets:8606:dialogueText","source_sha256":"f8324c84ffb484428d96d3ac122d924a3b214a13b5e6d3c4cb6ed852d1201df2","translation":"끝내주네! 데이트다!"}
+{"id":"sharedassets0.assets:8668:dialogueText","source_sha256":"bc9f14150ee1d0a9b351b95e960eee2986d13ef43404f2742880c14415beae65","translation":"아, 그래? 지금은 데이트 아니야?"}
+{"id":"sharedassets0.assets:4473:dialogueText","source_sha256":"2fa64e47764f375377014ad837530d0e2886861f2546b55c908795134cb57389","translation":"헤헤, 알았어, 내가 말렸네.<page>\n그래, 이것도 데이트라고 할 수 있지.<page>\n하지만 물에 나가서 어떻게 되는지 봐야지.<page>\n진짜 나하고 어울릴 수 있는지 그때가 제대로 된 시험이야. "}
+{"id":"sharedassets0.assets:10421:dialogueText","source_sha256":"3d235510f2b458f6727294e460eef76dccde8cbb556d901549defe37a5545ce1","translation":"그런 것 같네… 응. <page>\n내가 정하게 해 줘서 고마워."}
+{"id":"sharedassets0.assets:8586:dialogueText","source_sha256":"d0b066cfcba8d6361d150f486a10cf199f866771a9a1f2be55c84d550df8b730","translation":"뭘 그런 걸, 친구."}
+{"id":"sharedassets0.assets:5061:dialogueText","source_sha256":"8910e2ac9e9c5f7ba73f0fd6ef6bd23d89f788123836f4935bbaf9abbe0544e3","translation":"좋아, 그럼 두고 보자!"}
+{"id":"sharedassets0.assets:9490:dialogueText","source_sha256":"37896e8ebd55eaf991ecfa682284d8dddd3b7e043359e856a7c28f71ed43f4da","translation":"<show=summer>두 사람은 한동안 더 얘기를 나눈다. 당신의 특별한 상황과 부상, 서머가 그 밖에 좋아하는 것 등 여러 가지를 이야기한다."}
+{"id":"sharedassets0.assets:8112:dialogueText","source_sha256":"4dcd12631f2741d15c11062f069132e427c7a7763ef530e221631b1f9d5fa972","translation":"<advancetime>이야기가 마무리될 무렵 서머는 분명히 집에 갈 채비를 하고 있다. 예고한 대로 파도는 거세게 몰아친다."}
+{"id":"sharedassets0.assets:5255:dialogueText","source_sha256":"2e69dcc2788544c13fb16434a2f87d103705612a37a683337445bfa5109f70dc","translation":"재밌었네. 맛있는 것 먹으면서 같이 놀아 줘서 고마워.\n"}
+{"id":"sharedassets0.assets:4466:dialogueText","source_sha256":"4efe0d3fabc9a3ef46718086def6f8b882218386e8a56e74bab37e4a3a6cbc81","translation":"나도. 언제 또 이렇게 하자."}
+{"id":"sharedassets0.assets:4958:dialogueText","source_sha256":"6dbaeaecfaff2c8f77abbe5c3cb6864207f0c229284be5a3aa2eb14f3bf9a5da","translation":"당연하지. 다음에는 서핑도 할 수 있겠네!<page>\n오기 보면 내가 안부 전해 달랬다고 해. "}
+{"id":"sharedassets0.assets:6167:dialogueText","source_sha256":"a2169e688072b30dfe8ae24af06cfc5907e9f866f66e85a610d027a8c53134bc","translation":"헤, 그럴게. 또 봐!"}
+{"id":"sharedassets0.assets:10092:dialogueText","source_sha256":"1ee7ee7b390d15124ec69320a93207f8792063c913c275aec651d8f989b637d2","translation":"실은…<page>\n가 봐야 할 데가 있어서, 나중에 올게."}
+{"id":"sharedassets0.assets:2641:dialogueText","source_sha256":"40789606e7dc30ea4e5f7b45339c9b79352ef7b0755d5a4c6c8a29f32c400a64","translation":"전혀 문제없어, 친구. 또 봐!"}
+{"id":"sharedassets0.assets:8019:choices[0].choiceText","source_sha256":"8655aaf2f3d1cd6c61f15b3d32c41500cd5d01cedc13d7239014101571a9ecf6","translation":"음식 사기"}
+{"id":"sharedassets0.assets:8019:choices[1].choiceText","source_sha256":"8f8548a8c6415fb1ff03f9b75ed5b184f29a134522d7220b6440e3a228bdae8f","translation":"서핑하러 가기"}
+{"id":"sharedassets0.assets:8019:choices[2].choiceText","source_sha256":"ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de","translation":"머리핀"}
+{"id":"sharedassets0.assets:10573:dialogueText","source_sha256":"abcf4946eb2a647d29af00c01d8633eb6b2b7ed891ade74e4b8ba4a57e2b9225","translation":"안녕, 어… 어, 머리핀은 어디 있어?"}
+{"id":"sharedassets0.assets:1378:dialogueText","source_sha256":"708b2c4b038339d5c128c8f0b2e7565adbded80f0e4501601eca35014364c6ac","translation":"응? 아, 파도 타다가 잃어버리긴 싫거든. 알지?<page>\n걱정 마. 집에 잘 뒀어."}
+{"id":"sharedassets0.assets:7196:dialogueText","source_sha256":"e51e08eeef69ebd42268622788cddafbe5d09fa52d44a470e40a4235f9cdbfb9","translation":"아, 그래. 잘했어."}
+{"id":"sharedassets0.assets:4587:dialogueText","source_sha256":"a80a44c826d6a734d9ec017e3a3d5980103bc388f4252fc75f23e42e94ca3411","translation":"그래서, 오늘은 뭐 할까?"}
+{"id":"sharedassets0.assets:7291:dialogueText","source_sha256":"4bdc3ce1d84731bd72c5542047da4096dd308bd10bc1447dc2da05c912ad6f11","translation":"서머가 버거를 먹기 시작한다. 몇 입 뒤 머리카락 뒤로 다시 눈이 내다보이는 게 보인다.<page>\n그 눈을 애정 어린 시선으로 바라보는데 서머가 눈치챈다."}
+{"id":"sharedassets0.assets:4764:dialogueText","source_sha256":"b483184dcf9cad0555da17261c437dcd52a094c2510705ffda314ee93a79a3a7","translation":"응?"}
+{"id":"sharedassets0.assets:10018:dialogueText","source_sha256":"be2bbcf1ef3c896612faa15e744698a3e0e6379a99c486e0cabf47c0635fde53","translation":"아무것도 아냐. 그냥 네가 참 예쁘구나 생각했어."}
+{"id":"sharedassets0.assets:7209:dialogueText","source_sha256":"d2923c0a3807e3e6615eadcc79b1614412b9935aa8af670986dab6fb6fef8fd5","translation":"친구, 나 지금 이 버거를 <i>박살</i> 내고 있잖아. 하하, \"예쁘게\" 보일 리 없는데."}
+{"id":"sharedassets0.assets:6317:dialogueText","source_sha256":"42a2d4abe8781d22fddba768d28ed74f5d3c292c0e910cd98b11d9b9b40ea057","translation":"예뻐. 정말이야."}
+{"id":"sharedassets0.assets:10920:dialogueText","source_sha256":"dcad2baf2be6908a228f11cc2a661ae0ef9c65fdad567bbf964329974e81ff9f","translation":"아, 그러니까 먹는 모습 보면 흥분하는 타입이야, 응?"}
+{"id":"sharedassets0.assets:3654:dialogueText","source_sha256":"46d8652960f2fd1567df4206b8702eaabf4e15e90f4714976459ed2fac0ca45d","translation":"뭐라고??"}
+{"id":"sharedassets0.assets:8739:dialogueText","source_sha256":"d13009f4124f89e516f940e9bfdbc28fa408acada8e5fed59c8c735c7b5bee49","translation":"두 사람이 음식을 먹으며 웃고 떠든다. 서머가 식사를 마치고 만족스러운 한숨을 쉬며 몸을 뒤로 기댄다."}

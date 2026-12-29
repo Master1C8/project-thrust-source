@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	Sisa Pasangan: 
+ui	gene.required-stability	Required Stability: 	Stabilitas yang Diperlukan: 
+ui	gene.sequence-stability	Sequence Stability: 	Stabilitas Urutan: 
+ui	gene.bypassed	Bypassed	Dilewati
+ui	gene.bypassed	Success?	Berhasil?
+ui	gene.success	Success!	Berhasil!
+ui	gene.failed	Failed	Gagal
+ui	name.too-long	Name too long!	Nama terlalu panjang!
+ui	contact.height	{0} cm / {1}' {2}"	{0} cm / {1}' {2}"
+ui	contact.weight	{0} kg / {1} lbs	{0} kg / {1} lbs
+ui	save.new	New Save	Simpanan Baru
+ui	save.overwrite-prefix	Overwrite Save:\n	Timpa Simpanan:\n
+ui	save.load-prefix	Load Save:\n	Muat Simpanan:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\nProgres yang belum disimpan akan hilang.
+ui	save.notice-saved-prefix	Saved to 	Disimpan ke 
+ui	save.notice-loaded-prefix	Loaded from 	Dimuat dari 
+ui	gallery.page	Page {0} of {1}	Halaman {0} dari {1}
+ui	gallery.unlocked	{0} of {1} Unlocked	{0} dari {1} Terbuka
+ui	gallery.unlocks-version	Unlocks in v	Terbuka di v
+ui	cardio.target	Target: {0}	Target: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	Langkah/mnt: {0}
+ui	log.you	You	Kamu
+ui	clock.am	AM	AM
+ui	clock.pm	PM	PM
+ui	clock.day-prefix	Day {0}, 	Hari {0}, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	Peringatan: Paket bahasa ini dibuat untuk versi 
+ui	language.version-warning-current	.\nCurrent version is 	.\nVersi saat ini 
+ui	language.version-warning-end	. Some text may not be translated.	. Sebagian teks mungkin belum diterjemahkan.

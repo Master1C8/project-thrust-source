@@ -1,0 +1,56 @@
+{"id":"sharedassets0.assets:6561:dialogueText","source_sha256":"cb69c442a342512d046a8c50d96d53c5b71379988031fcd45e4ef7e7a8eb1ce3","translation":"<show=carla>……名前、なんだっけ？"}
+{"id":"sharedassets0.assets:6561:choices[0].choiceText","source_sha256":"62de695c93b80996d0d5c8053c51e6220b60f5d48a35253212240dea5b77040d","translation":"シェリル"}
+{"id":"sharedassets0.assets:6561:choices[1].choiceText","source_sha256":"fa3923098217521c3a20d59347f67e818b0051cde13b371c478cd5744aaef218","translation":"キャシー"}
+{"id":"sharedassets0.assets:6561:choices[2].choiceText","source_sha256":"ad8d83ffd82b5a8ed429e8592b5cb3e6e83a033770868a1a00c6fd1e7fae242c","translation":"カーラ"}
+{"id":"sharedassets0.assets:3972:dialogueText","source_sha256":"94700d62249687781e1aa65736853045e380f6d934ed775ad12e38aef81f14a8","translation":"やあ、カーラだよね？"}
+{"id":"sharedassets0.assets:7737:dialogueText","source_sha256":"3a1c5c193fcc38024295800a159de37d8dfebe865701d25b3c5360f836ee8358","translation":"やあ、キャシーだよね？"}
+{"id":"sharedassets0.assets:9863:dialogueText","source_sha256":"3f9aefbd66e663f5adffde1d11fb44b4bf00ab76681eddb1b02187231931bad9","translation":"やあ、シェリルだよね？"}
+{"id":"sharedassets0.assets:5060:dialogueText","source_sha256":"8880014948441b6a1b254fb8381aaa5b5526f5e6f797114324c8e857839a7d3b","translation":"カーラよ。"}
+{"id":"sharedassets0.assets:4534:dialogueText","source_sha256":"61360b0276e4ffc9563abee4786a0b5274c30c1f59fa0ddc97ae7bfd4fd7dcc5","translation":"あ……ごめん。"}
+{"id":"sharedassets0.assets:10821:dialogueText","source_sha256":"fb224d370b6f365ff4105d3af246d053bab453b835c69616060ee83ab1b0edc5","translation":"いいの。会ったの、ずいぶん前だもんね。"}
+{"id":"sharedassets0.assets:9052:dialogueText","source_sha256":"989cfb351bdb4945beed81e6de9c369406bb251c2831ba2a330752472f544a53","translation":"……(you)、だよね？ "}
+{"id":"sharedassets0.assets:9363:dialogueText","source_sha256":"74b779a59b7506d0774f9c8e180491a25c89cc0e65b22bb9b0e51c8c00c834ce","translation":"そう、僕だよ！"}
+{"id":"sharedassets0.assets:5490:dialogueText","source_sha256":"9a061af6acb9fede879d552d2bd607728ff09bb9f0f12d0e9ddce3abca9357f9","translation":"どこ行ってたの？ <page>\nここ何週間か、また朝から目が覚めるような話ができたらって思ってたんだ。"}
+{"id":"sharedassets0.assets:9459:dialogueText","source_sha256":"aedb1c0810e45f57ed452943566d1361b8062c1b02bfb82a8661ab7fa54d8f24","translation":"ああ、いや……実はさ…… "}
+{"id":"sharedassets0.assets:9459:choices[0].choiceText","source_sha256":"cfb7a588a50b54ae4e2ce921a732b774ff6f093a4b67f4d821e4f5c26525e55d","translation":"全部話す"}
+{"id":"sharedassets0.assets:9459:choices[1].choiceText","source_sha256":"b522f2d1ca8ce24a2493262f9982222f869a1275bb8a243aab018abfc204ffb9","translation":"少しだけ話す"}
+{"id":"sharedassets0.assets:9459:choices[2].choiceText","source_sha256":"2aa9228f63b385c44b17d026de165afb60b3c9688934f99f88044362aa5b6090","translation":"何も話さない"}
+{"id":"sharedassets0.assets:3786:dialogueText","source_sha256":"aa0747338c768e6327a8816ee02fa310b9c2bc463f3f5b8702f6739c52603aaf","translation":"仕事、昼食、研究所、撃たれたこと、メルセデス、デイナ、オーギー。あなたは何もかも話した。"}
+{"id":"sharedassets0.assets:9399:dialogueText","source_sha256":"f87f96c3f29709a32dba37d9ee32a605cead2545656c79420ffb5f4864979531","translation":"うーん……あんまり話したくないんだ。"}
+{"id":"sharedassets0.assets:9415:dialogueText","source_sha256":"ae4861b9eb922506cdc84779a66cf32fd792e0292fc06d3c51f5fcaf91e99426","translation":"あなたは大まかな経緯を話す。仕事の初日、研究所、撃たれたこと、そして今は戻ってきたこと。<page>\nむやみに言いふらしていいか分からないので、血清のことは伏せておく。"}
+{"id":"sharedassets0.assets:6605:dialogueText","source_sha256":"5db1eb8fc3f685324ced7d745278715b2c4b058befa46d70e4b35559d647c6bf","translation":"なんだ、つまんないの。"}
+{"id":"sharedassets0.assets:6434:dialogueText","source_sha256":"bb5321aa345eeb3ef2cae47ffc968596c29b71c4f550c2d16dc863e6ed999426","translation":"うわ、大変だったね。無事でよかった。じゃあ、完治するまで仕事はお休み？"}
+{"id":"sharedassets0.assets:6801:dialogueText","source_sha256":"17aedfa523930f61017df9aa4d324316e4049dc803928953f4c74a7f139c09ad","translation":"うわ……それは……すごいね。<page>\n覆面のスパイに、遺伝子改変、ほぼずっと監視されっぱなし……それに、誰かに命を狙われるかもしれないって？<page>\n……<page>\nからかってるでしょ。"}
+{"id":"sharedassets0.assets:6801:choices[0].choiceText","source_sha256":"5b0a92c78b4bb5833ed9916efd030907ad8235665620516765be4a48353fcfc0","translation":"からかってない"}
+{"id":"sharedassets0.assets:6801:choices[1].choiceText","source_sha256":"afa497455f37b1c5502215a120fb275f10a6029b528bbab73a2e12f81bc53a1b","translation":"からかっただけ"}
+{"id":"sharedassets0.assets:5580:dialogueText","source_sha256":"d0bd956e2055531d4a3d15cc0aa30331b130a6854ee6349693b9c45f42855b70","translation":"ああ、いや、仕事はできるよ。ただリハビリは必要なんだ。今は十数メートル走っただけで息が上がっちゃってさ。"}
+{"id":"sharedassets0.assets:4510:dialogueText","source_sha256":"bddb6a459b620c4dad33d50614e2482e5e7578b31b4e35cbb713b3ee365f0347","translation":"本当だよ。嘘ならよかったんだけどね。"}
+{"id":"sharedassets0.assets:6556:dialogueText","source_sha256":"ca15a8a3b896c35b8fdf77169ead0bf3375b395d8b158528b51e5bae1ce5cf1e","translation":"……うん、からかった。でもリハビリの話は本当だよ。今からジムに行くんだ。 "}
+{"id":"sharedassets0.assets:3564:dialogueText","source_sha256":"becd9161d0c8e7bb3bbbbd8a4a7272189523ba5f0f94151b6371be0bde2ca4b1","translation":"作り話ってことにしておけば、彼女を巻き込まずに済むかもしれない。"}
+{"id":"sharedassets0.assets:5616:dialogueText","source_sha256":"330ec87f31e897f886c9c9866d4a60f4a61bc03a314b16297cc658622cea1993","translation":"やっぱり！ まあ、面白い話ではあったよ！"}
+{"id":"sharedassets0.assets:9902:dialogueText","source_sha256":"ceade43b9c2d439f081d2e994083a4f2e0337a26ca67b14d116d7e9e9c99ef7d","translation":"すごいね……私が思ってたより、ずっと波瀾万丈な人生を送ってるんだね。"}
+{"id":"sharedassets0.assets:7714:dialogueText","source_sha256":"74068a943e85fe3dcd2661ac503d6d21e0cc3ef3c68da7785c65733f7976d6d7","translation":"それは大変だ。早く治るといいね。<page>\n……面白い近況報告も、また朝に聞かせてね。"}
+{"id":"sharedassets0.assets:10596:dialogueText","source_sha256":"6d7a40a546ae6bc8616658497e1ab536319d2a5ecc2f353b57dd6950329f5c18","translation":"あ、バス来た。<page>\nじゃあまたね。話せてよかった！"}
+{"id":"sharedassets0.assets:1956:dialogueText","source_sha256":"ec747ea7bcb33ce883b1137218fd40d820f3489cc08e9dd5056b94089146b0c4","translation":"<hide=carla>彼女を乗せたバスが走り出す。彼女はかすかにほほ笑みながら、あなたのほうを振り返る。"}
+{"id":"sharedassets0.assets:8163:dialogueText","source_sha256":"2fac465fb73918a953e5754359eeb6f9d9325248b78dd206b69d6c4f684cda57","translation":"あ、バス来た……じゃあ、またね。"}
+{"id":"sharedassets0.assets:3565:dialogueText","source_sha256":"89bec31353c7df596c45c8ed05d5b16391e7678d753ec8c2826bdd8547736ef4","translation":"<hide=carla>彼女を乗せたバスが走り出す。彼女は残念そうな顔で、あなたのほうを振り返る。"}
+{"id":"sharedassets0.assets:5685:dialogueText","source_sha256":"5539a1e5772edaf44abdfcd4f72dfd93e70133d28f2178598686e0eec0622d4b","translation":"<music=none>数分後、自分の乗るバスも来た。あなたはジムへ向かった。"}
+{"id":"sharedassets0.assets:1395:dialogueText","source_sha256":"7550b6d229cfa910702a9820ca610e88053d95a19f7c31d4c32542056cd368bf","translation":"<advancetime>ジムに着いて見回すと、人はまばらだ。<page>\n街の人たちが来るには、まだ早い時間なのだろう。"}
+{"id":"sharedassets0.assets:9175:dialogueText","source_sha256":"0061c1d74c544290b69ead457f5e746d61a967dcbf89ff06370202340190fadc","translation":"<show=nerina><music=miamiviceroy>ひときわ大柄なサメの女性がトレーニングしている。身長は二メートルはありそうで、重いバーベルを軽々と持ち上げている。<page>あの筋肉よりも大きいのは、胸くらいだ。なんてこった。<page>\n彼女に視線を気づかれ、あなたは思わず目をそらす。<page>\n彼女はバーベルをラックに戻し、こちらに近づいてくる。"}
+{"id":"sharedassets0.assets:8082:dialogueText","source_sha256":"86c98a8beecdd46d395c402a7b42ff0529a72a47a427d7bf0aa9eb366704791e","translation":"よっ、あんたが新しいお客さん？"}
+{"id":"sharedassets0.assets:11002:dialogueText","source_sha256":"155defead219d04045496971f6423de833b1713f1ec9775ecc7085801587fea7","translation":"艶っぽい声だ。少し近すぎるくらいの距離まで寄ってきて、荒い息の熱さまで伝わってくる。"}
+{"id":"sharedassets0.assets:7852:dialogueText","source_sha256":"a245c0f2432c2738daabd1f740a44d07a73bfda5ed2ae24626db592fb430308f","translation":"あ、えっと……ネリーナさんを探してて。理学療法をお願いしたくて。"}
+{"id":"sharedassets0.assets:9341:dialogueText","source_sha256":"a5078d57cb1a2cbb3b5eef1b8192dd2adbb1e919a5582054eddc92d29aebe75b","translation":"なら、目の前にいるよ。で、どういう事情だい、ちびっこ？ "}
+{"id":"sharedassets0.assets:7917:dialogueText","source_sha256":"06060f6e4f66ebaec21b9bc45b51e8b8a16524c29626f6f5950276b861a0a074","translation":"そういえばこのところ、身の上話をやたらと聞かれることに気づく。"}
+{"id":"sharedassets0.assets:7917:choices[0].choiceText","source_sha256":"79305c153ea1e8ad790816ce629b402543eedb7b7f328bdb6fc81231ffe504f7","translation":"率直に話す"}
+{"id":"sharedassets0.assets:7917:choices[1].choiceText","source_sha256":"40dccc491961147e13318aad2dfb67152e681694f856e8bc961992bbfeb307b8","translation":"話をそらす"}
+{"id":"sharedassets0.assets:8895:dialogueText","source_sha256":"458ce92e016d29a8bf2ca19254908c1dee8a677c6b09638e1b7e206d4dbaa58d","translation":"あなたはケガを負った経緯、医療と捜査の両面から監視を受けていること、そして自分が世界を救う遺伝学上の切り札かもしれないことを話す。"}
+{"id":"sharedassets0.assets:5597:dialogueText","source_sha256":"4f125b54a2e2668573e11798f241295e2aa22d2035526ccd7678c85f3b53c542","translation":"そりゃ運がいい！ 撃たれたことのある人のリハビリなら、何人か担当したことあるよ。<page>\nだから、きっと大きな問題もなく元に戻せるはずさ。"}
+{"id":"sharedassets0.assets:1717:dialogueText","source_sha256":"b74333b78c62262aa161076fb167f4c2e64a358af3baedd2f919f9a04f208ca2","translation":"うっわ、マジかよ！ とんでもない話だな！<page>\nそれで警官に見張られてるって？ あんた、ワルなのかい？"}
+{"id":"sharedassets0.assets:1717:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"そうだ"}
+{"id":"sharedassets0.assets:1717:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"違う"}
+{"id":"sharedassets0.assets:7283:dialogueText","source_sha256":"2c8eba8d2addf355ccb7c01f8297e4a9f075cf786e40bc304ac2261008efe218","translation":"うわ、それはきついな。 "}
+{"id":"sharedassets0.assets:6280:dialogueText","source_sha256":"a61953a58e7f0e3b36dd56ee3e77dc34251cfcef171deff3dc28f7d9d31d45ad","translation":"ああ、もちろん。筋金入りの国家の敵だよ。"}
+{"id":"sharedassets0.assets:3468:dialogueText","source_sha256":"335d6f65a71ce8968e3328a90b352638f85c7d208dccb5f48c85ccc663607552","translation":"いや……違うよ。たまたま巻き込まれただけ。"}
+{"id":"sharedassets0.assets:5739:dialogueText","source_sha256":"de93386abb1a42c74bb1b647004d718e5afbb062cefeb5a6f662760345902d65","translation":"ははっ、最高！"}
+{"id":"sharedassets0.assets:4796:dialogueText","source_sha256":"7eb59df713abad90682f9c639d9b1ae6a4bde692ccf43ad2978325469c0bfca1","translation":"ふーん。あんた、いい子なんだろうね。"}

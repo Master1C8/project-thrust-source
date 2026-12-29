@@ -1,0 +1,29 @@
+{"id":"sharedassets0.assets:2027:dialogueText","source_sha256":"7b945f226d50aade9e030bf46c68c7effdb136261c29b77a09b8a6bcaa167b36","translation":"<show=dana><emotion=talking>เรื่องที่ฉันพูดไปก่อนหน้านี้ คุณก็รู้...<page>\nเราต้องระวังไม่ให้ใครจับได้ว่าแอบเล่นกัน...<page>\nแต่ว่า... นาน ๆ ทีคงไม่เสียหายอะไรหรอกมั้ง"}
+{"id":"sharedassets0.assets:1917:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"เข้าใจ"}
+{"id":"sharedassets0.assets:1917:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"ไม่เข้าใจ"}
+{"id":"sharedassets0.assets:1917:dialogueText","source_sha256":"e70caf4ed94c40247777afafc50f2567ec79518ecbb68a2cd8c2c096c0e4bb11","translation":"<show=dana><emotion=talking>ฟังนะ อย่าคิดไปไกลกับเรื่องนี้<page>\nฉันแค่อยากระบายความเครียด แล้วคุณก็บังเอิญว่างพอดี<page>\nเข้าใจไหม?"}
+{"id":"sharedassets0.assets:6578:dialogueText","source_sha256":"eb2c58d6ef51d26df466a1081cdfa2b723c989cde0b83b6832de20eae1c1863a","translation":"อืม ๆ ผมเข้าใจแล้วครับ"}
+{"id":"sharedassets0.assets:2607:dialogueText","source_sha256":"bdd76d7d5cc3e24f40439a286cdfa3ad00b084bababc34113a76ef5b5e2f438b","translation":"ก็ไม่ค่อยเข้าใจนะครับ<page>\nคุณจะมาชักให้ผมแล้วบอกว่าไม่ได้มีความหมายอะไรเลยแบบนั้นไม่ได้สิ"}
+{"id":"sharedassets0.assets:9847:dialogueText","source_sha256":"c89875849c20f7a1bb2888cca4b55886099a9119ae73649840811ed543e5fe1a","translation":"เด็กดี<page>\nตอนนี้ฉันต้องติดต่อออกกี ขอตัวไปโทรศัพท์ก่อนนะ"}
+{"id":"sharedassets0.assets:1427:dialogueText","source_sha256":"a31aceb0ac6ceaabfb55e3024038d5eaa79233d2b37602de13b97e0691bb17f9","translation":"งั้นก็ได้ครับ..."}
+{"id":"sharedassets0.assets:3887:dialogueText","source_sha256":"4eb7bace00865b97096d350a3d17243ce9d9a700b7da361090eee12d00e2c0c4","translation":"เธอหยิบโทรศัพท์ขึ้นมากดโทรโดยไม่รอฟังคำตอบคุณ"}
+{"id":"sharedassets0.assets:9534:dialogueText","source_sha256":"cb0336c85e1f9bd61d017b6a33cdd3fdb23b8438bdb24f2ddc70ae9b3761cbba","translation":"ให้ตายสิ (you) อย่าทำให้เรื่องบ้า ๆ นี่มันยุ่งไปกว่านี้เลย<page>\nแค่ต้องให้คุณทำงานแทนฉันตอนที่ฉันประจำอยู่ที่นี่ก็แย่พอแล้ว ฉันไม่อยากโดนจับได้ว่าแอบทำเรื่องอย่างว่ากับพยานที่อยู่ในการคุ้มครองอีก<page>\nเข้าใจหรือยัง?"}
+{"id":"sharedassets0.assets:5602:dialogueText","source_sha256":"d2f40f809188c8bdd25df7f85729cc741a4cffcd8d5c3b8a7b27da38dd560fae","translation":"ผม... เออ เข้าใจแล้ว ให้ตายสิ"}
+{"id":"sharedassets0.assets:10592:dialogueText","source_sha256":"e3248234ebfbd93365347a768ced1cd5d3ae91def5a9c1d768d765a3a10dcf32","translation":"คุณเสียใจจริง ๆ พอเห็นแบบนั้นสายตาเธอก็อ่อนลง "}
+{"id":"sharedassets0.assets:9344:dialogueText","source_sha256":"768dac229f18f8306583b16a5134094c48dfe9c4f4b20fe8a55be9fff6af2fb0","translation":"นี่... ไว้ทุกอย่างจบแล้วเราค่อยมาคุยกันนะ<page>\nตอนนี้ตั้งใจกับคดี แล้วหาตัวคนที่ทำแบบนี้กับคุณให้เจอก่อน ตกลงไหม?"}
+{"id":"sharedassets0.assets:8247:dialogueText","source_sha256":"27f0b394e7b70af07b33b7de71584abc2ef7780eafc943e458ad357cddba86fb","translation":"อืม... ได้ครับ"}
+{"id":"sharedassets0.assets:1939:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"เอาสิ"}
+{"id":"sharedassets0.assets:1939:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"ไว้คราวหน้า"}
+{"id":"sharedassets0.assets:1939:dialogueText","source_sha256":"bb981f3a9e12aaba0a4e37b0d657978baeccd9e8ce42589e45a06e0381eb72bb","translation":"คุณอยาก... เล่นกันหน่อยไหม?"}
+{"id":"sharedassets0.assets:4107:dialogueText","source_sha256":"d3daf2894dd6ea33e15df833c26f30f4e6ac46e131452a6a63fd32aa05e797b5","translation":"เธอกวักนิ้วเรียกคุณเข้าไปหา ขณะที่คุณดึงกางเกงลง ควยที่กำลังแข็งตัวดีดหลุดจากที่คุมขังทันที"}
+{"id":"sharedassets0.assets:3091:dialogueText","source_sha256":"6b50dc13989496071d578a307fdb0d3857c2cdfd89f553e9b2620170bad39a4b","translation":"เอ่อ... ไว้คราวหน้าได้ไหมครับ?"}
+{"id":"sharedassets0.assets:1544:dialogueText","source_sha256":"34237b5c8c4d8475fa86bab31eba69dba0d1bb0b2b2bc44d4725389c7884ab68","translation":"อยากสิครับ อยากสุด ๆ เลย"}
+{"id":"sharedassets0.assets:1177:dialogueText","source_sha256":"6a9c51e01e405b9873ffc576847b005c5c6a04fef43bd301fdf7ea25a1cc904d","translation":"มานี่สิ พ่อคนตัวใหญ่"}
+{"id":"sharedassets0.assets:6996:dialogueText","source_sha256":"066cb52b56d4a38b29bc52ea7022adb49a2918310bb8ae69c52d48367da48ce2","translation":"เงียบไปเลยคุณ!"}
+{"id":"sharedassets0.assets:3895:dialogueText","source_sha256":"176526e92b7cf6a2d71dd6c97a446b2d6be7ab920af2ad597fa410e786097b5d","translation":"แน่ใจนะครับ? คราวก่อนดูจะลำบากเอาเรื่องอยู่นี่ครับ"}
+{"id":"sharedassets0.assets:9856:dialogueText","source_sha256":"820243eeacfdd8058cdf7ed18636c793f1b362be9bd5c1c043040b694ea25120","translation":"นาน ๆ ทีได้ “ปลดปล่อย” ยามเช้าบ้าง ผมไม่ขัดอยู่แล้วครับ"}
+{"id":"sharedassets0.assets:9922:dialogueText","source_sha256":"8cf13a3cab47586d0b3ee747713320cb306b5c5e1ec4f8d0634699c6e4a73893","translation":"ก็แน่ละสิ พ่อคนหื่น "}
+{"id":"sharedassets0.assets:8272:dialogueText","source_sha256":"dae0b61ecfabaa9e9b4e18172109b99bc1d4b7f8f5d923d9d1714dffed7625fd","translation":"ฮ่า ๆ ได้ ๆ ผมจะปิดปากเงียบเลย"}
+{"id":"sharedassets0.assets:4022:dialogueText","source_sha256":"0c4ea461ceb960b3592ffd91a4241212e64be1b6bf230429e905115867ed5cff","translation":"เธอขยิบตาให้คุณนิดหนึ่ง"}
+{"id":"sharedassets0.assets:2746:dialogueText","source_sha256":"aff0504b994309fb566787850c3e5a57925c8b0a3542eb21649edbaad76a37a3","translation":"ยังไงฉันก็ต้องไปคุยกับออกกีแล้ว<page>\nออกไปข้างนอกก็อย่าไปทำผิดกฎหมายล่ะ"}
+{"id":"sharedassets0.assets:1625:dialogueText","source_sha256":"b584078069f875da129916c0ebc4e0f5adc0525376df166f7373202159afcf52","translation":"พอถอดเสื้อผ้าแล้วเธอก็เอนตัวสบาย ๆ บนโซฟา ยิ้มอย่างตั้งตารอ "}

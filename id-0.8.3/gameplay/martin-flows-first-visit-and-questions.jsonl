@@ -1,0 +1,11 @@
+{"id":"sharedassets0.assets:9496:dialogueText","source_sha256":"6e054d3724645a343f6b1d3e9c8aa7d27474224db18746d0f6309c5cfc081564","translation":"Ah... saya bukan pegawai pemerintah, Pak, saya... <i>pihak ketiga.</i>"}
+{"id":"sharedassets0.assets:10205:dialogueText","source_sha256":"49284f131ad376b62f82ecc4b5c0d82876bdf5c957872b995cbdeccd79aa46c8","translation":"Hmm..."}
+{"id":"sharedassets0.assets:7684:dialogueText","source_sha256":"7161b3a5a3fabe7ea32d20eccecf084351c77e693c7ec68c9afe40ff0c01e2a1","translation":"Dia mencerna maksudmu sejenak, lalu tampak agak santai."}
+{"id":"sharedassets0.assets:3965:dialogueText","source_sha256":"3e17dbf90bd4ae6beacf2beb43dbec4bed66870bf0c2feebdda2a40eae3d5be4","translation":"Apa maumu?"}
+{"id":"sharedassets0.assets:9927:dialogueText","source_sha256":"01df5c5c6d19c7ac9c2cbeaf4d66a4fce38da5a94ff22bfb5155fd493896f499","translation":"Saya cuma mau bertanya soal kasus ini, mencari tahu apa yang sebenarnya terjadi."}
+{"id":"sharedassets0.assets:6461:dialogueText","source_sha256":"1e11f98bc5783b09ecc761d46b4a7223d8b893e7801fd3b0f2e01c7c645aa06e","translation":"Hmm... ya, baiklah, baiklah. Tanya saja."}
+{"id":"sharedassets0.assets:4242:choices[0].choiceText","source_sha256":"af02f5f8b875883597b3889194cd856f80df7dc7cce2554b619e60372a1e4833","translation":"Tanya soal kejadiannya"}
+{"id":"sharedassets0.assets:4242:choices[1].choiceText","source_sha256":"f0d7b9350378b57f6cde7e868c8dbb7afca4c3e3d3bf34df33f61465eb18a751","translation":"Tanya soal motifnya"}
+{"id":"sharedassets0.assets:4242:choices[2].choiceText","source_sha256":"bdb5acb26515762e854a56fcff3868ee913636570b88872fc25148c8e6e4fccf","translation":"Tanya soal tas perkakas yang robek"}
+{"id":"sharedassets0.assets:4242:choices[3].choiceText","source_sha256":"e0e4f0abc22ac6054501f5925e619c4eb5718badcbfe2c719b792d6f2c56666f","translation":"Tanya soal jejak telapak tangan"}
+{"id":"sharedassets0.assets:4242:choices[4].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Tidak jadi"}

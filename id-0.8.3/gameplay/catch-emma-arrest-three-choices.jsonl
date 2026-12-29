@@ -1,0 +1,13 @@
+{"id":"sharedassets0.assets:2461:dialogueText","source_sha256":"85eda388034491e4192ccd927512d92edeb48d3a91367f8784473a44ae1582cb","translation":"Emma, dengar dulu, kita perlu bicara. Dana-<autoadvance>"}
+{"id":"sharedassets0.assets:2823:dialogueText","source_sha256":"786943a290d94df8c16a89fe39206d8edb55278be07831335d3b447e9bbb52f1","translation":"<ov=shocked><vfast>Apa!?</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:9243:dialogueText","source_sha256":"4a8f67d421cdb34ff2222303fcd780fad5156180c970d7400bf859cb0572c339","translation":"<ov=shocked><vfast>Hah!?</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:4412:dialogueText","source_sha256":"5b5947dfafd87f7c850baa43ed1573021644bf45e8f518582336eb225340b4eb","translation":"Bu Cole, mohon beri jalan."}
+{"id":"sharedassets0.assets:3984:dialogueText","source_sha256":"d065bf36cb6888526d3f8e3cb206bca05124618906efa3b8923053bbd5a42670","translation":"T-<delay=0.5>Tapi-<autoadvance>"}
+{"id":"sharedassets0.assets:4046:dialogueText","source_sha256":"2b833ee0d6ae089a6b57ed0f8035d1bedcfe348073664a99201419d11a6162a5","translation":"Saya bilang <b><i>mundur</i></b>."}
+{"id":"sharedassets0.assets:1171:dialogueText","source_sha256":"4173f4fc62bdb7ba40487b13914fd97976f70c4fe7b34301dae292130469c1ac","translation":"<ov=nervous><position=offleft,2>Sammy menurut tanpa bicara, bibirnya gemetar."}
+{"id":"sharedassets0.assets:7851:dialogueText","source_sha256":"95e4622890f15954f99b731ecdd6b0d3028596a6b430acbd8e85ce446ec83fd7","translation":"Kamu <b>nggak mungkin</b> serius."}
+{"id":"sharedassets0.assets:8908:dialogueText","source_sha256":"7861e082e9696b90c3e6c1e7cda5cb9bad306551fec0e74946da09990b897343","translation":"...<page>\n<position=center,2>Anda berhak untuk tetap diam. Apa p-<autoadvance>"}
+{"id":"sharedassets0.assets:9051:dialogueText","source_sha256":"ae97c9b3f9c46e589a18708937b23d72b8776279ac29f725cd4de4117c45856f","translation":"<hide=sammy><ov=upset>Kamu nggak bisa begini!<page>\nSIALAN, JAUH-JAUH DARI AKU."}
+{"id":"sharedassets0.assets:9051:choices[0].choiceText","source_sha256":"dd647982dbab39406fadb1b86845b4273eaa971c9de179bbc9295340c32d6147","translation":"Tenangkan Emma"}
+{"id":"sharedassets0.assets:9051:choices[1].choiceText","source_sha256":"28e1896bdc60322e1e34b45e3813e1fde4897e1d060b80852b4002fff986d883","translation":"Ejek Emma"}
+{"id":"sharedassets0.assets:9051:choices[2].choiceText","source_sha256":"f1108e07a9e434a8ea1b14fdfb1c92963e6f5e56adc066a0087cca2f55c5e715","translation":"Bantu Dana"}

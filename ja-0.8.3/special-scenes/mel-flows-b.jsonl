@@ -1,0 +1,42 @@
+{"id":"sharedassets0.assets:9032:dialogueText","source_sha256":"651e50e6c19b27cdd68b2e9327e3d3558ff462090752f9961cd08b17cbd15e18","translation":"正直言うと、初めてここに来たときからちょっと目をつけてたんだ。<page>\n……それに、ここって普段はけっこう退屈でさ。<page>\nなら、暇つぶしにちょっと楽しんでもいいでしょ。「ランチ」だと思えば？"}
+{"id":"sharedassets0.assets:9032:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"応じる"}
+{"id":"sharedassets0.assets:9032:choices[1].choiceText","source_sha256":"7e7185f5c569ca6bf815b1f38c90f4884d3372add277c3606548ac756c2a267d","translation":"丁寧に断る"}
+{"id":"sharedassets0.assets:9032:choices[2].choiceText","source_sha256":"25a6b6e248a895706c182928ad6b11b5f58fe13d1df70f3eca914b564efe0472","translation":"きっぱり断る"}
+{"id":"sharedassets0.assets:3799:dialogueText","source_sha256":"8f18e9eb0522238c6beecd968469ac112460a48527c5f603f82f9b2edf575671","translation":"このかわいいウサギの子と毎日のように「ランチ」で遊ぶのも悪くない。困ることは特に思いつかない。<page>\nそれに、もうタマが痛くて、助けてくれるならありがたい。"}
+{"id":"sharedassets0.assets:2474:dialogueText","source_sha256":"5a68a6e024b685c0eddb7c9110536466de813d89c72e4666f5f7425643eb1ad0","translation":" 通りかかったから、挨拶しとこうと思って。"}
+{"id":"sharedassets0.assets:2579:dialogueText","source_sha256":"25204b588c5bbcea3b7f2ea30724762e0f8f489cc732c5b4ddef423d39033d0b","translation":"ああ、そっか。じゃあ、何かあったら言ってね。<page>\n<emotion=hungry>……<i>何でも</i>ね。"}
+{"id":"sharedassets0.assets:2290:dialogueText","source_sha256":"69b52e840989fb6ddb9657ba85afa6b212efc15f3d686e2a29b8a5b1953d0a7e","translation":"ああ、なるほど。"}
+{"id":"sharedassets0.assets:8002:dialogueText","source_sha256":"0858448c5452e5b9c377f7ea9a7fe83869774a4e8d025ba9a86c04eaf62dd3b0","translation":"ブリジットを探してたんだけど、見かけた？"}
+{"id":"sharedassets0.assets:6153:dialogueText","source_sha256":"581d939cfa9be48bb3c32f9fdd2529e6a8447f6a9fdd6a8444b1d4344d36f35e","translation":"どこに行くか言ってた？"}
+{"id":"sharedassets0.assets:1878:dialogueText","source_sha256":"0fec81470c2329ac7c64a6d8ca18ad804bb49b54926127d0bcad5bba64966257","translation":"ああ、ちょっと前に出てったよ。しばらく戻らないかもって。"}
+{"id":"sharedassets0.assets:8800:dialogueText","source_sha256":"181bae5989acfcfadc5f968dce16081097ae2d3b4326562eff704ea3da506a93","translation":"ううん、ごめん。サミーに聞いてみたら？"}
+{"id":"sharedassets0.assets:3503:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"そうするよ。"}
+{"id":"sharedassets0.assets:3241:dialogueText","source_sha256":"b8308054535bfac840c64aa16c21bc9c56841257182327e9ac61be715c11f4d5","translation":"もう一回って誘いたいところだけど…… "}
+{"id":"sharedassets0.assets:5194:dialogueText","source_sha256":"105286b0eaaacccca59150a4277895d668e64fa0c37803f44bd70c24afc2c87d","translation":"メルはふざけてお腹をぽんぽんと叩く。"}
+{"id":"sharedassets0.assets:3307:dialogueText","source_sha256":"e00902f7bc055e4367bcb495c6c49da7ed40fcd19a02108e2bc003c00b69dcd6","translation":"<ov=hungry>もうお腹いっぱい。<page>\nまた遊びたかったら、明日寄ってね。"}
+{"id":"sharedassets0.assets:5604:dialogueText","source_sha256":"f608bd2a0906bbb864cfa81dc08ce0b80b2f9f717592ed80d21be762508657fb","translation":"メルはいたずらっぽくウインクし、そのまま離れていく。"}
+{"id":"sharedassets0.assets:6266:dialogueText","source_sha256":"8565c9810c321931315766dab2971fdeed9d9ccce31efb30ad8618e288a425dd","translation":"こんなこと聞いて悪いんだけど……<page>\n俺が撃たれた晩、どこにいた？"}
+{"id":"sharedassets0.assets:3486:dialogueText","source_sha256":"a1bdcbcbf1380c12ba5c3d85706144a1574a16def220ace84b7ad6e5223b1403","translation":"<ov=nervous>ああ……えっと……<page>\n家には……いなかった。職場にも。"}
+{"id":"sharedassets0.assets:6199:dialogueText","source_sha256":"7190ccd1d7f300f9309f640f8ba7bf18aef12b2c889b4d94493d654427d8ead2","translation":"それで……どこに？"}
+{"id":"sharedassets0.assets:2054:dialogueText","source_sha256":"8067009b47bfce8d1aee808fe77bd67adee772cce7ae5b1a52bf1436fc9b4de5","translation":"男の人の家に行ってた。"}
+{"id":"sharedassets0.assets:8423:dialogueText","source_sha256":"2ffbb91a552c20bfc827813b3fec80e6bebb0cf8925089a0f93f4c6eae632324","translation":"その……嫌な気はしないといいけど。"}
+{"id":"sharedassets0.assets:8423:choices[0].choiceText","source_sha256":"9033de0b20eeffa980388ab4eb3f54116f6a4c6271b7bf111bf8ea67ce9b4051","translation":"気にしない"}
+{"id":"sharedassets0.assets:8423:choices[1].choiceText","source_sha256":"a85616bcf451884978514459562090c1893b2d836ab08f5dddb0bbc6a7420396","translation":"気になる"}
+{"id":"sharedassets0.assets:8393:dialogueText","source_sha256":"55594412ea4968c6b08bc7683de3491883fef412a9dd0c6d7eec1a03315c2560","translation":"<ov=none><emotion=talking>証言してもらうのに、相手の素性を調べるのに時間がかかったんだ。ほら、あの……<page>\nちょっとした一夜の関係だったからさ、分かるでしょ？"}
+{"id":"sharedassets0.assets:6233:dialogueText","source_sha256":"f906c58842811ab3d1f7a99cd4ca1762528d7570b0ae6ab2e41369622ce7ccf2","translation":"まあ……少しは、ね。"}
+{"id":"sharedassets0.assets:9865:dialogueText","source_sha256":"c551b53c204a85dfb777e697225f23105bb59ac7969043b03a5fbd14862084dc","translation":"いや、分かるよ。<page>\nあの頃は、お互いだけって決めてたわけじゃないし。"}
+{"id":"sharedassets0.assets:3685:dialogueText","source_sha256":"916170942d7fcaafb2f08e9a96c2e31e9e1eeff2d640c089d25a2305ab8921ea","translation":"<ov=none><emotion=talking>へへ、変にこじらせないでくれてありがと。"}
+{"id":"sharedassets0.assets:6225:dialogueText","source_sha256":"8c03e2ef3adae05875b7df7bbae9c8af51f397023ec2de2175c7bb66f61304e5","translation":"<ov=none><emotion=talking>だってあの頃は、お互いだけって約束してなかったじゃん。"}
+{"id":"sharedassets0.assets:3435:dialogueText","source_sha256":"1484462c50b7c35ae7c3066150a517f0926348d4cd4910f565769e5e6705941e","translation":"……うん、そうだな。"}
+{"id":"sharedassets0.assets:5833:dialogueText","source_sha256":"6904a403abcb9425c97018e81c1f98ee17f3ab4843153170fa4443ac33fb33cb","translation":"分かった。話してくれてありがとう。<page>\n気を悪くさせるつもりはなかったんだ。"}
+{"id":"sharedassets0.assets:8865:dialogueText","source_sha256":"4b6d5f823b6c41c4d0811072f9c4583d9cc50364db92cfc5974870cdc5ccb86d","translation":"気にしないでよ。あたしだって撃たれたら、片っ端から問い詰めるって。<page>\n<i>特に</i>新人はね。"}
+{"id":"sharedassets0.assets:10980:dialogueText","source_sha256":"66b114761b6084dc82313decebb0d2646de54da5350d1e1d867eebe8fe30c95d","translation":"メルはふざけてこちらの腕を軽く小突く。<page>\n二人で笑い飛ばし、仕事の邪魔をしないよう、その場を離れる。"}
+{"id":"sharedassets0.assets:4547:dialogueText","source_sha256":"c1f53669498f60364edbe20c9221c01d938ae1631ef67bdeb587088873288641","translation":"ま、詳しく話したくなったら……<page>\n<emotion=hungry>ぜひ<i>聞かせて</i>よ。"}
+{"id":"sharedassets0.assets:1346:dialogueText","source_sha256":"ae70905bd646849b9d9fa5890580e8094f9cd7cb654e78c1331ccf9dae544bf2","translation":"それはよかった！"}
+{"id":"sharedassets0.assets:6876:dialogueText","source_sha256":"4ff1f00120b051c6c7200b723dac90c71f2f714e15653901d22a9b91336a38a6","translation":"はは、覚えとくよ。<page>\nじゃ、仕事に戻っていいよ。"}
+{"id":"sharedassets0.assets:1573:dialogueText","source_sha256":"3206991d51959346ab401fab120f34e6b19dddd8317ad6d9bc6c83a40ae4ff95","translation":"はいよ、またね。"}
+{"id":"sharedassets0.assets:9861:dialogueText","source_sha256":"4c87efdcf242a550c54380beca1ef81d313e22452bdb6987b309368d32ce149d","translation":"<show=mel>やあ、メル。"}
+{"id":"sharedassets0.assets:1990:dialogueText","source_sha256":"371a9e70622c83913ea7906ea7fde65ee01d390fa2b3c7486acfbaedf7073cd0","translation":"<ov=none><emotion=talking>うわっ！　(you)！　留置場から脱獄したの！？"}
+{"id":"sharedassets0.assets:8058:dialogueText","source_sha256":"5394a5335b605503bebc4724a8e675da04ea4cd48081161c3b211393e94e89e1","translation":"は？　違うよ！　釈放されたんだ。 <page>\nもちろん無実だからな。"}
+{"id":"sharedassets0.assets:4596:dialogueText","source_sha256":"e33bf2523b4ec905a7b7baeae18a08c5928bde7cc70a7356468f64718f5a8be7","translation":"好きそうだよな。 <page>\nじゃあ、俺は仕事に戻るよ。"}
+{"id":"sharedassets0.assets:10773:dialogueText","source_sha256":"5ddaea2d7f17a38cc324bb30ab0b1f524c5bd688b6b6093626835920b44e4bb5","translation":"<i>ええー</i>、残念。<page>\n<emotion=hungry>ちょっと悪い男、好きなんだけどな。"}

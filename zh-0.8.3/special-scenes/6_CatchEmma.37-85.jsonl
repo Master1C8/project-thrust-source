@@ -1,0 +1,49 @@
+{"id":"sharedassets0.assets:10130:dialogueText","source_sha256":"52758f39cd260fbed3ed4100330410edb898fbef3b50343eaca1b7d9fac6e23a","translation":"<hide=mel><position=left,1>你来到实验室，萨米和平时一样正在处理文件。"}
+{"id":"sharedassets0.assets:9690:dialogueText","source_sha256":"d2dff7c547cab5fb5bdb9773ffdc7b0e0e133a6b4f2c2d8ae73b21aebb9f6a34","translation":"<show=sammy>嗨，(you)！<page>\n<ov=nervous>咦？里德警官？<page>\n出什么事了？？"}
+{"id":"sharedassets0.assets:6467:dialogueText","source_sha256":"49c678432d9b4425c5968428138d31d3017c1652aef19503571c4deb23c9b9ff","translation":"艾玛在哪儿？"}
+{"id":"sharedassets0.assets:9593:dialogueText","source_sha256":"cb0e5c46b767d7bb433fff84488cd153560155d8e207cd8441fbc63ddf038fc3","translation":"艾玛？她去储藏室拿试剂了。<page>\n怎么了？<fast>我、我们有危险吗？</fast><page>\n<vfast>又有人要袭击实验室吗？？</vfast>"}
+{"id":"sharedassets0.assets:2824:dialogueText","source_sha256":"5d802ccf655ba4ea6bc1cfd62bf78759a0167402cfde828e55cc64e9b1368ac2","translation":"<ov=none><outfit=none><position=right><show=emma>就在这时，艾玛手里抱着个罐子，从储藏室走了出来。 "}
+{"id":"sharedassets0.assets:2817:dialogueText","source_sha256":"e4beedf4fbbac1d129a0549f60fdae6fbfdb5ffae9901c97e433c56690c00378","translation":"哦，里德警官好。<page>\n你不是应该在 (you) 的公寓守着吗？"}
+{"id":"sharedassets0.assets:7483:dialogueText","source_sha256":"8e98ad17b280bee26a4ef39ca76534971b1d2e3e767bf8263a7ac4018caccebc","translation":"艾玛·诺伊曼，你涉嫌谋杀未遂和蓄意破坏，我现在逮捕你。"}
+{"id":"sharedassets0.assets:2461:dialogueText","source_sha256":"85eda388034491e4192ccd927512d92edeb48d3a91367f8784473a44ae1582cb","translation":"艾玛，听我说，我们得谈谈。达娜——<autoadvance>"}
+{"id":"sharedassets0.assets:2823:dialogueText","source_sha256":"786943a290d94df8c16a89fe39206d8edb55278be07831335d3b447e9bbb52f1","translation":"<ov=shocked><vfast>什么？！</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:9243:dialogueText","source_sha256":"4a8f67d421cdb34ff2222303fcd780fad5156180c970d7400bf859cb0572c339","translation":"<ov=shocked><vfast>啊？！</vfast><autoadvance>"}
+{"id":"sharedassets0.assets:4412:dialogueText","source_sha256":"5b5947dfafd87f7c850baa43ed1573021644bf45e8f518582336eb225340b4eb","translation":"科尔女士，麻烦你让开。"}
+{"id":"sharedassets0.assets:3984:dialogueText","source_sha256":"d065bf36cb6888526d3f8e3cb206bca05124618906efa3b8923053bbd5a42670","translation":"可——<delay=0.5>可是——<autoadvance>"}
+{"id":"sharedassets0.assets:4046:dialogueText","source_sha256":"2b833ee0d6ae089a6b57ed0f8035d1bedcfe348073664a99201419d11a6162a5","translation":"我说，<b><i>退后</i></b>。"}
+{"id":"sharedassets0.assets:1171:dialogueText","source_sha256":"4173f4fc62bdb7ba40487b13914fd97976f70c4fe7b34301dae292130469c1ac","translation":"<ov=nervous><position=offleft,2>萨米嘴唇颤抖着，一声不吭地退开了。"}
+{"id":"sharedassets0.assets:7851:dialogueText","source_sha256":"95e4622890f15954f99b731ecdd6b0d3028596a6b430acbd8e85ce446ec83fd7","translation":"你<b>不可能</b>是认真的。"}
+{"id":"sharedassets0.assets:8908:dialogueText","source_sha256":"7861e082e9696b90c3e6c1e7cda5cb9bad306551fec0e74946da09990b897343","translation":"……<page>\n<position=center,2>你有权保持沉默。你所说的任——<autoadvance>"}
+{"id":"sharedassets0.assets:9051:choices[0].choiceText","source_sha256":"dd647982dbab39406fadb1b86845b4273eaa971c9de179bbc9295340c32d6147","translation":"缓和局面"}
+{"id":"sharedassets0.assets:9051:choices[1].choiceText","source_sha256":"28e1896bdc60322e1e34b45e3813e1fde4897e1d060b80852b4002fff986d883","translation":"幸灾乐祸"}
+{"id":"sharedassets0.assets:9051:choices[2].choiceText","source_sha256":"f1108e07a9e434a8ea1b14fdfb1c92963e6f5e56adc066a0087cca2f55c5e715","translation":"协助达娜"}
+{"id":"sharedassets0.assets:9051:dialogueText","source_sha256":"ae97c9b3f9c46e589a18708937b23d72b8776279ac29f725cd4de4117c45856f","translation":"<hide=sammy><ov=upset>你不能这么做！<page>\n给我他妈滚远点！"}
+{"id":"sharedassets0.assets:2901:dialogueText","source_sha256":"af3f9e4addd9da59cb4e34ff0fe4dff30ce93abe9755e9469b01a02a276e4e75","translation":"艾玛……拜托。我想他们只是有些问题要问你……"}
+{"id":"sharedassets0.assets:5034:dialogueText","source_sha256":"49cab4cb4d60fb0bc74961c9b815d61ba35a623774dd7842cf2161aeb5ed4d80","translation":"你可以解释清楚，证明自己是无辜的。 "}
+{"id":"sharedassets0.assets:1157:dialogueText","source_sha256":"52620d4c57b6240249319e75da063ca903993159680af2c7339c625cb65df757","translation":"你可以解释清楚，证明自己是无辜的。只要——<autoadvance>"}
+{"id":"sharedassets0.assets:10607:dialogueText","source_sha256":"a4b97391601357e80c55d9fa167a244950dd2c8c3842936e93cd59c6bc3d36b4","translation":"<i><b>给我他妈闭嘴！</b></i><page>\n你。<i><b>就是你。</b></i><page>\n你他妈这个<b>混蛋</b>，我就<i>知道</i>你从第<delay=0.25><i>他妈</i><delay=0.25>一天起就冲着我来的。"}
+{"id":"sharedassets0.assets:10719:dialogueText","source_sha256":"46913219367ded9d61588ad604b31466cca2e54599509a17c9a7b0f002126f49","translation":"够了……<page>\n转过身，双手放到背后。"}
+{"id":"sharedassets0.assets:6351:dialogueText","source_sha256":"6618faa96a38a2472cc7086e1934a56c4112aad8d671d35a34e96b4b5266df00","translation":"<ov=shocked>(You)……为什么？<page>\n我……我们…… <page>\n我信过你啊…… "}
+{"id":"sharedassets0.assets:3281:dialogueText","source_sha256":"512c89b9fe76d8bc3052d0cf8e8b7682f06455bf5a364e2ed3efad9ba2c9a518","translation":"别在这儿装了。"}
+{"id":"sharedassets0.assets:2895:dialogueText","source_sha256":"c4b97c40299dcd7b39ebbb37dfa50e5ce59d300ca5e0570ce1875811c4410fe8","translation":"你绕到一旁，给了艾玛一个眼神，让她明白，如果她想跑，你已经把路堵住了。"}
+{"id":"sharedassets0.assets:6301:dialogueText","source_sha256":"431f50af5b2929c6ff626bac2980ecfa3ba3bf4919becf32773b82d0b13b1c4f","translation":"艾玛，请配合里德警官。"}
+{"id":"sharedassets0.assets:2275:dialogueText","source_sha256":"cfa234a1df981e101cef791ddbeebf052b44f93cb57b537f3b3278a64ef9b68e","translation":"<ov=shocked>可是……我没有……<page>\n我什么都没做错，我——<autoadvance>"}
+{"id":"sharedassets0.assets:1911:dialogueText","source_sha256":"750784e9555af26182de7db0f3a0f7b00cc5a79501c825295bd600649bad0857","translation":"达娜朝你点点头，感谢你帮忙。"}
+{"id":"sharedassets0.assets:5324:dialogueText","source_sha256":"dd4e7e1c6fa6c820d2b73c0bde116b309232f014d8845ddb6e56b3a5bb25d3b2","translation":"不。等、等等，我——<autoadvance>"}
+{"id":"sharedassets0.assets:2394:dialogueText","source_sha256":"6c2103c64a7025f289eff42a506ed4a63de548bf881c13c34ed84c4f8bdd69c3","translation":"<position=left>达娜，等等！"}
+{"id":"sharedassets0.assets:979:dialogueText","source_sha256":"7c29f9b761fedc246f6a8fc5f34ba942fd93e90884c2b1a4320b8494dc1a4576","translation":"<show=august>奥古斯特小跑着进了实验室。"}
+{"id":"sharedassets0.assets:9854:dialogueText","source_sha256":"ecfcf5c60305d44b15eeeefad448dec4c268180b87f05c9a52cc070cadd9d179","translation":"奥吉，回你的岗位上去，我可不想让你因为这事惹上——"}
+{"id":"sharedassets0.assets:6712:dialogueText","source_sha256":"ebec37c5234da7ffd4f0161ec743f96161d365e83a2714caa6589c953a2d47e7","translation":"抱歉，达娜，我得拦住你。<page>\n我刚接到电话。"}
+{"id":"sharedassets0.assets:5766:dialogueText","source_sha256":"d52e748fc16855cb1b97da7d905ec30e9ca9096ef278f736c036068926dcce2c","translation":"电话？什么电话？"}
+{"id":"sharedassets0.assets:1111:dialogueText","source_sha256":"937f327f6df2a1eb3ac27a312d3f4e7f69e02287920f429c3e44188c08480e2d","translation":"呃……对不住了，哥们儿。<page>\n(you)，你，呃，被捕了。"}
+{"id":"sharedassets0.assets:10680:dialogueText","source_sha256":"f017cf17f3fdfc4da77d6c2b55fa77471e2be09615296c56f1644fcc53a136dc","translation":"<ov=shocked>奥吉，你他<i>妈</i>在说什么？"}
+{"id":"sharedassets0.assets:2517:dialogueText","source_sha256":"217a8b95d73d4189335da05910b3c2c93e9d4f050eacb3a947a55272211e01ed","translation":"奥吉拿着手铐朝你走过来。"}
+{"id":"sharedassets0.assets:4953:dialogueText","source_sha256":"ffdde794a4dd446de7d410fc07201e75908f1f70c95514f292e86a89586f35d7","translation":"等一下，什——什么罪名？"}
+{"id":"sharedassets0.assets:9102:dialogueText","source_sha256":"952ff7b61ad09cde1896d013fb9d988b5dade4bd9f8c668fd55fa18abdab70e0","translation":"<position=center,1>蓄意破坏…… "}
+{"id":"sharedassets0.assets:7227:dialogueText","source_sha256":"2d830dcd40a15eb74139c86972cd9215843ef78961407acbcd39d6e7df2eac6b","translation":"<ov=none><emotion=nervous><position=offleft,2>艾玛趁机悄悄溜走了。"}
+{"id":"sharedassets0.assets:10781:dialogueText","source_sha256":"af0221c4ecad35e279d2cffc3a632d17ecc7ab98cbfc421ca45e1b1f4e898553","translation":"<position=right,1>是啊，<i>到底</i>是什么罪名，奥吉？"}
+{"id":"sharedassets0.assets:2165:dialogueText","source_sha256":"948c5827b92b98607e1de34b80d6952df101db09aceef495ba585ca0075fe9e7","translation":"<hide=emma>放屁！"}
+{"id":"sharedassets0.assets:8335:dialogueText","source_sha256":"9674ab0a4ac1d797206ccd972709592e6afa2fe3c2cbbd20caf188f78ec1e080","translation":"<ov=none><emotion=talking>真<i>该死</i>，我就知道这事<i>要坏</i>。<page>\n(you)，先……先别慌，好吗？<page>\n<position=offleft,1>我会查清楚的，你等我！"}
+{"id":"sharedassets0.assets:9648:dialogueText","source_sha256":"56c7917b49ee489b495f224e3fc517392b5698c60cf1b42ca55f4e268581d03a","translation":"达娜冲出大楼时，你听见她打开对讲机开始呼叫。<page>\n奥吉拿着手铐走到你面前，把你转了过去。"}
+{"id":"sharedassets0.assets:3481:dialogueText","source_sha256":"4d97c49dc29ca55d7383d76cc798a6a57d3c90e523a8694b1fb63a4b835f4a3d","translation":"<hide=august>放心吧，哥们儿，肯定是弄错了。达娜会查清楚的。"}
+{"id":"sharedassets0.assets:8917:dialogueText","source_sha256":"781e89490cc44167c6677c91d2a8a3c87511032e9161acb71df6a3458c2e545b","translation":"<hide=emma><hide=dana>奥吉给你戴上手铐，押着你往大楼外走。"}

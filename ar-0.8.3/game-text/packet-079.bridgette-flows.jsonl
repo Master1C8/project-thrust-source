@@ -1,0 +1,31 @@
+{"id":"sharedassets0.assets:3157:dialogueText","source_sha256":"68dda99d75c895ad233acb7df2865d5eba7a9f94ae60817cf5794c3739929d38","translation":"<position=center><ov=none><outfit=none><show=bridgette><emotion=standing>أهلًا يا رئيستي."}
+{"id":"sharedassets0.assets:4141:dialogueText","source_sha256":"c50849d006aeadfd8ffd415ae8a5695c9e134df20c3d779edead6e14dc1f5f01","translation":"سمعت أنك تعمل على جهاز إعادة تسلسل الجينات.<page>\nلا تقلق إن واجهت صعوبة، فسامي تستطيع أن تعطيك بعض النصائح إن تعثّرت."}
+{"id":"sharedassets0.assets:4236:dialogueText","source_sha256":"b4dae7ca83dc8ac12c172e0489b1636065feb6b9ee3d23054b45a64454fff58a","translation":"هه، نعم، لم يكن الأمر سهلًا..."}
+{"id":"sharedassets0.assets:4457:dialogueText","source_sha256":"7b345d227e9b1e3a98419d2a4674c25058248ffed48a32fa4f26bf4174dc842c","translation":"تحدّث إلى سامانثا بشأن جهاز إعادة تسلسل الجينات. ستشرح لك كيف يعمل."}
+{"id":"sharedassets0.assets:4457:choices[0].choiceText","source_sha256":"a2f546fc39327acd892fd271689218c63f2d431c6e614c4fb4f81a89ec999810","translation":"وماذا عن إيما؟"}
+{"id":"sharedassets0.assets:4457:choices[1].choiceText","source_sha256":"524699476a0153bd7ea7ffaddd9afba192c5364835118f067dcacaf60e4acf78","translation":"سأفعل"}
+{"id":"sharedassets0.assets:6150:dialogueText","source_sha256":"8798a82d288c2bd1a095668dc0ce79bb95ad30f3f72d46517dec2b6f4ddc3e8e","translation":"فهمت. سأقترب بحذر."}
+{"id":"sharedassets0.assets:6383:dialogueText","source_sha256":"95f778a96a7a16bb0bede13df7946dfaae69b2e599b79d1415174ae6c1439057","translation":"تبتسم لك بودّ ثم تعود إلى التركيز على الجهاز اللوحي في يدها."}
+{"id":"sharedassets0.assets:6496:dialogueText","source_sha256":"a5230580824323b107fa792d94e8098f6415a3b040c87256af68e5adec256eb6","translation":"وماذا عن إيما؟ هل تحتاج إلى مساعدة؟"}
+{"id":"sharedassets0.assets:6533:dialogueText","source_sha256":"fe8ac6efa3048687ee2675cf9fc0a13b88e14ea28b5d886582b2ffd7791e6847","translation":"فهمت، شكرًا!"}
+{"id":"sharedassets0.assets:6679:dialogueText","source_sha256":"fee508665192e6a8a41dc0995e8a10243cf84beee3508c1e75f540191df31638","translation":"سمعت أنك أنجزت الكثير! "}
+{"id":"sharedassets0.assets:6696:dialogueText","source_sha256":"e3b0d231a3752917a9c7c1ca072a896572c76a40992ce48296383a312c678e61","translation":"هه، نعم، من الجميل أن أحقّق بعض التقدّم."}
+{"id":"sharedassets0.assets:7380:dialogueText","source_sha256":"4d35ea21b30d114140bb2b6bbefc7d60c9d1f7be18e78b05201c79ecfc5f84f1","translation":"كيف أساعدك؟"}
+{"id":"sharedassets0.assets:7380:choices[0].choiceText","source_sha256":"4a1cd3c744efdca95b4c9c32bbbbb5007e76d880acf43bc42b1d41b0057dcc35","translation":"زيارة عابرة"}
+{"id":"sharedassets0.assets:7380:choices[1].choiceText","source_sha256":"cee21f07742d9ee3bd114cf26597ad49f930da732d123fc7b987eb1f0c4ee162","translation":"سؤال عن العمل"}
+{"id":"sharedassets0.assets:7380:choices[2].choiceText","source_sha256":"4b18fa3ed2f2b3d2034f64ca52ed6b4b28034129e9f0ade1968c0a045b95cb57","translation":"بخصوص تلك الوجبة"}
+{"id":"sharedassets0.assets:7380:choices[3].choiceText","source_sha256":"0292d3af0e0ab628edfe8315867b0b621da94f93d248f9565acd6301f467ce3f","translation":"اقضِ بعض الوقت معها"}
+{"id":"sharedassets0.assets:7380:choices[4].choiceText","source_sha256":"7f9599064c1eb95137c1bbf1e13821945f7348205afed1e86df9e04276ce4290","translation":"مكان بريدجيت"}
+{"id":"sharedassets0.assets:7380:choices[5].choiceText","source_sha256":"3a9f938a9fb4dd90d3f8c6431bc0600befd5857b6d4130a806ff08f9bed16a13","translation":"أين إيما؟"}
+{"id":"sharedassets0.assets:7380:choices[6].choiceText","source_sha256":"f73f1665eb940dc0dca15ac5f9302b987e7dea07685254a74099c97539b4d4ff","translation":"بخصوص ذلك الشراب"}
+{"id":"sharedassets0.assets:7380:choices[7].choiceText","source_sha256":"1d56d489552a54a6a44c2e6c9439a0560413d7e7b39e136d83295007ca040c7f","translation":"المشاركة في المشروع"}
+{"id":"sharedassets0.assets:7380:choices[8].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"أهدِها زهورًا"}
+{"id":"sharedassets0.assets:7380:choices[9].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"أهدِها بسكويتًا"}
+{"id":"sharedassets0.assets:7380:choices[10].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"أهدِها شموعًا"}
+{"id":"sharedassets0.assets:7882:dialogueText","source_sha256":"4e866256299eee14e455409201b4ae066a33d7e2f29a48a5fe1d1c95f3b14984","translation":"<emotion=worry>حسنًا... <page>\nيمكنك أن تحاول طبعًا، لكن تركيزها على العمل أشدّ ممّا كان عليه قبل الحادث...<page>\n<emotion=talking>لكن من يدري؟ ربما شكرتك على المساعدة. تذكّر فقط أنها تميل إلى العمل وحدها."}
+{"id":"sharedassets0.assets:8079:dialogueText","source_sha256":"df6b196dc53e97a365202ab4be901eb0ef9c40a08d57c83d42dd2a32a40939d9","translation":"سمعت أنك تعمل على جهاز إعادة تسلسل الجينات.<page>\nيبدو أنك تحرز تقدّمًا جيّدًا!"}
+{"id":"sharedassets0.assets:8431:dialogueText","source_sha256":"51d3c47ac1881fa8270002f3c64385af40225ca703bc328b544b9957d68f9caa","translation":"هه، شكرًا!"}
+{"id":"sharedassets0.assets:9065:dialogueText","source_sha256":"1160749a1cbe61542d4fc02f417d7f66b475a29d1149c6f4beb7b9e988c52dbc","translation":"<emotiion=talking>أهلًا يا (you)!<page>"}
+{"id":"sharedassets0.assets:9097:dialogueText","source_sha256":"42988363db3cc4bb7ef7727454a2402113302eb700a68a5b0ab75abf8b6d9639","translation":"أردت إنجاز بعض العمل.<page>\nماذا أفعل؟"}
+{"id":"sharedassets0.assets:9285:dialogueText","source_sha256":"caa9c1f278a24fc1084425b0e600b189c27de10f59f147ff6ce67ec563b85553","translation":"هذا لطف منك. أنا بخير تمامًا، شكرًا لسؤالك!<page>\nعليّ أن أعود إلى هذه التقارير، لكن أخبرني إن احتجت إلى شيء."}
+{"id":"sharedassets0.assets:10852:dialogueText","source_sha256":"f3fbfd21946aa4afb3e62b162321602e7f66ffd16e27cc265d3ac27cd1c2895a","translation":"أردت فقط أن أمرّ لألقي التحية وأطمئنّ على سير يومك."}

@@ -1,0 +1,46 @@
+{"id":"sharedassets0.assets:1656:dialogueText","source_sha256":"0fb57820744c53ca18ee3d2f9474877c448d123a835143c10c9c72f62a838303","translation":"<emotion=talking>좋은 아침이에요. TGI에 오신 걸 환영해요! 죄송해요, 잠깐 정리하고 있었거든요.<page>\n무엇을 도와드릴까요?"}
+{"id":"sharedassets0.assets:5743:dialogueText","source_sha256":"b3e45257c955e3d68948523e15b247d36f6fbecc4bc1e4a167d562be6a42da29","translation":"안녕하세요. 오늘부터 여기서 일하게 됐는데, 웨버 씨를 찾으라고 하시더라고요. "}
+{"id":"sharedassets0.assets:9203:dialogueText","source_sha256":"4d68151a2fbeb1acace82d509186c5a10c74353f510c53beccc9b35227f7e2cb","translation":"아, 새로 오기로 한 분이에요? 잘됐다! 환영해요. 전 멜이에요. 반가워요!"}
+{"id":"sharedassets0.assets:9899:dialogueText","source_sha256":"e4648c8789188087eda0c77e1e477f1cbadec0ba201bc24f33818ac6ce04dec2","translation":"브리짓, 그러니까 웨버 씨는 지금 회의 중인데 곧 끝날 거예요. 그동안… 제가 뭐 도와드릴 거라도 있어요? "}
+{"id":"sharedassets0.assets:7124:dialogueText","source_sha256":"5ad315b5b91933b81e15801355ab08e3b94a95d573f630da02c380cddab854d4","translation":"<override=hungry>당신을 위아래로 훑어보는 얼굴에 탐내는 기색이 스친다."}
+{"id":"sharedassets0.assets:10800:dialogueText","source_sha256":"f013402f56f0fc063b427595ac296ba564daf7f4bcc65fa381695aebdabdfd05","translation":"네, 화장실이 어디인지 알려 주시겠어요? "}
+{"id":"sharedassets0.assets:3750:dialogueText","source_sha256":"9281ffe78a045bd748959ef1d92ee8a0e0cb2dcea14a0503a63750d8a3700b87","translation":"그럼요. 저 모퉁이만 돌아가면 돼요."}
+{"id":"sharedassets0.assets:6329:dialogueText","source_sha256":"f51bead488e14b656af3a13e33eb1d6fa9580832cbb9d7a20061f84c4b1c160f","translation":"감사합니다."}
+{"id":"sharedassets0.assets:3763:dialogueText","source_sha256":"5b7775596c10cfa7dbddfa777d4ae4ff908631742f69451f67b24bb95be2b4e2","translation":"<vfast>제가 조준해 드려요?</vfast>"}
+{"id":"sharedassets0.assets:10392:dialogueText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"네?"}
+{"id":"sharedassets0.assets:10134:dialogueText","source_sha256":"b9eac21bb5cbf621de41994166d4d67f0a0260da21b683f91b9c3693af05a578","translation":"<override=nervous><vfast>네?</vfast>"}
+{"id":"sharedassets0.assets:10134:choices[0].choiceText","source_sha256":"3831b4c6751f837662c7737654599732099b227befb4be7042455d5eadcbccea","translation":"맞장구치며 추파 던지기"}
+{"id":"sharedassets0.assets:10134:choices[1].choiceText","source_sha256":"86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b","translation":"못 들은 척하기"}
+{"id":"sharedassets0.assets:10134:choices[2].choiceText","source_sha256":"7d09ffc7bacb948a9a221dc0cfb1eb430996b7e376d20e0d2877342479efb15a","translation":"따져 묻기"}
+{"id":"sharedassets0.assets:10645:dialogueText","source_sha256":"bfef18204ae56ad8d945cc2cbb27e4e83af0294a43ce6834fa9d6e0ed110e3cb","translation":"감당할 수 있겠어요? "}
+{"id":"sharedassets0.assets:5650:dialogueText","source_sha256":"52c109c8bfc0e3b09c65a11a2a13ec2220503712d95b45cd0cc71b9eec936b9c","translation":"아니에요. 방금 뭐라고 하신 것 같았는데… 아니에요."}
+{"id":"sharedassets0.assets:7045:dialogueText","source_sha256":"3eedaac4c3e2da95f138b53b645e7e5393dca330f6aeadfb6eb1aec27782a457","translation":"실례지만 방금 뭐라고 하셨어요? "}
+{"id":"sharedassets0.assets:9675:dialogueText","source_sha256":"629dab400df549f5d06377e3586116c150e5533845f1f7ba2212a3a0ada5443c","translation":"그러니까… 제가 거기까지 안내해 드릴까요? "}
+{"id":"sharedassets0.assets:7640:dialogueText","source_sha256":"cf07f80462a6f1cddb7ed18568b0cc938cb7a82f9b70153d9cad4624e1aa2455","translation":"<override=hungry>음, 제가 감당하기 힘들겠죠?<page>\n이렇게 해요. 웨버 씨하고 얘기 끝나면 저 점심 먹으러 갈 건데, 그때 둘이 \"뭐 좀 먹으러\" 갈까요?"}
+{"id":"sharedassets0.assets:7640:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"수락하기"}
+{"id":"sharedassets0.assets:7640:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"거절하기"}
+{"id":"sharedassets0.assets:2440:dialogueText","source_sha256":"8ae38abce1fd75213c130604cab6d1d0932832a90f82ae14796c9f2b4139d2d0","translation":"다음에 해요. 첫날이니까요. "}
+{"id":"sharedassets0.assets:8133:dialogueText","source_sha256":"684bc14f8fbc125b042af6d74430d4d7d911dc955cfc1a4dc02a5cc29a239a2e","translation":"맛있는 간식이 기다리고 있겠네요."}
+{"id":"sharedassets0.assets:5496:dialogueText","source_sha256":"6a43a2cdd07467cf8e048c784a254e69c925ce7b2736f7b03740bb747c67fb1b","translation":"아뇨… 괜찮아요."}
+{"id":"sharedassets0.assets:3863:dialogueText","source_sha256":"6b0013af2c94c2006a9a8191ad6eb28f28a366d890c115fee73b30f14213584f","translation":"<call=HideAllChars><advancetime=1>그렇게 새 상사를 만나기 전에 몸단장을 하러 화장실로 간다."}
+{"id":"sharedassets0.assets:7587:dialogueText","source_sha256":"0f67e51028ef95298c83e5a7957bba76f2b6c8dc1beba211e83d8276cf2d39a8","translation":"<override=none><emotion=talking>에이, 사람 기대하게 해 놓고."}
+{"id":"sharedassets0.assets:10681:dialogueText","source_sha256":"17af50181944113d1f4a44f6f108e94862a80ee5a8add1bfd511e93f29d316cb","translation":"저도 그래요. 그때 봐요, 멋쟁이."}
+{"id":"sharedassets0.assets:3108:dialogueText","source_sha256":"020ace74c8e514d6279999b74c2cb35e77def0d96a066f225e5c825f9df25e56","translation":"<override=none><emotion=talking>좋아요, 또 필요한 게 있으면 말해요!"}
+{"id":"sharedassets0.assets:9282:dialogueText","source_sha256":"1e4bc93a8fda337a5932f94560215f3f88d6d7d6e2560afe802b7b633ca82914","translation":"다가올 \"점심\" 생각에 정신을 차리기 힘든 와중에도 화장실에서 볼일을 마치고 로비로 돌아온다. 눈이 번쩍 뜨일 만큼 매력적인 여성이 기다리고 있다."}
+{"id":"sharedassets0.assets:10628:dialogueText","source_sha256":"193d759b7bbdfc9c5655fa0d9b8e763a535931040e9dea852d4f480f36cf482b","translation":"화장실에서 볼일을 마치고 로비로 돌아오니, 눈이 번쩍 뜨일 만큼 매력적인 여성이 기다리고 있다."}
+{"id":"sharedassets0.assets:5684:dialogueText","source_sha256":"873bae544b224261dd68fd5d9aa1eb31aeefb4ea38ff0b2dc763f4af74f8002c","translation":"대체 무슨 일에 말려든 건가 하는 생각을 떨치지 못한 채 화장실에서 볼일을 보고 로비로 돌아온다. 눈이 번쩍 뜨일 만큼 매력적인 여성이 기다리고 있다."}
+{"id":"sharedassets0.assets:1857:dialogueText","source_sha256":"11b1a7ad68d461e6ed81c0789033f62d09317a9b31d51cdbfb3d865f54708646","translation":"<call=ShowBridgette>빤히 보는 티가 날 게 뻔한데도 눈을 뗄 수 없었다. "}
+{"id":"sharedassets0.assets:2513:dialogueText","source_sha256":"5cb6aef7476c2eb0ca1a4f7099bff5f158b2f3a16c9e71e4cbebe900782ee21b","translation":"좋은 아침이에요, (you) 씨. 기다리고 계신다고 멜에게 들었어요. 계약 담당 브리짓 웨버예요."}
+{"id":"sharedassets0.assets:3519:dialogueText","source_sha256":"5eef52f18de8e693f4242c89f2e0d21946813fe1cdd16ba43a14ed1deaec021b","translation":"그냥 브리짓이라고 불러 주세요. 여기선 서로 편하게 지내려고 해요. 동료들이 저를 \"사장님\"이나 \"웨버 씨\"라고 깍듯이 부르는 건 싫거든요. 너무 거리감이 느껴져요.<page>\n제 사무실로 따라오세요."}
+{"id":"sharedassets0.assets:2752:dialogueText","source_sha256":"da8b51ccfc1c6eb87cbe51b9df0510a9a101ca03adc086dff0ef95c119c6db98","translation":"\"아, 안녕하십니까, 사장님.\" 접수원보다 훨씬 덜 음흉한 눈길로 당신을 위아래로 훑어보는 사이 겨우 그 말을 더듬어 뱉는다."}
+{"id":"sharedassets0.assets:9435:dialogueText","source_sha256":"e681fc406ae0e60977a83393d8d900bd3401d97336c007e9c25c24fad2cfec9d","translation":"<call=HideAllChars><music=valsegymnopedie>사무실은 조명이 어슴푸레하고 아늑하다. 책이 가득 꽂힌 책장이 왼쪽 벽을 거의 다 차지한다. 가구는 모두 좋은 목재로 만든 현대적인 디자인이다.<page>\n정갈하고 향기로운 바깥 사무실과는 대조적으로 이쪽이 더 따뜻하다. 이 공간에 들어온 것만으로도 한결 긴장이 풀린다."}
+{"id":"sharedassets0.assets:9215:dialogueText","source_sha256":"01f3198b75a03392d637d73a81c03f8d27b7b607605c55c9d639e74831c73761","translation":"<call=ShowBridgette>편하게 앉으세요. "}
+{"id":"sharedassets0.assets:10751:dialogueText","source_sha256":"75f08c74842019e03d6176f103d908bcb332b749f1f58c7011f515431573a731","translation":"브리짓 맞은편에 앉는다. 책상 건너편에 놓인 의자 두 개 중 하나에 몸을 편히 기댄다."}
+{"id":"sharedassets0.assets:2984:dialogueText","source_sha256":"26f20246c5f4076d103d62ec1f8e5971f0bfb48490cb08af4bbc7620da6c0c4d","translation":"그렇군요… <page>어, 전쟁 말인데요… 제가 인간이라서… 문제가 될까요? 저는 인간 옹호 전선을 지지하지 않았고, 지금까지 다들 정말 예의 바르게 대해 주셨는데, 그 일 때문에 인간을 향한 적개… 아니, 그… 편견… 같은 게 많다고 알고 있어서요. "}
+{"id":"sharedassets0.assets:2134:dialogueText","source_sha256":"aac5f9d11d4f187e86934b7add3bb1c557500d6b820035dd49341a845eeb4966","translation":"그렇군요. 설명해 주셔서 감사합니다."}
+{"id":"sharedassets0.assets:3582:dialogueText","source_sha256":"503965a1283eccb1ddd70cb90c86183d63314344ff35cc5f59ab41571da17d12","translation":"다른 궁금한 점은 있으세요? "}
+{"id":"sharedassets0.assets:3582:choices[0].choiceText","source_sha256":"9f2d14b797fe8dc7505912f9c8d33c12c6b6d4513fa616794abb4cc51b4d633e","translation":"TGI에 관해 묻기"}
+{"id":"sharedassets0.assets:3582:choices[1].choiceText","source_sha256":"fe66e0c65427028648001d8248634ef95712ac78f1a1bd970f514bb9e7cee6b8","translation":"T.H.R.U.S.T.에 관해 묻기"}
+{"id":"sharedassets0.assets:3582:choices[2].choiceText","source_sha256":"2b0a33de1699c3025768ff36510e2ae7bbe8519a7c1a5a7e4a1966989a7afbbd","translation":"전쟁에 관해 묻기"}
+{"id":"sharedassets0.assets:3582:choices[3].choiceText","source_sha256":"713914513f0a86efe8fd73eaed7752eb939665172c1fc35892921bf28e8b8159","translation":"브리짓에 관해 묻기"}
+{"id":"sharedassets0.assets:3582:choices[4].choiceText","source_sha256":"950bb07940b084de9535744821339aa4446ece52792e63cdafcb2972ce8d4fdd","translation":"이쯤에서 마치기"}

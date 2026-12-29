@@ -1,0 +1,28 @@
+{"id":"sharedassets0.assets:1254:dialogueText","source_sha256":"6a3bb2818c21623a106b841e74f8daf4623dba1343f5d9a81ed5b6cd0717de0c","translation":"هل كلّ شيء على ما يرام؟"}
+{"id":"sharedassets0.assets:1325:dialogueText","source_sha256":"3b46a2a6b6c2ea60e00b0d75f4527ee8ae309f1e213f226a403cf9f93befa3c3","translation":"أردت فقط أن أعرف إن كنت لاحظتِ أيّ نشاط مريب."}
+{"id":"sharedassets0.assets:3130:dialogueText","source_sha256":"1777592eed9122af67dcd2fd64a8d2c61c22256244c29d36bbb7f0849ccd1f0d","translation":"آه، لا عليكِ، لا شيء."}
+{"id":"sharedassets0.assets:3575:dialogueText","source_sha256":"a71525cd8aabbfc30492bcc2ad0a139afcb22f926219c36a1ae92838469dfc5b","translation":"أمرّ بالبيت فحسب. "}
+{"id":"sharedassets0.assets:3943:dialogueText","source_sha256":"fcb34fa1a0e2efb6af4f62dc86d91b02f6de48a71b6f42da0c766dfee7daf9b2","translation":"ابتعد عن المتاعب."}
+{"id":"sharedassets0.assets:3956:dialogueText","source_sha256":"5058db5547fd5f62bd686c9fe6f299b1bdb73ba2c059a2b2a055689c8cffe417","translation":"أنت مجنونة."}
+{"id":"sharedassets0.assets:4384:dialogueText","source_sha256":"695ed2e19b8972178ea5d49683ec7e30a332cf841d60f4723e0fc74c1c2dbd6f","translation":"آه، كما توقّعت. حسنًا، كانت دردشة جميلة."}
+{"id":"sharedassets0.assets:4419:dialogueText","source_sha256":"cef7da3ad0614194471a4218d3d4e191f50d668ff43af039f4f10228481afad2","translation":"أظنّ أن الأفضل أن تدخلي. ليس عليك أن تقفي في البرد."}
+{"id":"sharedassets0.assets:4679:dialogueText","source_sha256":"3c1afde4463a37fcb0d1ea4d76e30e763774db580ce010c913e6b698cc709547","translation":"<show=dana>أهلًا."}
+{"id":"sharedassets0.assets:4715:dialogueText","source_sha256":"6c0af1bf558297e2775b69d72778a77ea6ba68985bd1dc05170104554639034f","translation":"أردت أن أتحدّث معكِ عن موقع حراستك."}
+{"id":"sharedassets0.assets:4863:dialogueText","source_sha256":"c7e26ad3b851ff7c8d44ff626ce88ac3dbb293f2f947d38b32650db02270b425","translation":"ما الأمر أيّها المجرم؟"}
+{"id":"sharedassets0.assets:4863:choices[0].choiceText","source_sha256":"2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901","translation":"زيارة عابرة"}
+{"id":"sharedassets0.assets:4863:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"بخصوص موقع حراستكِ"}
+{"id":"sharedassets0.assets:5097:dialogueText","source_sha256":"176abfb540fd71aa5f6edb16fc509fece4c5153dfe52402cd6b1bf46e822414c","translation":"الجوّ جميل، أليس كذلك؟"}
+{"id":"sharedassets0.assets:5240:dialogueText","source_sha256":"5be5f37c148465050faf794eb0e413fc22d213dae52e15b43dbae8fcab663a27","translation":"ممتاز. هكذا يسهل عليّ أن أراقبك."}
+{"id":"sharedassets0.assets:6202:dialogueText","source_sha256":"831a475aa4679784b83df364064d6d6da61b1c95ee048ab157ca5c9d87e0f98b","translation":"بقدر ما يمكن والأمر يتعلّق بالحراسة داخل بيت جانح."}
+{"id":"sharedassets0.assets:7322:dialogueText","source_sha256":"5557dc931833243015bc68ab605716b887531ef48c3a70b1498f1992c54509fd","translation":"<i>يا له من عذر مقنع.</i>"}
+{"id":"sharedassets0.assets:8055:dialogueText","source_sha256":"3e17dbf90bd4ae6beacf2beb43dbec4bed66870bf0c2feebdda2a40eae3d5be4","translation":"ماذا تريد؟"}
+{"id":"sharedassets0.assets:8055:choices[0].choiceText","source_sha256":"785c2b5068bac1c1baa43725743bd4a2d47f2f24fcf634a8506f343004760a2c","translation":"مرور عابر بالبيت"}
+{"id":"sharedassets0.assets:8055:choices[1].choiceText","source_sha256":"463dbc8292fb89ea181667ba4b5da511e60531cde042fcd914a095772837a45e","translation":"بخصوص موقع حراستكِ"}
+{"id":"sharedassets0.assets:8510:dialogueText","source_sha256":"56b7ffdb520adadcc356bc3798e9825d2c22f9b7b9146a753ae70c4d4b4ef4f0","translation":"تلوح على وجهها ابتسامة خفيفة من كلامها هي.<page>\nلعلّها أقلّ صرامةً ممّا كنت تظنّ."}
+{"id":"sharedassets0.assets:8527:dialogueText","source_sha256":"a994fab94389a1559d6895a3db6422099ca0ad9cfd8ba84772b07facf7d5b59a","translation":"تبتسم لك ابتسامة صغيرة وتدرك أنها على الأرجح تمازحك الآن فحسب. "}
+{"id":"sharedassets0.assets:8690:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"آه؟"}
+{"id":"sharedassets0.assets:8690:choices[0].choiceText","source_sha256":"632fe0aa9b9c3bf29dc62dc06b6d0910d78b626c6851b45599e992bf839a67d9","translation":"ابقي في الخارج"}
+{"id":"sharedassets0.assets:8690:choices[1].choiceText","source_sha256":"ab68a5b84cb20cfc37fcfcfcb6ff0115379a49920f3341416cfdc0214c2913e1","translation":"ادخلي"}
+{"id":"sharedassets0.assets:8955:dialogueText","source_sha256":"08f5da51b48b505e2a864087900fb3a2f847a3893f4f2f3cabafa20a70f06d7a","translation":"كما تشاء. ابتعد عن المتاعب."}
+{"id":"sharedassets0.assets:9705:dialogueText","source_sha256":"c0ee663faca1a3ae4b64c4b7d99983e53620f8766971f8ee484deb6bd5c36e84","translation":"أجل، أجل. فقط ابتعد عن المتاعب."}
+{"id":"sharedassets0.assets:10908:dialogueText","source_sha256":"edb3ee5324e0d77f6b51c012625bd9f077637caab00dddaae771dc1192eef9f0","translation":"عداك أنت؟<page>لا."}

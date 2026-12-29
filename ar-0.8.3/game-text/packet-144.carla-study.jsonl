@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:1864:dialogueText","source_sha256":"d8013d3b58161b0903bf8fcf9de400e80c76c996ea30ea451936ecdf1ff820e6","translation":"بكلّ تأكيد، أجل. شكرًا لاستضافتي.<page>\nتصبحين على خير يا كارلا."}
+{"id":"sharedassets0.assets:2217:dialogueText","source_sha256":"d9a22b1d300c76057756c9ad7f9e622cabea7f1e37ab9fec7681f6c30fa6f0d9","translation":"لعبة؟<page>\nمثل ماذا؟"}
+{"id":"sharedassets0.assets:2304:dialogueText","source_sha256":"511505f36eef7a67b0fb2132873952ac9e2c32322cb532d7be94e23cf3cb6580","translation":"<music=summerday>تراجعان الملاحظات والمواضيع التي تجد صعوبة فيها.<page>\n<advancetime>تنسجمان في المذاكرة، ثم تتنهّد تنهيدة طويلة بعدما تشعر بأنكما أحرزتما تقدّمًا جيّدًا."}
+{"id":"sharedassets0.assets:2361:dialogueText","source_sha256":"db338a6fcc1ba932005cf16046cbc5f157b6dd15b97a27d393c6d8bdd798aee2","translation":"لكن لتكن على علم... <page>\nأبي ليس في البيت.<page>\n...فلا تخطرنّ ببالك أفكار من ذلك النوع."}
+{"id":"sharedassets0.assets:2538:dialogueText","source_sha256":"3ed6de65d7a2871a3e9d2fc6843176e257e14afc2a22f766cc7ae23fb8730a6d","translation":"تقتادك إلى الداخل وتتّجهان إلى غرفتها."}
+{"id":"sharedassets0.assets:4178:dialogueText","source_sha256":"8994396be123d9b80f2fa1be52ea007a6f78c91b30eb48b1789ce817e665da88","translation":"هل بدأت تتعب يا ترى؟"}
+{"id":"sharedassets0.assets:4178:choices[0].choiceText","source_sha256":"0e9afc1abce58efdd6728ffd8078bc489d7ba2b6310164af1d956b27e97704db","translation":"لا"}
+{"id":"sharedassets0.assets:4178:choices[1].choiceText","source_sha256":"9fec4e8d324132213ef2b667124493d1c544fb987797f0e51990cab4818ba271","translation":"قليلًا"}
+{"id":"sharedassets0.assets:4976:dialogueText","source_sha256":"ac6e8035b6b6114987e25a9bf7cd041c64f395e212917c8018935e223bce6134","translation":"تعودان إلى الخارج. "}
+{"id":"sharedassets0.assets:5502:dialogueText","source_sha256":"9de796746847c04f75d78dc5ee6e0d6676864e1a1e5e22645e5b1b54f278b057","translation":"تنفخ بضيق من جوابك ثم تدخلك البيت وتريك أرجاءه قبل أن تصلا أخيرًا إلى غرفتها.<page>\n"}
+{"id":"sharedassets0.assets:5646:dialogueText","source_sha256":"46cc59dce0b5eb1d68658c4cbb8b3fbb3bff3e5dc2e993f45a93e89c704826bd","translation":"آه... أمم.. حسنًا؟<page>\nدعني أوصلك إلى الباب."}
+{"id":"sharedassets0.assets:6314:dialogueText","source_sha256":"6718b874d8bc0aa3319f6d5b4232eb59b20ec71d736e8f2bb66ab147a727451e","translation":"أجل، أتفهّم ذلك...<page>\nما رأيك أن نلعب لعبة صغيرة؟"}
+{"id":"sharedassets0.assets:6374:dialogueText","source_sha256":"69f7d2d3aeed1cf359104c8e9bb4cfefad6df586028d7c20c99b95ff476a4b6e","translation":"قليلًا... أجل. <page>\nربما علينا أن نكتفي بهذا الليلة؟"}
+{"id":"sharedassets0.assets:6988:dialogueText","source_sha256":"08a39c07c266f932af7660a1d9c9674f913a2821a811de54a8e5c92fc6c427fd","translation":"<hide=carla>تعود إلى الداخل وهي تبتسم."}
+{"id":"sharedassets0.assets:7626:dialogueText","source_sha256":"1ed7611bf8e39434160e6e16561184e310f198657ad628a532101b783dd91159","translation":"آه... حسنًا... يبدو أنك أوقعتِني في الفخ."}
+{"id":"sharedassets0.assets:8520:dialogueText","source_sha256":"6deaeec6af329f4361cbd345921ebb128220b9d90a2d54e8e3a5d8f4fed6701e","translation":"لا، إطلاقًا.<page>\nلكني أشعر بالملل قليلًا. يفيدك أن أبقى منكَبًّا على الكتاب أبحث عن المراجع، لكن الأمر ليس ممتعًا جدًّا."}
+{"id":"sharedassets0.assets:8997:dialogueText","source_sha256":"f73adb19b6844cf522e95dbe34259afe6f5a64406cdd789c844013ede8d843aa","translation":"لن يخطر ببالي شيء من هذا القبيل."}
+{"id":"sharedassets0.assets:9374:dialogueText","source_sha256":"8e3e86f9f0d003b5bcd928c546400268f85862660b58222e5e18e31ac5c865f6","translation":"تخلع قميصك، فرغم أن بيتها ليس باردًا تشعر بأنك مكشوف."}
+{"id":"sharedassets0.assets:10045:dialogueText","source_sha256":"0d7e51633a6b78b74eb85491de79eefa51574c88004c733275cc6068da81797a","translation":"وأنت من أهله."}
+{"id":"sharedassets0.assets:10131:dialogueText","source_sha256":"a2d6a104fb41a18d91752803259784b6af28ca10b99f051a15124c0b751e2cf1","translation":"آه... آسف... لا...<page>\nربما يحسن بي أن أذهب. أظننا أحرزنا تقدّمًا جيّدًا في المذاكرة على أي حال."}
+{"id":"sharedassets0.assets:10176:choices[0].choiceText","source_sha256":"9f322b78b08501870b32fb2bdb7ce5b83bc40b927e995698224b9b77ee6b7fdd","translation":"جارِها"}
+{"id":"sharedassets0.assets:10176:choices[1].choiceText","source_sha256":"2631349bff4daf19b287ab6001f42bd858f85fd7869e9731bd12cc19893e6a3a","translation":"ارفض"}
+{"id":"sharedassets0.assets:10322:dialogueText","source_sha256":"e72e11bfb85fdfc3affb523dcbc768f025b07f4486c6bd0854d5618dd2ddc7e9","translation":"شكرًا لأنك مررت عليّ.<page>\nعلينا أن نكرّر ذلك في وقت آخر."}

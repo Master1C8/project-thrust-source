@@ -1,0 +1,33 @@
+{"id":"sharedassets0.assets:6282:dialogueText","source_sha256":"75b6743c42fa31a445d56076ebaca808da1190117a465bb5e01323d8ef1611eb","translation":"Yakınlarda övülen bir İtalyan restoranı olduğunu hatırlayıp öğle yemeği için oraya uğramaya karar veriyorsun. "}
+{"id":"sharedassets0.assets:7983:dialogueText","source_sha256":"9e1684e13ba8d5d339c2c8a1968a8127e20b4e49a317468ec10b1d7e4c52c58a","translation":"<music=crinolinedreams>İçeri girer girmez ekmek, makarna ve sos kokuları sarıyor seni.<page>\n<show=Summer>Bir garson görüp dikkatini çekmeye çalışıyorsun. "}
+{"id":"sharedassets0.assets:972:dialogueText","source_sha256":"0b6a129165030e410ebe61fbf3c292609adea5137bb3f0ae3d737b42f603df99","translation":"Affedersiniz beyefendi, tek kişilik masa lütfen."}
+{"id":"sharedassets0.assets:6302:dialogueText","source_sha256":"200ff7c444af65a0b93cda3e43cacccfad98e9ca67a5d0699f69eb5d7a1ee23b","translation":"<override=none><emotion=standing>Hı?"}
+{"id":"sharedassets0.assets:8399:dialogueText","source_sha256":"916becafcb3d0a5e2fa219664ebd5aeeca31725a742dc447f81f531d385d9ce6","translation":"Aa, özür dilerim. Hanımefendi, tek kişilik masa lütfen. "}
+{"id":"sharedassets0.assets:6886:dialogueText","source_sha256":"c8bed9e1a95304bad19f9d2b44702716168c03a1eef4caa822d4ca5fee74e31e","translation":"Sorun değil, buyurun böyle."}
+{"id":"sharedassets0.assets:1814:dialogueText","source_sha256":"60e432816d7cf90d5fbe276d62eb57b337584771e6aabb0e443ffe1d3bea9ef4","translation":"Seni iki kişilik küçük bir bölmeye götürüp önüne bir menü koyuyor. <page>\nBir menü daha çıkaracakken duraksıyor."}
+{"id":"sharedassets0.assets:8576:dialogueText","source_sha256":"927f79fde15b9954da545b8069a951b33573094cc292ce6e749d8a3c7904c006","translation":"Size katılacak biri olacak mı? "}
+{"id":"sharedassets0.assets:7399:dialogueText","source_sha256":"7777dd9059f860b50ca168477375b2a7dd71ade1bb0ef530ec7bd2b6020f2b6f","translation":"Aa, şey, hayır. Bugün tekim, teşekkürler."}
+{"id":"sharedassets0.assets:1337:dialogueText","source_sha256":"fd8b07b3f01328682428b6f4133767d26fdcd38d0372181a0259ce3c6d8d063f","translation":"Hımm. Peki, karar vermeniz için biraz zaman vereyim. Sonra siparişinizi alırım."}
+{"id":"sharedassets0.assets:7326:dialogueText","source_sha256":"b7a859930939644422e96b7548fb9b08fc529b6396aac9b6d94d049bef1ff007","translation":"<hide=summer>Bir süre sonra siparişini veriyorsun, çok geçmeden de yemeğin geliyor.<page>\nYemek mükemmel. Hesap çok kabarık gelmezse buraya kesinlikle yine gelirsin...<page>\n<show=summer>Yemeğin ortasında garson geri geliyor. Tabii ağzının tam dolu olduğu ana denk geliyor."}
+{"id":"sharedassets0.assets:4300:dialogueText","source_sha256":"9b8b1d1575444c857896b8698c96156b392bbe71789062150fed9c82eee3f614","translation":"Yemeğinizi beğendiniz mi?"}
+{"id":"sharedassets0.assets:4724:dialogueText","source_sha256":"20a3a282b8683a3c30486c78cd1121f97d97b943b031f43a1f53b1f235fc9d81","translation":"Harika! Teşekkürler!"}
+{"id":"sharedassets0.assets:10827:dialogueText","source_sha256":"c5391f815e715ae141c0d6e85002bf92a3787ac6de2ba291ecabe67571372f6a","translation":"İç çekip karşına oturuyor. "}
+{"id":"sharedassets0.assets:5252:dialogueText","source_sha256":"75603010f711f6008778f466197a9752d94b1712a5ab263f471de68ff435939c","translation":"Yanına oturmamın sakıncası var mı? "}
+{"id":"sharedassets0.assets:5252:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Evet"}
+{"id":"sharedassets0.assets:5252:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hayır"}
+{"id":"sharedassets0.assets:5252:choices[2].choiceText","source_sha256":"a4949e2c96de26681c9519749e57bfb362bbac2a8f40c89b24c35d1de111336d","translation":"Ne?"}
+{"id":"sharedassets0.assets:3280:dialogueText","source_sha256":"10be7aeb40b8e6caf99f230dcadf7d44f79f30f14284d710585e38884857b0e0","translation":"<hide=Summer>Şey, evet. Sakıncası var."}
+{"id":"sharedassets0.assets:10280:dialogueText","source_sha256":"2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c","translation":"Yalnız görünüyordun, yanına oturayım dedim."}
+{"id":"sharedassets0.assets:10280:choices[0].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"Geri çevir"}
+{"id":"sharedassets0.assets:10280:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Teklifini kabul et"}
+{"id":"sharedassets0.assets:5500:dialogueText","source_sha256":"0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd","translation":"Şey... ne?"}
+{"id":"sharedassets0.assets:6147:dialogueText","source_sha256":"e7e77be68af568f077dffcf562430a6ca831129a39c040cd8e190f4c5738fc7f","translation":"Öyle mi?<page>\nYalnız görünüyordun da, yanına oturayım dedim. "}
+{"id":"sharedassets0.assets:6147:choices[0].choiceText","source_sha256":"6febd5eb46610c907f254c79639eb83ea334fe140e17de644bfc3d9d8c8e38fa","translation":"Geri çevir"}
+{"id":"sharedassets0.assets:6147:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Teklifini kabul et"}
+{"id":"sharedassets0.assets:7450:dialogueText","source_sha256":"8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55","translation":"Yok, sakıncası yok."}
+{"id":"sharedassets0.assets:3732:dialogueText","source_sha256":"f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a","translation":"İyi oldu, molaya ihtiyacım vardı. <page>\n...Ee, seni daha önce burada görmedim. Buralarda yeni misin? "}
+{"id":"sharedassets0.assets:1266:dialogueText","source_sha256":"337b8ad7e0a613580eb476c6d45305630f97b0432014978daf979c8ad11b20b2","translation":"Hımm... peki, sen bilirsin tatlım."}
+{"id":"sharedassets0.assets:10505:dialogueText","source_sha256":"0badbb1d593d84b9eae20cd69e17a7515993d3e8b3b7bca152b71ed4f67ed87e","translation":"<hide=summer><position=center,0><override=none>Seni yemeğine devam etmen için yalnız bırakıyor."}
+{"id":"sharedassets0.assets:6659:dialogueText","source_sha256":"ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba","translation":"Yok, bir süredir buradayım ama yakınlarda işe yeni başladım. TGI'da. "}
+{"id":"sharedassets0.assets:4698:dialogueText","source_sha256":"b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0","translation":"Şu laboratuvar, değil mi? İçeride uyuşturucu falan mı imal ediyorsunuz?"}
+{"id":"sharedassets0.assets:4698:choices[0].choiceText","source_sha256":"3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b","translation":"Ciddi ol"}

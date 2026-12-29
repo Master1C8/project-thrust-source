@@ -1,0 +1,46 @@
+{"id": "sharedassets0.assets:3585:dialogueText", "source_sha256": "408925373c8cac1c8d4e2302d22a52bc7be3397599c27df5f504f599940eb86c", "translation": "<show=lilly>ノックすると、リリーが出てきた。"}
+{"id": "sharedassets0.assets:4285:dialogueText", "source_sha256": "af546905b206e54f376ea2b929cd482041163ea3f2c3d060920a45b4122b6214", "translation": "<ov=annoyed>ちょっと、どういうこと？"}
+{"id": "sharedassets0.assets:4614:dialogueText", "source_sha256": "87632e505b5ebe5a9d430460bb2978f8c7947031a120bab47222e26c05c08fae", "translation": "<ov=annoyed><i>あんた。</i>"}
+{"id": "sharedassets0.assets:7353:dialogueText", "source_sha256": "dbb335c5992d74d737e24daa97bb9da37bceb2cb35404c3cfef1a0244e0dd088", "translation": "<i>俺？</i>"}
+{"id": "sharedassets0.assets:1733:dialogueText", "source_sha256": "32189bb58790878bac0aa48d836d846f174da8e210c9160b5d9f85a0219edd33", "translation": "何したの？"}
+{"id": "sharedassets0.assets:10575:dialogueText", "source_sha256": "c8a9e8e922c81b98f32c5aff38838f813f11c154cbdffe2ad490c56e2f3d7e71", "translation": "変な挨拶だな……何の話だ？"}
+{"id": "sharedassets0.assets:10810:dialogueText", "source_sha256": "79369ca02b77ea157a3658aff3d64575f54281d1b4c2ff89cadb8a7309ca7922", "translation": "ジジがしばらく部屋の中でしょぼくれてるの。<page>\nだから、説明して。何したの？"}
+{"id": "sharedassets0.assets:10810:choices[0].choiceText", "source_sha256": "e50aed43414496717f1f1815497cd748013fc175e8b5c4278ad6465094cb755a", "translation": "疑問をぶつける"}
+{"id": "sharedassets0.assets:10810:choices[1].choiceText", "source_sha256": "c1f0fd9541852381e46762ffe04feaa21e8d5915d954145a42b85176464e0464", "translation": "心配する"}
+{"id": "sharedassets0.assets:4350:dialogueText", "source_sha256": "38e9c406e03adfab07c325d22f6cb7516aa938b2b74221af5d980f90a47bc76c", "translation": "なんで俺のせいなんだ？　そっちにもいろいろあるだろ？<page>\nそれに、ジジにそばにいられると……うっとうしいんじゃなかったっけ？<page>\nお前からこういう話をされるとは思わなかったな。"}
+{"id": "sharedassets0.assets:2488:dialogueText", "source_sha256": "b554b9bb60992b670e443ff32bbec527880b98d4c74332d2c0b7007569d63ee8", "translation": "俺が何かしたかどうかは分からない。でも落ち込んでるなら、力になりたい。<page>\n何があったか、もう少し聞かせてくれるか？"}
+{"id": "sharedassets0.assets:7819:dialogueText", "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e", "translation": "え？"}
+{"id": "sharedassets0.assets:10396:dialogueText", "source_sha256": "be13a6acdf834d5eced850e38c5bf2853e2c64c6ec656105e7abbc000955e522", "translation": "ジジがまだ生ける屍みたいにうろついてるんだけど。もうどうにかしてくれた？"}
+{"id": "sharedassets0.assets:6964:dialogueText", "source_sha256": "329742969a689e63baade197dc4bef97b000b0d0d4253244b2ad6ecdc69ca53a", "translation": "話してみたけど、どうすればいいのか、よく分からないんだ。"}
+{"id": "sharedassets0.assets:7373:dialogueText", "source_sha256": "02336b14abeef2cec1f55908cfc5b75b622c8744f7e17cecb3b4bb575eb8a52d", "translation": "はあ？　元気づけてあげてよ！\n"}
+{"id": "sharedassets0.assets:9840:dialogueText", "source_sha256": "a445a155c6b190dddf1a1405b312d85aa79d895d3f3e4a75d135fc9f34f2dd58", "translation": "どうやって……よく分からなくて。"}
+{"id": "sharedassets0.assets:8944:dialogueText", "source_sha256": "764d034465511d80e0385bc5ea8b5e43bb36a12384e2145b7008ff6fadb0c589", "translation": "ったく、私にだって分かんないよ……<page>\n一緒に出かけようとか言ってみたら？　見てられないくらい落ち込んでる。"}
+{"id": "sharedassets0.assets:10830:dialogueText", "source_sha256": "ec31914a0eeaac4f188516535fa590132f855e475297787bf3d1e2e056548f6f", "translation": "分かったよ……ジジはいる？"}
+{"id": "sharedassets0.assets:3379:dialogueText", "source_sha256": "e71bcb28917e402dda22b51e7c2acc89078b79fa9b107014160c722a83cc9669", "translation": "<ov=none><emotion=talking>うん、ちょっと待ってて。"}
+{"id": "sharedassets0.assets:10200:dialogueText", "source_sha256": "af9675eedf74eb63d326a89aed3ac47306b473cea837d6eff354df02c8d52935", "translation": "<hide=lilly>リリーは部屋に戻り、あなたは外で待つ。<page>\nリリーが励ますようなことを言うのが聞こえた。覚えている二人のやり取りとは正反対だ。"}
+{"id": "sharedassets0.assets:9933:dialogueText", "source_sha256": "d1f7a4756ae8ba7148b166b5dad4540a823e83d0a7997e2ca21db595a698cc4a", "translation": "<ov=sad,gigi><show=gigi>じきにジジが出てきた。ひどくやつれた顔をしている。"}
+{"id": "sharedassets0.assets:4519:dialogueText", "source_sha256": "5765d39ab20c8dddcda6bf0668eb3f41cc2f48c653b044003b49e76a8e13ee6c", "translation": "<ov=none><emotion=talking>ん……そうね……"}
+{"id": "sharedassets0.assets:5119:dialogueText", "source_sha256": "99fd359d5c0f30c84259010678248ea75668919da5e0bde44170b668a08b0393", "translation": "ため息ばっかりついてるし、何をするにも元気がないみたい。<page>\n私が小さかったころの写真を、ときどき見てる。私とママが写ってるやつ……<page>\nそれと、何度も見返してる男の人の写真があるの。<page>\nあんたがしょっちゅう寄るようになるまでは、あんなこと全然しなかった。"}
+{"id": "sharedassets0.assets:3879:dialogueText", "source_sha256": "c7e666ab218f21610c2dd242786e051dc56e1a2931e01c303a669198545ffa89", "translation": "だって<i>あんた</i>、ヤりに来てるんでしょ。どう見ても。"}
+{"id": "sharedassets0.assets:3879:choices[0].choiceText", "source_sha256": "247637c5c7aa5d8e3e72e87c6cafb1d1a093cb4a33500459bd2431f5599e552b", "translation": "認める"}
+{"id": "sharedassets0.assets:3879:choices[1].choiceText", "source_sha256": "79aebe6bed53e7e72f6bfbc4878d425de618177db1a2112465cbef74774b2f18", "translation": "否定する"}
+{"id": "sharedassets0.assets:5146:dialogueText", "source_sha256": "ef705702f415aeb4b517c6e58a903f0231b85b448cafb4cd62715a677d5c9cb4", "translation": "なっ、俺は……その……<page>\nジジはきれいな人だし、好きなんだ。"}
+{"id": "sharedassets0.assets:9256:dialogueText", "source_sha256": "d2115a0795e0b8c98ae2db12b55a0952786d059225351059b52f4cd1b31bb453", "translation": "<i>は？</i>　ち、違うって……"}
+{"id": "sharedassets0.assets:8162:dialogueText", "source_sha256": "7d2a8cd7520b7b4a4bb6e5157e1cac0730fff15af644869a67a5bda827790b1e", "translation": "白々しい。ジジがあんたをどういう目で見てるか知ってるし、この前帰ったら部屋中にヤッたあとの匂いがしたの。"}
+{"id": "sharedassets0.assets:3320:dialogueText", "source_sha256": "5e9ad50d9318f64ad602cb1066025fa64afed676ab6aab4f54f30bea34ef2299", "translation": "じゃあ……喜んでるんじゃないのか？"}
+{"id": "sharedassets0.assets:3726:dialogueText", "source_sha256": "b42a166cdfa655caad3c76a06ba8ac819fc76e8fd8bbcb27a05a2f0f55dbaa4c", "translation": "<ov=none><emotion=talking>そうでもない。あんたが来る日は元気そうだけど、そのあとがね……"}
+{"id": "sharedassets0.assets:1114:dialogueText", "source_sha256": "b509a7005ce4d36c9131ca3c18f7d0e72a0613d7d691d4a4e412f252be822b61", "translation": "分かった、分かった……俺に何ができる？"}
+{"id": "sharedassets0.assets:2841:dialogueText", "source_sha256": "955ce6a80efab5d011edab36b623f2c011a2e53dfa25f560f9df726a7b02233d", "translation": "ジジと話して。何を悩んでるのか聞いてよ。私じゃ力になれなかったから、どうにかして。"}
+{"id": "sharedassets0.assets:2841:choices[0].choiceText", "source_sha256": "c173da2c2a4d4ca2930d8c094826016bd697cebeed949fe20eadf033f6b16037", "translation": "真面目に答える"}
+{"id": "sharedassets0.assets:2841:choices[1].choiceText", "source_sha256": "dde9ac29785b19e6eb3c63c64b9387c6ca5dfd228fbed6dae0767fed76edfb42", "translation": "からかう"}
+{"id": "sharedassets0.assets:8120:dialogueText", "source_sha256": "9451f8028781f97d54b82f308d41ff9da326409f249e502ba233adc6b50bb75c", "translation": "大丈夫、俺がなんとかする。ジジと話せるか？"}
+{"id": "sharedassets0.assets:3681:dialogueText", "source_sha256": "e53c7ab0a34e58193cd1badb279ad5e3435dd51adca7b6a18ddca48a8a6e9748", "translation": "呆れた顔して邪魔そうにしても、元気にならなかったって？　そりゃ驚いた。"}
+{"id": "sharedassets0.assets:1208:dialogueText", "source_sha256": "3329cb8bfd092ff8f2d89936605a3e84571f84b995ec42bc754d09124ead25e3", "translation": "もう、うるさい。人の悩みを聞くのは苦手なんだよ。 "}
+{"id": "sharedassets0.assets:4467:dialogueText", "source_sha256": "e7db37f3b50f2c3b4232c1bda32b77fbc51be97d20fdb0f8bab3580b2274357f", "translation": "よお、ジジ。最近どう？"}
+{"id": "sharedassets0.assets:6752:dialogueText", "source_sha256": "aa57fa16fe7fea20500f5d0764150f5096922643014acc3a71212b4dc7930b32", "translation": "いらっしゃい。ああ、元気にしてたわよ。<page>\nちょっと疲れてるだけよ。"}
+{"id": "sharedassets0.assets:6752:choices[0].choiceText", "source_sha256": "03877405d80cac3abe21e16150544a7538d7127d5cb66338ec874b44df0bd95b", "translation": "ジジの様子を尋ねる"}
+{"id": "sharedassets0.assets:6752:choices[1].choiceText", "source_sha256": "323258cae4585d2b415e47be388360c9bbed73ef7e555c0f7c9deaa9179576fc", "translation": "一緒に出かけようと誘う"}
+{"id": "sharedassets0.assets:6752:choices[2].choiceText", "source_sha256": "fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3", "translation": "帰る"}
+{"id": "sharedassets0.assets:7000:dialogueText", "source_sha256": "ddbd966fbb9e93d4b986062b47e00806bbf77f249c5b86d7fd6d6794f4d5bd78", "translation": "あの……本当にそれだけか？<page>\nすごく落ち込んでるみたいだし、ちゃんと話した方がいいと思う。"}
+{"id": "sharedassets0.assets:8693:dialogueText", "source_sha256": "cfe6c48d4d766059ce647017e469b8141a30f939f8d23c04a9c8845d52cea391", "translation": "なあ、今度二人でどこか行かないか？　部屋でいちゃつくだけじゃなくてさ。"}
+{"id": "sharedassets0.assets:4339:dialogueText", "source_sha256": "dfc74c389095409f4264bbc263eb4c446f8efe382bd04ce778fd8fb9c53fdc11", "translation": "そっか。じゃあ、用事を済ませないと。また話そうな？"}

@@ -1,0 +1,39 @@
+{"id":"sharedassets0.assets:10112:dialogueText","source_sha256":"152b59e8d648ab8033c39108c28cd1b022576c8ff0a4a02968c59a205db1f276","translation":"<music=none>她收好东西，你们一起出发了。"}
+{"id":"sharedassets0.assets:3318:dialogueText","source_sha256":"aa040d9f8f2ed2aaf0ea9f7b0204e53b9aba860efee2ab7f29623535e4f8a5cd","translation":"嘿，抱歉又提这事，可是……<page>\n能把那天晚上你经历的事再详细说一遍吗？就是我中枪那晚。"}
+{"id":"sharedassets0.assets:4508:dialogueText","source_sha256":"46cc8efe0452176077aeb46016a4c7b1ee1d06917e16431fd05e072180b4c903","translation":"<ov=worry>哦……<page>\n嗯，就像我之前说的，我接到了炸弹威胁电话，就让大家提前回家了。<page>\n后来萨米打给我，说她忘了把样品收起来。<page>\n我就是那时候打给你的。"}
+{"id":"sharedassets0.assets:4324:dialogueText","source_sha256":"a5296ab308ed27a73fd2ce0b6510c1800e03681057ed5147bc9a13265c65e1e6","translation":"对，我知道我住得离实验楼最近，所以你找了我。可是…… <page>\n你不是有车吗？"}
+{"id":"sharedassets0.assets:10724:dialogueText","source_sha256":"94bb262aa3365426038ea88eaf8bbe288adbd7e5132931b1750bdda214fa71b9","translation":"有是有……可我开不了。"}
+{"id":"sharedassets0.assets:10050:dialogueText","source_sha256":"cf60c7b8df78a826b326623a0da2a446a78c2e41e50f8345b997181c0067d858","translation":"她有些不安，紧张地往四周张望。"}
+{"id":"sharedassets0.assets:8486:dialogueText","source_sha256":"5d8a995a6fa7cf7c577cc9d49ca9e00d4aee4d0bcd5e2ad5caff27e2a8097276","translation":"为什么？"}
+{"id":"sharedassets0.assets:1390:dialogueText","source_sha256":"036f750974b25072d21cbbea81e7241c6389aef995012fdca9b31d9ae7b1a038","translation":"我……喝醉了。<page>\n……前一天压力太大，我到家就……<page>\n喝得有点多。<page>\n过了大概半小时，我又给你打了个电话，想确认你没事，接电话的却是急救员。\n"}
+{"id":"sharedassets0.assets:6237:dialogueText","source_sha256":"57d884125506cca4949518551f4c11765c0c6d56396d45b93de46fe544b333bf","translation":"没有。警方已经到场了。<page>\n我以为他们是接到警报之类的才出警，也没细问。"}
+{"id":"sharedassets0.assets:2176:dialogueText","source_sha256":"3e6ec0fd746a101e8db86f064ea42ce1446ac218513187574ef801f5a1a85174","translation":"那就……奇怪了。我记得的不多，但我肯定不记得有什么警报。<page>\n我得去问问达娜。"}
+{"id":"sharedassets0.assets:3450:dialogueText","source_sha256":"9e7c27717324c8cf29bdf15e5184495e83d4beef1855c3f073ce8215a509079f","translation":"我也想知道…… <page>\n总之，大概一个小时后，警察来问我话，还给我做了呼气酒精测试。<page>\n都过了那么久，我的酒精含量还是远超驾驶限值。<page>\n听说出了什么事，我就想立刻赶过去，可是……<page>\n他们说我去了只会碍事。"}
+{"id":"sharedassets0.assets:8732:dialogueText","source_sha256":"7cf923ecd5babb6a719e4dc8450374ae756c802e9cbdd562167b1e2053f51028","translation":"好吧，谢谢你。<page>\n现在我大概能把事情拼起来一些了。<page>\n抱歉又让你提起这些。"}
+{"id":"sharedassets0.assets:8334:dialogueText","source_sha256":"ff30c487e81ae4478a3980ca1f51a9aef9383c23a6ee21611d661bfbcdb58d72","translation":"没关系。我得记住这次教训，以后做事更负责一点。<page>\n<ov=none><emotion=talking>还有别的事吗？"}
+{"id":"sharedassets0.assets:8091:dialogueText","source_sha256":"e568c4c092be4f43b3a92447ee5d569ab73b209c8899a44f781ba163e6d2b9b1","translation":"没了，暂时就这些。再次谢谢你。"}
+{"id":"sharedassets0.assets:2198:dialogueText","source_sha256":"0a21b147660d60698d4165c1788db12ca1970a21c8afd56e2f90036a6c8cedb1","translation":"你留下布里奇特继续工作。"}
+{"id":"sharedassets0.assets:4638:dialogueText","source_sha256":"010502e4eeb7cc9c803e403df695ded62f083926c61fd361ea9e78b0ae5add70","translation":"<ov=worry>她露出一丝担忧的神色。"}
+{"id":"sharedassets0.assets:3369:dialogueText","source_sha256":"0d3171cee97ee2956808e61d15354a114c3ef9812ce9cc1965d6909efc332b25","translation":"嘿，你见到艾玛了吗？"}
+{"id":"sharedassets0.assets:7447:dialogueText","source_sha256":"e8e2808258d4a1895841116101108d1a308de3c0524d75be43c33c8e137536c0","translation":"嗯……她请假了。是私事。"}
+{"id":"sharedassets0.assets:5102:dialogueText","source_sha256":"474246952e0d1e5099be8ed2036d69959b4d54211e8edcc6f9911c315f55a59a","translation":"哦……"}
+{"id":"sharedassets0.assets:9673:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"还有事"}
+{"id":"sharedassets0.assets:9673:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"没别的了"}
+{"id":"sharedassets0.assets:9673:dialogueText","source_sha256":"23bb99b45d2dd0c8cf92d7e1403585de2b49a874d60e605471d43bc75ab8bcfc","translation":"再多的我就不方便说了……<page>\n<ov=none><emotion=talking>还有什么我能帮你的吗？"}
+{"id":"sharedassets0.assets:2983:dialogueText","source_sha256":"627480d48be6adf76bfc3ff92640f8e8ecd3ba1883fd549a4a27de0346f51827","translation":"呃，有，还有件事……"}
+{"id":"sharedassets0.assets:3558:dialogueText","source_sha256":"6eb0ef2400d2b3ee0c3fa10b0970e1670d7e1e86f0e714005eec1f0f37e97218","translation":"啊……没了，就这些。 "}
+{"id":"sharedassets0.assets:7365:dialogueText","source_sha256":"00e7faea24ae16781025c122a65cfbee2c588c9d3ef0142c51687e6e91e96b0f","translation":"好，有需要就告诉我。"}
+{"id":"sharedassets0.assets:9934:dialogueText","source_sha256":"14079ed91643e3cd9bfbb7fe79e608b10482225fc683497bb08bb66efb66742e","translation":"她温和地对你笑笑，便继续工作。"}
+{"id":"sharedassets0.assets:2014:dialogueText","source_sha256":"830aedbe7f85adfe7a607f130f5cbf9d63b7d62fe3356bf177ca4e4e32605b9d","translation":"布里奇特走过来抱住你，胸口几乎贴到你脸上。你看得出来，她是真的担心坏了。 "}
+{"id":"sharedassets0.assets:7679:dialogueText","source_sha256":"b41789c41630183ff53a2810ac0c31777b600ce49c3f06d32ed0bc661cfa315c","translation":"<outfit=none><ov=worry><show=bridgette>(you)！<page>\n你回来了！<page>\n我都担心死了，发生什么事了？"}
+{"id":"sharedassets0.assets:6729:dialogueText","source_sha256":"7dc3b67fe0b018b546c5b080ed97c83aba186f260d73d78e4d823d382839c63a","translation":"说来话长……简单说吧……<page>\n我没犯法，也不是什么嫌疑人……<page>\n但有人……可能是一伙人……想阻止这个计划。"}
+{"id":"sharedassets0.assets:6339:dialogueText","source_sha256":"fcd32bd9b10c0930580a2d146ff828a0c09fd3fb2de0035476af4e8af25d6cc1","translation":"阻止计划？<page>\n什么意思？？"}
+{"id":"sharedassets0.assets:8971:dialogueText","source_sha256":"f31d231bdc5ee88e42d5860c0dd4034761deec673ab460543b97d63658530aca","translation":"有人想杀我。逮捕只是为了找机会对我下手。 <page>\n是警务专员干的，呃，赛拉斯。<page>\n不过他好像不是单独行动。这事……像是有人一起策划的。"}
+{"id":"sharedassets0.assets:4746:dialogueText","source_sha256":"e7f75c10d5cb6551029750686be2c443d7e01299ff41cc199e774281bfa9b909","translation":"(you)，这……"}
+{"id":"sharedassets0.assets:1331:dialogueText","source_sha256":"0ea3e9c6966738adf293e1b330de004ce882bbeebb030fcb4f578d67c00294cf","translation":"你没事真是太好了！<page>\n所以他……他们……想除掉你，还想让计划夭折？<page>\n可为什么？他们图什么？"}
+{"id":"sharedassets0.assets:3306:dialogueText","source_sha256":"799ee8e088bb62976f0596643d13ec18b3ee55d38b772273745e7e018851dbbc","translation":"他们好像是什么血统纯化派……觉得不用血清，他们也有更好的办法让世界照常运转。<page>\n他们想把血清说成伪科学，让计划拿不到经费。这是他们计划的一环。<page>\n而我挡了他们的路吧。因为我就是血清有效的证据。"}
+{"id":"sharedassets0.assets:1488:dialogueText","source_sha256":"bf063725ee17c87d40696a30c8ce5612a3ed0e57e0550e37c92e8f32216e4ae7","translation":"所以他们的办法就是<i>杀了你！？</i>"}
+{"id":"sharedassets0.assets:7127:dialogueText","source_sha256":"75642949f19652c9c13d94a28a1df1d542361e918ba8f7fc4f30233238d585b2","translation":"<ov=fight>她眼里燃起了你从没见过的火光。 <page>\n那是愤怒……不，是<i>暴怒</i>。<page>\n她看起来像是要杀人。 "}
+{"id":"sharedassets0.assets:5706:dialogueText","source_sha256":"fe34d88b7203174b880bea5f8d5fe1d9aa660a26d23f338b9506564870c1da66","translation":"等我逮到他们……我就要——<autoadvance>"}
+{"id":"sharedassets0.assets:1361:dialogueText","source_sha256":"02fe253315632b75475b6d5761fedcfa63c4cce4acf560b45014fdafaa6871b2","translation":"嘿，等等，他可是警务专员！<page>\n目前我们拿他没办法，也动不了他的同伙。 <page>\n不过有达娜保护我，我们会查清楚的。<page>\n所以你要是真这么火大，就先把尖牙留到那时候吧。"}
+{"id":"sharedassets0.assets:4380:dialogueText","source_sha256":"18377f01c693f9a80919988dca85f6fa0afd2146c4bf74abf58b2cdec7bb78e3","translation":"<ov=worry>我……我只是……"}

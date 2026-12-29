@@ -1,0 +1,40 @@
+{"id":"sharedassets0.assets:5153:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>Selam, (you). <page>\nN'aber?"}
+{"id":"sharedassets0.assets:7877:dialogueText","source_sha256":"ba691d089fbfd38f85c67c5067e3db0828c9a8fbed372bd19c7c915c38ae0ac3","translation":"Buradan geçiyordum, selam vereyim dedim."}
+{"id":"sharedassets0.assets:5665:dialogueText","source_sha256":"66ff6b1f8855491ca26d23bf7a2c33b1a7eaf5a01467213e0f5f60d9df025f80","translation":"Ha, iyi yaptın dostum.<page>\nUğradığın için sağ ol."}
+{"id":"sharedassets0.assets:4718:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>Selam, (you). <page>\nN'aber?"}
+{"id":"sharedassets0.assets:4718:choices[0].choiceText","source_sha256":"bc4c456c0f118944b58f5848fcd76662b7b844ce7a426e741122f7bcc97f9f42","translation":"Sadece selam ver"}
+{"id":"sharedassets0.assets:4718:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"Sohbet et"}
+{"id":"sharedassets0.assets:4718:choices[2].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"Çiçek ver"}
+{"id":"sharedassets0.assets:4718:choices[3].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"Kurabiye ver"}
+{"id":"sharedassets0.assets:4718:choices[4].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"Mum ver"}
+{"id":"sharedassets0.assets:4718:choices[5].choiceText","source_sha256":"49002043d291182536e9a1ad0f78fb129af140c5f6c13b7ae2f9f0d14effb473","translation":"Saç Tokası ver"}
+{"id":"sharedassets0.assets:4718:choices[6].choiceText","source_sha256":"ee2e561111b39268d824b6d3bc76623a80ab700915aef91562d120ad14052c0f","translation":"Gözleri"}
+{"id":"sharedassets0.assets:4718:choices[7].choiceText","source_sha256":"ad9679c2dec51ef39c09275662f6f874d4d579e11206bf73cf14c3ceb61828de","translation":"Saç Tokası"}
+{"id":"sharedassets0.assets:2721:dialogueText","source_sha256":"84d3e709c05d2be265003f88d275dd7f66a50d6895266c11235c80232c089274","translation":"Aa, selam... Summer, değil mi?<page>\nBurada ne yapıyorsun?"}
+{"id":"sharedassets0.assets:4650:dialogueText","source_sha256":"ea0069cfb45efa290f29f41124f7df7784355d037fda99e75d1054e82f3f32bc","translation":"Molanın tadını çıkarıyorum, fırsat varken.<page>\nTakılalım mı?"}
+{"id":"sharedassets0.assets:4650:choices[0].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Ayrıl"}
+{"id":"sharedassets0.assets:4650:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"Sohbet et"}
+{"id":"sharedassets0.assets:2589:dialogueText","source_sha256":"65212c1e6eb1319b403df73e60fcae95e32ae5c57523293b9cbc310a9268baeb","translation":"Biraz vaktim var, sohbet edelim."}
+{"id":"sharedassets0.assets:7589:dialogueText","source_sha256":"cdd753179aeec82e02e433af6dd555d68b45a1b967ed6d5077c47dedffd45906","translation":"Süper. Ee, ne var aklında?"}
+{"id":"sharedassets0.assets:7589:choices[0].choiceText","source_sha256":"67bd8f7c3fcb96d427465b4f9f6477ec543c63e643054e1e9d4f9fda3091fbb9","translation":"Kendisi hakkında soru sor"}
+{"id":"sharedassets0.assets:7589:choices[1].choiceText","source_sha256":"fb16fe4709f32c9e0e4736cb271d7e7ebd9ce4aa37482f29bb1370fdf7021b50","translation":"Sevişmeyi teklif et"}
+{"id":"sharedassets0.assets:7589:choices[2].choiceText","source_sha256":"1898ed4c7b42722fdc5e146431c3030bc9d6eea8180a86f4e4fac4960ff866af","translation":"Buluşmayı teklif et"}
+{"id":"sharedassets0.assets:2069:dialogueText","source_sha256":"60a5add3135ffef71bc4c6a4c6b006567655ee5bce6303cb47cc3ad4e98083ca","translation":"Dudaklarını biraz daha eğlenceli bir şeyle meşgul etmek ister misin?"}
+{"id":"sharedassets0.assets:2909:dialogueText","source_sha256":"8e82452640971a94e928c848b4eb7e11dfe039e75eca4ebd90e247ab219968e4","translation":"Hey, bir ara takılmak ister misin? Sadece ikimiz."}
+{"id":"sharedassets0.assets:5876:dialogueText","source_sha256":"f4c29706e835831c8639a6fb320c9cce90acf1292783eb11fcb92337ea54f13f","translation":"Ee, neler yapmayı seversin? Yani... İtalyan restoranında çalışmadığın zamanlarda."}
+{"id":"sharedassets0.assets:6822:dialogueText","source_sha256":"49418ca8caea45e1c873c5fd26613a3b6c212e22dc04c4cd735bc3be9d92120d","translation":"Elindeki sigarayı işaret ediyorsun."}
+{"id":"sharedassets0.assets:3346:dialogueText","source_sha256":"b703c322bf9bda956583a86d9daab4b7ae142b40d1b23f5b9895d30e3a39f36c","translation":"Hah, tamam, başka sefere."}
+{"id":"sharedassets0.assets:1244:dialogueText","source_sha256":"c046b1d280da13b8621cb2ea962cf807d0e1fb2ee39d2ca3290054bda6c0a81e","translation":"Hah, isterdim ama iş kıyafetlerimi kirletmek istemiyorum...<page>\nBelki başka bir zaman."}
+{"id":"sharedassets0.assets:8889:dialogueText","source_sha256":"2b0cfdbe6d6d0959f6ef4f328ac30bee71467950ab49450d63a5e4560e2b652e","translation":"Şey, dostum... hayır.<page>\nÇekicisin falan ama ben sürtük değilim."}
+{"id":"sharedassets0.assets:8228:dialogueText","source_sha256":"9a04e0dee008645b408c1207e9b3a300c39c0a340ea33e4021a07d3fb446848a","translation":"Denemeye değerdi, değil mi?"}
+{"id":"sharedassets0.assets:7973:dialogueText","source_sha256":"a083f1ff1a069eefba846bdf2b1faa70e66d6d35b378f8a274999e1649e6302f","translation":"Peh, yok dostum... <i>yok</i>.<page>\nİşe dönmem lazım, falan... görüşürüz."}
+{"id":"sharedassets0.assets:10686:dialogueText","source_sha256":"63925ba4b3d394164223e25632aa47e4fd8010c59cb6b1421e611628f20410e7","translation":"<hide=summer>Doğruca işe dönüyor. "}
+{"id":"sharedassets0.assets:8869:dialogueText","source_sha256":"0f1e39e9fcf13621532e8e3b7a3ee0c46a4cb1145d58f717d9a049b88f0b9090","translation":"Heh, şey... şu an yaptığımız o değil mi?"}
+{"id":"sharedassets0.assets:10584:dialogueText","source_sha256":"a212adf686d9bcc4974b32b3dad064d13590af0b1e53d3bd8ceb15a2890d62a0","translation":"Ne, randevu gibi mi?<page>\nHımm, öyle takılacak kadar <i>tanımıyorum</i> seni.<page>\nİyi birisin falan da daha yeni tanıştığım insanlarla öyle baş başa takılmam."}
+{"id":"sharedassets0.assets:10933:dialogueText","source_sha256":"9a471bdf9781ba0c1a03d93bfc1e612f2dfcaf0451bd1d29d4134a4304908400","translation":"Yok, hani ikimiz bir yerlere gideriz, takılırız, daha... rahat bir ortamda?"}
+{"id":"sharedassets0.assets:1871:dialogueText","source_sha256":"b088be8a0ceadb08ac09faa8c14dd0386de734b5fcaaa4d9d8285806246ad21d","translation":"Hoşuma gitti, tatlısın.<page>\nAma evet dostum, olur bence. <page>\nSahilde bir hamburgerci var. Orada takılalım. <page>\nSalı ve çarşamba boşum."}
+{"id":"sharedassets0.assets:6863:dialogueText","source_sha256":"b0be16a95882b5696eb6fd0b91912f88d3b09b2264789faa8eb60ced740256d4","translation":"Hah, bu işte biraz kötüsün..."}
+{"id":"sharedassets0.assets:6260:dialogueText","source_sha256":"be0ac65579d07d689f132672d9436443bf750b70aa8fa5d33f3321e2b987de5d","translation":"Ee, evet dostum, olur demiştim zaten.<page>\nHafızan mı kötü, n'oldu...?<page>\nSorun değil, benim de kendi doğum gününü hatırlayamayan bir dayım var.<page>\nSahil, hamburgerci, salı ya da çarşamba. Gündüz olursa iyi olur.<page>\nOralarda takılmayı severim, illa görürsün beni."}
+{"id":"sharedassets0.assets:4783:dialogueText","source_sha256":"2778e1a72ec5ee9b17806c090710e15697249e3e0fb128d4032bc5cc283ea4d8","translation":"Olur dostum, salı ve çarşamba boş olduğumu biliyorsun. Sahildeki hamburgercide takılırız.<page>\nHava güzelse belki birkaç dalga bile yakalarız."}
+{"id":"sharedassets0.assets:1438:dialogueText","source_sha256":"bc0587d0f00095d6bd781831fa073aa2571bffea5f87c87b017b32b0f86cd26b","translation":"Tamamdır, orada görüşürüz."}
+{"id":"sharedassets0.assets:10440:dialogueText","source_sha256":"876719d06d7f14699f26aa01332824d30152f4aedfdf34cc2a506724dd4cc92b","translation":"Süper, ben işe döneyim. Kendine iyi bak dostum."}

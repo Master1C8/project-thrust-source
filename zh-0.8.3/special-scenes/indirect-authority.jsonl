@@ -1,0 +1,15 @@
+{"id":"sharedassets0.assets:10268:dialogueText","source_sha256":"8969216341776bab0a7111052554010d37b536c877d00b2064202a89329aefe0","translation":"<call=HideBridgette><position=center,1,sine>……那，呃……欢、欢迎来到实验室，我会负责指导你，然后，呃……"}
+{"id":"sharedassets0.assets:3219:dialogueText","source_sha256":"ae726cdb6fe4eddf60077df982c7ff87468eb079ed30ecbd1bb340676c2a40e0","translation":"我会打电话告诉他，你是……<i>特派调查员</i>。"}
+{"id":"sharedassets0.assets:5171:dialogueText","source_sha256":"a8a652cd4cd23e59c1fc2a3787ca560dcd976656b8b9d9d3c5e750efec223a6b","translation":"我就是，呃……达娜请来的那位<i>调查员</i>。<page>\n我叫 (you)，幸会。"}
+{"id":"sharedassets0.assets:4658:dialogueText","source_sha256":"f8761216f36de9b20ac60816b86cd571f30ec92f6dd314eedaeb319091ef8b3c","translation":"稍等一下，<i>调查员先生。</i>"}
+{"id":"sharedassets0.assets:4436:dialogueText","source_sha256":"0b4aa72eef691ddbbbbb1eb5436794641b296e469486ad452a3c78e9067022b5","translation":"通常会，但莫尔斯夫人还没脱离生命危险，这案子可能会升格为命案。<page>\n所以队长要我们保护好现场，让赫勒去查……<page>\n赫勒警官，就是我之前跟你提到的那位。"}
+{"id":"sharedassets0.assets:7183:dialogueText","source_sha256":"8bed7bc1e0f61c870f39d36662c2ea23405d59effa6d7e217bad31d26bb43892","translation":"局长还说可以放艾玛走了。<page>\n唉……我真心抱歉，但我得听命令。"}
+{"id":"sharedassets0.assets:2141:dialogueText","source_sha256":"28da03c920f5d3785af9d09e760ec311c24525fccab3a4d4157269f77e88f4dd","translation":"命令是专员直接下的。 "}
+{"id":"sharedassets0.assets:1341:dialogueText","source_sha256":"9f9308a20ce748e84f1d3c0e10a381963fd7fc5b992512b79b30091c0b30d4d0","translation":"不行，法官说依据不够。<page>\n我看就算加上这个也够呛。总不能凭直觉就闯进人家家里，对吧？<page>\n我又交了一份申请，补上了他行为可疑的其他表现，不过……唉，可能还得等几天才能批。"}
+{"id":"sharedassets0.assets:7120:dialogueText","source_sha256":"73124b22f393a534f4c9416a57f82526d0e86276932f69f2a0461d19c253fd93","translation":"你挑了个靠门的座位，万一要跑也方便。一屁股坐下来后，你转头看着看守匆匆穿过房间，走向远处那扇门。<page>\n他走到门边，停了一下，缓了口气。这时，门那头响起了敲门声。<page>\n他吸了口气，打开门，你则屏住了呼吸。"}
+{"id":"sharedassets0.assets:3200:dialogueText","source_sha256":"10254925dda6618972a96dfdae4f290cdbcec406d5b5dface71e50c00e051920","translation":"<hide=angela>她没回答，只是从你进来时走的那扇门滑了出去。<page>\n过了一会儿，另一名看守打开你进来时走的门，把你领了出去。"}
+{"id":"sharedassets0.assets:2689:dialogueText","source_sha256":"ccc34862d309a7583133471d472cda348e3488b95305b85a6cb819dfaf95d2b6","translation":"一般是不行的，但我在念法学院，所以报名做了耶茨的法律助理。<page>\n我现在是正式参与这个案子了。 "}
+{"id":"sharedassets0.assets:5437:dialogueText","source_sha256":"8a7202cf34482af8a88be50aca8d814359bb409749f76db5e82d276dc99fb647","translation":"是的，这样的话，我们会按你的岗位薪资标准另付报酬。<page>\n我们知道这一下子说了太多……不过项目主任想在你能答复之后尽快得到答复。"}
+{"id":"sharedassets0.assets:5437:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"同意"}
+{"id":"sharedassets0.assets:5437:choices[1].choiceText","source_sha256":"3650ddb4ab4ff9a1293ea6c5576f4cc03d117dd4d4ee496bd0e8c3efacf4d6a1","translation":"询问提前下班的原因"}
+{"id":"sharedassets0.assets:5437:choices[2].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"不同意"}

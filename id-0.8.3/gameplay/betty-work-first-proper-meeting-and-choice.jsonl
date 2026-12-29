@@ -1,0 +1,5 @@
+{"id":"sharedassets0.assets:10608:dialogueText","source_sha256":"d42384da398b15131d1a6bf827956b29a3dd604e27e4f6fe273326b398868ac2","translation":"<show=betty>Selamat datang di Bioskop Cosmo-oh... <i>kamu rupanya.</i><page>\nAda yang bisa kubantu?"}
+{"id":"sharedassets0.assets:9331:dialogueText","source_sha256":"04ee822c8eacfb48450a53cc0459267f3e2fa035556a7c13e994b41af38b29c3","translation":"Aku cuma mau kenalan baik-baik. Aku bahkan baru tahu kita tetanggaan."}
+{"id":"sharedassets0.assets:2428:dialogueText","source_sha256":"1a681ba1ea1d62fa1f2dec471b648df2e7fe3af4499d3815d6efc38c3c8debf2","translation":"Hm, iya... biasa aja kali."}
+{"id":"sharedassets0.assets:2428:choices[0].choiceText","source_sha256":"b529255945208641833b9fba7af63c88bd50cd6fa8b9bce0dafbba0ff315cfab","translation":"Biarkan Dia"}
+{"id":"sharedassets0.assets:2428:choices[1].choiceText","source_sha256":"3eb8a05ba8641625bf4e0a12527a13f20db70a15c06d3340722d260abc1bdb32","translation":"Tegur"}

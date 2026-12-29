@@ -1,0 +1,29 @@
+# kind	key	original	translation
+ui	gene.remaining-pairs	Remaining Pairs: 	शेष जोड़ियाँ: 
+ui	gene.required-stability	Required Stability: 	आवश्यक स्थिरता: 
+ui	gene.sequence-stability	Sequence Stability: 	अनुक्रम की स्थिरता: 
+ui	gene.bypassed	Bypassed	छोड़ दिया गया
+ui	gene.bypassed	Success?	सफलता?
+ui	gene.success	Success!	सफलता!
+ui	gene.failed	Failed	विफल
+ui	name.too-long	Name too long!	नाम बहुत लंबा है!
+ui	contact.height	{0} cm / {1}' {2}"	{0} सेमी / {1}' {2}"
+ui	contact.weight	{0} kg / {1} lbs	{0} किग्रा / {1} पाउंड
+ui	save.new	New Save	नई सेव
+ui	save.overwrite-prefix	Overwrite Save:\n	इस सेव को बदलें:\n
+ui	save.load-prefix	Load Save:\n	सेव लोड करें:\n
+ui	save.load-suffix	?\nUnsaved progress will be lost.	?\nबिना सहेजी प्रगति खो जाएगी.
+ui	save.notice-saved-prefix	Saved to 	यहाँ सहेजा गया: 
+ui	save.notice-loaded-prefix	Loaded from 	यहाँ से लोड किया गया: 
+ui	gallery.page	Page {0} of {1}	पृष्ठ {0} / {1}
+ui	gallery.unlocked	{0} of {1} Unlocked	{0} / {1} खुले
+ui	gallery.unlocks-version	Unlocks in v	खुलने का संस्करण: v
+ui	cardio.target	Target: {0}	लक्ष्य: {0}
+ui	cardio.steps-per-minute	Steps/Min: {0}	क़दम/मिनट: {0}
+ui	log.you	You	तुम
+ui	clock.am	AM	एएम
+ui	clock.pm	PM	पीएम
+ui	clock.day-prefix	Day {0}, 	दिन {0}, 
+ui	language.version-warning-start	Warning: This language pack was made for version 	चेतावनी: यह भाषा पैक इस संस्करण के लिए बनाया गया था: 
+ui	language.version-warning-current	.\nCurrent version is 	.\nमौजूदा संस्करण है: 
+ui	language.version-warning-end	. Some text may not be translated.	. कुछ पाठ का अनुवाद छूट सकता है।

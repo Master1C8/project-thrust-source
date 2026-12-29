@@ -1,0 +1,38 @@
+{"id":"sharedassets0.assets:10397:dialogueText","source_sha256":"b26b004df0453a1febd2d966e8043fed003865c2febee2dca08c55c707fd1cc9","translation":"你来做基因因子分析…… <page>\n我来排除歧义……<page>\n嗯，肯定行！<page>\n收尾还是得加班，不过有你帮忙，我今晚肯定能做完！"}
+{"id":"sharedassets0.assets:2723:dialogueText","source_sha256":"57ab4a0d68d8ddeb1062b3009f12ed4e83641023a98043aa86daceb57bbd761b","translation":"哦……嗯，抱歉。<page>\n是我要求太多了。<page>\n不过还是谢谢你听我说完。 "}
+{"id":"sharedassets0.assets:7795:dialogueText","source_sha256":"43a4f7243c93f30758dc2cffb4c42b61476093e452f938a2c803b7780b1d8704","translation":"哦，可以啊！<page>\n下班后，我们可以把需要控温的东西放进冷藏柜，然后舒舒服服地干活！"}
+{"id":"sharedassets0.assets:2741:dialogueText","source_sha256":"36a3927226e6b5c7928e217bf88ba0549fbf66a79263f9732988ab064486c601","translation":"她不大痛快地转过身，动手写报告。"}
+{"id":"sharedassets0.assets:10102:dialogueText","source_sha256":"25a5d9bc1971042c209fd072f768142512f4b09197425d8fc5a7704928f75dea","translation":"开始吧！"}
+{"id":"sharedassets0.assets:7301:dialogueText","source_sha256":"18a5a1d3372a9bac08f9ad08da76cf037183d86e37378ab7fd103fb45c800b66","translation":"<advancetime=2>你们一起写报告，没费太大劲就处理好了。"}
+{"id":"sharedassets0.assets:2001:dialogueText","source_sha256":"81a7abda6c8e51232902f188f5a85a99974a29285cdba6604dd04f498a76b7d0","translation":"太棒了！那就开工！"}
+{"id":"sharedassets0.assets:6583:dialogueText","source_sha256":"6f60423272d9b4467c3049bd95b0abc74117abd6a9d8d30cdf0064729a4277fb","translation":"你们先把几项观察做完。"}
+{"id":"sharedassets0.assets:6162:choices[0].choiceText","source_sha256":"cb7663af40c42dc032d0ad061573435f505ec2e5316383b9ea8a3d9f5d27ea46","translation":"夸夸她"}
+{"id":"sharedassets0.assets:6162:choices[1].choiceText","source_sha256":"3eef872af4fbd32c2299628b8129723fa1b0184997fe98072ecfe106a7c6019b","translation":"专心工作"}
+{"id":"sharedassets0.assets:6162:dialogueText","source_sha256":"90d6c21f2888cda12665ccb380d1cc553786e70fc42f7fcd7da2c41706365c52","translation":"好，跟预想的一样，这里没有反应。<page>\n也就是说，进入血液后应该能保持稳定。<page>\n下一步我会测 pH 值，确认在安全范围内。"}
+{"id":"sharedassets0.assets:3216:dialogueText","source_sha256":"017e61500234d80e7ac2190750633afe7f0e043b9573b6ae073aa94b0f4a5968","translation":"说真的，你干这个真厉害。"}
+{"id":"sharedassets0.assets:3074:dialogueText","source_sha256":"117b5bae8559353203ba61818ec87df324321d709efed4ff6c2fc095826d5465","translation":"那么接下来要做什么？"}
+{"id":"sharedassets0.assets:2896:dialogueText","source_sha256":"b05278672e24fbfe9b386f75a9eefccc801c33d5832cf4b802f9a1d52a90bdd6","translation":"她轻轻笑了起来，可爱极了。"}
+{"id":"sharedassets0.assets:10116:dialogueText","source_sha256":"321e3b7ba0f99e60ad4b6c29ae3134781e06a6f378a9d9076f9733d20ed22f48","translation":"嗯？<page>\n那我可得有这点本事呀！"}
+{"id":"sharedassets0.assets:4116:dialogueText","source_sha256":"a5ad1c81c5bbe4c8e9f12f449e2a4609008cb8eac67fac5d850baaff33fbbde7","translation":"嗯？<page>\n哦，接下来可以做模拟，看看长期影响什么的。<page>\n不过今晚实际能做的，就是把报告写完。"}
+{"id":"sharedassets0.assets:7208:dialogueText","source_sha256":"96bfca6bcf7f55fdb4bedef6c33c8e223211f2509a5710168d74f6acbfd9e7c0","translation":"好，太好了，开始吧。"}
+{"id":"sharedassets0.assets:3790:dialogueText","source_sha256":"f38b08b1a70924546b2cde565b56cfbe9b62f6a47f5da75fcc1c90448ebf9df0","translation":"<settime=20><music=latenightradio>天色渐晚，其他人陆续离开。办公室只剩下你们两个，还在加班。<page>\n冷气调小后，萨米去换下毛衣，很快就回来了。"}
+{"id":"sharedassets0.assets:4511:dialogueText","source_sha256":"23e59444b243b19e6c0b473cc0d99b696c7457f49796b2cc1ea70c17bc8b4f90","translation":"<settime=22>你们终于写完报告，把东西都收拾妥当，这才有空好好享受一下大功告成的感觉。"}
+{"id":"sharedassets0.assets:6382:choices[0].choiceText","source_sha256":"0a990aa083d00317a4bad96dc68dd6df82c2695467562495a74dc2f6dfd86933","translation":"表达好感"}
+{"id":"sharedassets0.assets:6382:choices[1].choiceText","source_sha256":"50f7e4b05fa17563dc1700371e5dc045b0ac410be02c53caf515ba0bae49f7a7","translation":"动身离开"}
+{"id":"sharedassets0.assets:6382:dialogueText","source_sha256":"ba27538d98afae6e5b71d25eb12e29edb04423c53fc68c543a494c60b034f81f","translation":"啊，总算做完了！<page>\n真的太谢谢你帮忙了。<page>\n要是家里也有个像你这么能干的人帮忙就好了，你太棒了！"}
+{"id":"sharedassets0.assets:5638:dialogueText","source_sha256":"b946376fb89aaf94f31b035397b204908be1370c0193efb32e72340400f3b8ca","translation":"其实……也不是不行。"}
+{"id":"sharedassets0.assets:6923:dialogueText","source_sha256":"f9ba9109c0d18f7a717a84fac1b7060215b424a396852945d9adc60a0a8512be","translation":"嗯，总算做完了，真好。<page>\n时间不早了，我们该走了。"}
+{"id":"sharedassets0.assets:4084:dialogueText","source_sha256":"22d12b16beb213a700361c1c40e143685319c295978a62f283defbed91a3b792","translation":"<show=Sammy>哈，(you)，再谢你一次，今晚多亏你了。 <page>\n祝你今晚剩下的时间过得愉快！"}
+{"id":"sharedassets0.assets:7500:dialogueText","source_sha256":"0ae4a98bf3a2a82563c8c84c7ba13c1eb544e2790fbbebff89c9a57dfd6e845b","translation":"你们收好东西，关了办公室。 "}
+{"id":"sharedassets0.assets:10676:dialogueText","source_sha256":"af35ba95ee2b01bb73e0030ed5bd110e3db2b774ea358500f469de3399113bdd","translation":"哦，嗯，当然，哈哈。<page>\n"}
+{"id":"sharedassets0.assets:5588:dialogueText","source_sha256":"32430272c60e06297ede4b9c3cf56a1bca6f784c93afeb991b286c4ecb9775e3","translation":"为了应付彭德尔顿外头的凉风，萨米换回毛衣，来大厅与你会合。"}
+{"id":"sharedassets0.assets:8880:dialogueText","source_sha256":"6686a1b64b2906d69a5812359a7dc7fafd8e581cfdf150d69c0798f1e936182c","translation":"谢谢，萨米，你也是。 "}
+{"id":"sharedassets0.assets:8616:dialogueText","source_sha256":"b3247bd3e5bc30d806a7b03c618287e9832f9f592a8f67ff995ca921274da316","translation":"<hide=sammy>她先走了，留你在办公室。 "}
+{"id":"sharedassets0.assets:4329:dialogueText","source_sha256":"340cc3904398c4477190105dbf56328f1788005cd6f79fcc76fa60e4ffc4c583","translation":"什……什么？"}
+{"id":"sharedassets0.assets:7514:dialogueText","source_sha256":"2767f05abd849abb20d8bd8d3805d176305622dd36750f037aca0a23f45cf6f4","translation":"嗯……我单身，又正好喜欢跟你待在一起。<page>\n我觉得你也有同感。"}
+{"id":"sharedassets0.assets:8484:dialogueText","source_sha256":"2382a5bdd2579422959a518266b4eece55cad50679ebe087260c7c649747b525","translation":"你的话让她紧张起来。"}
+{"id":"sharedassets0.assets:2153:dialogueText","source_sha256":"b6dcc649574cb772c81a4a8e9769d2dfcbe26bd2d699a02b5ce110041738ceb7","translation":"她想了一会儿。"}
+{"id":"sharedassets0.assets:10935:dialogueText","source_sha256":"6a0cc085c912ff29d4dd458da8005e7b28c89caac0412f56133bae5b45885c9c","translation":"哦……我，呃。"}
+{"id":"sharedassets0.assets:1923:dialogueText","source_sha256":"9046f73b0c75023c0b74dfeb3f7caef71b95a6317a2a508ecac52aea9511b60d","translation":"我……我也喜欢你。<page>\n可我……有点……怎么说呢…… "}
+{"id":"sharedassets0.assets:4418:dialogueText","source_sha256":"d98f6965bb44a1ad1a4771a5fbda14063c129c7afb6fca1888906ed88e886847","translation":"她小声咕哝，你得凑近才能听见。"}
+{"id":"sharedassets0.assets:5088:dialogueText","source_sha256":"3afe2e02c3c8c3f9f166864d7b9ca5b434a38e20d909e43998f595657c8bdcb2","translation":"嗯？你说什么？"}

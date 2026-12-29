@@ -1,0 +1,5 @@
+{"id":"sharedassets0.assets:5153:dialogueText","source_sha256":"0779bf8528eab4350426cffa431c1a3c20c1a2f7b6e211e7bf53ea4ff646a9b3","translation":"<outfit=work><ov=none><show=summer>Hai, (you). <page>\nAda apa?"}
+{"id":"sharedassets0.assets:2721:dialogueText","source_sha256":"84d3e709c05d2be265003f88d275dd7f66a50d6895266c11235c80232c089274","translation":"Oh, hai... Summer, kan?<page>\nLagi ngapain di luar sini?"}
+{"id":"sharedassets0.assets:4650:dialogueText","source_sha256":"ea0069cfb45efa290f29f41124f7df7784355d037fda99e75d1054e82f3f32bc","translation":"Nikmatin waktu istirahat selagi bisa.<page>\nMau ngobrol?"}
+{"id":"sharedassets0.assets:4650:choices[0].choiceText","source_sha256":"fc6e4a408d56be9670c14ee7be21e1a39c93c2df82f7c95975485e90ca6371c3","translation":"Pergi"}
+{"id":"sharedassets0.assets:4650:choices[1].choiceText","source_sha256":"460b3a7da007b7af9d35bca54181dc91382263b2bf133ca214871ca1fed1fc1c","translation":"Ngobrol"}

@@ -1,0 +1,9 @@
+{"id":"sharedassets0.assets:5436:dialogueText","source_sha256":"adefab53dd220e39db79105434c113b2749250e33e77eb2c232204b45bf5818d","translation":"<show=lenore>Kamu menghampiri konter. Perempuan di baliknya bersenandung riang."}
+{"id":"sharedassets0.assets:5462:dialogueText","source_sha256":"b1847ed6f871550d1d1842ab160ac7c6a8bdde13a70b2e1dbdb77876da6afb19","translation":"Saya (you). Senang juga berkenalan dengan Anda.<page>\nSaya dengar toko ini buka lagi, jadi saya pikir mau mampir. Di sini jual apa saja?"}
+{"id":"sharedassets0.assets:7213:dialogueText","source_sha256":"ae2b5121d1bf751b89e86438c3dce46be7a7aa6f7a2d57ca8b0d9f410bf274fe","translation":"Oh, kami punya macam-macam, tapi yang utama hadiah untuk orang istimewa.<page>\nBiasanya kami punya bunga, permen, perhiasan, dan semacamnya."}
+{"id":"sharedassets0.assets:1553:dialogueText","source_sha256":"57aa7c6fc6722b48ba2082ba5e01f078d03da01831aa9522f544ab69dda7b350","translation":"Oh, begitu. Keren."}
+{"id":"sharedassets0.assets:10118:dialogueText","source_sha256":"4dc7e9de594add8c445ae52b427cf25d78116c4308e30dc2f2e1e0c156fe7241","translation":"<show=lenore>Halo! Selamat datang kembali!"}
+{"id":"sharedassets0.assets:10033:dialogueText","source_sha256":"617de05e55157f0d64ed30c92b9e0912222d7847f5295d6e285f8b3a280ec7b0","translation":"Mau lihat barang yang tersedia?"}
+{"id":"sharedassets0.assets:10033:choices[0].choiceText","source_sha256":"da816cb0163d25919737539bf49ed7cd83e5b04035ca777231f582bed026daac","translation":"Lihat Stok"}
+{"id":"sharedassets0.assets:10033:choices[1].choiceText","source_sha256":"73b6e48a1b552d112502d37a7b7870436efc5ea1de0bca58ccf12d6ae15d3a0c","translation":"Nanti Saja"}
+{"id":"sharedassets0.assets:10033:choices[2].choiceText","source_sha256":"e8a57d9827dc88a33813fa536f92cb1184d9619512fd3f3b6dfc187ebc9c43c0","translation":"Hal Lain"}

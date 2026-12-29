@@ -1,0 +1,48 @@
+{"id":"sharedassets0.assets:6585:dialogueText","source_sha256":"0a7e5fc9453eabcf2073a86463dfa1fca2103e2e367fbd6aac0b760424864887","translation":"문을 두드리고, 누가 나오기까지 생각보다 오래 기다린다. <page>\n집에 없나 싶어 돌아서려는 순간, 문이 벌컥 열린다.<page>\n<outfit=home,carla><ov=worry,carla><show=carla>칼라가 손에 든 전화기를 끊는다. 얼굴이 다급하다."}
+{"id":"sharedassets0.assets:9167:dialogueText","source_sha256":"27269925457cb976d036d13e7a4f6e40457ae8260747d8d60da03497f867c353","translation":"(You) 씨… 미안해요, 오시는 걸 깜빡했어요… 일이 생겨서 지금 가 봐야 해요."}
+{"id":"sharedassets0.assets:10423:dialogueText","source_sha256":"9cbeb17283aa7ebdb8434e4922bdbf196f95b26742b4acbadd25b696e870f5e5","translation":"무슨 일이에요?"}
+{"id":"sharedassets0.assets:8000:dialogueText","source_sha256":"f0b460e2f0c3196a4f02e6310a2d72e72b4c757530f02b30b6c46fc17dc125b4","translation":"아빠가… 아빠가…<page>\n체포됐어요."}
+{"id":"sharedassets0.assets:5877:dialogueText","source_sha256":"b96456171b806d8e9a1cc53b185af5ea381c83b90d5b6532669ff5f849bfd62f","translation":"체포됐다고요!? 무슨 일로요!?"}
+{"id":"sharedassets0.assets:4901:dialogueText","source_sha256":"43f050c09bf8b6fe5fbb2d744a82f0c7ff95e6d005b860004f07ee47d451ea71","translation":"…<i>살인미수요.</i>"}
+{"id":"sharedassets0.assets:3675:dialogueText","source_sha256":"0820fd5c7980b29647a58cf4bac9d90f51381398e1e1ee3fbe74895b96244e73","translation":"잠깐 시간이 멈춘 듯하다. 칼라 아버지는 만나 볼 기회도 없었는데, 지금 감옥에 갔다고…<page>\n그 생각을 지워 버린다. 기억하기로는 칼라가 아버지를 무척 좋아한다. 나쁜 사람일 리… 없겠지?"}
+{"id":"sharedassets0.assets:3675:choices[0].choiceText","source_sha256":"338ca096d5351bc74b33107adfc2fd82023cce9f1efe18ce39592d4071d103e1","translation":"자세히 묻기"}
+{"id":"sharedassets0.assets:3675:choices[1].choiceText","source_sha256":"9a9997dff99f5afc2e1e38b1ac1c259c363dd9c3bcfc393abbb1552ae72c019a","translation":"힘이 되어 주기 "}
+{"id":"sharedassets0.assets:7658:dialogueText","source_sha256":"3ca9c9c5515bbbbd77d4596231800eee82d858202facacbb610e3b64681fc646","translation":"무슨 말씀이에요?"}
+{"id":"sharedassets0.assets:6844:dialogueText","source_sha256":"94e3dbf18be07567ceabd7923ecbcb8272b4611b165326d08731d1610f800dc3","translation":"알겠어요… 어… <i>젠장</i>.<page>\n들어 봐요, 제가 아는 경찰이 있어요. 그 사람한테 얘기해서 우리가 뭘 할 수 있는지 알아볼게요. "}
+{"id":"sharedassets0.assets:4330:dialogueText","source_sha256":"4d6f08da3b238b0232fc3d5a1452da65004b638be88bb61f44682dde40e025fc","translation":"아빠가 작업하러 나갔는데 작업 현장 옆에 사는 여자분이 다치셨어요… 혼수상태래요.<page>\n남편은 우리 아빠가 일부러 그랬다고… 아빠가 그분을 공격했다고 해요.<page>\n아빠는 그런 사람 아니에요. 그럴 리 없어요!"}
+{"id":"sharedassets0.assets:4360:dialogueText","source_sha256":"77de25ba2e0b82069bd23551f0df0975e801ef385b68a4aeb8f3c77e3b2fc912","translation":"칼라의 얼굴에 희망이 스치지만 금세 그 기색을 거둔다. 평소의 차분하고 분석적인 태도를 되찾는다.<page>\n동의하듯 고개를 끄덕이고 당신을 안는다."}
+{"id":"sharedassets0.assets:10599:dialogueText","source_sha256":"0c3577875a83996d06578c374607b4f8215bc978f0284c90c0039f3231fe24dc","translation":"그럼 현장에서 본 사람은 누구예요?"}
+{"id":"sharedassets0.assets:8972:dialogueText","source_sha256":"954c2a475c790e02c2f9e1b4b07f9b9177c9374176fa837e0c19840bfcaca160","translation":"그분과 아빠 말고는 아무도 없었어요. 남편은 소음 때문에 둘한테 따지고 있었다고 하던데…<page>\n(you) 씨… 전… "}
+{"id":"sharedassets0.assets:4031:dialogueText","source_sha256":"44e1c832e09f82a5bc3a184723d0204a17df1684cbc116b46ebaf1dea2e365ec","translation":"눈에 눈물이 고이면서 칼라의 몸이 조금 떨린다."}
+{"id":"sharedassets0.assets:10788:dialogueText","source_sha256":"d3aa56cd994bbe26c5750b1182c1e6bc43a96e8ae217982234b6bd14049c66fd","translation":"변호사 몇 명한테 연락하고 있는데… 국선변호인을 배정받을 것 같아요.<page>\n무료로 변호해 주는 사람이 아니면 저희가 감당하기는 힘들어요."}
+{"id":"sharedassets0.assets:2949:dialogueText","source_sha256":"b7ee331d44deb91f8d8bed2871ee5eeb965e71430d1e7ade5b653c5ac28aa535","translation":"젠장… 하지만 저기, 우리가 변호사를 도울 수도 있잖아요, 그렇죠?<page>\n칼라도 법학을 공부하니까요."}
+{"id":"sharedassets0.assets:3607:dialogueText","source_sha256":"d34262c9758f1c6547e764311d89bedbe2d23796fda2257990a68e037572f49d","translation":"네, <i>기업법</i>이요. 기업 사건 쪽으로 갈 생각이었어요.<page>\n법조계에서 돈이 대부분 그쪽으로 돌거든요…"}
+{"id":"sharedassets0.assets:5503:dialogueText","source_sha256":"49f0876ec42e06fad2707488557b0f931c6955ffcf227a76995340b6b33a3e6d","translation":"그래요… 그 말은 맞네요… "}
+{"id":"sharedassets0.assets:8731:dialogueText","source_sha256":"b5cb283a2ff04fd7c81a0bcf1a58690a30c9b8f4743ee346c5a063af4ecb63f3","translation":"하지만 나름 일리 있는 말이에요… 저도 뭔가 할 수 있을 거예요. 자료를 어디서 찾아야 할지 알고, 기본도 아니까요…<page>\n적어도 판례를 찾아보고, 무슨 수로든 도울 준비는 해야죠."}
+{"id":"sharedassets0.assets:6872:dialogueText","source_sha256":"973e29271bf24a16441d6e4f3e68a68d52165053cd0f85d950ceccda73eb0b76","translation":"<ov=none,carla>칼라가 갑자기 훨씬 자신 있어 보인다."}
+{"id":"sharedassets0.assets:10708:dialogueText","source_sha256":"1195817db15a83a870400669146e5799527a7eee50e8c2d1c7009412e8e54c4d","translation":"고마워요, (you) 씨."}
+{"id":"sharedassets0.assets:9179:dialogueText","source_sha256":"a9b0ec5a88d54b1c1b3e68b5d83f95f94e52197032dc35a6f2a7562ae69d5e1f","translation":"칼라가 가까이 다가와 입을 맞추고는 당신을 꽉 안는다."}
+{"id":"sharedassets0.assets:9424:dialogueText","source_sha256":"65904296b5e2065d13069a6b8940b4fb2846b89ee220b0cdb2d759493258b6b8","translation":"저는 할 일이 있어요. 아시는 경찰분이 도울 수 있는 일이 있으면 말해 줘요."}
+{"id":"sharedassets0.assets:1534:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"그럴게요."}
+{"id":"sharedassets0.assets:9710:dialogueText","source_sha256":"388ed5c73f8875af1efdc53f62b14bab246d3865991c34011a0176e6a5bc6f8e","translation":"칼라가 집 안으로 돌아간다."}
+{"id":"sharedassets0.assets:1714:dialogueText","source_sha256":"03c6fb89c850625e9524be87c8a9b92a794884cce5d9e65ac2b5adc48bf9460d","translation":"저기, 제가 아는 경찰인 데이나에게 얘기했더니 범행 현장에 들어가게 해 줬어요."}
+{"id":"sharedassets0.assets:3196:dialogueText","source_sha256":"39e02f75e6279faf80d91779b5e81e003f2d082739972952cec1a4ea7170ad28","translation":"<ov=worry><i>범행 현장이요?</i> 세상에… 그런 게 있을지도 미처 생각 못 했어요… "}
+{"id":"sharedassets0.assets:9872:dialogueText","source_sha256":"8429223be912ff2dcfeeb9b20ddeb4524324e00e1447c4d01f415e6bf6ce0b79","translation":"네… 그게, 어… "}
+{"id":"sharedassets0.assets:9872:choices[0].choiceText","source_sha256":"a6dcd93814b7c6d856bdd48b16a73f059ef0cdafffa4d8f986d5933209b2970e","translation":"자세히 말해 주기"}
+{"id":"sharedassets0.assets:9872:choices[1].choiceText","source_sha256":"4523c28bd677f8a9dd3e93b409b899047fbd48406d2833e00a27fcbf8255b0b6","translation":"얼버무리기"}
+{"id":"sharedassets0.assets:8643:dialogueText","source_sha256":"a77691ed9581619d54354d92cdf8cae65b551c6a145d6972fb976f70c078dde3","translation":"모스 부인 상태가 좋지 않아요… 아직 완전히 안정되지 않았고, 만약… <i>돌아가시면</i>…"}
+{"id":"sharedassets0.assets:8713:dialogueText","source_sha256":"bf1562c39a8516c176173222094f65262973618af659eb2904ea2a1bb22c4d16","translation":"좀 복잡해요…"}
+{"id":"sharedassets0.assets:10265:dialogueText","source_sha256":"e628b3728141f13f86857ab6b12daabd96004a51389dade6af1f18835b771e0c","translation":"그러면 살인 사건으로 바뀌겠죠… <page>\n이해했어요. 괜찮아요…"}
+{"id":"sharedassets0.assets:6446:dialogueText","source_sha256":"b97a9ca57477d83b2dfd2b588b35712669fc255c0e70c33aebe91306456941bb","translation":"말해 줘서 고마워요…"}
+{"id":"sharedassets0.assets:4792:dialogueText","source_sha256":"022066a1d32b53ef7235bd3fbe8de885e48f9c319240114e59513ad63535cc17","translation":"<ov=none><emotion=talking>좋아요, 그럼… <page>\n범행 현장에 들어갈 수 있다면… 아빠가 결백하다는 걸 입증할 게 분명 있을 거예요.<page>\n우리 언제 갈 수 있어요?"}
+{"id":"sharedassets0.assets:6175:dialogueText","source_sha256":"144479e007d81a543c538aceedb1e15d955139537826d4b8ea536f1c336acc58","translation":"저 어린애는 아니에요. 그래도… 다 이유가 있겠죠…"}
+{"id":"sharedassets0.assets:8038:dialogueText","source_sha256":"db8a0cd08e70ecf50caa483367b083f8db79e4229ef3fa644d30786dbe8a0896","translation":"우리가 아니라 저 혼자요.<page>\n데이나가 허가를 받아 줬지만, 칼라는 사건의 당사자와 너무 가깝대요. 현장을 돌아다니게 두지 않을 거예요.<page>\n사실 <i>제가</i> 들어가는 것도 이미 무리한 부탁인걸요."}
+{"id":"sharedassets0.assets:6539:dialogueText","source_sha256":"daeffeb083efe5c68f26c8e6901fc40a9561a90e37de56d8490abf87eb0005fd","translation":"<i>*한숨*…</i><page>\n맞는 말이에요… 적어도 제가 따로 할 일이 있긴 해요. <page>\n국선변호인에게 연락했는데, 저희를 도와줄 수 있을 거라고 하셨어요.<page>\n다만 몇 가지 판례를 꺼냈을 때 제가 무슨 말을 하는지 모르는 눈치였어요… 실력 없는 변호인이 걸린 게 아니었으면 좋겠네요…"}
+{"id":"sharedassets0.assets:7825:dialogueText","source_sha256":"969b30627f509ffd6b96c559e5816165922117ad5126ebbd5fbc7e2d8efce5e7","translation":"두고 봐야죠… 우선은 현장에 가서 뭘 찾을 수 있는지 볼게요."}
+{"id":"sharedassets0.assets:8504:dialogueText","source_sha256":"cf3f3bb064d96a543d947ed742a0d3cdd763e64bbcb4a8ad1dc0c07c6ddafdd5","translation":"칼라가 고개를 끄덕이고 다가와 당신을 꽉 안는다.<page>\n꼬리를 들어 천천히 흔드는 게 보인다. 조금 전까지만 해도 기가 죽어 있었지만 이제는 조금 위안이 된 모양이다."}
+{"id":"sharedassets0.assets:2089:dialogueText","source_sha256":"b170d7a61fd522183356f82f475238d8813f505545de2543284dbb19a2898235","translation":"나중에 봐요."}
+{"id":"sharedassets0.assets:2236:dialogueText","source_sha256":"1a3cf796a2462a0fe225a0777c81ac37727fc1e6b31a60f70cefdc0ea264be89","translation":"데이나에게 들은 말을 앵무새처럼 칼라한테 전한 게 좀 마음에 걸린다. 하지만 칼라까지 갇히게 할 수는 없다."}
+{"id":"sharedassets0.assets:2999:dialogueText","source_sha256":"3cb34ef92bdc9b9405ff86702ce66c18726a48e7e26c46ea405e3c16bf3fcaec","translation":"<hide=carla>칼라가 당신의 뺨에 입을 맞추고 집 안으로 돌아간다."}
+{"id":"sharedassets0.assets:7532:dialogueText","source_sha256":"f55f0b0aa9e12ce8e2b9bfeb6fa53c02b32afddbb6722e5cf044690cbda56a25","translation":"칼라가 당신의 뺨에 입을 맞출 때, 타고 갈 버스가 모퉁이를 돌아온다."}
+{"id":"sharedassets0.assets:1151:dialogueText","source_sha256":"8cb76106ef2931be4fcdf5c7539d7361d9ee625b5d4295511de92fe61e524201","translation":"아, 제가 탈 버스네요!<page>\n또 봐요!"}
+{"id":"sharedassets0.assets:9461:dialogueText","source_sha256":"1617fbb1a4e62785b4aaf3658859084446952b82bfdcaa7e5db5d034dda35251","translation":"<hide=carla>칼라는 당신을 두고 버스에 올라탄다."}

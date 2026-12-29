@@ -1,0 +1,62 @@
+{"id": "sharedassets0.assets:970:dialogueText", "source_sha256": "2a886f341a1b8624ab2bae4bc28572e84742d94ce3ff3f2bbd52b58c360eff53", "translation": "<emotion=talking>やっほー、(you)。"}
+{"id": "sharedassets0.assets:1382:dialogueText", "source_sha256": "3e5d278e6abb6a4aabac9f40e4d66aab7a88df7759452dbc5dd4f93d6d3bec04", "translation": "さあ、がっつり食べる準備はいい？"}
+{"id": "sharedassets0.assets:1382:choices[0].choiceText", "source_sha256": "7b999e621945fe90362830e034ba335b52e762fe6c7f11c47eea545c9213c3e4", "translation": "もちろん！"}
+{"id": "sharedassets0.assets:1382:choices[1].choiceText", "source_sha256": "60a5bdd48bbcb6c41aae7d37988c6a9e61fab2310049b82769128a1eff2c6061", "translation": "やっぱり……"}
+{"id": "sharedassets0.assets:6285:dialogueText", "source_sha256": "e1bf55b19d116cdf45d6bfdf6863940d03d32be86ea405fbc5b4fb096175e3a1", "translation": "もちろん！<page>\nでも、この店あんまり詳しくないんだ。おすすめのバーガーある？"}
+{"id": "sharedassets0.assets:6686:dialogueText", "source_sha256": "51c5b16a6ce64ab64014febb79a9bdae42df7bb15108b6ac5fe5220ef26e2a33", "translation": "うーん、ヒッコリー・バーボン・ブラスターは気に入ると思う。<page>\n「おいしさが口の中で爆発！」なんてね。あはは！"}
+{"id": "sharedassets0.assets:6686:choices[0].choiceText", "source_sha256": "6484efbaed2115efe5bdab6bbb55bec9ff7a9f624e1362f1289f5f759a94ca39", "translation": "おいしそう"}
+{"id": "sharedassets0.assets:6686:choices[1].choiceText", "source_sha256": "580f4474021dc417f0c168f347d95acb1534002adf3fce59c5d735bfdba6b327", "translation": "まずそう"}
+{"id": "sharedassets0.assets:6976:dialogueText", "source_sha256": "1e7125d3a53ed0070547b755a6bdbb4f84731bda1047d5ff83e887c4218ef367", "translation": "実にいいチョイスだ。"}
+{"id": "sharedassets0.assets:5254:dialogueText", "source_sha256": "c1297461f90e1192acee5c4cc0d0c3fb24275d425f29ff0af185152cd66ee522", "translation": "<i>うげっ……</i>"}
+{"id": "sharedassets0.assets:7207:dialogueText", "source_sha256": "72d50ab80ef2de569d281d8838a6f21418f2509752c0b3476d14822e1a6bd41e", "translation": "えっと……じゃあ好きなの頼めば？<page>\nあたしは、えーと……席取ってくるから。<page>\nでもあたしの分は一個頼んでね。あんたの味覚はどうだか知らないけど、あたしは自信あるし。"}
+{"id": "sharedassets0.assets:3115:dialogueText", "source_sha256": "75def92c1b9d0d8741ca35ea52c904daddb87380a40e0e42796d933387cf9de3", "translation": "分かった、注文したらそっちに行くよ。"}
+{"id": "sharedassets0.assets:7146:dialogueText", "source_sha256": "bf997de3b44a856277569d6ce3ffbc91ddb163985cf0dfc81ef06ba1ddd27bba", "translation": "<i>いいねー！</i><page>\nあたしも同じのお願い！<page>\nテーブル取ってくる。注文したら来てね。"}
+{"id": "sharedassets0.assets:2612:dialogueText", "source_sha256": "175cf4027092ecffdc17e9ee408b39d1ae505a8965105dd908107c94960a3c66", "translation": "了解、すぐ行くよ。"}
+{"id": "sharedassets0.assets:3347:dialogueText", "source_sha256": "6815d9888c81a47e7f44978bf9e659bca8fffdbf533e797d52f61f8215d8d7fd", "translation": "<hide=summer>売店に向かい、食事を注文する。 <page>\n少しすると、料理ができたら知らせるための小さな呼び出しブザーを渡される。テーブルに持っていけるようだ。"}
+{"id": "sharedassets0.assets:3347:choices[0].choiceText", "source_sha256": "93721e0afac69150c08a615dedbf7e81c2c8690d7409df0c46a51ba170a69792", "translation": "サマーの席に行く"}
+{"id": "sharedassets0.assets:3347:choices[1].choiceText", "source_sha256": "6d17daa914b37b293eb9462580d21714b989e7546fb7414c4a6e5fae2c2ab275", "translation": "ここで待つ"}
+{"id": "sharedassets0.assets:1190:dialogueText", "source_sha256": "e39c7bead4c900a6c3c8addecd4f159a2739ec6e5ec6e269bad0f84868b96235", "translation": "サマーが座っているところへ行き、向かいに腰を下ろす。"}
+{"id": "sharedassets0.assets:1959:dialogueText", "source_sha256": "538a781834188ffeac284d666e99e17033abd84b2cdc150c5e1d7c961eab0c07", "translation": "しばらく待つと料理ができあがり、店員が二人分を渡してくれる。"}
+{"id": "sharedassets0.assets:6427:dialogueText", "source_sha256": "f3502a28e19315090730eac36d1b1838a1db7fcdfb3d6755bce0212535be8f1d", "translation": "食事をテーブルに持っていくと、サマーは自分の料理に目を見張る。"}
+{"id": "sharedassets0.assets:2610:dialogueText", "source_sha256": "316a83b2fc252953641daf71b6ce03b26a1e7889b3365d63f39ade96e5ee93d8", "translation": "また日光浴してるね。今日はどうしたの？"}
+{"id": "sharedassets0.assets:3705:dialogueText", "source_sha256": "93248addbd691df11b8db00d76e684afde376dc0a18666bfc953f372470e7e9d", "translation": "何か食べに行かない？"}
+{"id": "sharedassets0.assets:5738:dialogueText", "source_sha256": "2c62e52b597715578cb5f6ae4a6c761c40b848d47087f45f4790d1bdd048f3ef", "translation": "天気もよさそうだし、波乗りに行かない？"}
+{"id": "sharedassets0.assets:6715:dialogueText", "source_sha256": "72c0e0e13e4a1585fbde130e03a37fef513857dc5d3f67cb39306125faa5b029", "translation": "いいね、そうしよ。<page>\nあたしは前と同じので。先に頼んでて。席取っとくから。"}
+{"id": "sharedassets0.assets:5371:dialogueText", "source_sha256": "53663c903c411f1a642f5a631f240d417eb6fa294549a300ec43278034980df6", "translation": "やっば、行きたいに決まってんじゃん。<page>\nラックからボード取って、浜で待ち合わせね。"}
+{"id": "sharedassets0.assets:3350:dialogueText", "source_sha256": "744906aa127019cf498a70c3ca402bc836926904b628b9ae90e1fc07f76ad643", "translation": "うん、行きたいけど、えっと……<page>\n体は大丈夫なの？<page>\nほら、撃たれたとか言ってたじゃん。<page>\n波に乗れそう？"}
+{"id": "sharedassets0.assets:2935:dialogueText", "source_sha256": "f36edf95371e94cadc099d2678d4426884332ccb6f6b49b3fbe54b28e7542fcc", "translation": "うーん、確かに。<page>\nボードに乗る前に、トレーナーについてもう少し体を鍛えたほうがいいかもな。<page>\nまた今度でいい？"}
+{"id": "sharedassets0.assets:4407:dialogueText", "source_sha256": "a5a81a432309d884b72d15c3ba79467214a7280a41c53aed4b42b2cd0c0532a0", "translation": "もちろん。ここにいるからね。"}
+{"id": "sharedassets0.assets:9660:dialogueText", "source_sha256": "ecb78959f333c0336b309db551830a33306b5bea12a6b3e97638ea500a6ed7f5", "translation": "おかえり。ここの雰囲気どう、気に入った？"}
+{"id": "sharedassets0.assets:9660:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "うん"}
+{"id": "sharedassets0.assets:9660:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "そうでもない"}
+{"id": "sharedassets0.assets:8515:dialogueText", "source_sha256": "e0124b3a8da656a358d9bcc9ea98a05ee3201f9ab753e14b34f0d803857bd053", "translation": "うん、最高だよ。だってさ……<page>\nビーチを嫌いなやつなんている？"}
+{"id": "sharedassets0.assets:3403:dialogueText", "source_sha256": "5375973761ed2ee57cc7cade3f6b5fcd31b2cd184b4b36dfe0d46e416efadf9a", "translation": "うーん、どうかな。<page>\nここ、砂が多すぎて。<page>\nざらざらで、粒も粗くて……どこにでも入り込むし。"}
+{"id": "sharedassets0.assets:1010:dialogueText", "source_sha256": "fe36d174bee8b2e2cba6c895b3cf05d24a279a0f668f4373b9d755268cbbb0d6", "translation": "だよね。でも、そういうのが嫌な人もいるみたい。<page>\nビーチが合わない人とは、あたしも合わないな。"}
+{"id": "sharedassets0.assets:10962:dialogueText", "source_sha256": "5e7c3319bec6eff688302af33d8d84f9881666277e0e88fb93ab6c18418ef605", "translation": "マジで？　<i>そこまで</i>ひどくないじゃん。<page>\nなんか映画の悪役みたいな言い方だね。 "}
+{"id": "sharedassets0.assets:5882:dialogueText", "source_sha256": "50550e7f2fb5c072b0b6b3f837570c1d0a99a82834bf2e401fd0783f7fbf2384", "translation": "あー、まあ、その……"}
+{"id": "sharedassets0.assets:10696:dialogueText", "source_sha256": "e2b57db8e27297ce560f525aff93f18f9bd8ab52915a71f019a6916652fb571a", "translation": "ここにはどれくらいの頻度で来てるの？"}
+{"id": "sharedassets0.assets:1940:dialogueText", "source_sha256": "3005ff140806468d1e696485f4b798e5f9c18833928e7b646831a36034022d91", "translation": "ああ、しょっちゅうだよ。<page>\nもう住んでるようなもん。<page>\n仕事か寝てるとき以外は、ビーチでのんびりしてる。<page>\nよっぽど天気が荒れない限り、ここにいるね。"}
+{"id": "sharedassets0.assets:5089:dialogueText", "source_sha256": "b75ea38c3decf025fbe0ddfb2a54c6152b8f94bb069573f51299c29b6a6fa945", "translation": "料理ができあがり、ブザーが鳴る。飛び上がって取りに行く。"}
+{"id": "sharedassets0.assets:4475:dialogueText", "source_sha256": "2aa5d3629f1e0f686b81b48df5793284d2aa4841cf721e02809186477a5e739f", "translation": "うわ、よっぽどお腹空いてたんだね！"}
+{"id": "sharedassets0.assets:6261:dialogueText", "source_sha256": "edd32f2778a42506350e7657885d1f4765dfbd7bfaec6cffc7ae1f3da8bbb819", "translation": "はは。君を待たせないようにしてるだけだよ。"}
+{"id": "sharedassets0.assets:8122:dialogueText", "source_sha256": "44dae253fba6ce55b5b5a6c469d02873a0589b9cb854d830c705be9ec0bef85c", "translation": "あはは、そっか。そんな動きして怪我しないでね。 "}
+{"id": "sharedassets0.assets:8222:dialogueText", "source_sha256": "04503a3aceafba9ab1263574d6ac55f4c7e817ab52ae96aa066f4ff12fe3cf3d", "translation": "うわー！　めっちゃおいしそう！<page>\nありがと！"}
+{"id": "sharedassets0.assets:6599:dialogueText", "source_sha256": "f23a2eddd728a5796f21dac6c8b6b3feaf46b732cfc993336240a29380b0e5e2", "translation": "はは、別にいいよ。俺が作ったわけじゃないし。"}
+{"id": "sharedassets0.assets:9368:dialogueText", "source_sha256": "2890a9869a48c60a1ebc0059710dbb9eaf533145ea5558876d16947d1e492007", "translation": "いやいや、食べ物持ってきてくれた時点で最高だよ。 "}
+{"id": "sharedassets0.assets:6281:dialogueText", "source_sha256": "f9cf1ff20fad720e7821d962a25d4ef79b2eeec067d5b0224331ede84038eb80", "translation": "彼女は勢いよくバーガーを食べ始める。何口かかじったところで、今まで見えなかったものに気づく。<page>\n髪が顔からずれ、目がちらりと見える。魅入られるような紫の結晶のような瞳は、目の前のごちそうに釘付けだ。<page>\n全然違う色を想像していたので、その鮮やかさにすっかり虚を突かれる。"}
+{"id": "sharedassets0.assets:6281:choices[0].choiceText", "source_sha256": "0e8b360b5ab7857494dc9b3c17c75c1af02aa94501954ddaba1c1012d315a018", "translation": "彼女の目を褒める"}
+{"id": "sharedassets0.assets:6281:choices[1].choiceText", "source_sha256": "86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b", "translation": "何も言わない"}
+{"id": "sharedassets0.assets:3660:dialogueText", "source_sha256": "8336d823023fb7241146624a8adc96457bc51e607c61f83658e6319f5fcfad19", "translation": "うわ……サマー、すごく綺麗な目だね。今までちゃんと見えなかったけど……<i>すごいな！</i>"}
+{"id": "sharedassets0.assets:8407:dialogueText", "source_sha256": "47f6eab91bf918f01c183221d6c37d8d5bed8e659c7f95cdb0cb0ea2de1d72cb", "translation": "あえて口に出さないことにする。"}
+{"id": "sharedassets0.assets:2959:dialogueText", "source_sha256": "218d56ade72fac0170afe929f6645f4904bbe8452936f09aea8a352c33c6dae2", "translation": "彼女はバーガーを思いきりかじる。肉汁とソースがテーブルに飛び散り、彼女の視線がこちらに向く。"}
+{"id": "sharedassets0.assets:7717:dialogueText", "source_sha256": "a38e4380c7036332f56877b92d93edc3950f5249b50182603e97aa6b0ff44e68", "translation": "ふむっ？"}
+{"id": "sharedassets0.assets:10946:dialogueText", "source_sha256": "fe39b5d599a1392cbe4e79d72d5e80da4c456c7b0574e4a7df15dc4e8c763b93", "translation": "口いっぱいに頬張って、あの勢いで食べていたから、最初の言葉が聞こえたかどうかは分からない。 "}
+{"id": "sharedassets0.assets:5022:dialogueText", "source_sha256": "ae7faa43b605962b1bad5c80f1ef9911a4e4b8605152cd2b6ea55ab25cf69475", "translation": "やっと目が見えたんだ。すごくいい色だね。"}
+{"id": "sharedassets0.assets:4109:dialogueText", "source_sha256": "493080395eb7936ff91adf37dc817df228f9ed545977463b7edaa7087065d779", "translation": "彼女はバーガーを置き、恥ずかしそうにまた目を隠す。彼女がそんな反応をするとは思いもしなかった。"}
+{"id": "sharedassets0.assets:1661:dialogueText", "source_sha256": "703ccd9c8e02214792e474d51c5ff8776b094b8a261d8118c08f032b693f64f1", "translation": "あ……あ、ありがと。<page>\nあたし、その……あんまり……"}
+{"id": "sharedassets0.assets:1661:choices[0].choiceText", "source_sha256": "30d9f4484072e303f47fa93eccf91757845b608f54c6d063cc4a16a6a6ff98eb", "translation": "詳しく聞く"}
+{"id": "sharedassets0.assets:1661:choices[1].choiceText", "source_sha256": "86adcc154081a6f02b1814dfe464ffd894d9dc041a2631985b213c4863a72a0b", "translation": "話を流す"}
+{"id": "sharedassets0.assets:3037:dialogueText", "source_sha256": "4b0806f07b2ad107b605b6f5ffb9ddc169c3b575456de64e1cc743ebd079816d", "translation": "あんまり……何？"}
+{"id": "sharedassets0.assets:8523:dialogueText", "source_sha256": "cfd86eecc2e83be7822551aa4174cf739424319ec8f1e297215085140fc4a929", "translation": "ああ、それでさ……"}
+{"id": "sharedassets0.assets:3011:dialogueText", "source_sha256": "8a8b97991b11cae0517b3c421262d925613ab5172d9743ca3d9106d1bd7c7546", "translation": "見せるのが好きじゃなくて……<page>\nあんまり……好きじゃないんだ、自分の目。<page>\nその話はあんまりしたくない。"}
+{"id": "sharedassets0.assets:1973:dialogueText", "source_sha256": "795659c21584e4dfb7c40b4b0a1789b8b6bd295df31dcd71dbb3402a6a6abeab", "translation": "あ、そっか。分かった。<page>\nじゃあ、その……"}

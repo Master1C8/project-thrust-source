@@ -1,0 +1,14 @@
+{"id": "sharedassets0.assets:2140:dialogueText", "source_sha256": "9d855fe8233a9ca9967fca3785bae4d51dc903feefb4944fff86defb675a04ed", "translation": "Я... ох, я не хотіла нікого засмутити."}
+{"id": "sharedassets0.assets:7716:dialogueText", "source_sha256": "c0ccb81e986e8e5fda3de363c3c39d980fe23cb8d9646614e74db0cd758b58c2", "translation": "Гей, ну що ти, усе гаразд."}
+{"id": "sharedassets0.assets:3330:dialogueText", "source_sha256": "4485f365df5b669a769aeb739b4a1554202c480c82a90e6e34d3f86b42cacd32", "translation": "Ти простягаєш руку до Джіджі, намагаючись її заспокоїти."}
+{"id": "sharedassets0.assets:8735:dialogueText", "source_sha256": "9923b9eec2fc63b53ff43a12bcb122d8def9bbb35004ec1debe4a4e1eb321300", "translation": "Вона притягує тебе до себе й міцно обіймає, тихенько схлипуючи.<page>\nЇї тепло й міцні обійми напрочуд заспокоюють."}
+{"id": "sharedassets0.assets:4709:dialogueText", "source_sha256": "19357a696b842d273bf7a92692a3096ff5179e5ee01361329ccefb7cfa10fca2", "translation": "Може, допомогти тобі прибрати?"}
+{"id": "sharedassets0.assets:1108:dialogueText", "source_sha256": "a9be03eb1d220a35fcd7b99900b34c4116f96d0bbeaa8101155596c4afbee5a6", "translation": "Що?! Ой, ні, любий, не треба аж так заради мене старатися."}
+{"id": "sharedassets0.assets:2463:dialogueText", "source_sha256": "d63d3ee1791950f427b5bed4e754dae27c657407ca388de1934dd827cfa16c35", "translation": "Будь ласка. Я наполягаю."}
+{"id": "sharedassets0.assets:10460:dialogueText", "source_sha256": "82a36c0f35b66f5aea3509a2af54d4703f87fe293d06331a680c31697530b082", "translation": "Вона трохи вагається, та врешті погоджується."}
+{"id": "sharedassets0.assets:7940:dialogueText", "source_sha256": "607160b139a9f39714804d3d8e30d8062206cec6aa994b8e1128cb2c8381e818", "translation": "Гаразд, любий. Тільки посуд мию я, а ти витирай."}
+{"id": "sharedassets0.assets:3632:dialogueText", "source_sha256": "9f93361e700449d1fabc0dea15b16a5cfb491d248e2654b605c850d34fbb62b4", "translation": "Ви збираєте посуд, стаєте біля мийки й беретеся до роботи вдвох.<page>\nВона намилює губку, миє тарілки й передає тобі, щоб ти витер їх рушником і поставив на сушарку.<page>\nВона наче працює, а думками десь далеко."}
+{"id": "sharedassets0.assets:1249:dialogueText", "source_sha256": "9b4c7cb962b2c124d93cde63c241ee039b8ee1d1847dd2286ef3bd956d3f6be4", "translation": "Дякую... що залишився."}
+{"id": "sharedassets0.assets:3276:dialogueText", "source_sha256": "fe5320f06e64e3c2080534c90d0a3880f71595d0dac90e23490ebf921d33628b", "translation": "З її тону ти здогадуєшся, що тут криється щось більше.<page>\nМоже, варто її розпитати?"}
+{"id": "sharedassets0.assets:3276:choices[0].choiceText", "source_sha256": "b8c209cdead61a095ec097b7a13c4fc9264c04b3e3bd0fca42ec8dbaeebeeafe", "translation": "Запитати"}
+{"id": "sharedassets0.assets:3276:choices[1].choiceText", "source_sha256": "916b0a531165cbd76446c74d69ff6108878e17bdae14ba62408bf390899093f9", "translation": "Не питати"}

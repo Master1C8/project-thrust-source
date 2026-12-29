@@ -1,0 +1,52 @@
+{"id":"sharedassets0.assets:5120:dialogueText","source_sha256":"21ac2b167eb2f5ffb464fd0b0c5a343d5e35e47f39f5cabce484752ba9f7bab2","translation":"세상에, 씨발."}
+{"id":"sharedassets0.assets:5133:dialogueText","source_sha256":"24dba55a66caba48c0d52786ef45ed2e5d447e64401d1bf1cb4b56e2b1c1b448","translation":"괜찮아요. 그런 전화는 장난인 경우도 많아요… 애들이 심심해서 그러는 거죠."}
+{"id":"sharedassets0.assets:4232:dialogueText","source_sha256":"9e4fc8de014d8204a383120190e8d1b1186d7f3d2b628fe3859c9bf1456d9e84","translation":"알아요. 미안해요. 용서해 주셨으면 좋겠지만, 그러지 않으셔도 괜찮아요. "}
+{"id":"sharedassets0.assets:2106:dialogueText","source_sha256":"e215f62ea05755b096cc8920bc20f71407758fe254e871ec0dcea70b60b91ab7","translation":"네, 진짜 존나 멍청한 짓이었죠. 경찰에 신고하셨어야죠."}
+{"id":"sharedassets0.assets:5323:dialogueText","source_sha256":"360dacb25b717b0e22e7a5c591956ec3edd39051ae56b3d3e3286ff5c52a94cd","translation":"맞아요, 브리짓. 너무 자책하지 말아요! 어쨌든 다 잘 풀렸잖아요, 그렇죠?"}
+{"id":"sharedassets0.assets:4689:dialogueText","source_sha256":"4b5fe9f5631b393121116e71c768eff2ba0841823ab618960a1c657e8018e4c8","translation":"그럼, 이야기는 다 들으셨으니… 프로젝트 T.H.R.U.S.T.에서 이 새 역할을 맡아 주시겠어요?"}
+{"id":"sharedassets0.assets:4689:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"동의하기"}
+{"id":"sharedassets0.assets:4689:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"동의하지 않기"}
+{"id":"sharedassets0.assets:10431:dialogueText","source_sha256":"09e0777bd45e501798a713f8e4037dfbfd9e41325560bb4ca67d4e31e390024c","translation":"<music=none>…차마 거절할 수 없겠네요. 이제 세상의 인구가 제 어깨에 달려 있는 거잖아요, 그렇죠?<page>\n그 부담을 조금은 나눌 각오를 했지만, 이제 제 개인적인 일이 된 셈이네요."}
+{"id":"sharedassets0.assets:9583:dialogueText","source_sha256":"d04d78ed36afea5b6b63ed2dfdfb4ebf9c0c3579c74a69dcfb9ccaae73b24568","translation":"…아니요. 안 할래요."}
+{"id":"sharedassets0.assets:10597:dialogueText","source_sha256":"8677a5a27e44aa16dde10e34918db36e99a41cdda49d8f6bf8843d53fbacb352","translation":"거절하겠습니다. 피험자가 돼서 평생 현미경 아래 놓이고 싶진 않아요… 그러려고 입사한 게 아니에요."}
+{"id":"sharedassets0.assets:8748:dialogueText","source_sha256":"8b86d98bff8ea5386943dfb954e10c7e263270ff91fc8857ca7cf55f83960064","translation":"아… 그럼 알겠어요… 다시 한번 미안해요… 다 제 탓이에요…<page>\n새미, 가요."}
+{"id":"sharedassets0.assets:8316:dialogueText","source_sha256":"1ec4b567e2342aa6cf8f0c30f11248829a22ea137c490eb0c482ad3dff95dd93","translation":"<call=HideAllChars>두 사람은 더 말없이 떠난다. 새미의 실망한 얼굴과 브리짓의 슬픔을 보니 무언가 느껴지지만… 무슨 감정인지 확실하지 않다.<page>\n이 선택으로 운명의 실이 끊어졌다. 모험을 계속하려면 저장 데이터를 불러오세요. 운이 다한 이 세계에서는 더 겪을 일이 없습니다."}
+{"id":"sharedassets0.assets:10455:dialogueText","source_sha256":"77afc9cb5a5ebb19e1eb7973c845513ce102927ed2c704309e443f4b17e6ddf8","translation":"지금 들어가는 비용은요? 제가 총에 맞았잖아요."}
+{"id":"sharedassets0.assets:6862:dialogueText","source_sha256":"6197fdcddd19e6fef0b41f3623d7261c0ffadfdc6b5f1706b35fc2a3aed03e67","translation":"네, 그 비용도 지원해요. 재활과 앞으로의 안전을 보장하는 데 드는 비용도요."}
+{"id":"sharedassets0.assets:9176:dialogueText","source_sha256":"e01e004d7b1cc5979c84bf46712908f1ee15104982691f80ab3fb0de359c0511","translation":"<music=perspectives>두 사람은 당신의 대답에 기뻐 펄쩍 뛰어오른다.<page>\n그것만으로는 별로 재미없겠지만, 두 사람의 풍만한 가슴이 출렁이는 걸 보니 올바른 결정을 했다는 생각이 든다. "}
+{"id":"sharedassets0.assets:3363:dialogueText","source_sha256":"44c673bebe5027a0c20976ea10d0f02966ebf834b0bda710ea89ca2e961681bb","translation":"<override=none><emotion=talking>정말 고마워요, (you) 씨. 책임자에게 결정을 전할게요."}
+{"id":"sharedassets0.assets:9716:dialogueText","source_sha256":"acacc50e5cc164ae85ed761ec6593605a087252c9e822828fc4b0978538e9da5","translation":"지금은 좀 쉬시게 둘게요. 얼른 기운을 차리고 돌아다니는 모습을 보고 싶네요!"}
+{"id":"sharedassets0.assets:10646:dialogueText","source_sha256":"bbbab7c04008105cb6639b894614d4695a62c1bfd77321d7dec572724dae346e","translation":"얼, 얼마나 됐어요?"}
+{"id":"sharedassets0.assets:7753:dialogueText","source_sha256":"53954679f8ce413094ad21dee4d9b6d581bbc8a5c5463a7f6adbdee30fb221f7","translation":"여기 오신 지 이제 일주일 됐어요. 그런 건 신경 쓰지 말고 낫는 데만 집중해요, 알겠죠, mijo? "}
+{"id":"sharedassets0.assets:5377:dialogueText","source_sha256":"182bb4e97ecb80f8506af739ead605c2456b80a1307462148a5f822a9887a53c","translation":"말하려다 목을 쉬게 두는 편이 낫겠다 싶어 고개만 끄덕인다."}
+{"id":"sharedassets0.assets:9712:dialogueText","source_sha256":"d5d87c845f0faf1ada09a6ebaca2f94adc9680ae2f00b4eada57ce57c596544d","translation":"헤, 저도요."}
+{"id":"sharedassets0.assets:8771:dialogueText","source_sha256":"819638cddbe790501cf28aba5b6edcd1edf23360f4bdb99301b448929d9912bb","translation":"<call=HideAllChars>두 사람은 당신이 쉴 수 있도록 자리를 비워 준다. 남은 하루는 말 그대로 쉰다. 잠만 잔다. "}
+{"id":"sharedassets0.assets:2472:dialogueText","source_sha256":"e706fedd6292b23d476d22ccc053c60b7da4352af9ea9822326e773f4600ca9f","translation":"<position=left><show=mercedes><emotion=talking><music=none>자, (you) 씨. 몸을 닦아 드릴게요. "}
+{"id":"sharedassets0.assets:4943:dialogueText","source_sha256":"b3829465794e07faa1170674c3ee9149549d2431a857f13ae8667ad339ba92ac","translation":"몸을 닦는다고요? 잠깐… 여태껏 계속 씻겨 주신 거예요?"}
+{"id":"sharedassets0.assets:6867:dialogueText","source_sha256":"8d6a3858f80628e4560386ac5fedd29c1b05589ea9b575fb71149a06eba26841","translation":"네, 그렇죠. 혼자 씻을 수 없다고 더러운 채 둘 순 없잖아요. 건강에 해로워요.<page>\n조금 더 회복되면 직접 씻으셔도 되고요.<page>\n다리를 조금만 벌려 주시면 금방 닦아 드릴게요. "}
+{"id":"sharedassets0.assets:9783:dialogueText","source_sha256":"41772bb9d08da1865ef60bbdab0143121e4da3c5b3ee223febe0baf2a0c34141","translation":"말하는 대로 하자 조심스럽게 몸을 닦아 준다. <page>\n그러던 중 뭔가 달라졌다는 걸 알아차린다. <i>아주 많이</i> 달라졌다. 음경 자체는 별로 달라진 게 없는데 고환이 <i><b>엄청나게 커졌다</b></i>.<page>\n혈청의 부작용일까?<page>\n그뿐 아니라 메르세데스가 스펀지를 몸 위로 움직일 때마다 감각에 몸이 반응한다. 일주일이나 지났기 때문일지도 모르지만, 혈청이 영향을 준 건 분명하다. <page>\n몸을 어쩔 수가 없다. 스펀지가 사타구니에 닿자 발기가 시작된다."}
+{"id":"sharedassets0.assets:10714:dialogueText","source_sha256":"68fbcef956eefa5d0e32de916e17c5ff71634ff61d495b943fd883201cf93974","translation":"어, 죄… 죄송해요, 저, 어…"}
+{"id":"sharedassets0.assets:4338:dialogueText","source_sha256":"137c86ae9099991d827944553473e85af049241c2ff37532eff7734b6e44d6dc","translation":"<emotion=standing><music=marchofthespoons>네?<page>\n<emotion=talking>어머!"}
+{"id":"sharedassets0.assets:1156:dialogueText","source_sha256":"0e42e13688affd774df7e9242378f7cba4c98888cb1eb07c29d2da7cb4da085f","translation":"<ov=shy>성기가 부풀어 완전히 발기하자 메르세데스가 그 크기를 알아본다.<page>\n얼굴을 붉히며 한 발짝 뒤로 물러나 얼굴을 가린다."}
+{"id":"sharedassets0.assets:1156:choices[0].choiceText","source_sha256":"1d1b43605bca346e68b3e2e431125f17ccabcd55f8459acd9c7ad5c5eab0f011","translation":"혈청 탓으로 돌리기"}
+{"id":"sharedassets0.assets:1156:choices[1].choiceText","source_sha256":"ce3be030c4e3c074c067c66cf4201df8dcb4c2138e4c8dfa57ef05641c5d6ef5","translation":"자기 탓으로 돌리기"}
+{"id":"sharedassets0.assets:1156:choices[2].choiceText","source_sha256":"46d5c449b81102f236bb0ffcb68efd2f1ba63c190679a030ab07b9b34ecdbc3f","translation":"메르세데스 탓으로 돌리기"}
+{"id":"sharedassets0.assets:9577:dialogueText","source_sha256":"4911e2cbd8137fb78c0ca28739a0babe1156fd45b748de9b313bebde0b5b4068","translation":"죄송해요… 하지만 손길이… 그리고 너무 예쁘셔서요."}
+{"id":"sharedassets0.assets:5341:dialogueText","source_sha256":"e4d0baa8968b14e0701c885152bad9c969d6a250875b1137d3c4b17de3ff8265","translation":"죄, 죄송해요… 제가, 어… 좀 쉽게 흥분해서요. 이해해 주세요."}
+{"id":"sharedassets0.assets:8373:dialogueText","source_sha256":"70565d119a9e6adbb22e8b150cca53efd1d843d785f7b70d08d1930f78827724","translation":"죄송해요. 혈청 때문인 것 같아요. 어떻게 조절할 수가 없어서요."}
+{"id":"sharedassets0.assets:10032:dialogueText","source_sha256":"ebe3b8d2d5fa550f0cec941592a5d7e6f064421292c6d013d8ff7f4b45689662","translation":"뜻밖에도 메르세데스의 얼굴에 수줍은 미소가 스친다."}
+{"id":"sharedassets0.assets:5163:dialogueText","source_sha256":"30c3f2e91b44b69d720eb1aa4f68993184cfb35b6a8945e636ceba0bd2cb8305","translation":"Ay, papi! <slow>아니이이</slow>, 저 이제 늙었어요! 이해해요. 젊으시니까 자연스러운 거예요."}
+{"id":"sharedassets0.assets:5163:choices[0].choiceText","source_sha256":"82d6a0688cc7ad56503c0c5fe4695e4ffbb3545c14480712a1a6da87526a839c","translation":"다시 강조하기"}
+{"id":"sharedassets0.assets:5163:choices[1].choiceText","source_sha256":"b427f16e7e989c57db113ff4f96ea01e30530e6de11d21ef2cf67f301c9bbbbb","translation":"물러서기"}
+{"id":"sharedassets0.assets:9680:dialogueText","source_sha256":"c0cac3e539b7a7ba2f65e9ade7a9965f057d144e5e748234130e246fd1a7e82e","translation":"살짝 킥킥 웃으면서도 그 밖에는 간호사로서의 태도를 지킨다. "}
+{"id":"sharedassets0.assets:8882:dialogueText","source_sha256":"2fb30c9f5b284c7b1ab24b53fc622e6e0f62e40e1024d9fbe454a98ca702a4ec","translation":"<ov=none><emotion=talking>이해한다는 듯 고개를 끄덕인다."}
+{"id":"sharedassets0.assets:6858:dialogueText","source_sha256":"c4ea6522b23bcfdef5cef2d4a8f4f9a674d39a473d5d7f3aeb834a114b718a0c","translation":"아직 한창 자라는 젊은 남자잖아요. 완벽할 순 없죠, mijo.<page>\n게다가 아주 자연스러운 반응이에요. 없던 일로 하죠. "}
+{"id":"sharedassets0.assets:2175:dialogueText","source_sha256":"69a310e2d4ab74f29798b8540341e87edbe5bd3683b1ed0ee88b9f6e4925fb05","translation":"말도 안 돼요. 한, 스물다섯 정도밖에 안 되셨죠? 게다가 엄청 예쁘시고요!<page>\n자제하기가 너무 힘들어요. 잘 안 돼서 죄송해요. "}
+{"id":"sharedassets0.assets:10401:dialogueText","source_sha256":"8b4570548bc9ccb68dba6f15a3274d0d731ebfa5aeea1493fafe4c2ff76c4478","translation":"…혈청이 예상보다 영향이 큰가 봐요. "}
+{"id":"sharedassets0.assets:7031:dialogueText","source_sha256":"cdf4ecb29727284623d224880b13e1bedb97086ece42574d58c238f0074da8c9","translation":"혈청에 노출되셨다고 의사 선생님에게 들었어요.<page>\n저희가 환자분 건강을 계속 확인하고 있으니까 평소와 다른 점을 알아차리면, 이런 일이라도 알려 주세요."}
+{"id":"sharedassets0.assets:8257:dialogueText","source_sha256":"f6996f60910edf1b84332baa9d3584cbb92ac5902fa8be4b96849efbca65bb68","translation":"볼을 붉히며 시선을 피하지만, 닦아 주는 일은 끝난 지 한참인데도 점점 커지는 성기에서 손을 떼지는 않았다."}
+{"id":"sharedassets0.assets:9795:dialogueText","source_sha256":"516971d132938841b09fb707a757b33b3b3b3e50ccae6b4fbb3817fe4b1e3088","translation":"말을 참 예쁘게 하시네요, 젊은 분."}
+{"id":"sharedassets0.assets:9452:dialogueText","source_sha256":"66e35e439518766148e8f39c841d0301978fe36bf6ccb5deab43274c29070645","translation":"입술을 살짝 깨물고 성기를 뚫어지게 보고 있는 게 눈에 띈다.<page>\n미소를 짓고 가볍게 한 번 쓰다듬더니 헛기침을 하고 놓아 준다."}
+{"id":"sharedassets0.assets:7553:dialogueText","source_sha256":"939eaab13932abfc1cbc8decbce8e133a044046445e0a46025b4f09159b03f0a","translation":"자… 이제 다 닦았어요. 또 필요한 게 있으면 불러 주세요."}
+{"id":"sharedassets0.assets:6444:dialogueText","source_sha256":"fcda91fd110319b7de84571abcb62345b9a792db39543c550d4040d4856df6e8","translation":"<hide=mercedes><position=left,0>메르세데스가 챙길 것을 다 챙겨 나간다. 조용히 혼자 남는다."}
+{"id":"sharedassets0.assets:9869:dialogueText","source_sha256":"ebe302cf79361bb1be63941ef67ca4a4f0c0033d639098172dbab79923ca9a1d","translation":"<advancetime=3><position=right,0><music=none>몇 시간 지나니 배에서 꼬르륵 소리가 난다. 병원 안을 좀 돌아다니다 구내식당에서 저녁을 먹을까 한다."}

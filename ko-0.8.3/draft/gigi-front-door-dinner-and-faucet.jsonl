@@ -1,0 +1,107 @@
+{"id":"sharedassets0.assets:4306:dialogueText","source_sha256":"61648be208c3d935f50cbc5acdda93f62d680363705de1871b07421c601dbca1","translation":"<show=gigi>잠시 후 지지가 문을 열러 나온다."}
+{"id":"sharedassets0.assets:5044:dialogueText","source_sha256":"cb6115a750f6e59e63e533cc4bf5a9aefd7a54954d0f73042118560d0b115aaa","translation":"시간이 좀 늦었네… 괜히 방해하지 말자."}
+{"id":"sharedassets0.assets:10917:dialogueText","source_sha256":"79c227d737ea848a4664c761a1e14442c494d1e1ae1cf5a91a780a75f3d5d2ea","translation":"이 지지가 뭘 도와줄까요?"}
+{"id":"sharedassets0.assets:10917:choices[0].choiceText","source_sha256":"4a1cd3c744efdca95b4c9c32bbbbb5007e76d880acf43bc42b1d41b0057dcc35","translation":"그냥 들렀어요"}
+{"id":"sharedassets0.assets:10917:choices[1].choiceText","source_sha256":"961481a822997c7739d1508d615ec30b9c341a6a21b8a1b523975f021ed8b187","translation":"릴리 얘기"}
+{"id":"sharedassets0.assets:10917:choices[2].choiceText","source_sha256":"c82d588da90f328ff3db3da7aa4a6a94a65e3cf19d56952866adc5757c248ed9","translation":"릴리 있어요?"}
+{"id":"sharedassets0.assets:10917:choices[3].choiceText","source_sha256":"631e92bb5ec76216dda2b84d4b141e9eadd07aa5458b01760549b87bc2f56196","translation":"고장 난 수도꼭지"}
+{"id":"sharedassets0.assets:10917:choices[4].choiceText","source_sha256":"941de4447b2ec0d282b3bc0070cb8fb3b08085ebe8745c59d78bf4e7db453e35","translation":"영화"}
+{"id":"sharedassets0.assets:10917:choices[5].choiceText","source_sha256":"0b00c3c0127f9cf8dfd7dc7893dfaaa9d170bc54108c8716e726ff3a12174e5d","translation":"같이 좀 놀아요"}
+{"id":"sharedassets0.assets:10917:choices[6].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"꽃 주기"}
+{"id":"sharedassets0.assets:10917:choices[7].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"향초 주기"}
+{"id":"sharedassets0.assets:10917:choices[8].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"쿠키 주기"}
+{"id":"sharedassets0.assets:9017:dialogueText","source_sha256":"38e7fe8d89367eed0b518ffdc7dee1a20b1e836c8ec18ed0affd646c9825131e","translation":"아, 별일은 없고 그냥 인사하러 들렀어요."}
+{"id":"sharedassets0.assets:8998:dialogueText","source_sha256":"961c6106a010f4101c0c174ee8431a18c511da50ea8baa878ed6bcc8ac924038","translation":"어머, 다정하기도 해라! 와 줘서 고마워요. 내가 도울 일이 있으면 <i>뭐든</i> 얘기해요."}
+{"id":"sharedassets0.assets:4092:dialogueText","source_sha256":"5510796f8d023280f76ad8f2913debf35d16ee15991db7ddf65e5670521018aa","translation":"<hide=gigi>지지는 은근히 윙크하고 집 안으로 들어간다."}
+{"id":"sharedassets0.assets:11001:dialogueText","source_sha256":"81324ee36fe07156822b8144d74dc3f4539c449ad97b2fa73271a1802a40973f","translation":"지지의 아파트 문을 두드린다."}
+{"id":"sharedassets0.assets:6942:dialogueText","source_sha256":"bf217010a31c40143036014662ae84204f434eeb458282c0c9701094da1e5d86","translation":"아, 어, 안녕.<page>\n릴리 맞지?"}
+{"id":"sharedassets0.assets:9676:dialogueText","source_sha256":"086045cadf692868fb196813f76b53868db3066d9d7a6f00bc04c5b29b8daa51","translation":"…누구세요?"}
+{"id":"sharedassets0.assets:7404:dialogueText","source_sha256":"86853dd7649dc1fc086801980475856e88255e307dc382700288343a47ae4ebd","translation":"옆집 사는 (You)인데?"}
+{"id":"sharedassets0.assets:9319:dialogueText","source_sha256":"309d79f544dafb004d9258ecb6fe594c018e5cea6b61151c3aa683bf428f8e77","translation":"아.<page>\n뭐, 저한테 볼일 있으세요?"}
+{"id":"sharedassets0.assets:9319:choices[0].choiceText","source_sha256":"ce786ad1e3f5dbed710a6bf4f6d65f09f1eedf2cce13ed8b6ede06bbb49a15ee","translation":"인사하기"}
+{"id":"sharedassets0.assets:9319:choices[1].choiceText","source_sha256":"3963c921166af8118df5fbd04487520ca0ea205f3d344671a9c43c2ba3da2288","translation":"지지 찾기"}
+{"id":"sharedassets0.assets:9319:choices[2].choiceText","source_sha256":"f127e0c0b45a4c42e1cfc5812cf889b75080d9e6c5add86e0a43b8cea37b9c67","translation":"릴리에게 안부 묻기"}
+{"id":"sharedassets0.assets:6849:dialogueText","source_sha256":"3ad65495aa566bbc9bbfe23ae3f93d1990afda00893241148f30a719ff67760c","translation":"저기요, 저 지금 진짜 바빠서 얘기 못 하거든요. 그러니까, 음…"}
+{"id":"sharedassets0.assets:2250:dialogueText","source_sha256":"b86971f0953fc58f284a1453f287604a370d5c302a24628a3ce18ddd5be1c40a","translation":"요즘 어때?"}
+{"id":"sharedassets0.assets:3744:dialogueText","source_sha256":"3e17dbf90bd4ae6beacf2beb43dbec4bed66870bf0c2feebdda2a40eae3d5be4","translation":"무슨 일이에요?"}
+{"id":"sharedassets0.assets:3744:choices[0].choiceText","source_sha256":"ce786ad1e3f5dbed710a6bf4f6d65f09f1eedf2cce13ed8b6ede06bbb49a15ee","translation":"인사하기"}
+{"id":"sharedassets0.assets:3744:choices[1].choiceText","source_sha256":"3963c921166af8118df5fbd04487520ca0ea205f3d344671a9c43c2ba3da2288","translation":"지지 찾기"}
+{"id":"sharedassets0.assets:3744:choices[2].choiceText","source_sha256":"f127e0c0b45a4c42e1cfc5812cf889b75080d9e6c5add86e0a43b8cea37b9c67","translation":"릴리에게 안부 묻기"}
+{"id":"sharedassets0.assets:3744:choices[3].choiceText","source_sha256":"a10ae0dc93c5c8547a6a4aeed964c74fc0972d870fa42a9bc254c10603612d69","translation":"모델 일에 대해 묻기"}
+{"id":"sharedassets0.assets:3744:choices[4].choiceText","source_sha256":"ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925","translation":"꽃 주기"}
+{"id":"sharedassets0.assets:3744:choices[5].choiceText","source_sha256":"a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a","translation":"향초 주기"}
+{"id":"sharedassets0.assets:3744:choices[6].choiceText","source_sha256":"91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0","translation":"쿠키 주기"}
+{"id":"sharedassets0.assets:10458:dialogueText","source_sha256":"8828b5e31fb8fc4162f8cc4f3dcf7363862494d0234dcfc87e910ea8250d8833","translation":"안녕, 릴리."}
+{"id":"sharedassets0.assets:8483:dialogueText","source_sha256":"0ef0e1ac81ea7f29cd19670a40ae93b05da78624316bbad4556fa57e29e0f1ce","translation":"(you) 씨…"}
+{"id":"sharedassets0.assets:3889:dialogueText","source_sha256":"c37877316f10a460ce7a1a5f235f8fece4370f9ff825cfdb89e835370f573a34","translation":"지지 있어?"}
+{"id":"sharedassets0.assets:6508:dialogueText","source_sha256":"6b091d71dfd0898cf8d2d19e1aa80f020ccf308e699cbc03f6fcd253b2b3a7ab","translation":"네.<page>\n<i>엄마!</i><page>\n옆집 아저씨 왔어."}
+{"id":"sharedassets0.assets:10099:dialogueText","source_sha256":"ae63a983a7ddd0195f1a74900c024f5bf45e3e162d2ba89d862950e49ec5ab3b","translation":"아, 그냥 인사하러 들렀어."}
+{"id":"sharedassets0.assets:1474:dialogueText","source_sha256":"7c5e1113ce404765c9c15c2b16efb6bf5141b0bf4794df6efe8ecf3877ddef6a","translation":"네… 음.<page>\n그럼 안녕히 가세요."}
+{"id":"sharedassets0.assets:6838:dialogueText","source_sha256":"63244ec284dc45f13fe7728327928d29767bbe9a79e8d392210f457997fab966","translation":"<hide=lilly>더 말을 꺼내기도 전에 릴리가 문을 닫는다."}
+{"id":"sharedassets0.assets:1737:dialogueText","source_sha256":"e52df26d3001f73f293c1be7c7741c038d929e2c85441640ed0edea2272ea10a","translation":"<hide=lilly>릴리는 집 안으로 사라진다. 문이 조금 열린 채로 잠시 지나자 발소리가 가까워진다."}
+{"id":"sharedassets0.assets:2009:dialogueText","source_sha256":"8299a691427636988798d9041dab7262634b8af38a7599afe5d8b418419cd53d","translation":"아, 그럼요!<page>\n잠깐만요, 우리 이웃 양반. 불러올게요."}
+{"id":"sharedassets0.assets:9653:dialogueText","source_sha256":"ef0a7c7808a5fe06cbc8c1fbe50ec75a06881336a0ffc576fc759eea091cc710","translation":"어쩌나, 지금 나갔는데.<page>\n수업을 갔는지 쇼핑을 갔는지, 요즘은 영 헷갈리네요."}
+{"id":"sharedassets0.assets:8291:dialogueText","source_sha256":"6805b3363a99009bb5a66c37f46b5ec542a32439fc9faf8293954ec47dbe5042","translation":"그 밖에 내가 해 줄 건 없어요?"}
+{"id":"sharedassets0.assets:8291:choices[0].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:8291:choices[1].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:6468:dialogueText","source_sha256":"d7dada3a44b5012548f57fe9a8b607d486c4fb1e544181392d7047404ff1104d","translation":"어서 와요, 이웃 양반! "}
+{"id":"sharedassets0.assets:1148:dialogueText","source_sha256":"a6a744d6d60ec4004f74bbb5ae879acf86825c65a42e5cd612d795bed85cbe84","translation":"그래요?"}
+{"id":"sharedassets0.assets:9903:dialogueText","source_sha256":"decffdad4975cf3adad93cd4f25ef9f6e24b3536210b1e16059f5dbe67957073","translation":"<hide=gigi>지지는 릴리를 찾으러 집 안으로 사라진다.<page>\n<show=lilly><emotion=annoyed,lilly>릴리가 문 앞에 나온다. 지금 불려 나온 게 못마땅한 눈치다."}
+{"id":"sharedassets0.assets:10729:dialogueText","source_sha256":"1eac576087fadd8911fd80916fe0910db8869cb5e311397e0e4c73a92a4ba616","translation":"저번에 따님이랑 저랑 서로 알아 가면 좋겠다고 하셨죠?"}
+{"id":"sharedassets0.assets:2750:dialogueText","source_sha256":"568376d93158f71312dc4cd43131cf20415940a5b78be28d6d85fc641fe6686a","translation":"아!<page>\n내가 분명 그렇게 말했죠!<page>\n두 사람이 저녁이라도 같이 먹으면 어떨까 했어요. 내가 대접할게요!"}
+{"id":"sharedassets0.assets:6587:dialogueText","source_sha256":"473b945e28732a45f9a97999f48fed2216856e3176c016e068691488f9c70de6","translation":"어때요? "}
+{"id":"sharedassets0.assets:6587:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:6587:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:4193:dialogueText","source_sha256":"67eb2c261ad415b87362737d8cac7d5775eca62e5a3707fd0d2f5de7dc47c363","translation":"네, 좋죠."}
+{"id":"sharedassets0.assets:6766:dialogueText","source_sha256":"9b2afb76b4fdd9bd4ae7e84f8f26f2b8af841f4f3201c08e0c0013e04d55b4c3","translation":"아아, 잘 모르겠네요. 다음에 하면 어떨까요? "}
+{"id":"sharedassets0.assets:9858:dialogueText","source_sha256":"784976613bf15ca5b3a53ac121c3dc83b65b9dcd289c597a2e40ad1fde681001","translation":"아유, 괜찮아요.<page>\n사랑이 필요하거든 언제든 나한테 와요…"}
+{"id":"sharedassets0.assets:3036:dialogueText","source_sha256":"1b8936dc7dc4d360d05e2f01ae765b5c6ac17dff9cb93ab407b9fd844de5eb26","translation":"지지가 너를 위아래로 훑는다. 직접 보진 못했지만 입술을 핥은 게 틀림없는 기분이다. "}
+{"id":"sharedassets0.assets:2778:dialogueText","source_sha256":"ae2167d71ff04bb5391f2685bf7d0a74b4b91cdfcdfec10f1a91b1cf81f50b92","translation":"물론 우리 딸을 만나게 해 준다는 얘기죠!"}
+{"id":"sharedassets0.assets:1983:dialogueText","source_sha256":"b77e10e8f539217568348d4bc8eb670afc856c410fe1abc6aeebb05c1fce957d","translation":"한 번 더 너를 훑어보던 중 아파트 안에서 삐 소리가 난다.<page>\n<hide=Gigi>지지는 인사를 건네고 그쪽 일을 보러 간다. "}
+{"id":"sharedassets0.assets:2049:dialogueText","source_sha256":"edae3d592f120d315416cabbf6b833eaac1d31ccb24db84bc5497547901b8b85","translation":"으음, 그래요."}
+{"id":"sharedassets0.assets:5881:dialogueText","source_sha256":"63add8df66e8daaebd80eb9745ae44ccac9eb76cf4e8408c5a29f91b8ca943f7","translation":"헤, 감사합니다. 기억할게요. "}
+{"id":"sharedassets0.assets:8036:dialogueText","source_sha256":"84c65e412ae7cb620c24f016a697656028d0dae4c33ec44f4aa4c7a39e1782bb","translation":"어머, 잘됐네요!"}
+{"id":"sharedassets0.assets:3160:dialogueText","source_sha256":"73dee94d309b6aa3c629b8b298ac812f5f9c4e36242e26fb5132a52593c831f4","translation":"사실 저녁이 지금 다 됐어요. 먹고 싶으면 들어와요.<page>\n말했듯이 내가 대접하는 거예요. "}
+{"id":"sharedassets0.assets:8537:dialogueText","source_sha256":"3ef6eb8769ea5e12a94ebc4a0517c4e02ba89f523218ae198e09ea9c61b5e3a6","translation":"오늘 저녁 먹으러 와요. 말했듯이 내가 대접할게요."}
+{"id":"sharedassets0.assets:5378:dialogueText","source_sha256":"dde573e8332d72ed08920a6e764ec840461b3adc97e0ae6dd808e95fcd39be29","translation":"아, 그게 계획이셨군요?"}
+{"id":"sharedassets0.assets:6488:dialogueText","source_sha256":"8ce9f9302344e420e1e1d8c9f94da94ef92393cc10266b8d8d9b7ad24a691f0b","translation":"그럼요. 괜찮은 청년한테 맛있는 밥을 해 주고 우리 딸 첫 데이트도 잘되게 도울 수 있잖아요.<page>\n고민할 것도 없죠!"}
+{"id":"sharedassets0.assets:1080:dialogueText","source_sha256":"18486a86b531f7c1614e6bdc506ac22ab4efa860975f0b7f2888761ca35fff0d","translation":"밤에 다시 와요. 다 같이 맛있게 먹자고요."}
+{"id":"sharedassets0.assets:4721:dialogueText","source_sha256":"63281e2b7bee33f1fac26cf5156112f849eb0f79a6126707c8ec15e1ee3ccaf3","translation":"준비할 테니 잠깐만 기다려요."}
+{"id":"sharedassets0.assets:8197:dialogueText","source_sha256":"8694267c1a729df2c9708848fc133da37d851fce64bc126210d2887796cfeda4","translation":"<hide=gigi>집 안으로 들어간 지지가 서둘러 준비하면서 릴리한테 도와달라고 부르는 소리가 들린다.<page>\n몇 분 뒤 돌아와 들어오라고 한다."}
+{"id":"sharedassets0.assets:10796:dialogueText","source_sha256":"325c45efa5c4c694a85a6ec4c502915a5f460281654467e5ab51a8d0a04b30ed","translation":"<show=gigi>안녕하세요, (you)!<page>\n저녁 준비됐어요. 배고프죠? "}
+{"id":"sharedassets0.assets:10796:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:10796:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:2442:dialogueText","source_sha256":"cdc7ebc001250566f659d99ecbb0365b1647e0de3b1af6fc98a49682b82c5806","translation":"네!"}
+{"id":"sharedassets0.assets:10266:dialogueText","source_sha256":"65f7cc628a03a502239428e878fd44013b0a22c8772df0063c093437ba555c27","translation":"다시 생각해 보니 처리할 일이 있어서요.<page>\n다음에 하면 어떨까요?"}
+{"id":"sharedassets0.assets:5335:dialogueText","source_sha256":"0f93047572b0afdcda138ac8e32558c7d2381ef793fa8f84b78e5b8c7e2bcdb8","translation":"아, 알겠어요, (you). 괜찮아요.<page>\n그래도 우리 딸 너무 오래 기다리게 하면 안 돼요. 알았죠?"}
+{"id":"sharedassets0.assets:9293:dialogueText","source_sha256":"f73adb19b6844cf522e95dbe34259afe6f5a64406cdd789c844013ede8d843aa","translation":"그럴 리가요."}
+{"id":"sharedassets0.assets:8506:dialogueText","source_sha256":"fd3b2df1beaa5db05763560936bebd3e4b30481c3afaeea58deb2c9dc54bef55","translation":"지지는 살짝 미소 짓고 집 안으로 들어가 문을 닫는다."}
+{"id":"sharedassets0.assets:1217:dialogueText","source_sha256":"e42a49b69fb1bc27f945a3c145a193a58e50d3b558ab9e26c2107320f3720b6b","translation":"그럼 들어와요!"}
+{"id":"sharedassets0.assets:3569:dialogueText","source_sha256":"078f452e9669296353cff65fbb4be917ca107464804a0fc29c7f3d91e6eaffb8","translation":"지지가 들어오라고 해서 뒤를 따라 들어간다."}
+{"id":"sharedassets0.assets:998:dialogueText","source_sha256":"4e82bcc030f3f7cfec15a5d1a97c14dd2f3307f19b85d5add709214b24c4344c","translation":"아, 네. 얼마 전에 그쪽이 가고 나서 글쎄 망할 수도꼭지가 말썽을 부리더라고요.<page>\n혹시 공구 좀 다룰 줄 알아요?<page>\n내 배관 좀 손봐 줄 사람이 필요하거든요."}
+{"id":"sharedassets0.assets:998:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:998:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:1716:dialogueText","source_sha256":"9fe9759a0b86809d3f0286bb1e865d3fb69282b0b372372ddccff3af6e1db318","translation":"안녕하세요, 지지. 요즘 어떠세요?"}
+{"id":"sharedassets0.assets:3106:dialogueText","source_sha256":"5969197f7920ced5d646760e4d1fb7a366e0de959b74034397d880921af9af24","translation":"지지는 좀 지쳐 보인다. "}
+{"id":"sharedassets0.assets:10377:dialogueText","source_sha256":"52f3235f96d3d58943950dfa9ba98ba1580aded50c67675968644e8420b8bf59","translation":"헤, 어… 네. 사실 좀 할 줄 알아요.<page>\n제가… 배관을 손봐 드릴 수 있겠네요."}
+{"id":"sharedassets0.assets:10228:dialogueText","source_sha256":"8ac5b980bafb7a6d403338d0c31e7188877a70130c0c66b9135c057f4418e068","translation":"으음… 아뇨, 죄송해요. 그런 쪽은 잘 몰라서요.<page>\n그래도 기억은 해 둘게요."}
+{"id":"sharedassets0.assets:9315:dialogueText","source_sha256":"9e6611c13173004873bd5bc4842030c07998d38a451733ffa63fd292c30eec50","translation":"어머, 우리 은인이네!<page>\n지금 도와줄 수 있어요?"}
+{"id":"sharedassets0.assets:9315:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:9315:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:2867:dialogueText","source_sha256":"faafaf490dfe3c71d8119cc82ecf54c4d7d5afe4e814c0dfc9abca4c44d959ad","translation":"그래요, 알았어요.<page>\n그건 그렇고…"}
+{"id":"sharedassets0.assets:4001:dialogueText","source_sha256":"65e2ad49da3c000400f4f34de918eca20db0ac1e204596b8e81550cf5ee8cc03","translation":"네, 그럼요. 어디 고쳐 볼까요!"}
+{"id":"sharedassets0.assets:1847:dialogueText","source_sha256":"37ec887f158791742fb93017ec6f22d615d1b38cf2bcc0956cd92def11094f2e","translation":"음, 사실 먼저 처리할 일이 좀 있네요."}
+{"id":"sharedassets0.assets:2709:dialogueText","source_sha256":"940c6802eecf8a860d53b1137ad33562d7ab95c61880b76a91767bdf9aeb4278","translation":"얼른 들어와요, 잘생긴 양반!"}
+{"id":"sharedassets0.assets:6608:dialogueText","source_sha256":"95dcbf980df83db46f8355e9ce88270ed1bd68c562f8c2fdaa86b7f6e4a29a9f","translation":"이런! 뭐, 알겠어요, 잘생긴 양반.<page>\n그동안은…"}
+{"id":"sharedassets0.assets:8460:dialogueText","source_sha256":"796c6548ea90dc355b67829354ca38825a0fe79df15fbdab5425cb0d98ff43f3","translation":"수도꼭지 봐 드릴 시간이 좀 나는데, 지금 도와드려도 돼요?"}
+{"id":"sharedassets0.assets:6797:dialogueText","source_sha256":"95a796e19d586f13ae9c41aff1abb4fa9f2e0a253aad14ba84a7dec37014e234","translation":"물론이죠!"}
+{"id":"sharedassets0.assets:3530:dialogueText","source_sha256":"fe998337e4decfc1c2baf29400d55448fb7cdade8800b9a21af318a627c3501f","translation":"지지가 너를 위아래로 훑어보는데, 눈빛이 예사롭지 않다."}
+{"id":"sharedassets0.assets:3530:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:3530:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:1769:dialogueText","source_sha256":"5cc0386ca65b52ab88ef6d4b31d7334dcc07cf0862b908acdae6f79358e93f6d","translation":"그, 저기… 마침 잘 왔어요, 잘생긴 양반…<page>\n글쎄 또 그놈의 배관에 문제가 생겼지 뭐예요.<page>\n다시 한번 <i>\"도와줄\"</i> 수 있어요? "}
+{"id":"sharedassets0.assets:1451:dialogueText","source_sha256":"f9ec2a722254e95cf17ce4d070b1501ad633c3f6e3dcd4fd44d7d5839818dea3","translation":"네, 도와드릴게요."}
+{"id":"sharedassets0.assets:4167:dialogueText","source_sha256":"6715b2a6c19a70b85769770e9644a78d945053eab5674cf2c7e37b8bde6b6569","translation":"아, 사실 다른 일로 왔어요. "}
+{"id":"sharedassets0.assets:2871:dialogueText","source_sha256":"6c3d13c644f5131a732398b6cdb26f7651266e12c9f1a6b468f12df178f89aab","translation":"아, 그래요.<page>\n그럼…"}
+{"id":"sharedassets0.assets:3710:dialogueText","source_sha256":"415eea7a48100ec9a8399d8fc808de48df5cc9ec8b3415476f821dc95e61650b","translation":"지지는 조금 실망한 것 같지만 이해한다."}
+{"id":"sharedassets0.assets:4132:dialogueText","source_sha256":"92f9f1699bc9bf85757eac1da60bc6d53f2c6a03b7faa3e76358ad11c8bbdc27","translation":"잘됐네요!<page>\n다른 방에서 생긴 문제라 들어와서 내가 잠깐 정리할 동안 기다려요."}
+{"id":"sharedassets0.assets:9128:dialogueText","source_sha256":"9cb3787b9cc92c21463394dcec4139d01dd24078dab29a77e4409b8483af38cb","translation":"<hide=gigi>지지는 들어올 수 있도록 문을 열어 둔 채 종종걸음으로 사라진다. "}

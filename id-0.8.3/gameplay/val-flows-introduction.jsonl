@@ -1,0 +1,6 @@
+{"id":"sharedassets0.assets:5083:dialogueText","source_sha256":"bc34953f5cc6daf5273e20fda2aec615231fda1dc0bc2658f997ec692b67307e","translation":"Hmm, aku kenal <i>satu</i>, sih.<page>\nTapi dia nggak ke mana-mana telanjang...<page>\nEh, tapi ya, <i>halo.</i>"}
+{"id":"sharedassets0.assets:4263:dialogueText","source_sha256":"2e167a1c0129f7ac7bb01bcfb5b2383716c298af8f332305437d0e659f0b9240","translation":"Salam kenal, aku Valerie."}
+{"id":"sharedassets0.assets:1558:dialogueText","source_sha256":"3794366690f2a4454c9df9fe01e6124f52bd9ab24f35b11f5ee64f9bff70bdea","translation":"(you), eh, aku juga!"}
+{"id":"sharedassets0.assets:9855:dialogueText","source_sha256":"abdc344b453a249410f4eb87c48f8ab6e3f091881b99d4a271c749735189f100","translation":"Jadi, kamu ke tanjungku buat apa?"}
+{"id":"sharedassets0.assets:9855:choices[0].choiceText","source_sha256":"39c32394761c042bafddebed718e62ebeaa15c090f7ab5ec3f30038a04f8fc5f","translation":"Jelajah"}
+{"id":"sharedassets0.assets:9855:choices[1].choiceText","source_sha256":"8e05e1aafe93c9138a616f797eb7ea0fe38dff56dcfc76ad8470a8d86614d6a5","translation":"Cari hiburan"}

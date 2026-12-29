@@ -1,0 +1,32 @@
+{"id":"sharedassets0.assets:5514:dialogueText","source_sha256":"5f505f7bb35686dbf009e0632473daa300417154fb30b1f2d16e97cb7ab3e77c","translation":"Tényleg? Én, öö… még nem nagyon láttam."}
+{"id":"sharedassets0.assets:3678:dialogueText","source_sha256":"8bcb1c53737667913c23ed8c3b6eaa64faab7107cc572e633a66e96191b5aa78","translation":"Semmi gond, Folger asszony, nem sokat járok ki.<page>\nMagát is csak azért látom, mert ezen az emeleten senkinek se hagyja, hogy ne vegyen tudomást magáról."}
+{"id":"sharedassets0.assets:5319:dialogueText","source_sha256":"d18422109f226886d663316cc4ae83c2df7629504e8b9ae084206ad8f004eb90","translation":"Hé, én csak próbálok jó szomszéd lenni…"}
+{"id":"sharedassets0.assets:6717:dialogueText","source_sha256":"a11e5cf504a2e8ed57e779c25a4dd9180256986a4b836eba0030fd8f504c9bef","translation":"Semmi gond, csak rossz napom van. Bocs, hogy ilyen bunkó vagyok."}
+{"id":"sharedassets0.assets:1426:dialogueText","source_sha256":"361cc68a7541e7804729b942888259c70798e73965d78bd54fffd0bb05de767c","translation":"Ó, sajnálom, drágám. Remélem, jobban alakul a napod."}
+{"id":"sharedassets0.assets:6897:dialogueText","source_sha256":"a649e67b40a101bbbfa12507f9131c0167b9e7b99a8a7e8701111e4c1cc883e6","translation":"Aha…"}
+{"id":"sharedassets0.assets:9778:dialogueText","source_sha256":"24ec1175f7160db6b04461f6d6f41723170777a22180fd60de9647f0c36bb456","translation":"<hide=gigi>Puszit nyom az arcodra, és bemegy."}
+{"id":"sharedassets0.assets:7335:dialogueText","source_sha256":"5547859572dc704f6f9072595bae4671e380dca2e715f4840faed428b79a9e45","translation":"<position=center,betty,1><i>Uhh.</i>"}
+{"id":"sharedassets0.assets:10410:dialogueText","source_sha256":"4786d82549c9037ba3177d0d24992f0b8e1d8a769d9e128308d45affd1608716","translation":"…Minden rendben?"}
+{"id":"sharedassets0.assets:6552:dialogueText","source_sha256":"e6cb2d9e7619627b0c91db0a5e06b4f49730447881c10e617537e65e22f78004","translation":"Hogy én? Én remekül vagyok.<page>\nMozizni jöttél, ugye?"}
+{"id":"sharedassets0.assets:8154:dialogueText","source_sha256":"8693cc3a696f184c01e9232aa422e0e036d49d9250c699b43631a1e6d900ace5","translation":"Szia, Betty, remekül vagyunk! Te hogy vagy?"}
+{"id":"sharedassets0.assets:3952:dialogueText","source_sha256":"43a56d45166a2c9772602e8c4c1fb0ecd5a2245ff484a8fb068fb6ed3ac3c407","translation":"Ó, <i>tényleg?</i>"}
+{"id":"sharedassets0.assets:8230:dialogueText","source_sha256":"746610aacadc882c0a710a040873097046c4a0c01562dade36d3ba6441eaa2bd","translation":"Hm… most már egy fokkal jobban."}
+{"id":"sharedassets0.assets:8556:dialogueText","source_sha256":"c2879297e051568b54785abf2f60398a8abea5404d350fcfa394b01d63a8aba6","translation":"Észreveszed, hogy álmodozva néz rád."}
+{"id":"sharedassets0.assets:2966:choices[0].choiceText","source_sha256":"adef320c40d0c9efbeb1f8cc2fd0e0bdc2b16be6ef583c50bdd81010d0b700a4","translation":"Gumicukor"}
+{"id":"sharedassets0.assets:2966:choices[1].choiceText","source_sha256":"c1313a7f31dc4bdfefc01c13a2a17514914b37bd9dccbc673d34b85d0b705d11","translation":"Csokidrazsé"}
+{"id":"sharedassets0.assets:2966:choices[2].choiceText","source_sha256":"951e689364c979cc3aa17e6b0022ce6e4d0e3200d1c22dd68492c172241e0623","translation":"Popcorn"}
+{"id":"sharedassets0.assets:2966:dialogueText","source_sha256":"76d2318a065ba6a0dea0de440a6167f0053afad97e7b2cdcb8f9b420a2e754b4","translation":"Háát jó…<page>\nRágcsálnivalót?"}
+{"id":"sharedassets0.assets:9105:dialogueText","source_sha256":"fae6ff6acd1f24456c922befab7448366543d529b4117a6ac563e06089e5afb3","translation":"Hmmm, igen, kérjünk gumicukrot. Az édes!"}
+{"id":"sharedassets0.assets:1635:dialogueText","source_sha256":"feb23374df61488dd39cc2204588e8e06e17a2fe183742a3af7e74b15032bb4d","translation":"A csokit mindenki szereti… ugye?"}
+{"id":"sharedassets0.assets:4125:dialogueText","source_sha256":"e631dbbc9d305f57c31366faf4301adc1a1da45c976886c1f18e0ff73114e795","translation":"Hm… a popcorn édes? Azt kérem."}
+{"id":"sharedassets0.assets:4145:dialogueText","source_sha256":"482bcf05193021c383ce6b9d057f2f428b6a28d9994e12a6500818a70bc3ddbf","translation":"Betty odaadja a jegyeket és a rágcsálnivalót. Halványan elmosolyodik, és int."}
+{"id":"sharedassets0.assets:4727:dialogueText","source_sha256":"2a0b4496cbce806c048f35ac697ba52d2b37ca67723909d28e648daac2461ed2","translation":"Jó szórakozást a filmhez…"}
+{"id":"sharedassets0.assets:8703:dialogueText","source_sha256":"a09b100bd7f486994dd6b3078ba8659b14a65ea92b34e65659a6d8f3d4f00018","translation":"Úgy lesz, köszi!"}
+{"id":"sharedassets0.assets:10705:dialogueText","source_sha256":"f50cdb01bf042d183fd11c1ea000b7a1198ba2966330df87a7c8dd4f9a058bdc","translation":"<hide=betty>Épp akkor érsz oda, amikor Gigi kijön a mosdóból."}
+{"id":"sharedassets0.assets:1725:dialogueText","source_sha256":"ab0b3063dc7c2b6b555782610bdc5507900c61081142ea3459887b839b6b388b","translation":"<position=center,gigi><show=gigi>Szia, édesem, mit nézünk?"}
+{"id":"sharedassets0.assets:2182:dialogueText","source_sha256":"9a4932724c57fc8786faf44c4f9abeedb9cd9952683efe577d5039b9ae105172","translation":"Hmmm, meglepetés!"}
+{"id":"sharedassets0.assets:1618:dialogueText","source_sha256":"59cb7a2c324a73794e9bd5ecd1f5f2aba653ad2e04811612fa8efab97fcfb86e","translation":"Ó, értem! Hát, rendben.<page>\nVettél nekem valami rágcsálnivalót?"}
+{"id":"sharedassets0.assets:9342:dialogueText","source_sha256":"e6b3c88808b32449a5c4367e0f1dafe340950c383fc83fc4df7155b3f3f128e8","translation":"Igen, vettem!"}
+{"id":"sharedassets0.assets:3416:dialogueText","source_sha256":"af58dd035789a8f55e824512f10bf56a8292538a17886d7ff4c6f58101660c27","translation":"Átnyújtod neki a gumicukrot. Kissé csalódottnak tűnik."}
+{"id":"sharedassets0.assets:8790:dialogueText","source_sha256":"63f8bfae7f8aac28bea46777c5629d0f20aaae2d8f287f64a56daac4ffb10298","translation":"Előveszed a csokidrazsét, mire felcsillan a szeme."}
+{"id":"sharedassets0.assets:7318:dialogueText","source_sha256":"c12244e38dc832d1d40a30a31b5eeb34c138252abcae684acb51483bd6e77954","translation":"Átnyújtod neki a popcornt. Kissé csalódottnak tűnik."}

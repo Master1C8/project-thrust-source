@@ -1,0 +1,36 @@
+{"id":"sharedassets0.assets:8067:dialogueText","source_sha256":"f37c01e7a64ceb8c8eeedb5db276f04f11906e4ba632c0603cb48a5fbc9c2a92","translation":"...Tamam, bana yardım etmeni istiyorum."}
+{"id":"sharedassets0.assets:7573:dialogueText","source_sha256":"2917b50c0dc0a22b6085b12de946d1e9d107defe8797f392c433cef326c1d74f","translation":"Ne? Sana yardım mı edeyim? Nasıl?"}
+{"id":"sharedassets0.assets:1424:dialogueText","source_sha256":"7728e71d537f75993d3393a384ea0cf164d9ede1cdaa6e4a135055160d97100f","translation":"Ş-şey, ben daha önce... hiçbir erkekle birlikte olmadım da..."}
+{"id":"sharedassets0.assets:3485:dialogueText","source_sha256":"3501b1789304140c29576a12c18918ca3fbb3a15392761dcec022a9e1201ce17","translation":"Bana... sevişmeyi mi teklif ediyorsun?"}
+{"id":"sharedassets0.assets:9755:dialogueText","source_sha256":"9ce21a3b832d389f65ddf731d8c2397cbc25921b9d8054204df0ad7425701420","translation":"Bana ne yapacağımı öğretebilirsin... Gerçekten âşık olduğum ilk erkeği hayal kırıklığına uğratmak istemiyorum, anladın mı?"}
+{"id":"sharedassets0.assets:6379:dialogueText","source_sha256":"18c1623dad3a89e6aaf70c0ca5aa0e57a3a179a4749258be9353c033deba47a0","translation":"Şey, emin misin? Başımdan bir sürü şey geçiyor, pek normal biri de sayılmam, o yüzden-<autoadvance>"}
+{"id":"sharedassets0.assets:2856:dialogueText","source_sha256":"8bbca07aa0f7136974d55c3ab62643eeb59f5c77bc259e558e76e80387d8c35d","translation":"Beni seksi buluyor musun, bulmuyor musun?"}
+{"id":"sharedassets0.assets:2856:choices[0].choiceText","source_sha256":"f80059a972f28f22391fc6b287d0f725d49ed59622fcfca6c47e8caabeb90f0f","translation":"Buluyorum"}
+{"id":"sharedassets0.assets:2856:choices[1].choiceText","source_sha256":"6d876ee35f540359ec84c5f120442fa95e9f75d1df0b78fd67ff862d22ce6fc9","translation":"O kadar basit değil"}
+{"id":"sharedassets0.assets:4801:dialogueText","source_sha256":"c7ba42089cf267a646ac8f0c02914a3d8360e1d8521d16b3eaa8c6651970c375","translation":"Buluyorum... sadece neye kalkıştığının farkında olduğundan emin olmak istiyorum."}
+{"id":"sharedassets0.assets:4513:dialogueText","source_sha256":"81d0bc064b18972cba29e60581ee602eab4bc24f304dcb00ac8010fbde7ebad0","translation":"O kadar basit değil, Betty."}
+{"id":"sharedassets0.assets:4673:dialogueText","source_sha256":"39e658f9028ddb2a5b2ef00816e02f2d2ec098025188f14d535ef84045df8b1c","translation":"Off, siktir git!"}
+{"id":"sharedassets0.assets:5719:dialogueText","source_sha256":"56247ba6bb9779a7c82d2ffd561bcca6526a6dec410165f93575dd404daf466c","translation":"Hey, sorduğun o konuyu konuşmak istiyordum."}
+{"id":"sharedassets0.assets:9195:dialogueText","source_sha256":"fb7990c42dc600f5e8c70725834094436d6d26a75424a1efe5ea3103bbed64a2","translation":"Hey, biraz daha... <i>\"pratik\"</i> yapmaya vaktin var mı?"}
+{"id":"sharedassets0.assets:2465:dialogueText","source_sha256":"bda3aaaf41f5273da94171ab8ad2305e5e3ee9eaa5c92eee10b4c994a44d3b7b","translation":"Bana... yardım etmek istiyor musun?"}
+{"id":"sharedassets0.assets:2465:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Evet"}
+{"id":"sharedassets0.assets:2465:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hayır"}
+{"id":"sharedassets0.assets:7323:dialogueText","source_sha256":"67bf243e752cf22fbcd4bdaf2a39b396e3e8e0fd6077f7a1011150a104465f9c","translation":"Şey, evet ama çok ileri gitmeyeceğiz, tamam mı?"}
+{"id":"sharedassets0.assets:9884:dialogueText","source_sha256":"5eb5908d59add768864895d076e3b2922c965891eca4eb1bca77002131dc663f","translation":"Hayır, sadece konuşmaya çalışıyorum çünkü öyle bir anda kalkıp da-<autoadvance>"}
+{"id":"sharedassets0.assets:9107:dialogueText","source_sha256":"ae87e28323d6880e6eb0ecff85c201d97f6dc141616825f5f0316ed36eddd279","translation":"Tabii, şey, g-gel içeri..."}
+{"id":"sharedassets0.assets:3560:dialogueText","source_sha256":"55ea638352ab9c014ebdfbbf3a5ecbc61b7cf1930d23f7b86924979a3310e59f","translation":"<hide=betty>İçeri girince evin havasının iyice bayatladığını fark ediyorsun. Loş bir yer. Pencerelerde ışık geçirmeyen perdeler, tek ışık da televizyondan geliyor."}
+{"id":"sharedassets0.assets:6834:dialogueText","source_sha256":"53d35831e81a799ebea122342b06175f4d526dd370d5320fcd40bf18337c5898","translation":"Aa, burası... beklediğimden küçükmüş?"}
+{"id":"sharedassets0.assets:1334:dialogueText","source_sha256":"dc6dd00da8f22341ec4b6a20fefc8555ab5c0462984e96a5fe4bc9e81c2cf1b8","translation":"<show=betty>Hı?<page>\nAa, evet, küçük dairelerden. Şimdilik daha iyisine param yetmez zaten.<page>\nHem Lilly'nin evinin dibinde!"}
+{"id":"sharedassets0.assets:6949:dialogueText","source_sha256":"1f3488aca8c3d8e8f039b22ec3baf3a670228248cf83bde0e0592734e70711ce","translation":"İşte bu be, gel içeri bebeğim!"}
+{"id":"sharedassets0.assets:8338:dialogueText","source_sha256":"72a0e6225fb7a64dc0e251bc2627303066a69e470f6b2ae55ab08861450498eb","translation":"Seni kolundan tutup dairesine çekiyor, sonra aceleyle kapıyı kapatıyor."}
+{"id":"sharedassets0.assets:8211:dialogueText","source_sha256":"a6705bbeb52f249bd913dd2f5ed4c1d6fbc1f1d7c6b3981ec1a591ecb4a4c53c","translation":"Kapıyı çalıp bekliyorsun ama cevap gelmiyor.<page>\nYa evde yok ya da senden kaçıyor."}
+{"id":"sharedassets0.assets:9747:dialogueText","source_sha256":"07a9409938d5ec97e3f3fff7f1a7d9b4b34467f0bacd8e63c61f596211e53884","translation":"Çok iyi anlıyorum.<page>\nBüyük işler başarmayı hedefliyorsam seks gibi temel bir şey beni durduramaz."}
+{"id":"sharedassets0.assets:10469:dialogueText","source_sha256":"c74d1d19b74a8a52d37d9842a9effa9398fa0d34dc9194830788a203a9802c63","translation":"Hımm... haklısın.<page>\nTamam, yardım ederim."}
+{"id":"sharedassets0.assets:1169:dialogueText","source_sha256":"c0eaeafb752ad13391fbefbfc4c14351bafac59407e52439f9b7f0601c83c88e","translation":"Güzel. Şimdi vaktin var mı?"}
+{"id":"sharedassets0.assets:1169:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Evet"}
+{"id":"sharedassets0.assets:1169:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hayır"}
+{"id":"sharedassets0.assets:7837:dialogueText","source_sha256":"f113d29a4a17cc3354b528b43b086316b89e102c884b9d100f4260efa21c5b2c","translation":"Şey, evet, var aslında."}
+{"id":"sharedassets0.assets:1855:dialogueText","source_sha256":"eb210f10fd8c7f0f70e45fd4593d9c8668f855535f830d749e52fc8784af302b","translation":"Şu an yok aslında.<page>\nVaktim olunca uğrarım."}
+{"id":"sharedassets0.assets:2848:dialogueText","source_sha256":"7358bc918a719f29d4ff3da3e4f53feb18722000df8cf6b3b7f2df310934047c","translation":"E hadi gel içeri o zaman!"}
+{"id":"sharedassets0.assets:1139:dialogueText","source_sha256":"b09e39ee5a35414ccec3566f13300960f3c8dc7efd840ddfcc17531cd8c69ff9","translation":"...Hı hı."}
+{"id":"sharedassets0.assets:7488:dialogueText","source_sha256":"5c0548dd07b0ade6b3d39199ad808ef356b7470f86ebeb334c1f2a8bff22ec1b","translation":"<hide=betty>Hayal kırıklığı yüzünden okunuyor. Süzülerek içeri dönüp kapıyı kapatıyor."}

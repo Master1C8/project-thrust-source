@@ -1,0 +1,32 @@
+{"id":"sharedassets0.assets:1236:dialogueText","source_sha256":"b52d166cd05afde4cec9985f28eb5af6d4fd0e0dc89b56efd7a6279b02d11256","translation":"De az azt jelentené, hogy a saját feleségét sebesítette meg!"}
+{"id":"sharedassets0.assets:4277:dialogueText","source_sha256":"cdcfef7134bf6d4f3889c0b91b5ec2e747212756fb6cb4b91494788672ccfcd2","translation":"Ha ez számít, szerintem nem szándékosan történt."}
+{"id":"sharedassets0.assets:2842:dialogueText","source_sha256":"ddd2b071d3610bca65cf0dfdfecde68c7b66afd6ba846529fc9cc6a060971edb","translation":"Te jó ég... oké... ez komoly.<page>\nMi volt még?"}
+{"id":"sharedassets0.assets:7710:dialogueText","source_sha256":"479760ca8bef797d45f4414bc25ca526a9ccc21f403f8f38e5589e15806aae60","translation":"De... miért? Miért tenne ilyet?"}
+{"id":"sharedassets0.assets:1817:dialogueText","source_sha256":"031a01106f960bde6312e4e2672da440f09f390681810552174e83532ca12c57","translation":"Nem tudom biztosan...<page>\nNa mindegy..."}
+{"id":"sharedassets0.assets:8526:dialogueText","source_sha256":"18949c30bbad917d961e669ba7013b28cdc3800c00d0037f354db99880331cb4","translation":"Szerintem jó bizonyítékaink vannak. Ezzel érdemes továbblépni."}
+{"id":"sharedassets0.assets:4287:dialogueText","source_sha256":"de8360e3a2a5cce32d310e585c4d5063998dc9e4f805cb4ee7a9da510f1a5548","translation":"Nem rossz érv, de szerintem több kell, hogy biztosra mehessünk."}
+{"id":"sharedassets0.assets:4204:dialogueText","source_sha256":"78829ec6639598d5337116acd4804a30d7c5ac4a589d60f66e7701086742942d","translation":"Ez nem sok... szerintem több kell."}
+{"id":"sharedassets0.assets:9178:choices[0].choiceText","source_sha256":"5fa7aac5375c5815787fba3f49559f9b45b14023147ce0652803387974144e5f","translation":"Készen állok"}
+{"id":"sharedassets0.assets:9178:choices[1].choiceText","source_sha256":"3f1b3e9b0c0254073f21fbdffae447274e8346f0e995a5ff18ce1ecb4c7d06a6","translation":"Még nem állok készen"}
+{"id":"sharedassets0.assets:9178:dialogueText","source_sha256":"4cebe6feb32f4daeb2a03a225c7385ced52a792269f02353eaed56c170c72072","translation":"Szólok Yatesnek. Kérhetjük a tárgyalás kitűzését, ha készen állsz.<page>\nSzerinted elég erős a védelem?"}
+{"id":"sharedassets0.assets:7087:dialogueText","source_sha256":"8ad373ceec34a451f461f3aa51b6b87d74c9d1394a553640e6ffae7c15698117","translation":"Én... áh... feszült vagyok.<page>\nRám férne egy nap a fürdőben."}
+{"id":"sharedassets0.assets:4113:dialogueText","source_sha256":"392c7be6cd036a7f248ce77157ea944494174f243e612f304dc3a9f693b7a12a","translation":"Én... tartom magam. Kösz, hogy megkérdezted."}
+{"id":"sharedassets0.assets:1425:dialogueText","source_sha256":"cfa582a236e41b8f31b5f45845fd5672c7f71b2e57befa77c5eaa550bc4da640","translation":"Arcon csókol."}
+{"id":"sharedassets0.assets:10876:dialogueText","source_sha256":"677569556400370c71dc7a1d345e9950309c3b7e494709cdbbd9a67a3d7dd09b","translation":"Folytatom a felkészülést az ügyre. Szólj, ha találsz valamit."}
+{"id":"sharedassets0.assets:6517:dialogueText","source_sha256":"1cd85230ab2933d0ef76f6663ee7e6c3103420c6be64d8010a90d9fc7fdcd284","translation":"Szólok."}
+{"id":"sharedassets0.assets:5631:dialogueText","source_sha256":"9282ce1839b37190316c527d9631333a9b5274fc4be8b3c87f4d2878c5b0f4d9","translation":"Basszus... tudok valamiben segíteni?<page>\nNem vagyok profi, de megmasszírozhatom a hátad."}
+{"id":"sharedassets0.assets:8033:dialogueText","source_sha256":"a859be17f4c1fabfece917d33f6626bf396a40dfbddf4b2738943cf0b39a04b9","translation":"Egy kicsit huncut lesz a tekintete."}
+{"id":"sharedassets0.assets:1284:dialogueText","source_sha256":"efa27b1bd6b4344391f246c6ff1b4a618630bb68c3f5f7a89b58cbb38a708cf0","translation":"Hmm... igen, igazából tudok valamit, amiben segíthetnél. Gyere be."}
+{"id":"sharedassets0.assets:9700:dialogueText","source_sha256":"9f5e067ccecefc2059546bc2fd10c980180bef31ed1a154932d80807a83b9911","translation":"<hide=carla>Követed a házba. Feltűnik, milyen nagy a rend, pedig az apja most nincs itthon."}
+{"id":"sharedassets0.assets:9143:dialogueText","source_sha256":"6da18948c7e923f9ca17e065f85ddc782f1d2e213b06dfa226a3ad63d3ad919a","translation":"<show=carla>Várj itt egy pillanatot."}
+{"id":"sharedassets0.assets:6478:dialogueText","source_sha256":"5b5e962888e10538be9a2f53222a1428edce694c92f490a1c170a8836b3bc9bf","translation":"<hide=carla>Otthagy, és bemegy a szobájába.<page>\nNagyjából egy perc múlva odahív."}
+{"id":"sharedassets0.assets:7039:dialogueText","source_sha256":"0b6c804a445c6ceeb23d24f0cc533f79d655917b0ee20a64f17d67c748702450","translation":"Hmm, szerintem most jól vagyok, de köszi, hogy gondoltál a „feszültségemre”."}
+{"id":"sharedassets0.assets:7591:dialogueText","source_sha256":"c4c52c350bf736c672906437b627fc6d7cbcd1afa11ca810fdfe9f0581e896a4","translation":"Azt hiszem, készen állok."}
+{"id":"sharedassets0.assets:3829:dialogueText","source_sha256":"370de358d7473f7439616fd96c7fe63fcd00d51c4ab0545313093d054cd0f7e8","translation":"Szeretnék még egy kicsit körülnézni. Majd szólok."}
+{"id":"sharedassets0.assets:8624:dialogueText","source_sha256":"4b3ebf589153e20150b5076ed78601cf54b3f1509220cc15abad9a8706563724","translation":"Jól hangzik."}
+{"id":"sharedassets0.assets:8627:dialogueText","source_sha256":"d785f05ebb66cd5c96604ed3139325c1f4a3f58dda5fb2070b19439f388fccc0","translation":"Oké... felhívom a kirendelt védőt. Várj itt egy pillanatot..."}
+{"id":"sharedassets0.assets:4541:dialogueText","source_sha256":"eb5e629fde65c8d2a1603ce1902a0854116737f7ed6728ba6d17f1429a7d66dc","translation":"<hide=carla>Bemegy, és kisvártatva hallod, hogy beszél valakivel.<page>\n<show=carla>Carla hamarosan visszatér."}
+{"id":"sharedassets0.assets:7944:dialogueText","source_sha256":"ba14f5937d44c22b3c415fc8a9dbc5cf5d72a95ff8943beab6e4c5ccc6bb5223","translation":"Hogy megy az egyetem ennyi minden mellett?"}
+{"id":"sharedassets0.assets:3413:dialogueText","source_sha256":"f37719ef300f80dcb5527e9e8aa7e180613b58f6d7ff667e67bb5700db5ad297","translation":"<i>*Sóhajt*</i> Elmegy, azt hiszem.<page>\nA történtek miatt adtak egy kis szünetet, de így rengeteg beadandót és tanulnivalót kell majd bepótolnom, ha visszamegyek."}
+{"id":"sharedassets0.assets:3938:dialogueText","source_sha256":"4a46a549374e61af04d452b26721570d66c01d2d56234e69a24c327e98ffbacd","translation":"Hmm, ha ennek vége, azt hiszem, megpróbálok majd segíteni tanulni."}
+{"id":"sharedassets0.assets:7509:dialogueText","source_sha256":"3884fe34d85d4989f7fc77894e5a37d000196c518b82a1da68adaccb1dbd8b9c","translation":"Igen... <i>tanulni</i>, nem „tanulni”.  "}

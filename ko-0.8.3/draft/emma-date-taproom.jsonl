@@ -1,0 +1,59 @@
+{"id":"sharedassets0.assets:10088:dialogueText","source_sha256":"6e269d4b21c343e4bfc4c4a09c1ba337ce2091b0d5103de1e7e3d17574990fe9","translation":"<music=studyandrelax><position=left>술집에 도착한다. 지금은 꽤 조용하다."}
+{"id":"sharedassets0.assets:2613:dialogueText","source_sha256":"1034971115884e7f457a304009325b9b1995b6aeae99ba8984ccc72f71b88b59","translation":"<show=emma><show=cam><emotion=talking>어서 와요, (you) 씨. 다시 보니 반갑네요.<page>\n그런데 이 아름다운 분은 누구시죠?"}
+{"id":"sharedassets0.assets:6391:dialogueText","source_sha256":"9d387cb736cf4370130963960b6ea1a43232d0d187f217d5a2ee5db9052f3ce8","translation":"<emotion=smile>헤, 그러지 마세요. 그 정도는 아니에요."}
+{"id":"sharedassets0.assets:9718:dialogueText","source_sha256":"9f7c4b92ee0e472af31acab5f7ebddd2ed539624dd9aa2bb089897a26a37460c","translation":"안녕하세요, 캠. 이쪽은 에마예요. TGI에서 저랑 브리짓이랑 같이 일해요."}
+{"id":"sharedassets0.assets:9718:choices[0].choiceText","source_sha256":"455ba7e3f8b8c8d28cf6f3d9ad8fff028e7a1a9664cf9514847cd366cc27ba02","translation":"한껏 치켜세우기"}
+{"id":"sharedassets0.assets:9718:choices[1].choiceText","source_sha256":"0c53eb8a5e345b3887720aea157a18f599b2547548306410079355608954ce13","translation":"있는 그대로 말하기"}
+{"id":"sharedassets0.assets:3368:dialogueText","source_sha256":"c1eedf81d4c15e5ef17bc2e98b2f1cff6b8e219a218c8a3bf1a0800890c8b75e","translation":"회사에서 제일 잘나가는 분이죠. 늘 그렇게 끝내주게 일을 해내지 않았다면 저도 거기서 일 못 했을 거예요. "}
+{"id":"sharedassets0.assets:3096:dialogueText","source_sha256":"6a0cbf21275362401d1943ed12bf7ba73d29c91c784a8946e30d7fb44d82cb2b","translation":"안녕하세요, 만나서 반가워요!"}
+{"id":"sharedassets0.assets:10160:dialogueText","source_sha256":"0e0f7b671570ec7e34ea08e15c75a24142f311604b22cf8ce1dfa5f242797c56","translation":"아, 와, 반가워요. 저는 캠이에요. 제 술집에 오신 걸 환영합니다.<page>\n자, 두 분 뭐 드릴까요?"}
+{"id":"sharedassets0.assets:4138:dialogueText","source_sha256":"4dc5781d7f81f851fadf4e66027bcec7f763a9f02e7650535d4205d7b67a82eb","translation":"저도 반갑습니다!<page>\n자, 두 분 뭐 드릴까요?"}
+{"id":"sharedassets0.assets:2481:dialogueText","source_sha256":"7cfcf97ae7578c7cc15b0c24b1a9ccefcf0f55e173da0fd97c8679ed43558f72","translation":"네, 브리짓이 소개해 줬어요. "}
+{"id":"sharedassets0.assets:10133:dialogueText","source_sha256":"bfe8150a65c688e306af67c18fc2a3579e1e33b35c36a05eb127f3b515ee46cd","translation":"<hide=cam><hide=emma>음료를 주문하고 자리를 잡는다."}
+{"id":"sharedassets0.assets:4491:dialogueText","source_sha256":"63a0f7ed9429de5b85e8cbc0f59e4522aa22f56e91072753da0f5f25dbb5810b","translation":"<position=center><show=Emma>와, 이런 곳을 여태 한 번도 못 들어 봤다니 신기하네요."}
+{"id":"sharedassets0.assets:5296:dialogueText","source_sha256":"9c4ec18f201ee7d0bacd1c75c6c755a389895f85fbc59ed434fb31493fd92ea9","translation":"아, 그래서 여기 와서 떡이 되도록 마시는구나."}
+{"id":"sharedassets0.assets:7331:dialogueText","source_sha256":"87608246e8a5e545cc57479653698ef64ae941d1408d40cd99e202d54e04572a","translation":"그걸 알고 있었어요?"}
+{"id":"sharedassets0.assets:9487:dialogueText","source_sha256":"3f5467c6b2d64c7825ea4e56e57b9a2215334e98e690d678a59634686c21e20b","translation":"떡이 되도록요? 그렇게까지 술을 많이 마시는 건 아니잖아요?"}
+{"id":"sharedassets0.assets:1921:dialogueText","source_sha256":"86a81530be171ed1c4e3d537ce6ca8af8833802bc794c21c099680e46a50c65b","translation":"아, 네. <i>확실해요</i>.<page>\n가끔 전날이랑 똑같은 옷 차림에 머리는 좀 헝클어지고 향수는 잔뜩 뿌리고 출근할 때가 있거든요.<page>\n그래도 술 냄새가 별로 안 가려지더라고요.<page>\n이해는 해요… 스트레스 많이 받는 일이니까요.<page>\n좋게 보이진 않지만… 이해는 해요.<page>\n당신은요?"}
+{"id":"sharedassets0.assets:10188:dialogueText","source_sha256":"7aa268f2f01964a6d62ed3aea1fa83e524439a3e5a2018447d393a8cff8c1088","translation":"그러니까…<page>\n<ov=none><emotion=talking>왜 저랑 나가기로 했어요?"}
+{"id":"sharedassets0.assets:10188:choices[0].choiceText","source_sha256":"cc3a062a97bf2935e0e12e1aee3bed944a81e1f4e4ca21eaa03b07be38628686","translation":"사실대로 말하기"}
+{"id":"sharedassets0.assets:10188:choices[1].choiceText","source_sha256":"e982256a8757352e0ecad24f75858230ba09ccb73473480f6893561fe1cf1b01","translation":"거짓말하기"}
+{"id":"sharedassets0.assets:10188:choices[2].choiceText","source_sha256":"5001cf12b7d73713fbb420f2dbcccc26aaa180555f91d4d5ec0e616a0b854e11","translation":"둘을 적당히 섞기"}
+{"id":"sharedassets0.assets:10853:dialogueText","source_sha256":"b915207ab7c45d065f70d0979ad9c0d51e814512d44be5692905e79733559705","translation":"에마 씨가 의심스러워요.<page>\n앞뒤가 안 맞는 게 많아요. 마음을 너무 닫고 있고, 숨기는 게 있는 것 같고요.<page>\n그리고… 저는 사실을 알고 싶어요."}
+{"id":"sharedassets0.assets:7866:dialogueText","source_sha256":"98326112b813d4d82159c70e80b1b92b7c2f19a765160bd7421110aac43ed58e","translation":"제가 에마 씨를 <i>전혀</i> 모르잖아요. 그런데 알아야 하거든요.<page>\n가능한 한 에마 씨를 많이 알아 가고 싶어요."}
+{"id":"sharedassets0.assets:7865:dialogueText","source_sha256":"886df16de397b3caf95dced527ef35d37c872e52282646f7f0c2bb1d00f299bb","translation":"제게 사과하신 뒤로… 에마 씨가 조금 다르게 보였어요.<page>\n실은 저를 조금 좋아해서 잘난 척하는 가면을 쓰고 있었나 싶었죠."}
+{"id":"sharedassets0.assets:8469:dialogueText","source_sha256":"5cf2aa3c263f6f10838d1c0604c61230c297e201798743091df62adac114bd09","translation":"그건… 좀 틀렸어요.<page>\n아무 이유 없이 못되게 굴어서 미안했다는 쪽이 맞아요.<page>\n당신이 저를 대체하러 온 줄 알았거든요. 그런데 유전자 재배열기도 겨우 다루시던데요. "}
+{"id":"sharedassets0.assets:8416:dialogueText","source_sha256":"5358e554f8acb9d4da39d00bf36f0c70365516086c60abc141c18295400d7c2c","translation":"음료를 한 모금 머금으며 잔 너머로 살짝 미소 짓는다."}
+{"id":"sharedassets0.assets:4468:dialogueText","source_sha256":"8be80c1a0c861d3a5039aa23fa00f44910ad89700cdd020d410aa08d1759b247","translation":"지, 지금 저를 깎아내리면서 꼬시는 거예요?"}
+{"id":"sharedassets0.assets:1839:dialogueText","source_sha256":"ef3b5d8f7b031872551aa8fdb92ba5a796644ec2bc6dbc2a93ad7637c9dc8ef2","translation":"이봐요, 제가 총에 맞고 <i>싶었던</i> 것 같아요?<page>\n제가 혈청을 뒤집어쓰고 싶었겠어요?"}
+{"id":"sharedassets0.assets:9634:dialogueText","source_sha256":"b23e85bf99a4600027dd41b01293a8f290955a99c43e2a3883253c5b850f3c97","translation":"웃음을 터뜨리다가 마시던 걸 거의 뿜을 뻔한다."}
+{"id":"sharedassets0.assets:8128:dialogueText","source_sha256":"bb5dd8c44ab0bc5f55b06b057fd63e5e4e28ccb81f95a375ce84cc3106e99dc0","translation":"진지하게요. 타이밍이 정말 안 좋았어요.<page>\n제가 혈청을 합성할 방법을 찾아낸 바로 그날, 짠 하고 당신이 나타났잖아요?<page>\n그러고 그 난리가 나서 당신 혼자 피험자가 되고, 제가 지난 몇 년간 해 온 일은 사실상 몽땅 날아갔고요."}
+{"id":"sharedassets0.assets:3195:dialogueText","source_sha256":"b2d2a53ce459fedeef0612736ed16f633a0b7cf30bdc4f569297b2da74dd938f","translation":"잔 너머로 당신을 노려본다."}
+{"id":"sharedassets0.assets:7153:dialogueText","source_sha256":"423d2a2b0286b439107d032619ce42644cb6e6686fe46a1894907b8adab0d7ef","translation":"꼭 계획한 것처럼요."}
+{"id":"sharedassets0.assets:7153:choices[0].choiceText","source_sha256":"796a97644a1e6b2f6093712e7379adbb31847d8952d46f0072a154ca70090e91","translation":"자기 입장을 변호하기"}
+{"id":"sharedassets0.assets:7153:choices[1].choiceText","source_sha256":"19d7920051ec15ef6d2a24d29079e9eeaa6dec3cd68d412c9fe31200b85841ee","translation":"에마에게 따지기"}
+{"id":"sharedassets0.assets:4603:dialogueText","source_sha256":"bf75913eca4878c24f49a2ce9a9a8f3b9fba9983a1c679dd555f3a345fb1a6f1","translation":"흐음, 일리 있네요. 그런데 저도 당신한테 똑같은 말을 할 수 있거든요?"}
+{"id":"sharedassets0.assets:8404:dialogueText","source_sha256":"f854d1236ea6acfb163794feca3e76615739a52deff8e1fcdaf31b28d607dd7c","translation":"잔 너머로 얼굴을 붉힌다."}
+{"id":"sharedassets0.assets:2711:dialogueText","source_sha256":"9fe12be82d18b4fd832aeaae9a3ca7e61ab485e54ed048560b00b673c68d4341","translation":"하하하, 그렇게 티 나요?"}
+{"id":"sharedassets0.assets:7901:dialogueText","source_sha256":"c80354c2074526f07c2c7ae6422fca7e11471a2419af14d35b458d0270316c4d","translation":"들어 봐요, 브리짓은 에마 씨가 화낼까 봐 걱정돼서 저한테 연락한 거예요.<page>\n평소에 사람들한테 조금만 더 친절했으면 전 아예 그 일에 얽히지도 않았겠죠."}
+{"id":"sharedassets0.assets:7313:dialogueText","source_sha256":"c829e19e498da4325187704e769b02f8c0b4bdc75c622db929c45359dd3c36ef","translation":"정부 지원까지 받으면서 원하는 상대와 떡 칠 수 있는데, 그 정도면 싼값 아닌가요. "}
+{"id":"sharedassets0.assets:7313:choices[0].choiceText","source_sha256":"76683a41d32b44c38e189ccd8732f86fe77980adf16061c5a04d5f7ea144e5fe","translation":"불쾌하다고 하기"}
+{"id":"sharedassets0.assets:7313:choices[1].choiceText","source_sha256":"c8c55c11eaaed68d5a7e528a4e7fd4c7171088f3dacc8953427dd4c0439f1240","translation":"되받아치기"}
+{"id":"sharedassets0.assets:3169:dialogueText","source_sha256":"a988720bb66ec1baa2ac00e40bee24b03f905b0a1189449813d69acbb05a2ffe","translation":"제가 만날 수 있는 사람이 훨씬 많아져서 화난 것 같은데요.<page>\n혹시 제가 맺어질지도 모를 상대를 질투하시는 건 아니죠?"}
+{"id":"sharedassets0.assets:10895:dialogueText","source_sha256":"4b39793cc46c9191b4f23d6063579bae37e9f09a28eae0695fa7fb97dbcffd34","translation":"제가 이딴 걸 원한 게 아니라고요, 알겠어요?<page>\n그게 그렇게 이해하기 어려워요?"}
+{"id":"sharedassets0.assets:5249:dialogueText","source_sha256":"37ebf1ddb50cfe800ddcc06df96764431bc8be3b59a6117a307677110ed3e405","translation":"눈을 굴리더니 고개를 돌린다."}
+{"id":"sharedassets0.assets:6655:dialogueText","source_sha256":"5f5d6059b3df4e12e1c2d3fc136e9421e31347de4ff55425043c59c60b04e8a3","translation":"결국 별생각 없는 남자였네요.<page>\n뭐, 됐어요."}
+{"id":"sharedassets0.assets:3225:dialogueText","source_sha256":"aafdd60ad2585e0ad864f7141503b8e69ef3cb42975fb2cb18d8a3bdb7b3b08f","translation":"<emotion=shocked>잠시 동안 말도 못 하고 황당하다는 듯 당신을 바라보기만 한다."}
+{"id":"sharedassets0.assets:2804:dialogueText","source_sha256":"a44cdfe8beed9390e61f6442f696f2e52032186bcd00ee826ee20b0a42fb498e","translation":"<ov=nervous>당신…<page>\n저는 그냥…"}
+{"id":"sharedassets0.assets:9762:dialogueText","source_sha256":"40cf3566594a5c0b8cc31519a1b8983734f85db1e91b389c8a020f8cdc0ea2de","translation":"에마가 시선을 돌린 채 잔을 비운다. 공기 중에 긴장감이 감돈다."}
+{"id":"sharedassets0.assets:9625:dialogueText","source_sha256":"02fafdd1a16ba2c963a52ace0e8b92b62ae81576c987914e3255868ec457199c","translation":"혹시… 저희 집에 갈래요?"}
+{"id":"sharedassets0.assets:9094:dialogueText","source_sha256":"a897f5ded9fc963fa583cb0cae67f8a0b58ccd55818a60f4c60abb4275e18822","translation":"데이나는 정보를 가능한 한 많이 알아내라고 했다. 어떻게 보면 기회일지도 모른다."}
+{"id":"sharedassets0.assets:9094:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"동의하기"}
+{"id":"sharedassets0.assets:9094:choices[1].choiceText","source_sha256":"23f719aab4642e136d32852c2e7c1b81ff255682558ff510325f384e1872d0c0","translation":"이유를 묻기"}
+{"id":"sharedassets0.assets:9094:choices[2].choiceText","source_sha256":"92a545c4ffb44b9608fe749d61a33bc65656401c08463590549c183945d550b9","translation":"거절하기"}
+{"id":"sharedassets0.assets:8814:dialogueText","source_sha256":"30a70705df15e2831570e974e6199de70a88220e78e3b06f4ea9cf212887c2b0","translation":"잠깐만요… 갑자기 왜 그러세요?"}
+{"id":"sharedassets0.assets:9949:dialogueText","source_sha256":"1a78465c31f9de76d988819923dc7d284c5ceb293c2a8ce75896492a4a3050b0","translation":"어… 네, 그래요."}
+{"id":"sharedassets0.assets:9072:dialogueText","source_sha256":"9d965accbe03394e499e861b31c50086ae554963c3f271c4a178cbf5f68c5747","translation":"저, 저는 좋은 생각이 아닌 것 같아요."}
+{"id":"sharedassets0.assets:2368:dialogueText","source_sha256":"39136e11c020c2fc5fd785bf35b942ea11f12f69eb6c6c8fd0a239009314be45","translation":"저요?"}
+{"id":"sharedassets0.assets:5495:dialogueText","source_sha256":"95723f4e1183894dd7a161c4a470ece3c029b4fe5bd937b8495050a964e9cb63","translation":"에마가 당신 잔을 가리킨다. 술이 아니라 평범한 탄산음료가 담겨 있다."}
+{"id":"sharedassets0.assets:9025:dialogueText","source_sha256":"4d345df1ed19ad134c1850c029ff1a3ba3775bc363bf02b6535ba97e1584cf08","translation":"아, 어, 독한 건 좀 못 마시거든요. <page>\n혈청의… 부작용이에요."}

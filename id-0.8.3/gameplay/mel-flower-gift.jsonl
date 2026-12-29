@@ -1,0 +1,21 @@
+{"id":"sharedassets0.assets:8507:dialogueText","source_sha256":"792e83552deba8704848e116d1ac939b587b59c4ff8110a19ff9c14906098898","translation":"Nggak banyak. Tapi aku bawa hadiah buatmu."}
+{"id":"sharedassets0.assets:1065:dialogueText","source_sha256":"05db734bcd45f079f8a55cbd086b8aa64bec436c78a2aea8acb5dbe67e435d78","translation":"<ov=upset,mel>Kamu menyodorkan bunganya dan wajahnya langsung masam."}
+{"id":"sharedassets0.assets:5045:dialogueText","source_sha256":"04533d5bd22ec7ca104b24a2523c706081bd3bbf918e287f9dcddf01a9a4117b","translation":"<i>Ugh.</i>"}
+{"id":"sharedassets0.assets:10125:dialogueText","source_sha256":"b85749c36fbf710adf140c7fac0dc2da12e6f70809cef3e13e48bd4d3fec3748","translation":"Eh?"}
+{"id":"sharedassets0.assets:5385:dialogueText","source_sha256":"2fbf754e24bc95af409f7ac534bbd0fb64595fcd7285fef57045b995e6dceb39","translation":"Maaf, aku cuma, eh... aku <i>bener-bener</i> nggak suka bunga."}
+{"id":"sharedassets0.assets:5385:choices[0].choiceText","source_sha256":"9fa6a38d3c3bfae6388593d1f843c2586b10bbf907fc029403d07c9a9917f6c3","translation":"Tersinggung"}
+{"id":"sharedassets0.assets:5385:choices[1].choiceText","source_sha256":"86d46933d5fa6df04fe38bdedad79ecb5439c64dbd2a9c8a8559d4c8acc0f508","translation":"Cari Alasan"}
+{"id":"sharedassets0.assets:5385:choices[2].choiceText","source_sha256":"580086020e822977d73f8fa53ff9a515020d4ac8ee4142a4411a8796652e153c","translation":"Minta Maaf"}
+{"id":"sharedassets0.assets:10164:dialogueText","source_sha256":"5b18ab1abb1ac1347c527545f2207ab38028bd13a1676f3d6ff88b8856baaa47","translation":"Ya ampun, lain kali aku nggak usah baik-baik sama kamu."}
+{"id":"sharedassets0.assets:1555:dialogueText","source_sha256":"c8025a51bdc45ef7f21745d7e0a1969742e1ad9bad0b0352e297cd3e60f18cd0","translation":"<i>*Cih*</i> terserah, aku mau balik \"kerja\"."}
+{"id":"sharedassets0.assets:9217:dialogueText","source_sha256":"591c1576adc063cae276bd9121895fef92dbf2de885e8297d8c73256d50b7bb9","translation":"Dia mulai mengabaikanmu. Kelihatannya dia <i>bener-bener</i> nggak suka bunga."}
+{"id":"sharedassets0.assets:4374:dialogueText","source_sha256":"c7e0c0bc2c1f1e64e6208659564efe127c0a81514368df6f8321f8679cf8fbc0","translation":"Oh, eh... ini buat kantor, biar tamu yang datang merasa lebih disambut."}
+{"id":"sharedassets0.assets:4003:dialogueText","source_sha256":"ad32e62c20e194ce7ba2dd8de03fe374a3bc8b4e27312b70df9ae08ac6955133","translation":"<i>Iya, deh.</i>"}
+{"id":"sharedassets0.assets:6347:dialogueText","source_sha256":"6bafe9fa89a3ecc336a1b3a89c82d1c669418c53227a7c79dfa757d7a57c34c5","translation":"Mel mengambil bunga-bunga itu dan langsung menjejalkannya ke vas di dekatnya sampai beberapa kelopak rontok."}
+{"id":"sharedassets0.assets:1654:dialogueText","source_sha256":"844ad56ae684063f420cc19228861c83a1f5fb696117a46e8e999dd326828b85","translation":"Maaf, aku cuma, eh... pengen berbuat baik sama teman. "}
+{"id":"sharedassets0.assets:3567:dialogueText","source_sha256":"aa8e1710dc66dc63ec8f12cb65f5a8ef6fa095a2c0a7803a01d6381f6adac5c6","translation":"Dia memutar bola matanya, tapi mulai agak melunak."}
+{"id":"sharedassets0.assets:2326:dialogueText","source_sha256":"49dc0487d8e30cb77fb7cccf408ca45eef0b9479e5d4527d0897180c04cb2138","translation":"Nggak... *<i>hela napas</i>* nggak apa-apa.<page>\n<ov=none><emotion=talking>Kalau kamu <i>bener-bener</i> mau berbuat baik sama teman...<page>\n<ov=hungry>Kita bisa \"makan siang\" bareng."}
+{"id":"sharedassets0.assets:2326:choices[0].choiceText","source_sha256":"da288642c92f72d03736491651c8fcc459efba182bf95ad06d5977156fd83a63","translation":"Setuju"}
+{"id":"sharedassets0.assets:2326:choices[1].choiceText","source_sha256":"2f44826ed4ab04de6147973e03ce8e8efee9be9e2ae81342163899d374864e04","translation":"Tolak"}
+{"id":"sharedassets0.assets:5781:dialogueText","source_sha256":"79be4f5c2c3b4cc7a756483997b15472661e98e84c9b715a2a5a9a95253776e0","translation":"Mm... nggak bisa, maaf."}
+{"id":"sharedassets0.assets:6462:dialogueText","source_sha256":"c74b9f5f760149437b0eeed1b9a1cda9479098605c706e3b26afaaf47c8f9f5b","translation":"<ov=none><emotion=upset><i>Nggak asyik!</i><page>\nYa sudah, simpan aja bunga jelekmu. Aku harus balik pura-pura kerja."}

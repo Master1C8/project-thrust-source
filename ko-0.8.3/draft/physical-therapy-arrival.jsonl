@@ -1,0 +1,70 @@
+{"id":"sharedassets0.assets:6561:dialogueText","source_sha256":"cb69c442a342512d046a8c50d96d53c5b71379988031fcd45e4ef7e7a8eb1ce3","translation":"<show=carla>…이름이 뭐였더라?"}
+{"id":"sharedassets0.assets:6561:choices[0].choiceText","source_sha256":"62de695c93b80996d0d5c8053c51e6220b60f5d48a35253212240dea5b77040d","translation":"셰릴"}
+{"id":"sharedassets0.assets:6561:choices[1].choiceText","source_sha256":"fa3923098217521c3a20d59347f67e818b0051cde13b371c478cd5744aaef218","translation":"캐시"}
+{"id":"sharedassets0.assets:6561:choices[2].choiceText","source_sha256":"ad8d83ffd82b5a8ed429e8592b5cb3e6e83a033770868a1a00c6fd1e7fae242c","translation":"칼라"}
+{"id":"sharedassets0.assets:3972:dialogueText","source_sha256":"94700d62249687781e1aa65736853045e380f6d934ed775ad12e38aef81f14a8","translation":"안녕하세요, 칼라 씨 맞죠?"}
+{"id":"sharedassets0.assets:7737:dialogueText","source_sha256":"3a1c5c193fcc38024295800a159de37d8dfebe865701d25b3c5360f836ee8358","translation":"안녕하세요, 캐시 씨 맞죠?"}
+{"id":"sharedassets0.assets:9863:dialogueText","source_sha256":"3f9aefbd66e663f5adffde1d11fb44b4bf00ab76681eddb1b02187231931bad9","translation":"안녕하세요, 셰릴 씨 맞죠?"}
+{"id":"sharedassets0.assets:5060:dialogueText","source_sha256":"8880014948441b6a1b254fb8381aaa5b5526f5e6f797114324c8e857839a7d3b","translation":"칼라예요."}
+{"id":"sharedassets0.assets:4534:dialogueText","source_sha256":"61360b0276e4ffc9563abee4786a0b5274c30c1f59fa0ddc97ae7bfd4fd7dcc5","translation":"아… 미안해요."}
+{"id":"sharedassets0.assets:10821:dialogueText","source_sha256":"fb224d370b6f365ff4105d3af246d053bab453b835c69616060ee83ab1b0edc5","translation":"괜찮아요, 만난 지 좀 됐잖아요."}
+{"id":"sharedassets0.assets:9052:dialogueText","source_sha256":"989cfb351bdb4945beed81e6de9c369406bb251c2831ba2a330752472f544a53","translation":"…(you) 씨, 맞죠? "}
+{"id":"sharedassets0.assets:9363:dialogueText","source_sha256":"74b779a59b7506d0774f9c8e180491a25c89cc0e65b22bb9b0e51c8c00c834ce","translation":"저 맞아요!"}
+{"id":"sharedassets0.assets:5490:dialogueText","source_sha256":"9a061af6acb9fede879d552d2bd607728ff09bb9f0f12d0e9ddce3abca9357f9","translation":"어디 계셨어요? <page>\n지난 몇 주 동안 또 한 번 잠이 확 깨는 이야기를 나누고 싶었는데요."}
+{"id":"sharedassets0.assets:9459:dialogueText","source_sha256":"aedb1c0810e45f57ed452943566d1361b8062c1b02bfb82a8661ab7fa54d8f24","translation":"아, 그게… 그러니까요… "}
+{"id":"sharedassets0.assets:9459:choices[0].choiceText","source_sha256":"cfb7a588a50b54ae4e2ce921a732b774ff6f093a4b67f4d821e4f5c26525e55d","translation":"전부 이야기하기"}
+{"id":"sharedassets0.assets:9459:choices[1].choiceText","source_sha256":"b522f2d1ca8ce24a2493262f9982222f869a1275bb8a243aab018abfc204ffb9","translation":"조금만 이야기하기"}
+{"id":"sharedassets0.assets:9459:choices[2].choiceText","source_sha256":"2aa9228f63b385c44b17d026de165afb60b3c9688934f99f88044362aa5b6090","translation":"아무것도 말하지 않기"}
+{"id":"sharedassets0.assets:3786:dialogueText","source_sha256":"aa0747338c768e6327a8816ee02fa310b9c2bc463f3f5b8702f6739c52603aaf","translation":"전부 이야기한다. 직장, 점심, 실험실, 총에 맞은 일, 메르세데스, 데이나, 오기, 하나도 빠짐없이."}
+{"id":"sharedassets0.assets:9399:dialogueText","source_sha256":"f87f96c3f29709a32dba37d9ee32a605cead2545656c79420ffb5f4864979531","translation":"음… 자세히 얘기하고 싶지는 않아요."}
+{"id":"sharedassets0.assets:9415:dialogueText","source_sha256":"ae4861b9eb922506cdc84779a66cf32fd792e0292fc06d3c51f5fcaf91e99426","translation":"큰 줄기만 설명한다. 첫 출근, 실험실, 총에 맞은 일, 그리고 돌아왔다는 것까지.<page>\n혈청에 관한 이야기는 빼놓는다. 그런 정보를 함부로 퍼뜨려도 되는지 모르겠다."}
+{"id":"sharedassets0.assets:6605:dialogueText","source_sha256":"5db1eb8fc3f685324ced7d745278715b2c4b058befa46d70e4b35559d647c6bf","translation":"뭐, 좀 재미없네요."}
+{"id":"sharedassets0.assets:6434:dialogueText","source_sha256":"bb5321aa345eeb3ef2cae47ffc968596c29b71c4f550c2d16dc863e6ed999426","translation":"와, 별일이 다 있었네요. 괜찮아져서 다행이에요. 그럼 완전히 나을 때까지 일은 쉬는 거예요?"}
+{"id":"sharedassets0.assets:6801:dialogueText","source_sha256":"17aedfa523930f61017df9aa4d324316e4049dc803928953f4c74a7f139c09ad","translation":"와… 그게… 와.<page>\n가면 쓴 첩자에, 유전자 변형에, 거의 상시 감시에… 또 누군가 목숨을 노릴지도 모른다고요?<page>\n…<page>\n저 놀리시는 거죠."}
+{"id":"sharedassets0.assets:6801:choices[0].choiceText","source_sha256":"5b0a92c78b4bb5833ed9916efd030907ad8235665620516765be4a48353fcfc0","translation":"장난 아니라고 하기"}
+{"id":"sharedassets0.assets:6801:choices[1].choiceText","source_sha256":"afa497455f37b1c5502215a120fb275f10a6029b528bbab73a2e12f81bc53a1b","translation":"장난이라고 하기"}
+{"id":"sharedassets0.assets:5580:dialogueText","source_sha256":"d0bd956e2055531d4a3d15cc0aa30331b130a6854ee6349693b9c45f42855b70","translation":"아, 아뇨, 일하는 건 괜찮아요. 재활 치료만 받으면 돼요. 지금은 십여 미터만 뛰어도 숨이 차거든요."}
+{"id":"sharedassets0.assets:4510:dialogueText","source_sha256":"bddb6a459b620c4dad33d50614e2482e5e7578b31b4e35cbb713b3ee365f0347","translation":"사실이에요. 아니었으면 좋겠지만 사실이에요."}
+{"id":"sharedassets0.assets:6556:dialogueText","source_sha256":"ca15a8a3b896c35b8fdf77169ead0bf3375b395d8b158528b51e5bae1ce5cf1e","translation":"…네, 장난이에요. 그래도 물리치료 얘기는 사실이에요. 지금 체육관에 가는 길이거든요. "}
+{"id":"sharedassets0.assets:3564:dialogueText","source_sha256":"becd9161d0c8e7bb3bbbbd8a4a7272189523ba5f0f94151b6371be0bde2ca4b1","translation":"지어낸 이야기라고 하면 칼라가 이 일에 휘말리지 않을지도 모른다."}
+{"id":"sharedassets0.assets:5616:dialogueText","source_sha256":"330ec87f31e897f886c9c9866d4a60f4a61bc03a314b16297cc658622cea1993","translation":"아하! 그래요, 그래도 재미있는 이야기였네요!"}
+{"id":"sharedassets0.assets:9902:dialogueText","source_sha256":"ceade43b9c2d439f081d2e994083a4f2e0337a26ca67b14d116d7e9e9c99ef7d","translation":"와… 상상했던 것보다 훨씬 흥미진진한 삶을 사시네요."}
+{"id":"sharedassets0.assets:7714:dialogueText","source_sha256":"74068a943e85fe3dcd2661ac503d6d21e0cc3ef3c68da7785c65733f7976d6d7","translation":"엄청나네요. 얼른 회복하시길 바라요.<page>\n…그리고 앞으로도 아침마다 재미있는 소식 좀 들려주세요."}
+{"id":"sharedassets0.assets:10596:dialogueText","source_sha256":"6d7a40a546ae6bc8616658497e1ab536319d2a5ecc2f353b57dd6950329f5c18","translation":"아, 제 버스 왔어요.<page>\n나중에 봐요. 얘기해 줘서 고마워요!"}
+{"id":"sharedassets0.assets:1956:dialogueText","source_sha256":"ec747ea7bcb33ce883b1137218fd40d820f3489cc08e9dd5056b94089146b0c4","translation":"<hide=carla>칼라가 버스에 올라탄다. 버스가 떠나는 동안 살짝 미소 지으며 당신 쪽을 돌아본다."}
+{"id":"sharedassets0.assets:8163:dialogueText","source_sha256":"2fac465fb73918a953e5754359eeb6f9d9325248b78dd206b69d6c4f684cda57","translation":"그럼 제 버스가 와서요… 다음에 봐요, 아마도."}
+{"id":"sharedassets0.assets:3565:dialogueText","source_sha256":"89bec31353c7df596c45c8ed05d5b16391e7678d753ec8c2826bdd8547736ef4","translation":"<hide=carla>칼라가 버스에 올라탄다. 버스가 떠나는 동안 실망한 표정으로 당신 쪽을 돌아본다."}
+{"id":"sharedassets0.assets:5685:dialogueText","source_sha256":"5539a1e5772edaf44abdfcd4f72dfd93e70133d28f2178598686e0eec0622d4b","translation":"<music=none>몇 분 뒤 당신이 탈 버스가 도착한다. 이제 체육관으로 간다."}
+{"id":"sharedassets0.assets:1395:dialogueText","source_sha256":"7550b6d229cfa910702a9820ca610e88053d95a19f7c31d4c32542056cd368bf","translation":"<advancetime>체육관에 도착해 둘러보니 사람이 몇 없다.<page>\n동네 사람들이 대부분 나오기에는 이른 시간인 모양이다."}
+{"id":"sharedassets0.assets:9175:dialogueText","source_sha256":"0061c1d74c544290b69ead457f5e746d61a967dcbf89ff06370202340190fadc","translation":"<show=nerina><music=miamiviceroy>운동하고 있는 거대한 상어 여성이 보인다. 키가 2미터는 될 것 같은데, 거뜬하게 역기를 들어 올리고 있다.<page>근육보다 더 큰 것은 가슴뿐이다. 세상에.<page>\n지켜보는 당신을 알아채고, 당신은 자신도 모르게 눈을 피한다.<page>\n상대가 역기를 걸이에 올려놓고 다가온다."}
+{"id":"sharedassets0.assets:8082:dialogueText","source_sha256":"86c98a8beecdd46d395c402a7b42ff0529a72a47a427d7bf0aa9eb366704791e","translation":"안녕. 네가 내 새 손님이야?"}
+{"id":"sharedassets0.assets:11002:dialogueText","source_sha256":"155defead219d04045496971f6423de833b1713f1ec9775ecc7085801587fea7","translation":"상대의 목소리는 관능적이다. 어떤 사람이라면 부담스러워할 만큼 바짝 다가오자 거친 숨결의 열기가 느껴진다."}
+{"id":"sharedassets0.assets:7852:dialogueText","source_sha256":"a245c0f2432c2738daabd1f740a44d07a73bfda5ed2ae24626db592fb430308f","translation":"저, 어… 네리나 씨를 찾는데요? 물리치료 받으러요."}
+{"id":"sharedassets0.assets:9341:dialogueText","source_sha256":"a5078d57cb1a2cbb3b5eef1b8192dd2adbb1e919a5582054eddc92d29aebe75b","translation":"그럼 제대로 찾았어. 사연이 뭐야, 꼬마 새우? "}
+{"id":"sharedassets0.assets:7917:dialogueText","source_sha256":"06060f6e4f66ebaec21b9bc45b51e8b8a16524c29626f6f5950276b861a0a074","translation":"사람들이 유난히 자주 당신의 사연을 캐묻는다는 걸 문득 깨닫는다."}
+{"id":"sharedassets0.assets:7917:choices[0].choiceText","source_sha256":"79305c153ea1e8ad790816ce629b402543eedb7b7f328bdb6fc81231ffe504f7","translation":"터놓고 말하기"}
+{"id":"sharedassets0.assets:7917:choices[1].choiceText","source_sha256":"40dccc491961147e13318aad2dfb67152e681694f856e8bc961992bbfeb307b8","translation":"자세한 얘기는 피하기"}
+{"id":"sharedassets0.assets:8895:dialogueText","source_sha256":"458ce92e016d29a8bf2ca19254908c1dee8a677c6b09638e1b7e206d4dbaa58d","translation":"어떻게 다쳤는지, 의료진과 경찰의 감시를 받고 있다는 것, 어쩌면 자신이 세상을 구할 유전학의 만능 열쇠일지도 모른다는 것까지 자세히 말한다."}
+{"id":"sharedassets0.assets:5597:dialogueText","source_sha256":"4f125b54a2e2668573e11798f241295e2aa22d2035526ccd7678c85f3b53c542","translation":"그럼 운 좋네! 총에 맞았던 사람들 물리치료를 해 준 적이 몇 번 있거든.<page>\n그러니 큰 문제 없이 낫게 해 줄 수 있을 거야."}
+{"id":"sharedassets0.assets:1717:dialogueText","source_sha256":"b74333b78c62262aa161076fb167f4c2e64a358af3baedd2f919f9a04f208ca2","translation":"와, 친구! 그거 장난 아니네!<page>\n경찰까지 널 감시하고 있어? 무슨 나쁜 남자라도 돼?"}
+{"id":"sharedassets0.assets:1717:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:1717:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:7283:dialogueText","source_sha256":"2c8eba8d2addf355ccb7c01f8297e4a9f075cf786e40bc304ac2261008efe218","translation":"이야, 친구. 고생했네. "}
+{"id":"sharedassets0.assets:6280:dialogueText","source_sha256":"a61953a58e7f0e3b36dd56ee3e77dc34251cfcef171deff3dc28f7d9d31d45ad","translation":"그럼요, 저야 국가의 적이나 다름없죠"}
+{"id":"sharedassets0.assets:3468:dialogueText","source_sha256":"335d6f65a71ce8968e3328a90b352638f85c7d208dccb5f48c85ccc663607552","translation":"아뇨… 그렇진 않아요. 그냥 일에 휘말렸을 뿐이에요."}
+{"id":"sharedassets0.assets:5739:dialogueText","source_sha256":"de93386abb1a42c74bb1b647004d718e5afbb062cefeb5a6f662760345902d65","translation":"하, 끝내주네!"}
+{"id":"sharedassets0.assets:4796:dialogueText","source_sha256":"7eb59df713abad90682f9c639d9b1ae6a4bde692ccf43ad2978325469c0bfca1","translation":"으흠, 착한 남자일 것 같았어."}
+{"id":"sharedassets0.assets:1684:dialogueText","source_sha256":"f81b0b404de4523e52001c117c747234fd854e7e38de291585cabb0de3f7fd60","translation":"네리나가 입술을 핥는다. 왠지 겁도 나고 흥분도 된다. "}
+{"id":"sharedassets0.assets:4490:dialogueText","source_sha256":"e6b896a1c72bd58cb06db0f53b72759c515a6115ecaed26457e8d939bfe172f8","translation":"흉터는요? 근육이 엉망이 되는 거 아니에요?"}
+{"id":"sharedassets0.assets:1605:dialogueText","source_sha256":"0f5312db14a51121badbec44792c7b419950bfa09c588de6589fcbb8b6c5b732","translation":"후유증이 어느 정도는 남겠지만 크게 줄일 수 있어.<page>\n특히 내가 옆에서 도와주잖아, 꼬맹이!<page>\n자, 벤치로 가자. "}
+{"id":"sharedassets0.assets:3578:dialogueText","source_sha256":"0ea30ebea5621ad7f689058fb74c647e4729acea7b3a0a5d4220e9cb7b4e0bf9","translation":"벤치요? 괜찮을까요?"}
+{"id":"sharedassets0.assets:7058:dialogueText","source_sha256":"c874a2eceeedd1b7a188379b13bde699eb80f5b84d746437fc6e7f642a7bc7c0","translation":"벤치 프레스 하려는 건 아니야. 적어도 아직은. 나중엔 하겠지만.<page>\n일단 누워. 바벨은 신경 쓰지 마. 안 쓸 거니까."}
+{"id":"sharedassets0.assets:7058:choices[0].choiceText","source_sha256":"06a6f2da340090170ea0aad29dba298abfe347e2b3849b39833dce64f27df601","translation":"좀 더 물어보기"}
+{"id":"sharedassets0.assets:7058:choices[1].choiceText","source_sha256":"bd00fc929b46fd2dc668931da026c5b98e82ac47417262a039173b43ddcd1133","translation":"시키는 대로 하기"}
+{"id":"sharedassets0.assets:10387:dialogueText","source_sha256":"9795bf0141129d7a220cdadec9e184a695f183bd368dfebc0853e1c86fd09305","translation":"바벨 없는 벤치도 있잖아요. 그런 데로 가면 안 돼요? "}
+{"id":"sharedassets0.assets:2408:dialogueText","source_sha256":"d5b8be2b657774fc809db5073f96518a5f7f4c4aea2a4abafcf1f3f6234d9e01","translation":"네리나가 알려 준 대로 기구에 등을 대고 눕는다."}
+{"id":"sharedassets0.assets:6852:dialogueText","source_sha256":"e585ca7e270deccf840c9399e92409711b146075c3d5b033990713ae5820e148","translation":"아, 어… 일리 있네요."}
+{"id":"sharedassets0.assets:3034:dialogueText","source_sha256":"b92959e5bbb45b135ffc78d437a36fdc4e4e85fb0b03776a266e93b8ceef3b59","translation":"친구, 이것 좀 봐."}
+{"id":"sharedassets0.assets:10499:dialogueText","source_sha256":"ce053b1ff9203838dffd8020179b55bd817cfbbb145f42a437754ee1c84fbfe5","translation":"가슴팍을 가리킨다. 정말 어마어마하게 크다."}
+{"id":"sharedassets0.assets:10312:dialogueText","source_sha256":"43c031a44ef7972d7312f601b627497855983a62575530e7953629166d752fd7","translation":"내가 힘이 세도 이거 때문에 허리가 아프거든. 운동하는 동안 기구에 좀 기대고 싶을 뿐이야."}
+{"id":"sharedassets0.assets:9717:dialogueText","source_sha256":"9184b4058882307607d40093273e40757ba16b3c116b97cf4970dc65982b0e0e","translation":"자, 무릎을 굽힌 채 한쪽 다리를 들어 올려. 정강이가 바에 닿을 때까지만 하면 돼.<page>\n서두르지 말고 <i>천천히</i> 해.<page>\n아프면 그냥 다리를 내려도 돼."}

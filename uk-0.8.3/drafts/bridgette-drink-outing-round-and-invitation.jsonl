@@ -1,0 +1,18 @@
+{"id": "sharedassets0.assets:6303:dialogueText", "source_sha256": "c93b010ccebad6e1ff45902be03613311a876cbfba730128dfaa99531fed9e34", "translation": "Кем приносить ще один напій Бріджетт і друге пиво тобі."}
+{"id": "sharedassets0.assets:7246:dialogueText", "source_sha256": "e39de9ffa74566d7000b7177cc18235faaf7a63c2fd0951c61f5414cff140dec", "translation": "Гей, вам іще по одному. За рахунок закладу."}
+{"id": "sharedassets0.assets:1801:dialogueText", "source_sha256": "d538fe18249cfef1890bece255088b52ce0552c456e6eb077770ae3255e0119f", "translation": "Ой, вибач, Кеме, мені не можна."}
+{"id": "sharedassets0.assets:2450:dialogueText", "source_sha256": "c47c54de2e7fa079e45ae73ce3d3dcc8c3d3e4fed223c3dc6f04289aad5abda4", "translation": "А, без проблем, тоді я-<autoadvance>"}
+{"id": "sharedassets0.assets:5606:dialogueText", "source_sha256": "467715e0a0502bebde6a678a357e573c15c2da20a39a88cdf9ccdbb65033c1f0", "translation": " <i>ХАП!</i>"}
+{"id": "sharedassets0.assets:3944:dialogueText", "source_sha256": "72bbf5b16e3599ad07eff9dd5dc84d869e6f9db4fa1a541a604e5c5ad6108f61", "translation": "Бріджетт вихоплює в Кема і пиво, і свій напій."}
+{"id": "sharedassets0.assets:2883:dialogueText", "source_sha256": "ea7471bd05d45ee0df12f8620a25012731a3f65cb1e56f7dc41a3855123831a8", "translation": "Дармове є дармове, Кеме.<page>\nНе дам йому пропасти."}
+{"id": "sharedassets0.assets:1718:dialogueText", "source_sha256": "35add32e2fac19fa4909840bc40492c93d9751282446176a9fbf115c4d78fb52", "translation": "Гей, ти тільки не перебери.<page>\nНе хочеш же, щоб-<autoadvance>"}
+{"id": "sharedassets0.assets:10637:dialogueText", "source_sha256": "6049c79bf06644aa4890ed55d4b0982133ea25e4bb1e3c5347551205c1dc07cb", "translation": "<advancetime>...<page>\nВона перебрала."}
+{"id": "sharedassets0.assets:6362:dialogueText", "source_sha256": "955939a7d782fcb6c9eb3ba530e4cc12423b75683ed0a2afa62b76ed48cc33f3", "translation": "Хм-м... гара-а-азд.<page>\nЗдаєсся, тре йти."}
+{"id": "sharedassets0.assets:8525:dialogueText", "source_sha256": "a94ed2cbb0bf25e919383c436e790901e9dd322992ce22a90c091421ecd3cf10", "translation": "Так, уже точно пора. Відвезу тебе додому.<page>\nДякую за напої, Кеме."}
+{"id": "sharedassets0.assets:6502:dialogueText", "source_sha256": "c2d81289fad714eedec8e1ac6dd3a161edeec8a313c8f3dea109612b2823f43b", "translation": "Кем махає вам на прощання, а ти виводиш Бріджетт до машини."}
+{"id": "sharedassets0.assets:6226:dialogueText", "source_sha256": "00e10f49b878ad5a99abff48925088abdfa00b58ad3b350dae4f08c855f744cb", "translation": "<advancetime>Ви ще трохи балакаєте, і день іде собі далі."}
+{"id": "sharedassets0.assets:3730:dialogueText", "source_sha256": "f110a2b005c1f651ef57da5d83417166bd798fdadcf91cae8887dfde02043baa", "translation": "...Гей."}
+{"id": "sharedassets0.assets:1548:dialogueText", "source_sha256": "55c3e5daec20a64dcc70fbed694d58b7b529e567f03b0c43f0d6ac23630f7c4e", "translation": "Га?"}
+{"id": "sharedassets0.assets:4545:dialogueText", "source_sha256": "f2810ebb2f0596af7f32cf397c624bfd289cc7548867ff6368ec78b8adc6c9e6", "translation": "Ти, е-е... хочеш піти звідси й... трохи розважитися?"}
+{"id": "sharedassets0.assets:4545:choices[0].choiceText", "source_sha256": "9e50b8e48f012f1f0693e8b27ca7d375087013955e64a31257ca2f75954ff7d0", "translation": "Ще б пак"}
+{"id": "sharedassets0.assets:4545:choices[1].choiceText", "source_sha256": "0e9afc1abce58efdd6728ffd8078bc489d7ba2b6310164af1d956b27e97704db", "translation": "Та ні"}

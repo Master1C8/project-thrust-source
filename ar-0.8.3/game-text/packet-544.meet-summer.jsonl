@@ -1,0 +1,18 @@
+{"id":"resources.assets:2470:dialogueText","source_sha256":"fd8b07b3f01328682428b6f4133767d26fdcd38d0372181a0259ce3c6d8d063f","translation":"همم. حسناً، سأتركك لحظة لتختار ثم أعود لآخذ طلبك."}
+{"id":"resources.assets:2484:dialogueText","source_sha256":"c5391f815e715ae141c0d6e85002bf92a3787ac6de2ba291ecabe67571372f6a","translation":"تجلس قبالتك وتتنهد. "}
+{"id":"resources.assets:2515:dialogueText","source_sha256":"20a3a282b8683a3c30486c78cd1121f97d97b943b031f43a1f53b1f235fc9d81","translation":"رائعة! شكراً!"}
+{"id":"resources.assets:2519:dialogueText","source_sha256":"f610b827edf7d42befcb230885b11f022512033f034a1e7d54fbc0a88c75cb6d","translation":"أوه. شكله عمل مهمّ. وأنت رجل مهمّ؟ "}
+{"id":"resources.assets:2523:dialogueText","source_sha256":"927f79fde15b9954da545b8069a951b33573094cc292ce6e749d8a3c7904c006","translation":"هل سينضمّ إليك أحد آخر؟ "}
+{"id":"resources.assets:2541:dialogueText","source_sha256":"8ced86f28a4dd8d478915c0b77d3a7c1de23c7b42bb6c4970507bee5e7c852cc","translation":"أكيد، تفضّل معي."}
+{"id":"resources.assets:2560:dialogueText","source_sha256":"b7a859930939644422e96b7548fb9b08fc529b6396aac9b6d94d049bef1ff007","translation":"<hide=summer>بعد فترة تطلب طعامك، ويصلك بعد قليل.<page>\nالطبق ممتاز، وستعود إلى هنا بالتأكيد في المستقبل... لو لم تكن الفاتورة باهظة.<page>\n<show=summer>تعود النادلة في منتصف وجبتك، وطبعاً يحدث ذلك حين يكون فمك مليئاً بالطعام."}
+{"id":"resources.assets:2575:dialogueText","source_sha256":"698d5d72d827dc477720d3e380599d352fbbdfb42486749e3613769b855221c2","translation":"<hide=summer>طيب، وانتهت الاستراحة. شكراً على السوالف يا حلو."}
+{"id":"resources.assets:2584:dialogueText","source_sha256":"8156126566fd28e889421018ecd605d618dc1d7be3c66fd9c305224954afc3e1","translation":"أظنّ ذلك."}
+{"id":"resources.assets:2590:dialogueText","source_sha256":"b7556e51de7ee826718c69a15569ab82274485861a7e1464c058f508b8e5d59a","translation":"آه، حسناً، أظنّ أنه يمكنكِ الجلوس معي، أجل."}
+{"id":"resources.assets:2601:dialogueText","source_sha256":"5084c5daee4ceb0471b13dd7e31d0ffbc0464354397644d68b610bcda0ab2580","translation":"طاولة لشخص واحد من فضلكِ، آنستي. "}
+{"id":"resources.assets:2621:dialogueText","source_sha256":"a11b37e1127fd7e81388e6610cf9bba266faf76101bf52049f5ba086fb3ccee0","translation":"من الواضح أن ردّك أصابها بالملل، فتتنهد تنهدة قصيرة من خيبة الأمل."}
+{"id":"resources.assets:2653:dialogueText","source_sha256":"7777dd9059f860b50ca168477375b2a7dd71ade1bb0ef530ec7bd2b6020f2b6f","translation":"آه، لا. أنا وحدي اليوم، شكراً."}
+{"id":"resources.assets:3163:dialogueText","source_sha256":"60e432816d7cf90d5fbe276d62eb57b337584771e6aabb0e443ffe1d3bea9ef4","translation":"تقودك إلى مقصورة صغيرة لشخصين وتضع أمامك قائمة الطعام. <page>\nتتوقّف وهي على وشك إخراج قائمة أخرى."}
+{"id":"resources.assets:3224:dialogueText","source_sha256":"5ef951d3377c039a0fea3ea11185dd44b46be83f59b654867b3bd8ade7da88fb","translation":"<emotion=standing><advancetime><music=none>بعد أن تنتهي وتدفع الحساب، تخرج وتهمّ بالعودة إلى المختبر حين تلمح إيما آتية في اتجاهك.<page>\n<show=emma>يبدو أنها تتجه إلى موقف الحافلة."}
+{"id":"resources.assets:3239:dialogueText","source_sha256":"9b8b1d1575444c857896b8698c96156b392bbe71789062150fed9c82eee3f614","translation":"ما رأيك في الوجبة؟"}
+{"id":"resources.assets:3266:dialogueText","source_sha256":"0badbb1d593d84b9eae20cd69e17a7515993d3e8b3b7bca152b71ed4f67ed87e","translation":"<hide=summer><position=center,0><override=none>تتركك لتكمل وجبتك."}
+{"id":"resources.assets:3290:dialogueText","source_sha256":"edd5483c54d12dd332a2e4d10a12d5ef2891165a38d86257443548f7a262c189","translation":"<show=summer>تدخل المطعم وتقترب من النادلة.<page>\nعلى بطاقة الاسم فوق صدرها كلمة \"سامر\"."}

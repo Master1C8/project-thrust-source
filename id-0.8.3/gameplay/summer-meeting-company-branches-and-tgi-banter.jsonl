@@ -1,0 +1,20 @@
+{"id":"resources.assets:3195:dialogueText","source_sha256":"10be7aeb40b8e6caf99f230dcadf7d44f79f30f14284d710585e38884857b0e0","translation":"<hide=Summer>Eh, iya. Aku keberatan."}
+{"id":"resources.assets:3176:dialogueText","source_sha256":"e7e77be68af568f077dffcf562430a6ca831129a39c040cd8e190f4c5738fc7f","translation":"Oh?<page>\nSoalnya kamu kelihatan kesepian, jadi kupikir aku temani aja. "}
+{"id":"resources.assets:3176:choices[0].choiceText","source_sha256":"6febd5eb46610c907f254c79639eb83ea334fe140e17de644bfc3d9d8c8e38fa","translation":"Tolak Dia"}
+{"id":"resources.assets:3176:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Terima Teman Makan"}
+{"id":"resources.assets:3228:dialogueText","source_sha256":"8c5967279dbf982e21bfbfa63a7bb0de3b39c3faee049a1b4720542588933d55","translation":"Oh, aku nggak keberatan."}
+{"id":"resources.assets:3222:dialogueText","source_sha256":"f958ebefa3682ddd903a99f50d863530c721fe07a80460f94f4064c8cabb032a","translation":"Asyik, aku memang butuh istirahat. <page>\n...Eh, aku belum pernah lihat kamu di sini. Baru pindah ke kota ini? "}
+{"id":"resources.assets:2490:dialogueText","source_sha256":"ebd89142157a023805c33626e4fef71a8b7a958661ee8a04a3bb8a6841384aba","translation":"Nggak, aku udah lama tinggal di sini, tapi baru mulai kerja di dekat sini. Di TGI. "}
+{"id":"resources.assets:3307:dialogueText","source_sha256":"b837030eadd7e82ca48ecb7318495e25506b1fb5ee5263c7516351fb82727ee0","translation":"Itu lab yang di dekat sini, kan? Di sana kamu ngeracik narkoba atau gimana?"}
+{"id":"resources.assets:3307:choices[0].choiceText","source_sha256":"3b5a9c696702c7d462b32ace33b19db9c3e293f7305eb1daf29faafb1b2e909b","translation":"Jawab Serius"}
+{"id":"resources.assets:3307:choices[1].choiceText","source_sha256":"2099dd4a8e9f919c0eb782c7fd6340855b29ee0bcb1b7e34b3f97754c703978f","translation":"Ikuti Gayanya"}
+{"id":"resources.assets:3307:choices[2].choiceText","source_sha256":"64fcf5b25b5a7c8abbecde354e6ac3e4d7411196117676f3457c7c53a4508f8c","translation":"Lanjutkan Candanya"}
+{"id":"resources.assets:2462:dialogueText","source_sha256":"0b7ad1fc97ac08a17d314bd2087596cd4543f7808fcd5c467515a95282600efd","translation":"Eh... apa?"}
+{"id":"resources.assets:3200:dialogueText","source_sha256":"2db23e3395a75c65ab3cbe4ccd94d2fa617004763115dfef883290621fccf40c","translation":"Kamu kelihatan kesepian, jadi kupikir aku temani aja."}
+{"id":"resources.assets:3200:choices[0].choiceText","source_sha256":"da8f03bdc61bc6407980581d936f4a9e72c9468891ed6eb4054e5e786e2ae91a","translation":"Tolak Dia"}
+{"id":"resources.assets:3200:choices[1].choiceText","source_sha256":"319b5f042d79bd01ab35a26880e3f7b5cb554d61605e522c919630d62504d90c","translation":"Terima Teman Makan"}
+{"id":"resources.assets:2609:dialogueText","source_sha256":"337b8ad7e0a613580eb476c6d45305630f97b0432014978daf979c8ad11b20b2","translation":"Hmm... oke, kamu sendiri yang rugi, Manis."}
+{"id":"resources.assets:2590:dialogueText","source_sha256":"b7556e51de7ee826718c69a15569ab82274485861a7e1464c058f508b8e5d59a","translation":"Eh, oke deh. Boleh duduk sama aku."}
+{"id":"resources.assets:3251:dialogueText","source_sha256":"721183c06d36b1e877804080edad7384c3b2fddef42aed5f16355d96e7adf6ba","translation":"Sebenarnya kami sedang berusaha menyelamatkan populasi. Tujuannya hibridisasi. "}
+{"id":"resources.assets:2480:dialogueText","source_sha256":"f8aa9a7beefd35aa07919066ce1cf9f49cbb892ff71210566fa44edc44b159d8","translation":"Lebih ke bikin teror biologis di luar nalarmu. Atau bikin serum penyelamat populasi, bisa juga sih."}
+{"id":"resources.assets:3258:dialogueText","source_sha256":"3eede57146cf577a148e5b0b236fd7121dbcd6fdc33ff8f64d428e411bddf8e9","translation":"Yap, yang warna biru. Akulah bahayanya. "}

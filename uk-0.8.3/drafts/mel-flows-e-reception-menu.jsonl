@@ -1,0 +1,19 @@
+{"id": "sharedassets0.assets:2017:dialogueText", "source_sha256": "b9632f5566e79f947a9e9c4f578bc2519426413764e26b15c57bc3e6c065a046", "translation": "<ov=none><emotion=talking>Як воно, братане?"}
+{"id": "sharedassets0.assets:2017:choices[0].choiceText", "source_sha256": "7604c7f45d58d0f060f3f938045e2cae2d72407fb7ba23c17420097fa3164097", "translation": "Працюю не покладаючи рук"}
+{"id": "sharedassets0.assets:2017:choices[1].choiceText", "source_sha256": "2996d57abeddf982ec1231bd3f768f6b52379391c56c3bbd2ef404cd54928901", "translation": "Просто зайшов"}
+{"id": "sharedassets0.assets:2017:choices[2].choiceText", "source_sha256": "778c38fe766ddeae77480fa40aaa78bcfdfcbb5ab1fd877fc44cb3d762577500", "translation": "Ти бачила Бріджетт?"}
+{"id": "sharedassets0.assets:2017:choices[3].choiceText", "source_sha256": "cffc5c0b4f42f3843cf536da43e8514e5a68e72603c6519f2ea5824f89a28bdf", "translation": "Де була Мел"}
+{"id": "sharedassets0.assets:2017:choices[4].choiceText", "source_sha256": "49c678432d9b4425c5968428138d31d3017c1652aef19503571c4deb23c9b9ff", "translation": "Де Емма?"}
+{"id": "sharedassets0.assets:2017:choices[5].choiceText", "source_sha256": "ba0fce47c413a97e197511028b6d4242e975d60c1b2b55877747ead601cf5925", "translation": "Подарувати квіти"}
+{"id": "sharedassets0.assets:2017:choices[6].choiceText", "source_sha256": "91a4bb751b3db8a7bd7a039a6607521756086100363f4b5fe083ed9c1adb29a0", "translation": "Подарувати печиво"}
+{"id": "sharedassets0.assets:2017:choices[7].choiceText", "source_sha256": "a9a91fe51381dfea0f7039c6b79c4310ae6584aa2612547fb07b3533d7c49a0a", "translation": "Подарувати свічки"}
+{"id": "sharedassets0.assets:2572:dialogueText", "source_sha256": "ccf2b4baab481c27aea64f731d934bfe907763da4536894f7e46ab477ae1dd61", "translation": "Нічого особливого. Думав сьогодні трохи попрацювати. "}
+{"id": "sharedassets0.assets:6474:dialogueText", "source_sha256": "8ba68aabf8cd4f9970abdc31c06a1b29965e8539a931fb92d0a752921740aea1", "translation": "Який же ти сумлінний. Може, тобі варто перепочити..."}
+{"id": "sharedassets0.assets:3241:dialogueText", "source_sha256": "b8308054535bfac840c64aa16c21bc9c56841257182327e9ac61be715c11f4d5", "translation": "Я б запропонувала ще один раунд, але... "}
+{"id": "sharedassets0.assets:5194:dialogueText", "source_sha256": "105286b0eaaacccca59150a4277895d668e64fa0c37803f44bd70c24afc2c87d", "translation": "Вона грайливо поплескує себе по животу."}
+{"id": "sharedassets0.assets:3307:dialogueText", "source_sha256": "e00902f7bc055e4367bcb495c6c49da7ed40fcd19a02108e2bc003c00b69dcd6", "translation": "<ov=hungry>Я вже повнісінька.<page>\nЗаскоч завтра, якщо захочеш ще розважитися."}
+{"id": "sharedassets0.assets:5604:dialogueText", "source_sha256": "f608bd2a0906bbb864cfa81dc08ce0b80b2f9f717592ed80d21be762508657fb", "translation": "Вона лукаво підморгує й лишає тебе в спокої."}
+{"id": "sharedassets0.assets:2474:dialogueText", "source_sha256": "5a68a6e024b685c0eddb7c9110536466de813d89c72e4666f5f7425643eb1ad0", "translation": " Проходив повз, хотів привітатися."}
+{"id": "sharedassets0.assets:2579:dialogueText", "source_sha256": "25204b588c5bbcea3b7f2ea30724762e0f8f489cc732c5b4ddef423d39033d0b", "translation": "А, ну добре. Якщо щось знадобиться, дай знати.<page>\n<emotion=hungry>...Я маю на увазі <i>будь-що.</i>"}
+{"id": "sharedassets0.assets:8002:dialogueText", "source_sha256": "0858448c5452e5b9c377f7ea9a7fe83869774a4e8d025ba9a86c04eaf62dd3b0", "translation": "Шукаю Бріджетт. Ти її бачила?"}
+{"id": "sharedassets0.assets:1878:dialogueText", "source_sha256": "0fec81470c2329ac7c64a6d8ca18ad804bb49b54926127d0bcad5bba64966257", "translation": "О, так. Вона нещодавно пішла. Казала, що, може, її якийсь час не буде."}

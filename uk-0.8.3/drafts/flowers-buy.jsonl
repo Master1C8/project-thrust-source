@@ -1,0 +1,8 @@
+{"id": "sharedassets0.assets:7072:dialogueText", "source_sha256": "bb888c5a507319d704c8adfdecad87f2966cfed0717047f056e52b69207e5c11", "translation": "У мене вже є квіти. Перш ніж купувати ще, треба знайти, кому їх подарувати."}
+{"id": "sharedassets0.assets:3267:dialogueText", "source_sha256": "739fc43705abf6c05cd189f63f73cc81040c58d452587ff2f3e29e28769150f5", "translation": "Букет квітів із різними ароматами. Ці квіти спеціально вивели, щоб майже всі види могли безпечно тримати їх удома. Букет коштує $20."}
+{"id": "sharedassets0.assets:7971:dialogueText", "source_sha256": "a52ca59712f59bb3a92d237343acf03cd69f37b82c45bfccddc37b2c2a19960d", "translation": "Хочеш купити квіти? "}
+{"id": "sharedassets0.assets:7971:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:7971:choices[1].choiceText", "source_sha256": "1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d", "translation": "Ні"}
+{"id": "sharedassets0.assets:9356:dialogueText", "source_sha256": "2f6e806d69968bc329729bf9090061c6a39221c5a5956284db72cf06028a6a44", "translation": "Ленор загортає тобі квіти. "}
+{"id": "sharedassets0.assets:9425:dialogueText", "source_sha256": "395ce51d8be1226d5794d05c8d2a940618a93dfb3640a7ac6a9a9b25e99a1bf8", "translation": "Хм-м-м... може, іншим разом."}
+{"id": "sharedassets0.assets:8005:dialogueText", "source_sha256": "d4c3fd50bff7c4c741352013f6ba6049f86ce5211d6af028dfcc147cb30b8b36", "translation": "Тобі не вистачає грошей на квіти."}

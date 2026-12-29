@@ -1,0 +1,53 @@
+{"id":"sharedassets0.assets:1238:dialogueText","source_sha256":"3c418889218a9098a6be2079213758054db4f9ad43697bf8ce998ed1aaeccc6c","translation":"어디로 갈까요?"}
+{"id":"sharedassets0.assets:1238:choices[0].choiceText","source_sha256":"5d34bf62178146a5d3b06e230018a25e72fd6983425d19d5d0b66e1a95eef279","translation":"쿠퍼 곶 (쉬움)"}
+{"id":"sharedassets0.assets:1238:choices[1].choiceText","source_sha256":"b7ab818c316c1857c9fe86bf42e5092e472abc13b29cdf5dff7d4be4da337022","translation":"피에스타 해변 (보통)"}
+{"id":"sharedassets0.assets:1238:choices[2].choiceText","source_sha256":"6302b7730794825a7b372bf4250ecc74f3be8cd01a538a8e83c26e5f6dfd013a","translation":"실연의 만 (어려움)"}
+{"id":"sharedassets0.assets:9804:dialogueText","source_sha256":"e096ed5b85620c9769b1c3f182ed98c4b616bfea61ac5aefd96a14b2c2481145","translation":"뭘 보고 싶어요?"}
+{"id":"sharedassets0.assets:9804:choices[0].choiceText","source_sha256":"afbbe181fbc06bf6f5bf6a03d0a68aa130951cdbe8133e42fc522806626301c9","translation":"리미너스 (공포)"}
+{"id":"sharedassets0.assets:9804:choices[1].choiceText","source_sha256":"10e04fd56fee1091ba8d56d2ef5d6995c429115f76618bbda1be021bac6aa24a","translation":"불타는 마음 (로맨스)"}
+{"id":"sharedassets0.assets:9804:choices[2].choiceText","source_sha256":"e527d55b55c4e98a6d6f1088f1d9bcc3ff4aa1b5867318afdfc8c607dd483d65","translation":"스테이플러! (코미디)"}
+{"id":"sharedassets0.assets:3545:dialogueText","source_sha256":"7738bfd81a3ba26f6f73cafa8cc1b8998cd3a817b18edb104156758a4f09eb31","translation":"오싹한 걸로 봐요. 리미너스 두 장 주세요."}
+{"id":"sharedassets0.assets:4565:dialogueText","source_sha256":"91547dcb6de43e7b1629a8c0ae7787496fd50b302dd888346634740045888b63","translation":"음, 로맨스가 좋겠어요… 불타는 마음 두 장이요."}
+{"id":"sharedassets0.assets:4328:dialogueText","source_sha256":"f47ad1335e86c30de4cd602bc06537a77cd8bb143a500bd6e1f9c1e63669fefc","translation":"스테이플러…? 그 스탠드업 코미디언 밥 나이더가 나오는 거죠? 그걸로 두 장 주세요."}
+{"id":"sharedassets0.assets:2810:dialogueText","source_sha256":"ef5bab6aaff224474416371031f97c7fd6cdca65cbe10c65be085d75f1876d15","translation":"오, 좋네요!<page>\n그럼 저는, 어…"}
+{"id":"sharedassets0.assets:2810:choices[0].choiceText","source_sha256":"6a05c2847b9a5bf7e39415b0827cdbc7314a0cfa2add6b521cb1261eab3312cf","translation":"셜리 템플"}
+{"id":"sharedassets0.assets:2810:choices[1].choiceText","source_sha256":"9077c0eac77fa2e64f5d86f46e82a5637712880784f11e5223dca9c1ab31e3ea","translation":"스카치 온더록스"}
+{"id":"sharedassets0.assets:2810:choices[2].choiceText","source_sha256":"5c58e90e151a654fd00c55a536480603c20502571d44cef53a4a4ff76fbb67de","translation":"화이트 러시안"}
+{"id":"sharedassets0.assets:7895:dialogueText","source_sha256":"36b7d3df2effc432f7f8e9dcfa026364c0498942ed5ebcf87f762628026973da","translation":"셜리 템플!"}
+{"id":"sharedassets0.assets:8322:dialogueText","source_sha256":"01373640b91b49ec246f4b93f5f1e84dd54f2fe62a61639f4c3475a00e7b999a","translation":"스카치 온더록스!"}
+{"id":"sharedassets0.assets:9298:dialogueText","source_sha256":"167be7ca77c82e8aee0715e4f91423dec02dd3e49113b7c44c95f62aad833767","translation":"화이트 러시안!"}
+{"id":"sharedassets0.assets:6409:dialogueText","source_sha256":"746f3603147d9ea598464f488e659a0d4900269b45e06bbdec177872f04b7549","translation":"<music=staticmotion>후드를 쓴 인물이 앞에 서서 당신의 배에 권총을 겨누고 있다.<page>\n반사적으로 두 손을 들자 침입자가 일그러지고 떨리는 목소리로 말하기 시작한다."}
+{"id":"sharedassets0.assets:8043:dialogueText","source_sha256":"c3039a6b3c78e1ccdae3d74c85aac73263266d1f7f82be23fbe67e6192f4b0c1","translation":"<i> <i>내</i><b>려</b>놔<i>아</i>아<b><i>아</b>."}
+{"id":"sharedassets0.assets:3772:dialogueText","source_sha256":"06b3a6494a8dc1b8a0882c836687d4e1490ff83e66bc4caf694d2b31cedfa36a","translation":"<sfx=crimeflee>시야가 흐려진다. 총을 쏜 인물이 도망치다 후드가 벗겨지고, 비상등 불빛에 그 윤곽이 들어온다.<page>\n저건… 동물 귀? 수인이라고? 그런데… 왜?<page>\n몸이 차가워지자 의문이 머릿속에서 사라진다. 플라스크에서 쏟아진 찬 액체가 사방에 번져 있고, 식어 가는 피부 밑에 유리 조각이 박혀 있다."}
+{"id":"sharedassets0.assets:3187:dialogueText","source_sha256":"3cdf3a231a1bbb833f4ad915af27b74aaf83e26e76d14664b44afd32ae89cc51","translation":"<music=none,10>휴대폰에 설치한 기억이 없는 이상한 앱이 보인다. \"MalO v1.0.0\".<page>\n자세히 보려고 누르는 순간 갑자기 벨이 울리고 통화가 저절로 연결된다.<page>\n화면에 \"알 수 없는 발신자\"라고 뜬다. 스피커에서 희미하게 쉭쉭거리는 소리가 울리더니, 낮게 윙윙거리는 소리가 당신을 끌어당긴다.<page>\n잘못 건드리면 물어뜯기라도 할 듯, 조심스레 휴대폰을 귀에 댄다."}
+{"id":"sharedassets0.assets:8384:dialogueText","source_sha256":"c94a608b758cc052a22c6e37f91fb821abc285115abcd6479563c164862bebdf","translation":"…오… 오, 아…"}
+{"id":"sharedassets0.assets:2157:dialogueText","source_sha256":"a5bdb54d414de10fabbb1cb066438dfea700a7cd5b470ab332d8736fc18b7d57","translation":"오,̵ ̵오̶오̶.̷.̶.̶ 오̵,̸ ̴오̵으̸.̵.̵.̴ 오̵느̴.̵ ̶을̸ ̵밤̴에̶..̸.̵ ̴바̸로̸ ̴너̷.̸"}
+{"id":"sharedassets0.assets:2331:dialogueText","source_sha256":"e715fd09e9f9b17f6186fc7b23ed6a34d9e45a7d5f84d849a336fbae11e561ab","translation":"마지막 음절은 거의 당신에게 뱉어 내듯 흘러나온다. 뒤이어 전화기 너머의 무언가가 숨을 쉬지 못하는 듯 날카롭게 헐떡인다.<page>\n그 소리가 지나치게 오래 이어지다 소름 끼치는 절정에 닿는 순간, 정적이 찾아온다.<page>\n다행스러운 정적.<page>\n손을 떨며 귀에서 휴대폰을 떼어 낸다.<page>\n그제야 식은땀이 나고, 심장이 쿵쿵 뛰고, 숨이 가쁘게 끊어지는 걸 깨닫는다.<page>\n이내 평정을 되찾고 휴대폰을 다시 확인하니 그 이상한 앱이 사라져 있다."}
+{"id":"sharedassets0.assets:2033:dialogueText","source_sha256":"50f2deeb1a91c70ae16a4e145f097a53cc859c9f5089d665da7b0f4b59d07d9c","translation":"번개처럼 당신을 덮치며 담요와 시트를 뜯어 내고, 괴물의 목구멍에서 귀를 찢는 듯한 웃음소리가 터져 나온다.<page>\n심장이 빠르게 뛴다. 필사적으로 몸을 움직여 맞서려는 듯 한 손을 들어 올린다."}
+{"id":"sharedassets0.assets:2033:choices[0].choiceText","source_sha256":"2632f2ac65a8863c12a68af0e36fc64131d9807b969355607db9224f7775b3eb","translation":"벗어나기"}
+{"id":"sharedassets0.assets:2555:dialogueText","source_sha256":"1744bd467430cc8498b437e668ae8be8b67013990dc042dbcc78d0acd06c28c8","translation":"어머, 꽤 여유를 부리다 오셨네요?"}
+{"id":"sharedassets0.assets:6348:dialogueText","source_sha256":"5dc730712324a64ec243534148c0e093ee96ee245adffce229701df3b554a335","translation":"<music=none>어머, 아파 보이네요…"}
+{"id":"sharedassets0.assets:9742:dialogueText","source_sha256":"0170d8477e39fefe3256d49bf0fc8521c7dbc2ca2b3b2faa359a3816ff2d1816","translation":"<b><i>너!</i></b>"}
+{"id":"sharedassets0.assets:7263:dialogueText","source_sha256":"d4abe5d343d9b94a88c64202b7f5c2aaa419cc934162a08ee445b3189a761600","translation":"<emotion=talking>전부 봤어."}
+{"id":"sharedassets0.assets:1787:dialogueText","source_sha256":"e1e5f70f4ff1100f29640e94fd21f872535d519e56ed6cc42f4b930b7b9c94a0","translation":"¡Ay, niño! ¡Qué bonitas! ¡Son preciosas!<page>\n*<i>크흠</i>*… 정말 예뻐요!<page>\nPero… 왜요?"}
+{"id":"sharedassets0.assets:3896:dialogueText","source_sha256":"72cdd45398acd94808cd8ebb359bfe7e9de041b4cba03ade0e107b400ffbe2c4","translation":"카이…<page>\n잠깐, ¿qué hiciste?"}
+{"id":"sharedassets0.assets:7511:dialogueText","source_sha256":"7fd0590edb66111b1a545e1b4f99c5e2aa29f535628839afc78807b598cbd452","translation":"아아, 하하. Perdón. <page>\n음, 퇴원하신 뒤에도 정기 검진을 받으러 계속 여기 오셔야 해요.<page>\n회복기 환자를 위해 저희와 협력하는 개인 트레이너도 있어요. 근처 체육관에서 일해요."}
+{"id":"sharedassets0.assets:9917:choices[0].choiceText","source_sha256":"ce6e1ea0e52f02e0521774c2929b355f5e488aa5b74c2356819f8cb7bcd288b5","translation":"대화에 끼어들기"}
+{"id":"sharedassets0.assets:9917:choices[1].choiceText","source_sha256":"f05cc53592f0a83793b6be693298439c92105fea1aa7de5f18c0ae2eec5ae158","translation":"밈 보여 주기"}
+{"id":"sharedassets0.assets:9917:choices[2].choiceText","source_sha256":"ab094cd88a9384af8b7a438eb0de7646b086f73e35f903c36477ae8a8ef10423","translation":"음악을 크게 틀기"}
+{"id":"sharedassets0.assets:9897:choices[0].choiceText","source_sha256":"d2ea73d58d2cda259737c587b80b93d4fc36fb218c16bf3382e6628585816650","translation":"계속 이야기하기"}
+{"id":"sharedassets0.assets:9897:choices[1].choiceText","source_sha256":"476761b1a68a18334fc6147ba19914e0a2ee6c4a077545b32d480dd359026cb6","translation":"음악을 크게 틀기"}
+{"id":"sharedassets0.assets:8952:choices[0].choiceText","source_sha256":"476761b1a68a18334fc6147ba19914e0a2ee6c4a077545b32d480dd359026cb6","translation":"음악을 크게 틀기"}
+{"id":"sharedassets0.assets:8952:choices[1].choiceText","source_sha256":"1845725e93b7e36e2fbc9703b770b2959258e9cb8e60dd6cf79ed3612bf3148e","translation":"밈 더 보여 주기"}
+{"id":"sharedassets0.assets:3800:dialogueText","source_sha256":"d46c6fa42f2f30bacce884c341e2b78fe9b8fe393a46c0b4b5e4dfbfffa82c1d","translation":"(you) 씨 맞으십니까?"}
+{"id":"sharedassets0.assets:3800:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"네"}
+{"id":"sharedassets0.assets:3800:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"아니요"}
+{"id":"sharedassets0.assets:10975:dialogueText","source_sha256":"e738115c0527828f1907276fa7751e981034fb2c2dc8b1275bd1ea149be40f12","translation":"앉아 주십시오."}
+{"id":"sharedassets0.assets:5639:dialogueText","source_sha256":"cda08a4c0dcd9f1ad21069bfa3f7d71556553c8a88567c3503bc7ef57f907a33","translation":"따라오세요. 다음은 간단한 유산소 운동이에요."}
+{"id":"sharedassets0.assets:6439:dialogueText","source_sha256":"4b4e2873a56cff9c0fe429be44a35cf925f47ff3bd0a39e7b633683db9731dd1","translation":"음, 관심 있으면 \"둘만의 유산소 운동\"을 한 번 더 해도 좋은데…<page>\n근처에 인적이 드문 곳이 있을 거예요."}
+{"id":"sharedassets0.assets:6439:choices[0].choiceText","source_sha256":"aa4265287ef6fe02433622cd052cb203e8b58570dce859c064bae4bda2868b9b","translation":"페니와 섹스하기"}
+{"id":"sharedassets0.assets:6439:choices[1].choiceText","source_sha256":"ccb4c324f516c63335c648ee08a66b8cc78737d26156f0c84707cd0ee4235492","translation":"지금은 됐어요"}
+{"id":"sharedassets0.assets:7407:dialogueText","source_sha256":"3c5cd8bc05ba136a64b6673defa6ac5ec6e14355e25034766b34492f25d0d86d","translation":"그래요. \"유산소 운동\"이라면 좀 도와줄 수 있을 것 같아요."}
+{"id":"sharedassets0.assets:9463:dialogueText","source_sha256":"427352411572e8ed0fdaf9ecc3df08e9223e9713b90e6e0e304d085a3ed1277e","translation":"안녕하세요, 저, 매그놀리아 씨이신가요?"}
+{"id":"sharedassets0.assets:3665:label","source_sha256":"252fc8a1f6c8645cdd9401a8a8375ba3719126e8729775dbac8a42fce23f583d","translation":"술집 손님"}
+{"id":"sharedassets0.assets:8597:label","source_sha256":"a441df0455b8ff4a2edbc33e7d9df4683c90e4b61088f34ece1869254fd3e620","translation":"가게 주인"}

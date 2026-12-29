@@ -1,0 +1,29 @@
+{"id":"sharedassets0.assets:9469:dialogueText","source_sha256":"f2563734615555595b432538bae93a374ca81539b7f97d50c7133df408c0398c","translation":"Pont jó a vízállás, így át tudsz jutni a sziklák között a part szélén megbújó fokhoz."}
+{"id":"sharedassets0.assets:7734:dialogueText","source_sha256":"bca8250e9df676682955dd9eaeb53d9b304cb2d8e3a72958a3265213f25c5caf","translation":"Pár percig lazítasz és gyönyörködsz a kilátásban, aztán csobbanást hallasz."}
+{"id":"sharedassets0.assets:10736:dialogueText","source_sha256":"2c932bf74d2865da2962a8f193016dfa8a398f78d9730522a2151518d428ae06","translation":"Úgy tűnik, tiéd az egész hely."}
+{"id":"sharedassets0.assets:1279:dialogueText","source_sha256":"3d574368ae1fd3e8426cd99bd4ceb3c39f5b083d72244e74ad334bc922aa3b77","translation":"Egy karcsú, <i>meztelen</i> nő siklik ki a vízből, fel a sziklákra, épp előtted."}
+{"id":"sharedassets0.assets:7012:dialogueText","source_sha256":"5bc1c7c0816bf3b62378758ec69bd5c6efd1010d89872bd2728dc60b4fbdc0a5","translation":"Valerie kisiklik a vízből az előtted lévő sziklára."}
+{"id":"sharedassets0.assets:2819:choices[0].choiceText","source_sha256":"ea41abe045db190f060c2b69d66e8bd65483d296aa53e9991ba230574ccba3d3","translation":"Értetlenkedsz"}
+{"id":"sharedassets0.assets:2819:choices[1].choiceText","source_sha256":"5ddbb89a3343587241056ff5899ead47a7b452974307b2e23c5ec730d507700c","translation":"Kiborulsz"}
+{"id":"sharedassets0.assets:2819:choices[2].choiceText","source_sha256":"93018be273e653440fa8b52406d97722004db459c78561d2bdee488741393868","translation":"Flörtölni kezdesz"}
+{"id":"sharedassets0.assets:2819:dialogueText","source_sha256":"d451d2a79e0a1f87270b313ca7d9e589359cb3d2aa906594529dcbc0535fd0f3","translation":"Szia!"}
+{"id":"sharedassets0.assets:10260:dialogueText","source_sha256":"aab17de353b813ac152a6e9bd9adee6738fc427a92f902c2d50c0bf8a9ca06b7","translation":"Öö… szia?<page>\nMegkérdezhetem, miért vagy meztelen?"}
+{"id":"sharedassets0.assets:6955:dialogueText","source_sha256":"dcd69592ca3fc38252bf29b79695b41d95d9bb1d7e26b0e328f266bf8a887056","translation":"<i>Mi a fasz!?</i><page>\nMi a faszért… <b>ki</b> a fa-<page>\n…mi??"}
+{"id":"sharedassets0.assets:9053:dialogueText","source_sha256":"b529239429e338cc73e164050d1f937564a33c83f1039e79d5a693b3ecd2b4cf","translation":"<i>Neked</i> is szia."}
+{"id":"sharedassets0.assets:1989:dialogueText","source_sha256":"0911722a4c765ac8febf5ee7b42a60f9714c27ba0b43ba3c56b3815b1f1418c9","translation":"Kuncogva végigmér, aztán kézfogásra nyújtja úszóhártyás kezét.<page>\nNem akarsz udvariatlan lenni, így kezet fogsz vele, közben pedig észreveszed, hogy jól rálátsz a melleire."}
+{"id":"sharedassets0.assets:1322:dialogueText","source_sha256":"f76a703d4b26e79e4e04020a003873d1788136608ee03ec5d5bf9fcbfc525bed","translation":"Hát, itt lakom a foknál, szóval ez olyan, mintha betoppantál volna a hálószobámba…<page>\n…vagy inkább a gardróbomba.<page>\nNem sok halcsajt ismersz, ugye?"}
+{"id":"sharedassets0.assets:5083:dialogueText","source_sha256":"bc34953f5cc6daf5273e20fda2aec615231fda1dc0bc2658f997ec692b67307e","translation":"Hmmm, hát, <i>egyet</i> ismerek.<page>\nDe ő nem járkál pucéran…<page>\nÖö, na mindegy, <i>szia.</i>"}
+{"id":"sharedassets0.assets:4263:dialogueText","source_sha256":"2e167a1c0129f7ac7bb01bcfb5b2383716c298af8f332305437d0e659f0b9240","translation":"Örülök, hogy megismertelek, Valerie vagyok."}
+{"id":"sharedassets0.assets:1558:dialogueText","source_sha256":"3794366690f2a4454c9df9fe01e6124f52bd9ab24f35b11f5ee64f9bff70bdea","translation":"(you), öö, úgyszintén!"}
+{"id":"sharedassets0.assets:9855:choices[0].choiceText","source_sha256":"39c32394761c042bafddebed718e62ebeaa15c090f7ab5ec3f30038a04f8fc5f","translation":"Körülnézel"}
+{"id":"sharedassets0.assets:9855:choices[1].choiceText","source_sha256":"8e05e1aafe93c9138a616f797eb7ea0fe38dff56dcfc76ad8470a8d86614d6a5","translation":"Szórakozni jöttél"}
+{"id":"sharedassets0.assets:9855:dialogueText","source_sha256":"abdc344b453a249410f4eb87c48f8ab6e3f091881b99d4a271c749735189f100","translation":"Na és mi szél hozott ide hozzám a fokra?"}
+{"id":"sharedassets0.assets:1294:dialogueText","source_sha256":"44707e8f8cd0b90d8a7378674026a916327e783bd2c552bb5b27b777190ee06a","translation":"<i>Sziaaa!</i><page>\nHogy vagy?"}
+{"id":"sharedassets0.assets:2504:dialogueText","source_sha256":"4b20785a809f36a8b70f962e32df012932da349ba372a257c8ec50490d12fb2d","translation":"Hoztál megint valami finomságot?"}
+{"id":"sharedassets0.assets:10477:dialogueText","source_sha256":"81824bac578b80767611bca80742cf5234ff09a5d0612295e303b46f9476726a","translation":"Átgondoltad az ajánlatomat?"}
+{"id":"sharedassets0.assets:7999:choices[0].choiceText","source_sha256":"17bd1e46c4e0741c6087d2529cb944885182b8e1647d8dd0144c5cada1f9f2fa","translation":"Csak benéztél"}
+{"id":"sharedassets0.assets:7999:choices[1].choiceText","source_sha256":"e88b054e8e7e32176d1066ed3df61bfb1395727f976ffbc70bf9135a4279f3ed","translation":"Hagyod, hogy leszívjon"}
+{"id":"sharedassets0.assets:8996:dialogueText","source_sha256":"b9d59ceebc2e91fc4b68a48ed9c5e643d2189d712632f27904cba5f8525109de","translation":"Épp most vettem észre, hogy ilyenkor ide lehet jutni.<page>\nGyönyörű a látvány."}
+{"id":"sharedassets0.assets:3218:dialogueText","source_sha256":"cf1266f67efcdd7bde3354ba64e48a30569ef5478f546a1c6c1707e6336f3dec","translation":"Hallottam, hogy van errefelé néhány csinos hölgy, aki szeret szórakozni.<page>\nKezdem azt hinni, jól hallottam."}
+{"id":"sharedassets0.assets:1900:dialogueText","source_sha256":"9542cc50a6e7f65c4785e3cf45010b0efff670135ba9cbd05042732319344969","translation":"A naplemente és a csendesen ringó hullámok felé intesz, de úgy tűnik, ő magára érti a bókot."}
+{"id":"sharedassets0.assets:2611:dialogueText","source_sha256":"44e8c1523c9508aca69605d2243dbc13eb49d517aee56900999f0c8d818e64fd","translation":"Valerie kissé elpirul és felkuncog, közben végighúzza a kezét az oldalán."}

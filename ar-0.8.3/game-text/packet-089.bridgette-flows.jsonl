@@ -1,0 +1,23 @@
+{"id":"sharedassets0.assets:1020:dialogueText","source_sha256":"16bf0867e668fc425897763fd7f6fbd9b4c0241a032ee8b21ac7b0eeb29c9cac","translation":"لا، سأدعكِ تعودين إلى عملكِ."}
+{"id":"sharedassets0.assets:1211:dialogueText","source_sha256":"e21f503a620370c29ef8b45bbca1ef30cffba169493c653eb1eb98b144f8f7a8","translation":"هكذا، الآن يمكن للجميع رؤيتها!"}
+{"id":"sharedassets0.assets:2334:dialogueText","source_sha256":"5285a10b5122fc2e2051cd59ab82be78d82a64f4f28dfd0fb29a77f620657406","translation":"في أيّ وقت يا بريدج."}
+{"id":"sharedassets0.assets:2989:dialogueText","source_sha256":"dfe3702a1d82abd3e35b15dc30e55b3b0a69c326978718c8af4ce997af23ea90","translation":"آه؟ لي أنا؟"}
+{"id":"sharedassets0.assets:2992:dialogueText","source_sha256":"78df7d2585ff01a0478728bd2fa2e5d9c2f0c77e8081fc2f8ce52c43f57ed06a","translation":"أعجبتني فعلًا..."}
+{"id":"sharedassets0.assets:3733:dialogueText","source_sha256":"069174ab4b108889971247c09280c246d5459b6d38e597f70bd12fe2ccf685b4","translation":"*<i>أحم</i>*... حسنًا، عليّ العودة إلى العمل.<page>\nشكرًا مجدّدًا يا (you)."}
+{"id":"sharedassets0.assets:3805:dialogueText","source_sha256":"4db30f4a0f40d350ea3c28d4d8ef3e0612d74296e8655255eb6481e441f3bb69","translation":"يناسبني ذلك!"}
+{"id":"sharedassets0.assets:3814:dialogueText","source_sha256":"0f5cda61b394efb90e601346300cb85f48d3d920eb77a28c46d9e244675765c1","translation":"يسرّني أنها أعجبتكِ."}
+{"id":"sharedassets0.assets:3844:dialogueText","source_sha256":"9eec05088e5ace6e7844c0e743edc28770400f26bb3c442e14f237a54c63e031","translation":"تقترب منك وتقبّلك بتردّد في البداية، ثم تلتحم شفتاها بشفتيك بحرارة.<page>\nبعد لحظة تنتبه فجأة فتبتعد وتتنحنح. "}
+{"id":"sharedassets0.assets:5042:dialogueText","source_sha256":"35a06de9762a34425312a825f9697f5afb7e739db3064b0849af5a125e884119","translation":"لديّ هدية لكِ."}
+{"id":"sharedassets0.assets:5065:dialogueText","source_sha256":"74cfbbc77a82c50729068070f2a24b9cc6058f2d05f02b1adc2c84764e371ad3","translation":"<hide=bridgette><advancetime>تمكث قليلًا في المكتب قبل أن تعود إلى الردهة الأمامية."}
+{"id":"sharedassets0.assets:5464:dialogueText","source_sha256":"3a91cf9962784d99296a3b679a06c02a002df5f8a52f857281e98eff0185b2b8","translation":"تُخرج علبة البسكويت وتفتحها لها."}
+{"id":"sharedassets0.assets:5549:dialogueText","source_sha256":"fba3f194012d7503da8fa5d689c74a2635068e750f279f74448a7a93a161b32a","translation":"تأخذ الزهور إلى مزهريّة فارغة وتضعها فيها قرب مقاعد الضيوف كي يراها الجميع."}
+{"id":"sharedassets0.assets:6278:dialogueText","source_sha256":"70d6ca60a8de50293b8bb08f0e86917a6b314d7cffeaa2aa2d4f0a2e63af4efd","translation":"آه، نعم، في الحقيقة..."}
+{"id":"sharedassets0.assets:6360:dialogueText","source_sha256":"854d098e1014e0bbb74554242f625801cab698865ffd97f73c5fc6cbb2afd0f9","translation":"قلت لعلّها تهوّن عليكِ بقية اليوم."}
+{"id":"sharedassets0.assets:6748:dialogueText","source_sha256":"53ad19b30d36131a15dec98599317895d47d0f10e221a9ea616c8ade50ac54f7","translation":"آه، ما أجملها!<page>\nشكرًا لك يا (you)!"}
+{"id":"sharedassets0.assets:7744:dialogueText","source_sha256":"00cf7f93f25b4066a668f84c903b3ef67a9d618f42aa8dc136c417f84f3e1950","translation":"آه، نعم، أعجبتني حقًّا!<page>\nشكرًا جزيلًا!<page>\nهل كان هناك شيء آخر تريد الحديث عنه؟"}
+{"id":"sharedassets0.assets:7744:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"نعم"}
+{"id":"sharedassets0.assets:7744:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"لا"}
+{"id":"sharedassets0.assets:8185:dialogueText","source_sha256":"121d3c248f1d139e120280aadcceb1f11060f2735c888c7becedd53c06d4f2c4","translation":"تبتسم لك ابتسامة عريضة ثم تعود إلى التركيز على الأوراق أمامها."}
+{"id":"sharedassets0.assets:8637:dialogueText","source_sha256":"d308d3ead6cf9def51c44cd5a26c1143ef8e31625c76ffba0504f8ef554b68c1","translation":"حسنًا، أحضرت لكِ شيئًا."}
+{"id":"sharedassets0.assets:9168:dialogueText","source_sha256":"9625bb816f98f010ca0d09712129634ff230bbc34357f204fb18e5b22bb0fca7","translation":"تُخرج الزهور فتلمع عيناها."}
+{"id":"sharedassets0.assets:10869:dialogueText","source_sha256":"f0ab031112ff528bb3a686c66a5d437475e7b22e2722e8100ea500faa142b13a","translation":"يمكنكِ أن تأخذي هذه عنّي..."}

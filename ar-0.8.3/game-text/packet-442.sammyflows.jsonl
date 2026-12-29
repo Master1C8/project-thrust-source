@@ -1,0 +1,16 @@
+{"id":"sharedassets0.assets:2008:dialogueText","source_sha256":"b4eff799a02718638604102fda2f0a5212506d7e667b33ae65b3935fc93ee228","translation":"هم؟"}
+{"id":"sharedassets0.assets:2302:dialogueText","source_sha256":"9a4b887bb4cdd40a60d104c4edda84b9f2ad9832d8108901de4e65d6dcbcdbcc","translation":"<hide=sammy><settime=12>تقضي وقت الانتظار في إنجاز بعض المهام في المكتب حتى تحين الساعة 12، ثم تخرج للقاء سامي في المطعم."}
+{"id":"sharedassets0.assets:2862:dialogueText","source_sha256":"64bc207b49ad98ce2a56e5b29defeb283d435952da0ff47e066df9e5d4ed7f4a","translation":"تحمرّ خجلًا بعض الشيء."}
+{"id":"sharedassets0.assets:3397:dialogueText","source_sha256":"cd8c257fe577cb095c1cd5174cf21e8c218da7b181d4191af3562ef2aba36245","translation":"أجل، يمكنني البقاء لوقت متأخّر إن لم تمانعي.<page>\nلعلّنا نجد أشياء أخرى نعمل عليها... لاحقًا."}
+{"id":"sharedassets0.assets:4183:dialogueText","source_sha256":"ae7f77fc151b9865d3a23dc600b6ae835bf5edd2afc03fc5babfc5b1d137e34a","translation":"طبعًا، شكرًا على مساعدتك!"}
+{"id":"sharedassets0.assets:4779:dialogueText","source_sha256":"e4b231b729390853d022be92000868bcad5f000c74abacc01d33a7af3774c224","translation":"حين رأيتها، حسنًا، خطر لي أنكِ قد تحبّينها."}
+{"id":"sharedassets0.assets:5192:dialogueText","source_sha256":"a32faf3b66bd59971e95a42a53cd5f652790075f9eb7dd545ad0bf992b0ab852","translation":"حسنًا! <page>انتهينا!<page>\nلكــن... لا أمانع أن نبدأ من الآن ببعض أعمال الغد.<page>\nأعني، إن أردت أنت."}
+{"id":"sharedassets0.assets:5192:choices[0].choiceText","source_sha256":"fbc14012c039efd85ed9c6666ccf71ebca7f27ee4d62516a4e8fc4ad343739d4","translation":"ابقَ إلى وقت متأخّر"}
+{"id":"sharedassets0.assets:5192:choices[1].choiceText","source_sha256":"2016a49111c0e378b5ea2252d4064c4c5f7a62e4ed79eaae8662cf72dc6a5c5f","translation":"انصرف"}
+{"id":"sharedassets0.assets:5333:dialogueText","source_sha256":"2ac780fcc0ec98daa4724f50eb1bd75000cb58ea3b1eb4df8f294c39bec76c02","translation":"آه، أجل!<page>\n... فلنبدأ!"}
+{"id":"sharedassets0.assets:5601:dialogueText","source_sha256":"f2d286834ccd5d07a0572b582353863bb564da65d2e469727946b178abc1c6c9","translation":"عليّ إنهاء بعض الأمور هنا. نلتقي هناك عند الساعة 12؟"}
+{"id":"sharedassets0.assets:6619:dialogueText","source_sha256":"ed311136ed4f3b72223933cf69ab19ec1b74a99f99a384959bc637f06318278a","translation":"<emotion=shocked>يا إلهي! شكرًا!"}
+{"id":"sharedassets0.assets:7171:dialogueText","source_sha256":"55e93f530406138fba379bae9bfa37d06b010f7cd34f85aa1f061469ccd1885e","translation":"تمدّ إليها باقة الزهور فترى عينيها تبرقان."}
+{"id":"sharedassets0.assets:7480:dialogueText","source_sha256":"c36a82c5ef36e56a7f5c66dfa09f180915f8c291002c23ba2a7a55116f158dfc","translation":"حسنًا، خذي وقتكِ."}
+{"id":"sharedassets0.assets:8724:dialogueText","source_sha256":"aed083ddc1240454003f9e05d765b2685af940b4581da541bdb1096b3226d443","translation":"في الحقيقة، أمم... لديّ شيء لكِ."}
+{"id":"sharedassets0.assets:9757:dialogueText","source_sha256":"7653237bb39ae3bcc69a6abf45597fab1f9618d2424ea73256090f41668db025","translation":"همم، عليّ أن أهتمّ ببضعة أمور.<page>\nربما في وقت آخر؟"}

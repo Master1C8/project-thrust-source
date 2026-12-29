@@ -1,0 +1,30 @@
+{"id":"sharedassets0.assets:9548:dialogueText","source_sha256":"657ccdeb4b297b4368d3914ec9275635c167d3c4b71ed0f851a0026da55da5af","translation":"<show=cheer>Uy, hello!"}
+{"id":"sharedassets0.assets:2676:dialogueText","source_sha256":"db20152ab2bd53329307bc687b106c5aeeee3eba7f35cf2d4d0b90cf0253531e","translation":"Ay, ang cute mo!"}
+{"id":"sharedassets0.assets:4568:dialogueText","source_sha256":"9e21c7a6783247df69515a6f2ff39d224ee76113ca132d5480c793bce42ece40","translation":"Ay, ah, salamat...<page>\nIkaw rin!"}
+{"id":"sharedassets0.assets:10674:dialogueText","source_sha256":"97b1f7fa2da18ab84e4f9c5c3ecec41861dc3db12417377ac067d4b85eef385d","translation":"Napatawa siya nang mahina at bahagyang namula."}
+{"id":"sharedassets0.assets:7664:dialogueText","source_sha256":"b3d116296d6e85c3f872f260380e6d374a9b23680049171b4a8d01c222507026","translation":"Ang saya no’n... pinatunayan mong mali ang ilang tsismis tungkol sa mga tao."}
+{"id":"sharedassets0.assets:10348:dialogueText","source_sha256":"54eab6ee7e3c3f7d767f11f3f82d7086bdf833705e6edf18f325e75398fbf655","translation":"Tsismis?"}
+{"id":"sharedassets0.assets:1321:dialogueText","source_sha256":"2b98ffae33eba9961268988010fc8f4c07bd8a8e6a9289ad01aa5be6760c48cf","translation":"Ah, maliit daw ang mga tao...<page>\nat halos wala raw silang inilalabas...<page>\nat ang bilis daw nilang labasan...<page>\nat sila raw-<autoadvance>"}
+{"id":"sharedassets0.assets:1698:dialogueText","source_sha256":"a64520ff82a9ebd697449d70fecbbff7907de5b182dad29d02897d46c04b9a39","translation":"Oo na, oo na, gets ko. Wala palang kuwenta sa kama ang mga tao."}
+{"id":"sharedassets0.assets:4294:dialogueText","source_sha256":"d8e8f11ce80e6978cdfcd849ef38445a294264cb8fb451bf67a767289e124e54","translation":"Umirap ka, medyo naiinis na may gano’n palang mga tsismis. "}
+{"id":"sharedassets0.assets:6684:dialogueText","source_sha256":"2315a1af83972179eb65cfc397bad9de4856d29e1381e40f69ce99e952d9015e","translation":"Sorry! Narinig ko lang ’yon!<page>\nPero sigurado na akong hindi totoo... susubukan kong itama ’yon kapag may bumanggit ulit..."}
+{"id":"sharedassets0.assets:1470:dialogueText","source_sha256":"c9cefec29a35a52645910c1f4408410e1dcc057f4a17d2da55dcd27bacfc98c9","translation":"Salamat, pero hindi mo naman kailangang gawin ’yon."}
+{"id":"sharedassets0.assets:8568:dialogueText","source_sha256":"b94a78e0da9bfb6b002cb683087bd439d2e2f6fb98c0cce09a123ea864e96d93","translation":"Ay, kailangan ko!"}
+{"id":"sharedassets0.assets:2088:dialogueText","source_sha256":"a6100919a415431730c58e45f5f8a85b25875c2387b5bde768b3bfbbe48a09c1","translation":"Lumapit siya at ipinatong ang isang kamay sa hita mo."}
+{"id":"sharedassets0.assets:4011:dialogueText","source_sha256":"541dddc157ec18bd00c69b6154288ce41263052c99191d7f8822408d675e32d7","translation":"Maliit na bagay lang ’yon kumpara sa ginawa mo para sa ’kin..."}
+{"id":"sharedassets0.assets:1453:dialogueText","source_sha256":"f96261dd12240c5c084ae5416455bfb2158e8aa209edc980069230f00686490a","translation":"Umatras siya na nakangisi."}
+{"id":"sharedassets0.assets:1468:dialogueText","source_sha256":"84d5ae2b1ad68720ad166de10cbe6fd9273a1630d893389ca55e35c6ea131554","translation":"Sana maulit natin ’yon minsan!"}
+{"id":"sharedassets0.assets:5589:dialogueText","source_sha256":"283d39f2fd0c5bad7343234bafd628735b8bf643e7857e06dc0cbe711ccb37b3","translation":"Punô na naman ako, salamat sa maestro mismo."}
+{"id":"sharedassets0.assets:6486:dialogueText","source_sha256":"3d22f904daa9aaa1d6a6905047f60636b6494a81fd6e0237de1c71b9639e8eae","translation":"Heh, salamat.<page>\nMadali naman basta ikaw ang tumatanggap. "}
+{"id":"sharedassets0.assets:9000:dialogueText","source_sha256":"b6f1ba3e7fb2c6a1cfc8a0e4777d60bc635d73529e9e1c561a2e7b88cf1dcded","translation":"Namula siya nang husto at inikot-ikot sa lupa ang isa niyang paang may kuko. "}
+{"id":"sharedassets0.assets:8752:dialogueText","source_sha256":"45f3fd9188464c2aa4eae1f42b8fb53233fe28aae529816e98b5f3dae3fe4c62","translation":"Hmm, kung lagi mo ’kong pupunuin nang ganyan...<page>\n...baka puwede tayong magkita sa mas karaniwang paraan?"}
+{"id":"sharedassets0.assets:8752:choices[0].choiceText","source_sha256":"85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e","translation":"Oo"}
+{"id":"sharedassets0.assets:8752:choices[1].choiceText","source_sha256":"1ea442a134b2a184bd5d40104401f2a37fbc09ccf3f4bc9da161c6099be3691d","translation":"Hindi"}
+{"id":"sharedassets0.assets:7693:dialogueText","source_sha256":"d0feccfe68ff0ed4b9606ed7b6f2eff9787ed4aca5b8d75a4425eb28e47cba06","translation":"Oo, baka puwede..."}
+{"id":"sharedassets0.assets:3033:dialogueText","source_sha256":"55eb7f94309f462828467b24fddd08e0106b01b22926bc2200c4edfbcf374431","translation":"Sige, ayos!<page>\nSa ngayon, aabangan ko muna ’yang kahanga-hangang higante mo sa ibaba.<page>\nO siya, kita na lang tayo!"}
+{"id":"sharedassets0.assets:2418:dialogueText","source_sha256":"d9ede538b46a355c632bf0abc9eda3c75206cf3e4592134c6a9571df9163a91a","translation":"Mmm... huwag na siguro."}
+{"id":"sharedassets0.assets:10126:dialogueText","source_sha256":"9c4650de09183d8a274026bd8f588060775b70b910cd9f907082978172a228b5","translation":"Hmmm, mukhang dito na lang talaga tayo laging magkikita sa kubol...<page>\nIkaw at ’yang mabait na higante sa pantalon mo.<page>\n"}
+{"id":"sharedassets0.assets:9645:dialogueText","source_sha256":"63078b243f49c5853f07ee8f950f5579cce4ba7782acecac6b708b73cbc8dfe9","translation":"Humagikgik siya at tumingin sa pundya mo."}
+{"id":"sharedassets0.assets:3931:dialogueText","source_sha256":"d465e24d9cf1334b9ad5c92d0ae4462919d0b8e24581c3a0aac7137c49cce58f","translation":"O siya, kailangan ko nang umalis!<page>\nKita tayo!"}
+{"id":"sharedassets0.assets:7427:dialogueText","source_sha256":"ef9c53ad900628ebe93467d097cc3e4baafb0ea6c72d800fe8b570c441576684","translation":"<hide=cheer>Umikot siya at patakbong lumayo bago ka pa makapagsalita ulit."}
+{"id":"sharedassets0.assets:6603:dialogueText","source_sha256":"bf5d530dbbf06c4b37b4afe9031dab9715aacfa57d6c38a8622afe8895dbcaab","translation":"Ha... masigla talaga siya..."}

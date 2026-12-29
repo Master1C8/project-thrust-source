@@ -1,0 +1,10 @@
+{"id": "sharedassets0.assets:6239:dialogueText", "source_sha256": "bb7ad5f4b3cab7833cc2e4fd9764c02fc6f66a0a3370d31481ccb83edc3293b9", "translation": "<b><i>Гарві!!</i></b>"}
+{"id": "sharedassets0.assets:5818:dialogueText", "source_sha256": "5191f55df0515f22410105a037a51cd78e82031eaa46a64edeb63870cda8aba4", "translation": "Та бляха, гаразд!<page>\nЗаходь і знімай кляті черевики. Ми це приміщення орендуємо!"}
+{"id": "sharedassets0.assets:9386:dialogueText", "source_sha256": "244abd86b6c556407c2da7163ad67fc816c8c962c8a71a87315043385d925c1e", "translation": "<hide=harvey>Ти заходиш і не забуваєш роззутися, поки Гарві зникає за рогом."}
+{"id": "sharedassets0.assets:6376:dialogueText", "source_sha256": "09d3dfec70b90341914400f99aec5137108d643694fcae82dafd039cf04406e1", "translation": "Ти йдеш слідом, завертаєш за ріг і бачиш, як Ліллі позує в розкішній сукні.<page>\nНа мить ти просто завмираєш і дивишся.<page>\nКілька спалахів фотоапарата приводять тебе до тями."}
+{"id": "sharedassets0.assets:6772:dialogueText", "source_sha256": "e537dd69d2dd2469ef0be11f12e6831a27db93a4b97bdd2af45478a456c631d0", "translation": "Привіт, (you), готовий до роботи?"}
+{"id": "sharedassets0.assets:6772:choices[0].choiceText", "source_sha256": "85a39ab345d672ff8ca9b9c6876f3adcacf45ee7c1e2dbd2408fd338bd55e07e", "translation": "Так"}
+{"id": "sharedassets0.assets:6772:choices[1].choiceText", "source_sha256": "d61c9d27f5845ec10aa5ea7d0a07f913f4d6e568f553d0873bc6a80c3ceb7084", "translation": "Узагалі-то..."}
+{"id": "sharedassets0.assets:5474:dialogueText", "source_sha256": "6f6dc9d52bc60325db338baec388b4d3827b4a4edd0178cf306047597e5989e1", "translation": "Авжеж."}
+{"id": "sharedassets0.assets:9659:dialogueText", "source_sha256": "ab914e1c17456c47b52f439946526f6c714ec8822e20b0b8c88528507441d2b7", "translation": "Чудово!<page>\nЯ зараз переодягнуся."}
+{"id": "sharedassets0.assets:4870:dialogueText", "source_sha256": "2ffa7ae4671ffd8831d29acdc73c9b27a25d1cdd3a323b5b34a6c0390d634381", "translation": "Ліллі виходить із кімнати, а Гарві починає переставляти обладнання. "}

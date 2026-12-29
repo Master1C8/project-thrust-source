@@ -1,0 +1,33 @@
+{"id":"sharedassets0.assets:1848:dialogueText","source_sha256":"f1eecf0d24ea76bf734668a65ecb4ad3de9a1f1cd5b12573bfde57e54a44864f","translation":"Kesztyűben elég nehéz megfogni a szalag végét a tekercsen.<page>\nElőbb le kellene vennem a kesztyűt."}
+{"id":"sharedassets0.assets:1903:dialogueText","source_sha256":"354528c0598061b1bf70ae3b0f08ac47034b1e2e774bc8f09eb00353c7504d9c","translation":"Melyik szerszámot szeretnéd használni?"}
+{"id":"sharedassets0.assets:1903:choices[0].choiceText","source_sha256":"5c4a86a81eca111d4f09d9c877b5e3a0c5c0a713fd4834a66112807410d633cb","translation":"Kesztyű"}
+{"id":"sharedassets0.assets:1903:choices[1].choiceText","source_sha256":"bcf057618e03ffa76cb77982edeb81e8ee18255f82f50762650e1b5a9b2e501d","translation":"Csavarkulcs"}
+{"id":"sharedassets0.assets:1903:choices[2].choiceText","source_sha256":"3e21b6da330217c7376e210a109705487e1b1f7285cfb8e10a4a7ac2d82386b3","translation":"Csavarhúzó"}
+{"id":"sharedassets0.assets:1903:choices[3].choiceText","source_sha256":"cf8363970c5e12830b0f367d7e57921d2cd0c68238ff508275e085dc4ce9d2bb","translation":"Kalapács"}
+{"id":"sharedassets0.assets:1903:choices[4].choiceText","source_sha256":"0d7b89bdb5a5916235aafb83a314fe334e14af39cefb2e2910e146f829f932d9","translation":"Szalag"}
+{"id":"sharedassets0.assets:1903:choices[5].choiceText","source_sha256":"b32362965ab4d7d8c1a93f9526247f87666befb8faf15e0d3f8736609623a93f","translation":"Hagyjuk"}
+{"id":"sharedassets0.assets:2212:dialogueText","source_sha256":"8fa4121a091ba4a690f626181c77619d65b7a8f94167039f4f0d355bacb1c4c2","translation":"Úgy látom, le kell vennem a csapfejet, mielőtt feltekerhetem a szalagot."}
+{"id":"sharedassets0.assets:2753:dialogueText","source_sha256":"3be46848240c9c2a89d616992a5941db06a66c142cc9b10eb5502828f438f1a5","translation":"Erősen tartod a csavarkulcsot, és finoman ütögeted a kalapáccsal. Egyre erősebben kocogtatod, amíg az anya meg nem lazul.<page>\nA cső menete most már szabadon hozzáférhető.<page>\nÚgy látszik, lekopott a szalag, vagy eleve rosszul tették fel. Ez okozta a szivárgást."}
+{"id":"sharedassets0.assets:3085:dialogueText","source_sha256":"bd84e7d42c455c54d1440cadd7b5e56d7bd6b4c9c2fe342e4a7a2db8ab701532","translation":"Mindkét kezemre szükség lesz a szalaghoz…<page>\nElőbb le kéne tennem, ami nálam van."}
+{"id":"sharedassets0.assets:3205:dialogueText","source_sha256":"abc85b521e8a18dda85582d499c348eba9d6e3cfa4cede1f5b805d19fc050488","translation":"Teflonszalagot tekersz a menet köré."}
+{"id":"sharedassets0.assets:3492:dialogueText","source_sha256":"55909b1c485944d16838c2ec7749dc573ba5ec9cd140be47536fb52ac4247fd6","translation":"Hé, Gigi! Úgy néz ki, itt minden rendben!"}
+{"id":"sharedassets0.assets:4682:dialogueText","source_sha256":"4b9db81fe875e73ce96e32fc2fa8f96eb2d088a3dbd62ab11b84047ba9fd0a1b","translation":"A csap még a helyén van."}
+{"id":"sharedassets0.assets:5023:dialogueText","source_sha256":"4a475c7cd1dfb4f65d0f703cd636fce756662d830079f599d6ecb9072094b74b","translation":"<advancetime><hide=gigi>Visszateszed a csapot, és a csavarkulccsal meghúzod.<page>\nÚgy néz ki, kész is vagy!"}
+{"id":"sharedassets0.assets:5695:dialogueText","source_sha256":"3233ddde46c9ed6dfb3174b82dfa83cfb4ba503ff0656f0f722efa256cd4492f","translation":"Megfogod a csavarkulcsot, ráfogsz vele a csapra, és finoman megkocogtatod a nyelét a kalapáccsal. A beszorult csap meglazul, aztán enged és elfordul, szabaddá téve a csövet."}
+{"id":"sharedassets0.assets:6667:dialogueText","source_sha256":"714bc115371fdd3821bb953de6273b0cfcfaa1775e99309a55349904307dd456","translation":"<music=smoothlovin>Bemész vele a lakásába. Megmutatja a csapot, a szerszámokat már elő is készítette neked."}
+{"id":"sharedassets0.assets:6728:dialogueText","source_sha256":"a088fbef7ce324b02914cd10bb4ee47e731cc1f661b876e769825b01a8fd4c17","translation":"Látod, hogy a csap menete csupasz. Úgy fest, a régi tömítőanyag tönkrement, ezért szivárog."}
+{"id":"sharedassets0.assets:7224:dialogueText","source_sha256":"a088fbef7ce324b02914cd10bb4ee47e731cc1f661b876e769825b01a8fd4c17","translation":"Látod, hogy a csap menete csupasz. Úgy fest, a régi tömítőanyag tönkrement, ezért szivárog."}
+{"id":"sharedassets0.assets:7437:dialogueText","source_sha256":"717f7e7fdea8c27792fafd3fcb5e6b9867537dec99cb7e024e25af7b9be586a3","translation":"Leveszed a kesztyűt."}
+{"id":"sharedassets0.assets:7690:dialogueText","source_sha256":"2ab614627f878bb6f9b44ce6e1ccf8aa5c37e79d48bbdcabf32bf88838e9976b","translation":"Mielőtt visszaszereled, körbe kell tekerned a menetet szalaggal."}
+{"id":"sharedassets0.assets:8635:dialogueText","source_sha256":"63c85f5e1a33a88730274126020f140fc726304015fd0a2e3a96944caf38f889","translation":"A csap le van szerelve, és látszik a cső menete."}
+{"id":"sharedassets0.assets:8799:dialogueText","source_sha256":"3a241a0eb338c66427d971267516d6adc0d5a2e0066e57432289c11b67408bce","translation":"Jobb, ha kesztyűt húzol, mielőtt kézbe veszed a szerszámokat."}
+{"id":"sharedassets0.assets:9118:dialogueText","source_sha256":"968be35fcca51d12fc46856308a05c9c62716355fc140a8dae964eeee6234f2b","translation":"Itt nem sokra mész a csavarhúzóval."}
+{"id":"sharedassets0.assets:9177:dialogueText","source_sha256":"bab12fa687c8f60daa40c4f917462cc9f2cb49342889c72b1fbf7f4b1ec80be1","translation":"Előbb szét kell szedned a csapot, hogy lásd, mi a baj. Csak utána jöhet a szalag."}
+{"id":"sharedassets0.assets:9214:dialogueText","source_sha256":"f0a40ab22baa1c4fd45255586ef085676f445eed774d50914e995f82f24bb8a1","translation":"Teljesen megnyitja a csapot, és…<page>\nNem csöpög, nem szivárog, és egy vízsugár sem spricceli le a felsőjét."}
+{"id":"sharedassets0.assets:9941:dialogueText","source_sha256":"4b9db81fe875e73ce96e32fc2fa8f96eb2d088a3dbd62ab11b84047ba9fd0a1b","translation":"A csap még a helyén van."}
+{"id":"sharedassets0.assets:994:label","source_sha256":"5c4a86a81eca111d4f09d9c877b5e3a0c5c0a713fd4834a66112807410d633cb","translation":"Kesztyű"}
+{"id":"sharedassets0.assets:2131:label","source_sha256":"0d7b89bdb5a5916235aafb83a314fe334e14af39cefb2e2910e146f829f932d9","translation":"Szalag"}
+{"id":"sharedassets0.assets:2396:label","source_sha256":"bcf057618e03ffa76cb77982edeb81e8ee18255f82f50762650e1b5a9b2e501d","translation":"Csavarkulcs"}
+{"id":"sharedassets0.assets:3602:label","source_sha256":"7148863c0829ce498e8a4f2b617c1bfc31eb19ca224f2b777f119041cb5733df","translation":"A csap vizsgálata"}
+{"id":"sharedassets0.assets:7981:label","source_sha256":"3e21b6da330217c7376e210a109705487e1b1f7285cfb8e10a4a7ac2d82386b3","translation":"Csavarhúzó"}
+{"id":"sharedassets0.assets:9349:label","source_sha256":"cf8363970c5e12830b0f367d7e57921d2cd0c68238ff508275e085dc4ce9d2bb","translation":"Kalapács"}

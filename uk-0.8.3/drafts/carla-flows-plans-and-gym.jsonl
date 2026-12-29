@@ -1,0 +1,14 @@
+{"id": "sharedassets0.assets:976:dialogueText", "source_sha256": "e24c32a9800917cee1a28c6311ed4aae0d032d792e2dcde34d624f3ae3e4c1e5", "translation": "Спортзал, той, що на 68-й?"}
+{"id": "sharedassets0.assets:9185:dialogueText", "source_sha256": "476155eb4b032533e4669e3ad87e8d09af85b23aef05eadfe894a625628e9093", "translation": "Так. Ти його знаєш? "}
+{"id": "sharedassets0.assets:7217:dialogueText", "source_sha256": "f17ba1e96998bbefa1794b3756efeb12c9e3748c1370e6cc21982397b6e2766f", "translation": "Так, я туди ходжу на фізичну терапію. "}
+{"id": "sharedassets0.assets:3198:dialogueText", "source_sha256": "d8330e7db5a0fdac5771f66b378627a994d0e73e901a0ae770a2706f8f90a411", "translation": "А, точно. Як у тебе з відновленням?"}
+{"id": "sharedassets0.assets:3198:choices[0].choiceText", "source_sha256": "c939327ca16dcf97ca32521d8b834bf1de16573d21deda3bb2a337cf403787a6", "translation": "Добре"}
+{"id": "sharedassets0.assets:3198:choices[1].choiceText", "source_sha256": "6fe7d7112caaba1b1bc7bfa656974ac4016cc525a7286117494f5b29dfec1f77", "translation": "Погано"}
+{"id": "sharedassets0.assets:7775:dialogueText", "source_sha256": "3c7f495d304c519822dfe890ecb7746bfc0d279dc9df102bb21dc80b67c60ff0", "translation": "Взагалі-то добре. Важко, але я справляюся. Може, навіть буду в кращій формі, ніж до цього, якщо не зважати на кілька шрамів. "}
+{"id": "sharedassets0.assets:1763:dialogueText", "source_sha256": "c3cb566533f559a46d6c57106e2f442f473d89752a5164650b5e62370ca2568f", "translation": "Схоже, ти чудово справляєшся!<page>\nЯкщо будеш там на вихідних, може, й мене зустрінеш.<page>\nМоже, покажеш, за якою програмою займаєшся?"}
+{"id": "sharedassets0.assets:8161:dialogueText", "source_sha256": "75464afd303f5f2336acd852a7cc3ef15785e4491335a4fa75ef0c036808955a", "translation": "Так, звісно. Було б добре мати з ким поговорити."}
+{"id": "sharedassets0.assets:6534:dialogueText", "source_sha256": "6da8321163b46666c7c117331f5fb2abf157b7cb9ff013dbcce0b6cda0143620", "translation": "<i>Ну</i>..."}
+{"id": "sharedassets0.assets:7659:dialogueText", "source_sha256": "b21349bf86e2564c38bce1e00fd02955d7868c0165b24d2732778826dac31c84", "translation": "Ти починаєш перелічувати всі свої негаразди з відновленням, і Карла трохи похмурнішає.<page>\nЗрештою здається, що вона тебе вже й не слухає."}
+{"id": "sharedassets0.assets:10912:dialogueText", "source_sha256": "81f4c098bd00d82ba3a45aeb7dee365f70d23ae044f4bd04b08b9e07a9a2d970", "translation": "...і коли прокидаюся вранці, усе болить набагато сильніше."}
+{"id": "sharedassets0.assets:2727:dialogueText", "source_sha256": "72d01ff61c0add32161b8467e86dbcb506b3ecbf1ae84edf3cda523314381f99", "translation": "Так, *ого*. Ну, схоже, тобі варто послідовніше дотримуватися курсу фізичної терапії."}
+{"id": "sharedassets0.assets:9127:dialogueText", "source_sha256": "e65cab3c1f5d1945c4332e5f2c6436b501ea3ff4bcd948f0572f49dea7e6d098", "translation": "Так і зроблю, просто поки що дуже важко."}

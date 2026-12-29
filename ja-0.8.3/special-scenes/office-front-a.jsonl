@@ -1,0 +1,43 @@
+{"id":"sharedassets0.assets:9476:dialogueText","source_sha256":"d52c49ab77d6558a28244c113e9da9d97b8a0e4c2e34a685f4036c9f67bacb0d","translation":"<position=right,sammy><position=left,august><show=sammy><show=august>……だから、今度絶対寄ってみます。"}
+{"id":"sharedassets0.assets:8150:dialogueText","source_sha256":"09fed366cda74d04205ee3be27a9e3e6e6260855b14bb747a450f8e2de866c12","translation":"ああ、いいね。"}
+{"id":"sharedassets0.assets:7275:dialogueText","source_sha256":"3e731757676e9aa23c6fad75b55b5f5b9abdb2089cce5ad889f5b2e01a7e5a6c","translation":"やあ、何の話？ "}
+{"id":"sharedassets0.assets:4925:dialogueText","source_sha256":"b6e60e285ce66a3281ccea0a8ff4452d87870a50495d7d33b8db3626048a2284","translation":"あ、アキアク巡査にマグノリアの店の話をしてたんです。"}
+{"id":"sharedassets0.assets:7960:dialogueText","source_sha256":"5fc86d68b7c6c50915e0a0b4031798b9a33b55d13bcb883c513a6c4244eeacb3","translation":"オーガストでいいよ、サミー。オーギーでもいいし。"}
+{"id":"sharedassets0.assets:10777:dialogueText","source_sha256":"63e69eeaad7006e2350030cb68faeb9f00892ac653d927c9c378a2927c1c483c","translation":"へへ、すみません。つい堅くなっちゃって。"}
+{"id":"sharedassets0.assets:5448:dialogueText","source_sha256":"ae8764d3850498d9a0d107ed35dd61479135cfd8fef88965a69a1d65a5fd6b9e","translation":"マグノリアの店って？"}
+{"id":"sharedassets0.assets:6404:dialogueText","source_sha256":"c1cf03b39acc970847c1f2e76c31a42a1d35fe2e19d67f5703cf6ab4ff4dcb65","translation":"えーと、ギフトショップみたいなとこだよな？"}
+{"id":"sharedassets0.assets:1012:dialogueText","source_sha256":"cdc7ebc001250566f659d99ecbb0365b1647e0de3b1af6fc98a49682b82c5806","translation":"そうです！"}
+{"id":"sharedassets0.assets:10916:dialogueText","source_sha256":"f465c898a3845b1e5c36db0e43565e1ec86fe945258c75a2d9c2729344f7bd8c","translation":"うん、サミーがそこに寄って、お前に何か買おうかなって、たとえば――<autoadvance>"}
+{"id":"sharedassets0.assets:1152:dialogueText","source_sha256":"4e72653cc31a12b51fa4cb8429b6c8b26bfb504a830b6f82f52c532e9db4adb5","translation":"<ov=shocked>あーっ、もうこんな時間！　休憩終わりだ、戻らなくちゃ！"}
+{"id":"sharedassets0.assets:1978:dialogueText","source_sha256":"239d1c04ac4f5bd4f6de7f9a4c571e6667a9aee602ed47a223ce9aeac1141f9b","translation":"<hide=sammy>サミーはそそくさと建物に戻っていき、取り残された二人はその慌てぶりに首をかしげる。"}
+{"id":"sharedassets0.assets:5047:dialogueText","source_sha256":"d9411a77e98d974b977f0821dd1f0a427d47cce8ee3d736dadaf10c9d45b2acb","translation":"<position=center,2,august><i><vslow>そ、そっかぁ……</vslow></i><page>\nで、その店はどこだっけ？"}
+{"id":"sharedassets0.assets:7555:dialogueText","source_sha256":"ee220269e819980cb2ce74e664e804b1d2cbd97e6f9d19f9ee4bea2c5a8d9b25","translation":"ああ、えっと、中心街西部の広場にあるって言ってたかな？"}
+{"id":"sharedassets0.assets:3734:dialogueText","source_sha256":"548c9d221645d1922969ead9d08f4f0e6eb11566c53ee72208beea2060b10ddb","translation":"ふーん……分かった、俺も寄ってみようかな。<page>\nじゃあな、オーギー。"}
+{"id":"sharedassets0.assets:2521:dialogueText","source_sha256":"226d7501fe817e60f86800c7a4b5c66328808ea239511e9e076876e00e3c4638","translation":"おう、またな。"}
+{"id":"sharedassets0.assets:3561:dialogueText","source_sha256":"f527acea2676741c7556674c12b1210013db762caa125ea22c8c710da3c03bca","translation":"<position=right,sammy><position=left,august><show=sammy><show=august>……気が向かなきゃ何も買わなくていいんだけどさ。友達だし、一応言っとこうと思って。"}
+{"id":"sharedassets0.assets:4738:dialogueText","source_sha256":"5bd6acb6484d39e203ea3b273c903fd5f1070c4527511b216d379f23939be2d0","translation":"<ov=shocked><i>友達？</i>　私のこと、友達だって言ったんですか？？\n"}
+{"id":"sharedassets0.assets:10639:dialogueText","source_sha256":"4e1419d9e8f3743b5528275718dc7759139ead88f54d7f87df34e5e0db2b7e4e","translation":"やあ、話の途中に悪いな。誰のこと？"}
+{"id":"sharedassets0.assets:10360:dialogueText","source_sha256":"47cedd2d2125b180985fd397b19154e98247086357b6fd58ccf79c51842fa2ce","translation":"<ov=none><emotion=talking>こんにちは、(you)。"}
+{"id":"sharedassets0.assets:9473:dialogueText","source_sha256":"3fb4df0b9a99aa0dd18f993e37f82711c9f9115d6eadc447a382272590565379","translation":"よお、(you)。妹のサマーのことだよ。<page>\n……うん、サミー。友達だって言ってたぞ。<page>\n二人とも仲いいんだろ？"}
+{"id":"sharedassets0.assets:8580:dialogueText","source_sha256":"f48bf86882dab47b8f0cf762fba15c404b50bf27df8394138aa8fca41a5774b2","translation":"オーロ・ロッソにはよくお昼を食べに行くから、しょっちゅう会うんです……<page>\n確かに、いつも席まで来て、その日あったことなんかを話すんですけど……<page>\n私、ただのお客さんだと思ってました。 "}
+{"id":"sharedassets0.assets:4303:dialogueText","source_sha256":"36570ed4ecf8799a20ceb5c8d7687ecad9e379140075d273cf1fcb62e2eae10d","translation":"まさか。あいつ、仲良くなりたいと思わない相手には、わざわざ話しかけたりしないよ。<page>\nそういえば、俺と近況を話すときも、だいたいサミーがどうしてるか教えてくれるし。"}
+{"id":"sharedassets0.assets:7222:dialogueText","source_sha256":"65bee64d3453d57c1a5e5b48c965cfb75d825203ea86abbf01b59e2f619063c2","translation":"<ov=nervous>うわあ、私、ひどいことしちゃったかも！"}
+{"id":"sharedassets0.assets:3081:dialogueText","source_sha256":"17475fc14fb51a4d82dc835b9c057d8c61ec1f93a66b44f9c9514591e83f52b2","translation":"え、なんで？"}
+{"id":"sharedassets0.assets:8929:dialogueText","source_sha256":"4b1d1b690a2391ab15ffe9e98e5507f621cf63f1442fb4d50e235419dec434a6","translation":"友達だと思ってくれてたのに、お店の外でもっと仲良くなろうとか考えたこともなくて、その……<page>\n馴れ馴れしくしたくなかったんです……"}
+{"id":"sharedassets0.assets:2073:dialogueText","source_sha256":"6ccc94e935614b4ea35e9f0879a81fdea833920c8bf966e4d50da6c2f78a4906","translation":"サム、<i>落ち着けって</i>。仕事とかでめちゃくちゃ忙しいの、あいつも分かってるよ。な？<page>\n気にしなくていいし、別に仲良くしたくないならそれでもいい。あいつも気にしないって。"}
+{"id":"sharedassets0.assets:9963:dialogueText","source_sha256":"4c105c826df12d4cda8529dd113d726b66c121e7f0be67236616504a24ab8544","translation":"<ov=shocked>いえ、仲良くしたいです！<page>\n<ov=none><emotion=talking>サマーってすごくかっこよくて、自信があって、自然体で、それに……<page>\n<emotion=talking>遊びに誘わなくちゃ！"}
+{"id":"sharedassets0.assets:1824:dialogueText","source_sha256":"34465fe5c173b8e71ce171480757e979f36af0e38e9da36af06c23252d22e62e","translation":"ちょうどその日も近いし、いいきっかけになるんじゃない？"}
+{"id":"sharedassets0.assets:6732:dialogueText","source_sha256":"fa3e4ca44a938a55cd388152931069c1bca103b5c7cc124444a539875fab96db","translation":"その日？"}
+{"id":"sharedassets0.assets:7846:dialogueText","source_sha256":"582c1ccdc538e8b28f591827afae71e0b37de9f109c123ec4084344f80fadc14","translation":"オーギーが、もうすぐサマーの誕生日だって教えてくれたんです。<page>\n私、<i>絶対</i>プレゼントを買います！"}
+{"id":"sharedassets0.assets:8540:dialogueText","source_sha256":"d1d7c41a4df4ac4b8c005a18241d1118f76298653b6607e22b3882746d55507d","translation":"そっか、俺も何かいいものがないか見ておこうかな。"}
+{"id":"sharedassets0.assets:8991:dialogueText","source_sha256":"89c2e356bbab215aa879a2dcb677f477b25cbc2ae24aaf6dc5a1ac03c063682b","translation":"ああ、最近お前もサマーと仲いいって聞いたぞ。"}
+{"id":"sharedassets0.assets:10671:dialogueText","source_sha256":"19f112030d9e3749e5d5eaf1ada7b4caafcd4add13b77392596f8c1174f8e515","translation":"そうなんですか？？"}
+{"id":"sharedassets0.assets:5792:dialogueText","source_sha256":"10f94de1ad827c07c84e967373590bf600f822a96dcf5d9f9352d68f21dfc2b6","translation":"あー……はは……"}
+{"id":"sharedassets0.assets:9692:dialogueText","source_sha256":"9252b1876f0d14c98fe03c6c3d7f519fa702ffb09497306fe019ffc3f0cf6280","translation":"うん、二人でサーフィンとかするんだって。"}
+{"id":"sharedassets0.assets:7641:dialogueText","source_sha256":"64009e6df1766a3a4253d569f8a2ecd4baaf11c3fda16733061abcf95ff1929f","translation":"<ov=shocked>えっ、サーフィンするんですか？！<page>\nえーっ、サマー<i>も！？</i><page>\n<ov=none><emotion=talking>私、もっと人付き合いしなきゃ！"}
+{"id":"sharedassets0.assets:10713:dialogueText","source_sha256":"eb0f7fa47d2c739b0d31656b1bbfaef1338ec2b95d82eedd892039160467a97c","translation":"はは、うん、やるよ。\n"}
+{"id":"sharedassets0.assets:7362:dialogueText","source_sha256":"a005ad5be68ac6ebd17536f9d5a3a257ad3f36d903194f00fd20d3e2c5d319f1","translation":"あ、そろそろ戻らなきゃ。反応の様子を見てこないと。"}
+{"id":"sharedassets0.assets:7913:dialogueText","source_sha256":"107d22d3ee313a544b00787bde46e91af10191682b7b2625f26dd9eda3d9402f","translation":"ああ、またな、サミー。"}
+{"id":"sharedassets0.assets:3262:dialogueText","source_sha256":"c330978d116519d7b4de4d0bfba4c80063ebaf26415c437121c09753427bc6ed","translation":"またね！"}
+{"id":"sharedassets0.assets:10768:dialogueText","source_sha256":"885b20dfd0297939a5b2bea9c7858a88fd29b2e0657e2155ef49bf48c2d5b766","translation":"<hide=sammy><position=center, august,2>サミーは小走りでオフィスに戻っていく。"}
+{"id":"sharedassets0.assets:7919:dialogueText","source_sha256":"51e84ed9dfbd2ac737d8dba6bc3ef7fe9e064190e534a81c77412978078c1bc7","translation":"で、サマーの誕生日がもうすぐなんだ。プレゼントは無理に用意しなくていいぞ。あいつは気にしないし。ただ、あいつが贈り物を断れない、数少ない日でもあるんだ。"}
