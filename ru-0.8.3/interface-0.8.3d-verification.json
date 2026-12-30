@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "installerSHA256": "4ce87996bbe336e2fa3e099263a731f885cb5ebf24fe4764bca6da8cd90f34a4",
+  "installerBytes": 34875006,
+  "nativeAcceptance": {
+    "edition": "Private 0.8.3d",
+    "platform": "Windows 11 ARM running the Windows x64 release",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "locale": "ru",
+    "entrypoint": "The exact candidate localization payload in an isolated Unity game fixture; the fixture bridge invoked the native game controls.",
+    "measuredStates": [
+      "ru-credits",
+      "ru-contact-Бриджит",
+      "ru-contact-Мел",
+      "ru-contact-Саммер",
+      "ru-phone",
+      "ru-languages",
+      "ru-GeneRepairMinigame",
+      "ru-CardioMinigame",
+      "ru-save-notice",
+      "ru-load-slots",
+      "ru-load-confirm",
+      "ru-load-notice"
+    ],
+    "checks": [
+      "Russian credit actions",
+      "Credit captions fit the text areas",
+      "Corrected contact Бриджит",
+      "Corrected contact Мел",
+      "Corrected contact Саммер",
+      "Planner control hidden in Russian and restored in English",
+      "Default option is rendered in Russian",
+      "Russian gene skip label",
+      "Gene skip label fits the control",
+      "Stability stays on one line without overlap",
+      "Russian cardio prompt СТОП",
+      "Russian cardio prompt Держите темп!",
+      "Russian cardio prompt Или",
+      "Confirmation label is a single line inside its button",
+      "Russian save-caption text ru-save-notice",
+      "Russian save-caption text ru-load-slots",
+      "Russian save-caption text ru-load-confirm",
+      "Russian save-caption text ru-load-notice",
+      "Native filenames and disposable profile retained",
+      "Route and restoration finished"
+    ],
+    "assemblySHA256": "b16b051577866f27943824ea249c29ee3adc0e7dcd8bd8279e3d595c45c4876c"
+  },
+  "packageChecks": {
+    "langpacksVerified": 60,
+    "otherLangpacksByteIdentical": 58,
+    "patchedMethodsILVerifiedPerEdition": 7
+  },
+  "steamDemoAcceptance": "Installer payload validation, ExtraText loader tests and IL verification of the changed methods."
+}

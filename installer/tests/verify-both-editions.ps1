@@ -78,8 +78,8 @@ exit 0
     Assert-Rejected $both 'More than one supported installation was found.'
     Assert-Rejected $wrong 'The game executable does not match'
     Assert-Rejected $empty 'Use Game folder'
-    Assert-Rejected '' 'Install the selected language before launching.' -Launch
-    "Automatic and explicit edition selection passed on Windows. Install and launch arguments reached the expected workers. Ambiguous, altered, empty and launch-without-folder cases were rejected."
+    Assert-Route '' 'Private' $true $private
+    "Automatic and explicit edition selection passed on Windows. Install and launch arguments reached the expected workers. Ambiguous, altered, and empty folders were rejected."
 } finally {
     if (Test-Path -LiteralPath $work) { Remove-Item -LiteralPath $work -Recurse -Force }
 }

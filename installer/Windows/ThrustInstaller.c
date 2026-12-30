@@ -13,6 +13,7 @@
 #define ID_INSTALL 1002
 #define ID_PROGRESS 1003
 #define ID_CHOOSE_GAME 1004
+#define ID_LAUNCH 1005
 #define WM_INSTALL_COMPLETE (WM_APP + 1)
 #define CLIENT_WIDTH 800
 #define CLIENT_HEIGHT 510
@@ -29,7 +30,6 @@ typedef struct {
 
 typedef struct {
     BOOL success;
-    BOOL launch;
     wchar_t gamePath[MAX_PATH];
     wchar_t message[1024];
 } InstallResult;
@@ -55,6 +55,7 @@ static HICON appIcon;
 static HBRUSH languageBrush;
 static HWND languageCombo;
 static HWND installButton;
+static HWND launchButton;
 static HWND chooseGameButton;
 static HWND progressBar;
 static HWINSTA interactiveWindowStation;
@@ -88,13 +89,6 @@ static void drawTextLine(HDC dc, HFONT font, COLORREF color, const wchar_t *text
     SetBkMode(dc, TRANSPARENT);
     DrawTextW(dc, text, -1, &bounds, format);
     SelectObject(dc, previous);
-}
-
-static const wchar_t *buttonLabel(void) {
-    if (installState == STATE_WORKING) return L"Installing…";
-    if (installState == STATE_SUCCESS) return L"Launch game";
-    if (installState == STATE_ERROR) return L"Retry";
-    return L"Install localization";
 }
 
 static void fill(HDC dc, RECT bounds, COLORREF color) {
@@ -195,7 +189,8 @@ static void paintInterface(HWND window) {
     EndPaint(window, &paint);
 }
 
-static void drawAction(const DRAWITEMSTRUCT *item, BOOL primary) {
+static void drawAction(const DRAWITEMSTRUCT *item) {
+    const BOOL primary = item->CtlID == ID_INSTALL;
     BOOL pressed = (item->itemState & ODS_SELECTED) != 0;
     BOOL disabled = (item->itemState & ODS_DISABLED) != 0;
     COLORREF background = primary ? COLOR_BLUE : COLOR_CANVAS_BG;
@@ -206,8 +201,10 @@ static void drawAction(const DRAWITEMSTRUCT *item, BOOL primary) {
 
     RECT textBounds = item->rcItem;
     if (pressed) OffsetRect(&textBounds, 0, 1);
-    drawTextLine(item->hDC, primary ? bodyFont : smallFont, disabled ? COLOR_MUTED : COLOR_TEXT,
-        primary ? buttonLabel() : L"Game folder…", textBounds,
+    wchar_t label[64];
+    GetWindowTextW(item->hwndItem, label, ARRAYSIZE(label));
+    drawTextLine(item->hDC, smallFont, disabled ? COLOR_MUTED : COLOR_TEXT,
+        label, textBounds,
         DT_CENTER | DT_SINGLELINE | DT_VCENTER | DT_NOPREFIX);
     if (item->itemState & ODS_FOCUS && !(item->itemState & ODS_NOFOCUSRECT)) {
         RECT focus = item->rcItem;
@@ -256,8 +253,7 @@ static void chooseGameFolder(HWND window) {
     }
     wcsncpy_s(selectedGamePath, MAX_PATH, path, _TRUNCATE);
     installState = STATE_READY;
-    SetWindowTextW(installButton, buttonLabel());
-    wcscpy_s(statusMessage, 1024, L"Game folder selected. Ready to install.");
+    wcscpy_s(statusMessage, 1024, L"Game folder selected.");
     InvalidateRect(window, NULL, FALSE);
 }
 
@@ -307,7 +303,6 @@ static DWORD WINAPI installWorker(LPVOID parameter) {
         HeapFree(GetProcessHeap(), 0, request);
         return 1;
     }
-    result->launch = request->launch;
     wchar_t baseDirectory[MAX_PATH], temporaryDirectory[MAX_PATH], statusPath[MAX_PATH];
     wchar_t systemDirectory[MAX_PATH], powershell[MAX_PATH], script[MAX_PATH];
     wchar_t commandLine[4096];
@@ -390,12 +385,12 @@ static void beginInstall(HWND window, BOOL launch) {
     }
     CloseHandle(thread);
     installState = STATE_WORKING;
-    SetWindowTextW(installButton, buttonLabel());
     wcscpy_s(statusMessage, 1024,
-        launch ? L"Launching the game…" : L"Verifying and installing the localization…");
+        launch ? L"Checking localization and launching the game…" : L"Verifying and installing the localization…");
     EnableWindow(languageCombo, FALSE);
     EnableWindow(chooseGameButton, FALSE);
     EnableWindow(installButton, FALSE);
+    EnableWindow(launchButton, FALSE);
     ShowWindow(progressBar, SW_SHOW);
     SendMessageW(progressBar, PBM_SETMARQUEE, TRUE, 30);
     InvalidateRect(window, NULL, FALSE);
@@ -432,11 +427,15 @@ static LRESULT CALLBACK windowProcedure(HWND window, UINT message, WPARAM wParam
             SendMessageW(languageCombo, CB_SETCURSEL, 1, 0);
             installButton = CreateWindowW(L"BUTTON", L"Install localization",
                 WS_CHILD | WS_VISIBLE | WS_TABSTOP | BS_OWNERDRAW,
-                505, 291, 229, 46, window, (HMENU)ID_INSTALL, NULL, NULL);
-            setFont(installButton, bodyFont);
+                475, 291, 142, 46, window, (HMENU)ID_INSTALL, NULL, NULL);
+            setFont(installButton, smallFont);
+            launchButton = CreateWindowW(L"BUTTON", L"Launch game",
+                WS_CHILD | WS_VISIBLE | WS_TABSTOP | BS_OWNERDRAW,
+                627, 291, 107, 46, window, (HMENU)ID_LAUNCH, NULL, NULL);
+            setFont(launchButton, smallFont);
             chooseGameButton = CreateWindowW(L"BUTTON", L"Game folder…",
                 WS_CHILD | WS_VISIBLE | WS_TABSTOP | BS_OWNERDRAW,
-                354, 291, 136, 46, window, (HMENU)ID_CHOOSE_GAME, NULL, NULL);
+                354, 291, 111, 46, window, (HMENU)ID_CHOOSE_GAME, NULL, NULL);
             setFont(chooseGameButton, smallFont);
             progressBar = CreateWindowExW(0, PROGRESS_CLASSW, NULL,
                 WS_CHILD | PBS_MARQUEE | PBS_SMOOTH,
@@ -461,8 +460,9 @@ static LRESULT CALLBACK windowProcedure(HWND window, UINT message, WPARAM wParam
         case WM_DRAWITEM:
             switch ((UINT)wParam) {
                 case ID_INSTALL:
+                case ID_LAUNCH:
                 case ID_CHOOSE_GAME:
-                    drawAction((const DRAWITEMSTRUCT *)lParam, (UINT)wParam == ID_INSTALL);
+                    drawAction((const DRAWITEMSTRUCT *)lParam);
                     return TRUE;
                 case ID_LANGUAGE:
                     drawLanguage((const DRAWITEMSTRUCT *)lParam);
@@ -473,14 +473,13 @@ static LRESULT CALLBACK windowProcedure(HWND window, UINT message, WPARAM wParam
             if (LOWORD(wParam) == ID_LANGUAGE && HIWORD(wParam) == CBN_SELCHANGE
                 && installState != STATE_WORKING) {
                 installState = STATE_READY;
-                SetWindowTextW(installButton, buttonLabel());
-                wcscpy_s(statusMessage, 1024, L"Ready to install.");
+                wcscpy_s(statusMessage, 1024, L"Language selected.");
                 InvalidateRect(window, NULL, FALSE);
                 return 0;
             }
-            if (LOWORD(wParam) == ID_INSTALL) {
+            if (LOWORD(wParam) == ID_INSTALL || LOWORD(wParam) == ID_LAUNCH) {
                 if (installState != STATE_WORKING)
-                    beginInstall(window, installState == STATE_SUCCESS);
+                    beginInstall(window, LOWORD(wParam) == ID_LAUNCH);
                 return 0;
             }
             if (LOWORD(wParam) == ID_CHOOSE_GAME && installState != STATE_WORKING) {
@@ -495,13 +494,13 @@ static LRESULT CALLBACK windowProcedure(HWND window, UINT message, WPARAM wParam
             EnableWindow(languageCombo, TRUE);
             EnableWindow(chooseGameButton, TRUE);
             EnableWindow(installButton, TRUE);
-            installState = result->success || result->launch ? STATE_SUCCESS : STATE_ERROR;
-            SetWindowTextW(installButton, buttonLabel());
+            EnableWindow(launchButton, TRUE);
+            installState = result->success ? STATE_SUCCESS : STATE_ERROR;
             if (result->success) wcscpy_s(selectedGamePath, MAX_PATH, result->gamePath);
             wcsncpy_s(statusMessage, 1024, result->message, _TRUNCATE);
             HeapFree(GetProcessHeap(), 0, result);
             InvalidateRect(window, NULL, FALSE);
-            SetFocus(installButton);
+            SetFocus(installState == STATE_SUCCESS ? launchButton : installButton);
             return 0;
         }
         case WM_CLOSE:

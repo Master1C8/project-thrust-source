@@ -11,18 +11,31 @@ Each edition retains its 30 LangPacks, file checks, profile settings, backups
 and receipts. Both game launchers have the same SHA-256, so edition selection
 uses the filename and matching data directory. The selected worker validates
 the game files before modifying them. **Launch game** checks the executable,
-the five shared installed files and the selected installed LangPack. It can
-restore the selected language in the profile without rewriting the installation
-receipt. **Install localization** verifies the full payload and all installed
-destinations before committing any changes.
+the five shared installed files and the selected installed LangPack. If an update
+restored verified original files or removed files supplied by the recorded
+installation, **Launch game** repairs them with the verified payload and the
+existing rollback transaction, then starts the game. This action is available
+when reopening the installer. It can restore the selected
+language without rewriting the installation receipt. An unknown executable or
+changed game file stops the operation. **Install localization** verifies the full
+payload and all installed destinations before committing any changes.
 
-To ship the faster launch check with the exact previously built runtime and
-LangPacks, replace the workers in the pinned combined archive:
+For a new official executable with compatible game files, verify the managed
+assemblies, font asset, Unity dependencies and game runtime against the patch.
+After Windows acceptance, record the verified executable, `UnityPlayer.dll` and
+`globalgamemanagers` SHA-256 values for that edition in
+[compatible-builds.json](compatible-builds.json). The launcher also checks the
+existing per-file fingerprints before installing or repairing. If a build changes
+the game assemblies or font asset, prepare the corresponding patch payload before
+declaring it compatible. A release label alone cannot establish compatibility.
+
+Build the updated installer from the pinned public title-menu release, reusing
+the existing game patches and all 60 language packs:
 
 ```sh
 python3 -B installer/build_both_editions.py --update-workers \
-  dist/complex-interface-repair/artifacts/THRUST-Windows-Installer-0.8.3d-ui-fixes.zip \
-  dist/THRUST-Windows-Installer-0.8.3d-fast-launch.zip
+  /path/to/project-thrust-windows-47fb69002d47.zip \
+  dist/THRUST-Windows-Update-Recovery.zip
 ```
 
 Build the combined package locally from the two exact, previously verified
@@ -80,8 +93,39 @@ tests of its standalone payloads.
 
 The [fast launch regression](tests/verify-fast-launch.ps1) exercises the
 packaged workers with disposable profiles and a recorded launch handoff. It
-checks seven file hashes on a normal launch, the full installation receipt,
-profile repair and rejection of altered executable or active game files.
+checks nine file hashes on a normal combined-installer launch, the full installation receipt,
+profile repair, restoration after a simulated stock-file reset, rollback after a
+locked destination, and acceptance or rejection of alternate build fingerprints.
+
+The Russian interface repair can also be built from the pinned published
+combined installer and original Unity managed assemblies:
+
+```sh
+python3 -B installer/build_both_editions.py --update-russian-ui \
+  "$published_zip" "$output_zip" --unity-managed "$stock_managed"
+```
+
+The update verifies the embedded font cluster tables and preserves the 58
+non-Russian pack ZIPs byte for byte. Check that both stability counters fit on
+one line, that the load confirmation label fits its button, and that creating
+and loading a manual save displays Russian captions while keeping the native
+save filename. In Private 0.8.3d, the Russian phone hides the planner button
+when the stock game supplies an empty planner handler. The original control
+returns when switching back to the default interface.
+
+The main-menu repair uses the published Russian-interface ZIP as its input:
+
+```sh
+python3 -B installer/build_both_editions.py --update-title-menu \
+  "$published_russian_ui_zip" "$output_zip" --unity-managed "$stock_managed"
+```
+
+The update rebuilds the layout DLL for each edition and preserves all 60
+LangPacks byte for byte. In Private 0.8.3d, check that `Mchezo Mpya`,
+`Ghala la Picha`, and `Автори и благодарности` each render on one line.
+Check rendered glyph bounds against the inset button rectangle rather than
+the original, taller text rectangle or TextMeshPro's overflow flag. The runtime
+must also restore the stock text geometry when English is selected again.
 
 ## Standalone Private 0.8.3d installer
 

@@ -11,18 +11,23 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 from build_windows import ROOT, WINDOWS, compile_native_launcher, fingerprint, verify, write_installer_worker, write_zip
-from interface_payload import approved_menus, extend_shape_map, update_interface_pack
+from interface_payload import approved_menus, extend_shape_map, read_menu_entries, update_interface_pack
 from windows_icon import application_icon
 
 PRIVATE_SHA256 = "caae0379da99892cc78a919925afe90a2a567f5bc760b7bcc63612eda580856b"
 DEMO_SHA256 = "0a35216c0b07708f63158ef1a2a92138c5dd7bd25a805803e2db9652bc53b6dd"
 VERIFIED_COMBINED_SHA256 = "eac6f2f22b131ed843159d54a2af7481a344653a929f47dae095eef00069b9cc"
+PUBLISHED_COMBINED_SHA256 = "3a938c32058a6473472e74eff685b03659add92fb75b2218cd5be46a5a45dde5"
+PUBLISHED_RUSSIAN_UI_SHA256 = "3aa39df53d183795a678ab5c6b0e1f9ab71e1e16f016838b8c83df8ecc6ebc58"
+PUBLISHED_TITLE_MENU_SHA256 = "47fb69002d470a6fed6cd3413ff6fc65508d2e4de988c3908d358aa6ba05ddf8"
+COMPATIBLE_BUILDS = "installer/compatible-builds.json"
 LAUNCHER = "THRUST Localization.exe"
 CONFIG = "Resources/PackageConfig.json"
 PAYLOAD = "Resources/LocalizationPayload/"
 LAYOUT_PATH = "Runtime/Managed/Thrust.ScriptLayout.dll"
 GAME_PATH = "Runtime/Managed/Assembly-CSharp.dll"
 ARABIC_CORRECTIONS = "ar-0.8.3/interface-corrections.json"
+RUSSIAN_CORRECTIONS = "ru-0.8.3/interface-corrections.json"
 PRIVATE_MENU_SHAPES = "installer/private-menu-shapes.json"
 PRIVATE_MENU_LOCALES = ("ru", "hi", "th")
 UNITY_REFERENCE_HASHES = {
@@ -34,7 +39,7 @@ UNITY_REFERENCE_HASHES = {
 PUBLIC_REPOSITORY = "https://github.com/Master1C8/project-thrust-localization"
 BUILD_SOURCES = (
     "installer/build_both_editions.py", "installer/build_windows.py", "installer/windows_icon.py",
-    "installer/interface_payload.py", ARABIC_CORRECTIONS, PRIVATE_MENU_SHAPES,
+    "installer/interface_payload.py", ARABIC_CORRECTIONS, RUSSIAN_CORRECTIONS, PRIVATE_MENU_SHAPES, COMPATIBLE_BUILDS,
     "installer/Windows/ThrustInstaller.c", "installer/Windows/Installer.rc",
     "installer/Windows/Installer.manifest", "installer/Windows/install-both.ps1", "installer/Windows/install.ps1",
     "installer/PLAYER-BOTH-EDITIONS.txt", "extra-text/Patcher", "extra-text/Runtime",
@@ -116,14 +121,7 @@ def rebuild_layout(edition, build, unity_managed, patcher, corrections, extra_na
     height_sample = corrections["height"]["after"].format(200, 6, 7)
     extend_shape_map(shape_map, additions,
                      [height_sample, *(value for labels in menus.values() for value in labels.values())])
-    subprocess.run(["dotnet", "build", ROOT / "extra-text/ScriptLayout", "-c", "Release",
-                    f"-p:UnityManaged={unity_managed}", f"-p:ShapeMap={shape_map}", "-o", build], check=True)
-    rebuilt = build / layout.name
-    rebuilt_map = build / "verified-shape-map.bin"
-    subprocess.run(["dotnet", patcher, "extract-shape-map", rebuilt, rebuilt_map], check=True)
-    if shape_map.read_bytes() != rebuilt_map.read_bytes():
-        raise ValueError(f"{edition.name} script layout changed the font cluster map")
-    shutil.copyfile(rebuilt, layout)
+    compile_layout(layout, build, unity_managed, patcher, shape_map)
     artifact["sha256"] = game_file["payloadSHA256"] = fingerprint(layout)
 
     game = edition / PAYLOAD / GAME_PATH
@@ -142,14 +140,42 @@ def rebuild_layout(edition, build, unity_managed, patcher, corrections, extra_na
         update_hash(config, pack, language["payloadPath"], [language])
         pack_hashes[locale] = language["payloadSHA256"]
 
-    config_path.write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
     result = {
         "scriptLayoutSHA256": artifact["sha256"], "shapeMapSHA256": fingerprint(shape_map),
         "gameAssemblySHA256": fingerprint(game), "arabicSHA256": pack_hashes.pop(corrections["locale"]),
     }
     if pack_hashes:
         result["menuLangPackSHA256"] = pack_hashes
+    result.setdefault("menuLangPackSHA256", {})["ru"] = repair_russian_pack(edition, config)
+    config_path.write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
     return result
+
+
+def compile_layout(layout, build, unity_managed, patcher, shape_map):
+    subprocess.run(["dotnet", "build", ROOT / "extra-text/ScriptLayout", "-c", "Release",
+                    f"-p:UnityManaged={unity_managed}", f"-p:ShapeMap={shape_map}", "-o", build], check=True)
+    rebuilt = build / layout.name
+    rebuilt_map = build / "verified-shape-map.bin"
+    subprocess.run(["dotnet", patcher, "extract-shape-map", rebuilt, rebuilt_map], check=True)
+    if shape_map.read_bytes() != rebuilt_map.read_bytes():
+        raise ValueError(f"{layout} changed the font cluster map")
+    shutil.copyfile(rebuilt, layout)
+
+
+def repair_russian_pack(edition, config):
+    corrections = json.loads((ROOT / RUSSIAN_CORRECTIONS).read_text(encoding="utf-8"))
+    russian, = (row["file"] for row in config["languages"] if row["runtimeCode"] == "ru")
+    pack = edition / PAYLOAD / russian["payloadPath"]
+    verify(pack, russian["payloadSHA256"])
+    hints = corrections["hints"]
+    if edition.name == "SteamDemo":
+        # The demo can already have approved wording for a reused source hint.
+        with ZipFile(pack) as archive:
+            present = read_menu_entries(archive, hints, ("Hints.txt",))
+        hints = {key: value for key, value in hints.items() if key not in present}
+    update_interface_pack(pack, corrections["menus"], None, hints=hints)
+    update_hash(config, pack, russian["payloadPath"], [russian])
+    return fingerprint(pack)
 
 
 def update_hash(config, path, payload_path, files):
@@ -158,15 +184,91 @@ def update_hash(config, path, payload_path, files):
     artifact["sha256"] = destination["payloadSHA256"] = fingerprint(path)
 
 
+def write_combined_installer(work, package, icon):
+    builds = json.loads((ROOT / COMPATIBLE_BUILDS).read_bytes())
+    editions = {"Private": False, "SteamDemo": True}
+    if builds.keys() != editions.keys():
+        raise ValueError("Compatibility must be tracked separately for both game editions")
+    hashes = {"executableSHA256", "unityPlayerSHA256", "gameManagersSHA256"}
+    for name, steam_demo in editions.items():
+        entries = builds[name]
+        if not isinstance(entries, list) or not entries or any(
+            not isinstance(entry, dict) or entry.keys() != hashes or any(
+                not isinstance(value, str) or re.fullmatch(r"[a-f0-9]{64}", value) is None
+                for value in entry.values()
+            ) for entry in entries
+        ):
+            raise ValueError(f"Invalid compatibility fingerprints for {name}")
+        if len({tuple(entry[key] for key in sorted(hashes)) for entry in entries}) != len(entries):
+            raise ValueError(f"Duplicate compatibility fingerprints for {name}")
+        edition = package / "Editions" / name
+        path = edition / CONFIG
+        config = json.loads(path.read_bytes())
+        config["compatibleBuilds"] = entries
+        path.write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
+        write_installer_worker(edition, steam_demo=steam_demo)
+    shutil.copyfile(WINDOWS / "install-both.ps1", package / "install.ps1")
+    shutil.copyfile(ROOT / "installer/PLAYER-BOTH-EDITIONS.txt", package / "Read me.txt")
+    compile_native_launcher(work, package, icon, ("-DTHRUST_DUAL_EDITION",))
+
+
 def update_workers(source, output, provenance):
-    verify(source, VERIFIED_COMBINED_SHA256)
+    if fingerprint(source) not in (VERIFIED_COMBINED_SHA256, PUBLISHED_TITLE_MENU_SHA256):
+        raise ValueError("Expected the verified combined installer or the published title-menu installer")
     with TemporaryDirectory(prefix=".thrust-installer-workers-", dir=output.parent) as temporary:
-        package = Path(temporary)
+        work = Path(temporary).resolve()
+        package = work / "package"
         with ZipFile(source) as archive:
+            icon = application_icon(archive.read(LAUNCHER))
             archive.extractall(package)
-        write_installer_worker(package / "Editions/Private")
-        write_installer_worker(package / "Editions/SteamDemo", steam_demo=True)
-        shutil.copyfile(WINDOWS / "install-both.ps1", package / "install.ps1")
+        write_combined_installer(work, package, icon)
+        (package / "vnrevival-release.json").unlink(missing_ok=True)
+        if provenance:
+            (package / "vnrevival-release.json").write_text(json.dumps(provenance, indent=2) + "\n", encoding="utf-8")
+        write_zip(package, output)
+
+
+def update_interface(source, output, unity_managed, provenance, *, repair_russian):
+    verify(source, PUBLISHED_COMBINED_SHA256 if repair_russian else PUBLISHED_RUSSIAN_UI_SHA256)
+    for name, sha256 in UNITY_REFERENCE_HASHES.items():
+        verify(unity_managed / name, sha256)
+    with TemporaryDirectory(prefix=".thrust-interface-", dir=output.parent) as temporary:
+        work = Path(temporary).resolve()
+        package = work / "package"
+        with ZipFile(source) as archive:
+            icon = application_icon(archive.read(LAUNCHER))
+            archive.extractall(package)
+        (package / "vnrevival-release.json").unlink()
+        tools = work / "tools"
+        subprocess.run(["dotnet", "publish", ROOT / "extra-text/Patcher", "-c", "Release", "--no-self-contained",
+                        "-p:UseAppHost=false", "-o", tools], check=True)
+        patcher = tools / "Patcher.dll"
+        evidence_path = package / "thrust-editions.json"
+        evidence = json.loads(evidence_path.read_bytes())
+        for edition_name, evidence_name in (("Private", "private"), ("SteamDemo", "steamDemo")):
+            build = work / edition_name
+            build.mkdir()
+            edition = package / "Editions" / edition_name
+            config_path = edition / CONFIG
+            config = json.loads(config_path.read_bytes())
+            layout = edition / PAYLOAD / LAYOUT_PATH
+            game = edition / PAYLOAD / GAME_PATH
+            shape_map = build / "shape-map.bin"
+            subprocess.run(["dotnet", patcher, "extract-shape-map", layout, shape_map], check=True)
+            compile_layout(layout, build, unity_managed, patcher, shape_map)
+            update_hash(config, layout, LAYOUT_PATH, config["files"])
+            edition_report = evidence[evidence_name]
+            edition_report["scriptLayoutSHA256"] = fingerprint(layout)
+            if repair_russian:
+                updated_game = build / game.name
+                subprocess.run(["dotnet", patcher, "patch-interface", game, layout, updated_game], check=True)
+                shutil.copyfile(updated_game, game)
+                update_hash(config, game, GAME_PATH, config["files"])
+                edition_report["gameAssemblySHA256"] = fingerprint(game)
+                edition_report.setdefault("menuLangPackSHA256", {})["ru"] = repair_russian_pack(edition, config)
+            config_path.write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
+        evidence_path.write_text(json.dumps(evidence, indent=2) + "\n", encoding="utf-8")
+        write_combined_installer(work, package, icon)
         if provenance:
             (package / "vnrevival-release.json").write_text(json.dumps(provenance, indent=2) + "\n", encoding="utf-8")
         write_zip(package, output)
@@ -178,15 +280,25 @@ def main():
         parser.add_argument(name, type=Path, nargs="?")
     parser.add_argument("--unity-managed", type=Path,
                         help="Original managed Unity assemblies from either supported edition.")
-    parser.add_argument("--update-workers", type=Path, nargs=2, metavar=("VERIFIED_ZIP", "OUTPUT"),
-                        help="Replace only the PowerShell workers in the pinned combined installer.")
+    updates = parser.add_mutually_exclusive_group()
+    updates.add_argument("--update-workers", type=Path, nargs=2, metavar=("VERIFIED_ZIP", "OUTPUT"),
+                        help="Update the launcher and workers in a pinned combined installer.")
+    updates.add_argument("--update-russian-ui", type=Path, nargs=2, metavar=("PUBLISHED_ZIP", "OUTPUT"),
+                        help="Repair the Russian interface in both editions of the pinned published installer.")
+    updates.add_argument("--update-title-menu", type=Path, nargs=2, metavar=("PUBLISHED_ZIP", "OUTPUT"),
+                         help="Rebuild only the script layout runtime from the pinned Russian UI release.")
     parser.add_argument("--public-source-commit", help="Publishable build from this verified public main commit.")
     args = parser.parse_args()
     build_inputs = (args.private_installer, args.demo_installer, args.output, args.unity_managed)
+    interface_update = args.update_russian_ui or args.update_title_menu
     if args.update_workers:
         if any(build_inputs):
             parser.error("--update-workers takes the verified combined ZIP and output instead of separate build inputs")
         previous, args.output = args.update_workers
+    elif interface_update:
+        if any(build_inputs[:3]) or not args.unity_managed:
+            parser.error("interface updates take an input ZIP, output ZIP and --unity-managed")
+        previous, args.output = interface_update
     elif not all(build_inputs):
         parser.error("provide both edition installers, an output and --unity-managed")
     if args.output.exists() or args.output.is_symlink():
@@ -194,6 +306,9 @@ def main():
     provenance = release_provenance(args.public_source_commit) if args.public_source_commit else None
     if args.update_workers:
         update_workers(previous, args.output, provenance)
+    elif interface_update:
+        update_interface(previous, args.output, args.unity_managed.resolve(), provenance,
+                         repair_russian=args.update_russian_ui is not None)
     else:
         build_from_editions(args, provenance)
     print(f"{args.output}: {args.output.stat().st_size} bytes, SHA-256 {fingerprint(args.output)}")
@@ -238,11 +353,7 @@ def build_from_editions(args, provenance):
                                         menu_overrides=menu_overrides, menu_shapes=menu_shapes)
         demo_layout = rebuild_layout(demo, work / "demo-layout", unity_managed, patcher,
                                      corrections, "ThrustExtra-0.8.1.tsv")
-        write_installer_worker(private)
-        write_installer_worker(demo, steam_demo=True)
-        compile_native_launcher(work, package, icon, ("-DTHRUST_DUAL_EDITION",))
-        shutil.copyfile(WINDOWS / "install-both.ps1", package / "install.ps1")
-        shutil.copyfile(ROOT / "installer/PLAYER-BOTH-EDITIONS.txt", package / "Read me.txt")
+        write_combined_installer(work, package, icon)
         evidence = {
             "private": {"version": "0.8.3d", "sourceArchiveSHA256": PRIVATE_SHA256, **private_layout},
             "steamDemo": {"version": "0.8.1", "steamBuildId": 26630951,

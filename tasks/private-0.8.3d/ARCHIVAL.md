@@ -1,6 +1,40 @@
 # Project T.H.R.U.S.T. recovery
 
-## Current combined Windows installer
+## Current Windows installer with automatic repair
+
+The editable source is archived in
+[Master1C8/project-thrust-source](https://github.com/Master1C8/project-thrust-source).
+Use the maintainer-only GitHub draft `storage-recovery-autorepair-0.8.3d-r7`.
+It stores the exact tested Windows ZIP and the pinned predecessor needed to
+rebuild it. The [archive manifest](archive-autorepair.json) records both file
+sizes and SHA-256 values, public upload 213, and the Windows recovery and launch
+checks for Private 0.8.3d and Steam Demo 0.8.1 (Steam build 26630951).
+
+Use authenticated GitHub CLI access to list the assets on the draft. If the
+draft tag does not resolve through `gh release download`, find its ID with
+`gh api repos/Master1C8/project-thrust-source/releases --paginate` and download
+the two named assets by ID using
+`gh api -H 'Accept: application/octet-stream' repos/Master1C8/project-thrust-source/releases/assets/<asset-id>`.
+Use new files in an empty recovery directory and verify both hashes and sizes
+against the archive manifest before rebuilding. The release's target commit
+pins the editable tree and current recipe.
+
+From that source revision, with Python 3.9.6, zlib 1.2.12 and MinGW-w64 GCC
+16.2.0, run the same worker and launcher build used for the release:
+
+```sh
+python3 -B installer/build_both_editions.py --update-workers \
+  "$recovery/THRUST-Windows-Installer-0.8.3d-r6-build-input.zip" \
+  "$recovery/THRUST-Windows-AutoRepair-rebuilt.zip"
+cmp "$recovery/THRUST-Windows-AutoRepair.zip" "$recovery/THRUST-Windows-AutoRepair-rebuilt.zip"
+```
+
+The packaged runtime, fonts and language packs come from the pinned predecessor.
+Earlier recovery drafts below retain the standalone inputs and original source
+snapshots for rebuilding edited translations. The original games are obtained
+separately. Acceptance applies to the exact current ZIP verified on Windows.
+
+## Earlier combined Windows installer
 
 The [public source archive](https://github.com/Master1C8/project-thrust-source)
 maintains the editable translations and both edition build recipes. Its maintainer
@@ -18,7 +52,7 @@ recovery inputs and acceptance evidence. The same ZIP is VN Revival attachment
 Download the draft assets with an authenticated GitHub account. The release
 manifest records each asset's SHA-256 and byte count. The GitHub release API
 also lists draft assets if the draft tag does not resolve in the release CLI.
-From the archived source, use a new output directory and Python 3.9.6 with
+From historical source commit `c9c563de0b82a60c68cbed80c2464258e97e0a7c`, use a new output directory and Python 3.9.6 with
 zlib 1.2.12 to reproduce the accepted archive:
 
 ```sh

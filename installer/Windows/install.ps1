@@ -60,6 +60,24 @@ function Get-SafePath([string]$Root, [string]$Relative) {
     return $path
 }
 
+function Get-CompatibleExecutable($Installation, $Config) {
+    $hash = Get-Sha256 $Installation.Executable
+    if ($null -eq $Config.compatibleBuilds -and $hash -ceq $GameHash) { return $hash }
+    $approvedBuilds = @($Config.compatibleBuilds | Where-Object { $_.executableSHA256 -ceq $hash })
+    if (!$approvedBuilds.Count -or $hash -cnotmatch '^[a-f0-9]{64}$') {
+        throw 'This game executable is from an unsupported build. Use a localization installer verified for this build.'
+    }
+    $playerHash = Get-Sha256 (Get-SafePath $Installation.GameRoot 'UnityPlayer.dll')
+    $managersHash = Get-Sha256 (Get-SafePath $Installation.DataRoot 'globalgamemanagers')
+    $matchedBuilds = @($approvedBuilds | Where-Object {
+        $_.unityPlayerSHA256 -ceq $playerHash -and $_.gameManagersSHA256 -ceq $managersHash
+    })
+    if ($matchedBuilds.Count -ne 1 -or !$playerHash -or !$managersHash) {
+        throw 'The game runtime does not match a verified compatible build.'
+    }
+    return $hash
+}
+
 function Find-GameInstallation {
     $bases = if ($GamePath) { @($GamePath) } else { @($BaseDirectory, (Split-Path -Parent $BaseDirectory)) }
     if ($SteamDemo -and !$GamePath) {
@@ -72,10 +90,6 @@ function Find-GameInstallation {
             $exe = Get-SafePath $candidate $GameExe
             $data = Get-SafePath $candidate $GameData
             if ((Test-Path -LiteralPath $exe -PathType Leaf) -and (Test-Path -LiteralPath $data -PathType Container)) {
-                if ((Get-Sha256 $exe) -ne $GameHash) {
-                    if ($SteamDemo) { throw 'This game executable does not match Steam Demo 0.8.1 (build 26630951).' }
-                    throw 'This game executable is not Windows Private 0.8.3d.'
-                }
                 return [pscustomobject]@{ GameRoot = $candidate; DataRoot = $data; Executable = $exe }
             }
         }
@@ -257,6 +271,7 @@ try {
         throw 'The localization package file list is incomplete or contains duplicates.'
     }
     $installation = Find-GameInstallation
+    $executableHash = Get-CompatibleExecutable $installation $config
     Assert-GameClosed
     $localData = [Environment]::GetFolderPath([Environment+SpecialFolder]::LocalApplicationData)
     if (!$localData) { throw 'Local application data was not found.' }
@@ -272,14 +287,6 @@ try {
         throw 'Install the selected language before launching.'
     }
 
-    if (!$Launch) {
-        $payload = Get-SafePath $BaseDirectory 'Resources\LocalizationPayload'
-        foreach ($artifact in @($config.artifacts)) {
-            if ((Get-Sha256 (Get-SafePath $payload $artifact.path)) -ne $artifact.sha256) {
-                throw "A payload checksum does not match: $($artifact.path)"
-            }
-        }
-    }
     $checkedFiles = if ($Launch) { $sharedFiles + @($selected[0].file) } else { $files }
     $work = @()
     $installed = @()
@@ -290,15 +297,32 @@ try {
         $target = Get-Target $item $roots
         $before = Get-Sha256 $target
         if ($before -ne $item.payloadSHA256) {
-            if ($Launch) { throw "Install the selected language again. An installed file changed: $($item.path)" }
-            $allowed = @([string]$item.originalSHA256) + @($item.deltas | ForEach-Object { $_.sourceSHA256 })
+            $knownSources = @([string]$item.originalSHA256) + @($item.deltas | ForEach-Object { $_.sourceSHA256 })
             $prior = @($previous.files | Where-Object { $_.root -eq $item.root -and $_.path -eq $item.path })
-            if ($prior.Count -eq 1) { $allowed += $prior[0].installedSHA256 }
-            if ($before -notin $allowed) { throw "A game file is unsupported or belongs to another mod: $($item.path)" }
+            if ($Launch) {
+                if ($before -notin $knownSources) {
+                    throw "An installed file changed and cannot be repaired safely: $($item.path)"
+                }
+                if ($prior.Count -ne 1 -or $prior[0].installedSHA256 -cne $item.payloadSHA256) {
+                    throw "Install the selected language with this installer before launching: $($item.path)"
+                }
+            } elseif ($before -notin $knownSources -and ($prior.Count -ne 1 -or $before -cne $prior[0].installedSHA256)) {
+                throw "A game file is unsupported or belongs to another mod: $($item.path)"
+            }
             $work += [pscustomobject]@{ root=$item.root; path=$item.path; before=$before; after=$item.payloadSHA256; item=$item }
         }
         if (!$Launch) {
             $installed += [pscustomobject]@{ root=$item.root; path=$item.path; installedSHA256=$item.payloadSHA256 }
+        }
+    }
+
+    $repairing = $Launch -and $work.Count -gt 0
+    if (!$Launch -or $repairing) {
+        $payload = Get-SafePath $BaseDirectory 'Resources\LocalizationPayload'
+        foreach ($artifact in @($config.artifacts)) {
+            if ((Get-Sha256 (Get-SafePath $payload $artifact.path)) -ne $artifact.sha256) {
+                throw "A payload checksum does not match: $($artifact.path)"
+            }
         }
     }
 
@@ -314,7 +338,11 @@ try {
     if ($work.Count -or $null -ne $settings -or !$previous -or $previous.activeLanguage -cne $RuntimeCode) {
         [void][IO.Directory]::CreateDirectory($transaction)
         try {
-            Write-Status 'WORKING' 'Staging game files and saving the chosen language...'
+            if ($repairing) {
+                Write-Status 'WORKING' 'Restoring localization on the verified game build...'
+            } else {
+                Write-Status 'WORKING' 'Staging game files and saving the chosen language...'
+            }
             $stageRoot = Join-Path $transaction 'stage'
             [void][IO.Directory]::CreateDirectory($stageRoot)
             foreach ($entry in $work) {
@@ -364,6 +392,16 @@ try {
                 if ((Get-Sha256 $target) -ne [string]$entry.before) { throw "A required file changed during installation: $($entry.path)" }
                 Set-FileAtomic (Get-SafePath $stageRoot ($entry.root + '\' + $entry.path)) $target
                 if ((Get-Sha256 $target) -ne $entry.after) { throw "Could not verify the installed file: $($entry.path)" }
+            }
+            if ($repairing) {
+                if ((Get-CompatibleExecutable $installation $config) -cne $executableHash) {
+                    throw 'The game executable changed during repair.'
+                }
+                foreach ($item in $checkedFiles) {
+                    if ((Get-Sha256 (Get-Target $item $roots)) -cne $item.payloadSHA256) {
+                        throw "An installed file changed during repair: $($item.path)"
+                    }
+                }
             }
             $state.committed = $true
             Write-JsonAtomic $state $journal

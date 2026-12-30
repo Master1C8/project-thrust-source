@@ -1,0 +1,16 @@
+{
+  "Private": [
+    {
+      "executableSHA256": "0c8e88ffc2644386a721bd42d3e2f7c96fa867b653508ded0c55fa88b447b25c",
+      "unityPlayerSHA256": "fa70c36c87fa200cdfd2c16407a279df6d951043ef4ed52a46d622652bec1bf3",
+      "gameManagersSHA256": "e4add02de40bc67bccd93abca8f8e98769ba0bbcf54ba0caa7763a812a1a45e6"
+    }
+  ],
+  "SteamDemo": [
+    {
+      "executableSHA256": "0c8e88ffc2644386a721bd42d3e2f7c96fa867b653508ded0c55fa88b447b25c",
+      "unityPlayerSHA256": "fa70c36c87fa200cdfd2c16407a279df6d951043ef4ed52a46d622652bec1bf3",
+      "gameManagersSHA256": "b3a77e309489e2bb7610ee046e92f8ad8a633e4e52f53c29c1695d0ace00e044"
+    }
+  ]
+}

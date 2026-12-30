@@ -8,7 +8,7 @@ using Object = UnityEngine.Object;
 
 namespace Thrust.ScriptLayout;
 
-public static class InterfaceLayout
+public static partial class InterfaceLayout
 {
     private static readonly ConditionalWeakTable<Component, ContactCard> ContactCards = new();
     private static readonly ConditionalWeakTable<TMP_Text, TextState> SaveLabels = new();
@@ -85,6 +85,16 @@ public static class InterfaceLayout
         foreach (var dropdown in Object.FindObjectsByType<TMP_Dropdown>(
                      FindObjectsInactive.Include, FindObjectsSortMode.None))
         {
+            if (dropdown.name == "LanguageDropdown" && dropdown.transform.parent?.name == "LanguageSelect")
+            {
+                if (dropdown.options.Count > 0)
+                {
+                    const string source = "English (Default)";
+                    dropdown.options[0].text = translate?.Invoke(source) ?? source;
+                    dropdown.RefreshShownValue();
+                }
+                continue;
+            }
             if (dropdown.name != "timeDropdown" || dropdown.transform.parent?.name != "TimeFormatSelect")
                 continue;
             var options = dropdown.options;
@@ -103,6 +113,11 @@ public static class InterfaceLayout
 
         foreach (var canvas in Object.FindObjectsByType<Canvas>(FindObjectsInactive.Include, FindObjectsSortMode.None))
         {
+            if (canvas.name == "GameCanvas" && canvas.transform.Find("MainMenu/MenuButtons") is Transform titleButtons)
+            {
+                foreach (Transform child in titleButtons)
+                    FitButtonLabel(child.GetComponent<Button>(), translate is not null, preserveScale: true);
+            }
             if (canvas.name != "MenuCanvas") continue;
             var buttons = canvas.transform.Find("SideBar/Buttons");
             if (!buttons) continue;

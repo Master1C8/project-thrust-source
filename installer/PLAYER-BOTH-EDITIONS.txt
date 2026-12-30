@@ -6,6 +6,9 @@ Supported game editions:
 
 Close the game, extract the entire ZIP, and open THRUST Localization.exe.
 Choose a language and click Install localization. Click Launch game when it finishes.
+If a known game build restored original files after an update, reopen the
+installer, select your installed language, and click Launch game to repair and
+start the game. Use Game folder if auto-detection finds multiple installations.
 
 If both editions are found, or the game uses a custom directory, click Game folder
 and select the exact folder containing the game executable. For a Steam library,

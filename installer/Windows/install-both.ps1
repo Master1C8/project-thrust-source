@@ -42,7 +42,11 @@ function Find-GameEdition {
     # With one unambiguous layout, the worker checks the executable before launch.
     if ($Launch -and $layouts.Count -eq 1) { return $layouts[0] }
     $installations = @($layouts | Where-Object {
-        (Get-FileHash -LiteralPath $_.Executable -Algorithm SHA256).Hash -eq $gameHash
+        $hash = (Get-FileHash -LiteralPath $_.Executable -Algorithm SHA256).Hash.ToLowerInvariant()
+        if ($hash -ceq $gameHash) { return $true }
+        $configPath = Join-Path $BaseDirectory ('Editions\' + $_.Edition + '\Resources\PackageConfig.json')
+        $config = [IO.File]::ReadAllText($configPath) | ConvertFrom-Json
+        @($config.compatibleBuilds | Where-Object { $_.executableSHA256 -ceq $hash }).Count -gt 0
     })
 
     if ($installations.Count -gt 1) {
@@ -50,13 +54,12 @@ function Find-GameEdition {
     }
     if ($installations.Count -eq 1) { return $installations[0] }
     if ($layouts.Count) {
-        throw 'The game executable does not match Private 0.8.3d or Steam Demo 0.8.1 (build 26630951).'
+        throw 'The game executable does not match a compatible build. Use a localization installer verified for this build.'
     }
     throw 'Use Game folder to select the installed Steam Demo or extracted Private 0.8.3d game directory.'
 }
 
 try {
-    if ($Launch -and !$GamePath) { throw 'Install the selected language before launching.' }
     $installation = Find-GameEdition
     $editionDirectory = Join-Path (Join-Path $BaseDirectory 'Editions') $installation.Edition
     $worker = Join-Path $editionDirectory 'install.ps1'

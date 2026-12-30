@@ -53,9 +53,9 @@ def extend_shape_map(shape_map, additions, values):
         target.write(encoded)
 
 
-def read_menu_entries(pack, keys):
+def read_menu_entries(pack, keys, names=("Menus.txt", "UIReplacements.txt", "CustomReplacements.txt")):
     existing = {}
-    for name in ("Menus.txt", "UIReplacements.txt", "CustomReplacements.txt"):
+    for name in names:
         if name not in pack.namelist():
             continue
         for line in pack.read(name).decode("utf-8-sig").splitlines():
@@ -74,25 +74,29 @@ def approved_menus(path, keys):
     return {key: next(iter(entries[key])) for key in keys}
 
 
-def update_interface_pack(path, menus, extra_name, height=None):
+def update_interface_pack(path, menus, extra_name, height=None, *, hints=None):
     edits = {}
     with ZipFile(path) as pack:
         entries = pack.infolist()
         if len(entries) != len({entry.filename for entry in entries}):
             raise ValueError(f"Duplicate member in {path.name}")
-        native = pack.read("Menus.txt")
-        existing = read_menu_entries(pack, menus)
-        new_lines = []
-        for key, value in menus.items():
-            if key in existing and existing[key] != {value}:
-                raise ValueError(f"Menu entry conflicts at {key} in {path.name}")
-            if key not in existing:
-                new_lines.append(f"{key}={value}")
-        if new_lines:
-            separator = b"\r\n" if b"\r\n" in native else b"\n"
-            suffix = b"" if native.endswith((b"\r", b"\n")) else separator
-            edits["Menus.txt"] = native + suffix + separator.join(
-                line.encode("utf-8") for line in new_lines) + separator
+        for filename, additions in (("Menus.txt", menus), ("Hints.txt", hints)):
+            if not additions:
+                continue
+            native = pack.read(filename)
+            existing = read_menu_entries(pack, additions, (
+                "Menus.txt", "Hints.txt", "Inventory.txt", "Locations.txt", "UIReplacements.txt", "CustomReplacements.txt"))
+            new_lines = []
+            for key, value in additions.items():
+                if key in existing and existing[key] != {value}:
+                    raise ValueError(f"Native entry conflicts at {key} in {path.name}")
+                if key not in existing:
+                    new_lines.append(f"{key}={value}")
+            if new_lines:
+                separator = b"\r\n" if b"\r\n" in native else b"\n"
+                suffix = b"" if native.endswith((b"\r", b"\n")) else separator
+                edits[filename] = native + suffix + separator.join(
+                    line.encode("utf-8") for line in new_lines) + separator
 
         if height is not None:
             before = "\t".join(("ui", "contact.height", height["source"], height["before"])).encode()

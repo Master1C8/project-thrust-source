@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "project": "project-thrust",
+  "version": "0.8.3d",
+  "revision": "0.8.3d-r7",
+  "platform": "windows",
+  "recoveryRepository": "Master1C8/project-thrust-source",
+  "maintainerDraftTag": "storage-recovery-autorepair-0.8.3d-r7",
+  "publicInstallerSourceCommit": "1d7c8cb180c18d9d73f72fe1c21d49450b419e19",
+  "publicDelivery": {
+    "uploadId": "213",
+    "url": "https://vnrevival.fun/api/mod-files/file/project-thrust-windows-fab2d06793fb.zip",
+    "sha256": "fab2d06793fb1ec6b010fb7e29cd5c46d673f84886726e913ba2a4276974a2ef",
+    "verifiedLocalePages": 31
+  },
+  "build": {
+    "script": "installer/build_both_editions.py",
+    "mode": "--update-workers",
+    "python": "3.9.6",
+    "zlib": "1.2.12",
+    "mingwGcc": "16.2.0"
+  },
+  "assets": {
+    "THRUST-Windows-AutoRepair.zip": {
+      "bytes": 34876772,
+      "sha256": "fab2d06793fb1ec6b010fb7e29cd5c46d673f84886726e913ba2a4276974a2ef",
+      "role": "accepted-windows-deliverable"
+    },
+    "THRUST-Windows-Installer-0.8.3d-r6-build-input.zip": {
+      "bytes": 34875835,
+      "sha256": "47fb69002d470a6fed6cd3413ff6fc65508d2e4de988c3908d358aa6ba05ddf8",
+      "role": "pinned-input-for-the-current-rebuild"
+    }
+  },
+  "acceptance": {
+    "locale": "Kiswahili (sw)",
+    "windowsBootUtc": "2026-12-30T04:18:13.6973560Z",
+    "cases": [
+      {
+        "edition": "Private",
+        "testedVersion": "Private 0.8.3d",
+        "startup": "pass",
+        "nativeLaunchAfterReopen": "pass",
+        "knownAssembliesAndModDllRecovery": "pass",
+        "allFiveModFilesVerified": true,
+        "langPacksVerified": 30,
+        "saveAndInstallerReceiptPreserved": true,
+        "menuFrameSha256": "18e404596c48947250a877ad9405d46eb36c76b8deac989a9b22b9b10f33d997",
+        "rollbackAndCompatibilityFixtureTests": "pass"
+      },
+      {
+        "edition": "SteamDemo",
+        "testedVersion": "Steam Demo 0.8.1, build 26630951",
+        "startup": "pass",
+        "nativeLaunchAfterReopen": "pass",
+        "knownAssembliesAndModDllRecovery": "pass",
+        "allFiveModFilesVerified": true,
+        "langPacksVerified": 30,
+        "saveAndInstallerReceiptPreserved": true,
+        "menuFrameSha256": "152eb3a2fca1e8cfda46316cd3790f747fb2656889616560fadd652e77c96c0a",
+        "rollbackAndCompatibilityFixtureTests": "pass"
+      }
+    ],
+    "playerProfileAndSteamFilesPreserved": true
+  }
+}
