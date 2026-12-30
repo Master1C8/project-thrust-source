@@ -2,7 +2,7 @@
 
 ## Current combined Windows installer
 
-The [private source archive](https://github.com/Master1C8/project-thrust-source)
+The [public source archive](https://github.com/Master1C8/project-thrust-source)
 maintains the editable translations and both edition build recipes. Its maintainer
 draft `storage-recovery-combined-0.8.3d` holds the accepted Windows ZIP, compact
 recovery inputs and acceptance evidence. The same ZIP is VN Revival attachment
@@ -47,7 +47,7 @@ Private 0.8.3d at 1920×1080.
 
 ## Earlier standalone Private 0.8.3d recovery
 
-The [private editable source snapshot](https://github.com/Master1C8/project-thrust-source)
+The [public editable source snapshot](https://github.com/Master1C8/project-thrust-source)
 contains the exact committed inputs for the 30 localized packs and the build
 recipes. The [public installer repository](https://github.com/Master1C8/project-thrust-localization)
 contains the smaller Windows launcher source. Its release build is pinned to
